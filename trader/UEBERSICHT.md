@@ -1,8 +1,8 @@
 # Trader-Übersicht
 
-Stand: Mo 30.11. 07:32 Uhr ET (13:32 Uhr MEZ) · wird bei jedem Lauf neu gebaut.
+Stand: Mo 30.11. 09:41 Uhr ET (15:41 Uhr MEZ) · wird bei jedem Lauf neu gebaut.
 
-NYSE heute: vor der Eröffnung (Handelszeit 09:30 bis 16:00 Uhr ET).
+NYSE heute: offen (Handelszeit 09:30 bis 16:00 Uhr ET).
 
 ## Systemstatus
 
@@ -10,7 +10,7 @@ NYSE heute: vor der Eröffnung (Handelszeit 09:30 bis 16:00 Uhr ET).
 |---|---|---|
 | Morgen-Scan | Mo 30.11. 07:30 Uhr ET (13:30 Uhr MEZ) | OK – 234 Treffer ([Lauf](https://github.com/neidelbert/claude/actions/runs/46368043204)) |
 | ORB-Scan | Fr 27.11. 10:10 Uhr ET (16:10 Uhr MEZ) | OK – 95 Treffer ([Lauf](https://github.com/neidelbert/claude/actions/runs/45967520442)) |
-| Labor live | Fr 27.11. 13:00 Uhr ET (19:00 Uhr MEZ) | OK – Tagesbilanz: 3.289 Trades ([Lauf](https://github.com/neidelbert/claude/actions/runs/45967520442)) |
+| Labor live | Mo 30.11. 09:40 Uhr ET (15:40 Uhr MEZ) | OK – Börsenstart gemeldet ([Lauf](https://github.com/neidelbert/claude/actions/runs/46368043204)) |
 | Labor | Fr 27.11. 17:56 Uhr ET (23:56 Uhr MEZ) | OK – 17 von 80 bestanden ([Lauf](https://github.com/neidelbert/claude/actions/runs/46079621591)) |
 | Preisalarme | noch nie | – |
 | Ticker-Analyse | Do 22.10. 18:34 Uhr ET (00:34 Uhr MESZ) | OK – AAPL: abgelaufen ([Lauf](https://github.com/neidelbert/claude/actions/runs/39865972957)) |
@@ -148,37 +148,32 @@ Meldungen kommen Tage bis Wochen nach dem Handel und nennen nur Betragsspannen.
 - 22.10. 16:11 Uhr ET · [Resideo Announces Expected Q1 Software Update to Honeywell Home Smart Thermostats for Compatibility with Apple HomeView](https://finance.yahoo.com/technology/articles/resideo-announces-expected-q1-software-201100727.html?.tsrc=rss)
 - 22.10. 15:51 Uhr ET · [How much Apple stock does CEO John Ternus actually own?](https://www.thestreet.com/personalities/how-much-apple-stock-does-john-ternus-own?.tsrc=rss)
 
-## Labor live – Fr 27.11.2026, Stand 13:00 Uhr ET
+## Labor live – Mo 30.11.2026, Stand 09:40 Uhr ET
 
-435 Aktien beobachtet · 3.289 Spielgeld-Trades aller Varianten · 0 offen
+364 Aktien beobachtet · 72 Spielgeld-Trades aller Varianten · 36 offen
 
 | Top-Variante | Trades | offen | € bei 100 €/Trade |
 |---|---|---|---|
-| News-Sprung: Lücke ≥ 4 % · Volumen ≥ 3× · Ziel 2R | 1 | 0 | 0,17 € |
-| News-Sprung: Lücke ≥ 4 % · Volumen ≥ 3× · Ziel 3R | 1 | 0 | 0,17 € |
-| News-Sprung: Lücke ≥ 4 % · Volumen ≥ 3× · Ziel 1,5R | 1 | 0 | 0,17 € |
-| Stocks in Play (Studie): Top 20 nach Startvolumen · Stopp 10 % ATR · bis Schluss · nur bis 12 Uhr ET und Stopp mindestens 0,5 % entfernt | 2 | 0 | -1,56 € |
-| Erholung: Lücke nach unten ≥ 3 % · Stopp Tagestief · Ziel 2R · nur bei Volumen über 4× normal | 1 | 0 | 1,42 € |
-| Ausbruch 30 Min · nur Top 20 nach Volumen · Stopp Tief der Spanne · Ziel 2R · nur bei Volumen über 4× normal | 2 | 0 | 1,31 € |
-| Opening-Range-Ausbruch 30 Min · Stopp Tief der Spanne · Ziel 2R · nur bei Volumen über 4× normal | 2 | 0 | 1,31 € |
-| Ausbruch 30 Min · Volumen ≥ 1,5× · nur wenn der Gesamtmarkt (SPY) im Plus ist · Ziel 2R | 2 | 0 | -0,93 € |
-| Beste Signale (locker): News-Sprung ≥ 2 %, Volumen ≥ 2×, Schwankung ≥ 2 %, Einstieg bis 10:30 Uhr ET · nur der erste Kandidat des Tages · Ziel 3R | 1 | 0 | -0,95 € |
+| News-Sprung: Lücke ≥ 4 % · Volumen ≥ 3× · Ziel 2R | 0 | 0 | 0,00 € |
+| News-Sprung: Lücke ≥ 4 % · Volumen ≥ 3× · Ziel 3R | 0 | 0 | 0,00 € |
+| News-Sprung: Lücke ≥ 4 % · Volumen ≥ 3× · Ziel 1,5R | 0 | 0 | 0,00 € |
+| Stocks in Play (Studie): Top 20 nach Startvolumen · Stopp 10 % ATR · bis Schluss · nur bis 12 Uhr ET und Stopp mindestens 0,5 % entfernt | 8 | 4 | -9,73 € |
+| Erholung: Lücke nach unten ≥ 3 % · Stopp Tagestief · Ziel 2R · nur bei Volumen über 4× normal | 0 | 0 | 0,00 € |
+| Ausbruch 30 Min · nur Top 20 nach Volumen · Stopp Tief der Spanne · Ziel 2R · nur bis 12 Uhr ET und Stopp mindestens 0,5 % entfernt | 0 | 0 | 0,00 € |
+| Opening-Range-Ausbruch 30 Min · Stopp Tief der Spanne · Ziel 2R · nur bei Volumen über 4× normal | 0 | 0 | 0,00 € |
+| Ausbruch 30 Min · Volumen ≥ 1,5× · nur wenn der Gesamtmarkt (SPY) im Plus ist · Ziel 2R | 0 | 0 | 0,00 € |
+| Beste Signale (locker): News-Sprung ≥ 2 %, Volumen ≥ 2×, Schwankung ≥ 2 %, Einstieg bis 10:30 Uhr ET · nur der erste Kandidat des Tages · Ziel 3R | 0 | 0 | 0,00 € |
 
 | Aktie | Regel | Einstieg | Stopp | Ziel | Stand | Ergebnis |
 |---|---|---|---|---|---|---|
-| ANF | Stocks in Play (Studie): Top 20 nach Startvolumen | 9:40 182,56 $ | 181,57 $ | – | Stopp 9:45 Uhr | -0,59 € |
-| AON | News-Sprung: Lücke ≥ 4 % | 9:50 348,28 $ | 343,48 $ | 355,49 $ | Schluss 12:55 Uhr | 0,17 € |
-| AON | News-Sprung: Lücke ≥ 4 % | 9:50 348,28 $ | 343,48 $ | 357,89 $ | Schluss 12:55 Uhr | 0,17 € |
-| AON | News-Sprung: Lücke ≥ 4 % | 9:50 348,28 $ | 343,48 $ | 362,70 $ | Schluss 12:55 Uhr | 0,17 € |
-| INGM | Beste Signale (locker): News-Sprung ≥ 2 %, Volumen ≥ 2×, Schwankung ≥ 2 %, Einstieg bis 10:30 Uhr ET | 9:55 28,15 $ | 27,69 $ | 29,55 $ | Schluss 12:55 Uhr | -0,95 € |
-| SEDG | Stocks in Play (Studie): Top 20 nach Startvolumen | 10:00 21,11 $ | 20,92 $ | – | Stopp 10:05 Uhr | -0,97 € |
-| DV | Opening-Range-Ausbruch 30 Min | 10:20 13,62 $ | 13,60 $ | 13,67 $ | Stopp 10:45 Uhr | -0,21 € |
-| DV | Ausbruch 30 Min | 10:20 13,62 $ | 13,60 $ | 13,67 $ | Stopp 10:45 Uhr | -0,21 € |
-| VRTX | Opening-Range-Ausbruch 30 Min | 10:20 524,02 $ | 502,90 $ | 566,26 $ | Schluss 12:55 Uhr | 1,52 € |
-| VRTX | Ausbruch 30 Min | 10:20 524,02 $ | 502,90 $ | 566,26 $ | Schluss 12:55 Uhr | 1,52 € |
-| NTNX | Erholung: Lücke nach unten ≥ 3 % | 10:40 45,50 $ | 44,48 $ | 47,54 $ | Schluss 12:55 Uhr | 1,42 € |
-| HR | Ausbruch 30 Min | 11:50 20,54 $ | 20,36 $ | 20,90 $ | Schluss 12:55 Uhr | 0,10 € |
-| C | Ausbruch 30 Min | 11:55 116,35 $ | 115,21 $ | 118,62 $ | Stopp 12:50 Uhr | -1,03 € |
+| GDS | Stocks in Play (Studie): Top 20 nach Startvolumen | 9:40 13,91 $ | 13,72 $ | – | Stopp 9:40 Uhr | -2,54 € |
+| MU | Stocks in Play (Studie): Top 20 nach Startvolumen | 9:40 688,64 $ | 681,67 $ | – | offen, Kurs 688,72 $ | -0,04 € |
+| NAVN | Stocks in Play (Studie): Top 20 nach Startvolumen | 9:40 28,79 $ | 28,63 $ | – | Stopp 9:40 Uhr | -2,25 € |
+| NTSK | Stocks in Play (Studie): Top 20 nach Startvolumen | 9:40 28,86 $ | 28,67 $ | – | Stopp 9:40 Uhr | -1,42 € |
+| PANW | Stocks in Play (Studie): Top 20 nach Startvolumen | 9:40 390,19 $ | 388,16 $ | – | offen, Kurs 388,78 $ | -0,41 € |
+| RBRK | Stocks in Play (Studie): Top 20 nach Startvolumen | 9:40 118,30 $ | 117,45 $ | – | Stopp 9:40 Uhr | -2,19 € |
+| SNDK | Stocks in Play (Studie): Top 20 nach Startvolumen | 9:40 94,17 $ | 92,92 $ | – | offen, Kurs 93,83 $ | -0,40 € |
+| VRT | Stocks in Play (Studie): Top 20 nach Startvolumen | 9:40 186,82 $ | 185,10 $ | – | offen, Kurs 186,02 $ | -0,48 € |
 
 ## Labor (Testphase, Spielgeld ohne Limit)
 

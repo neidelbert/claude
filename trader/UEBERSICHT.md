@@ -1,14 +1,14 @@
 # Trader-Übersicht
 
-Stand: Fr 27.11. 17:59 Uhr ET (23:59 Uhr MEZ) · wird bei jedem Lauf neu gebaut.
+Stand: Mo 30.11. 07:32 Uhr ET (13:32 Uhr MEZ) · wird bei jedem Lauf neu gebaut.
 
-NYSE heute: geschlossen (Handelszeit 09:30 bis 13:00 Uhr ET).
+NYSE heute: vor der Eröffnung (Handelszeit 09:30 bis 16:00 Uhr ET).
 
 ## Systemstatus
 
 | Teil | Letzter Lauf | Ergebnis |
 |---|---|---|
-| Morgen-Scan | Fr 27.11. 07:30 Uhr ET (13:30 Uhr MEZ) | OK – 374 Treffer ([Lauf](https://github.com/neidelbert/claude/actions/runs/45935567529)) |
+| Morgen-Scan | Mo 30.11. 07:30 Uhr ET (13:30 Uhr MEZ) | OK – 234 Treffer ([Lauf](https://github.com/neidelbert/claude/actions/runs/46368043204)) |
 | ORB-Scan | Fr 27.11. 10:10 Uhr ET (16:10 Uhr MEZ) | OK – 95 Treffer ([Lauf](https://github.com/neidelbert/claude/actions/runs/45967520442)) |
 | Labor live | Fr 27.11. 13:00 Uhr ET (19:00 Uhr MEZ) | OK – Tagesbilanz: 3.289 Trades ([Lauf](https://github.com/neidelbert/claude/actions/runs/45967520442)) |
 | Labor | Fr 27.11. 17:56 Uhr ET (23:56 Uhr MEZ) | OK – 17 von 80 bestanden ([Lauf](https://github.com/neidelbert/claude/actions/runs/46079621591)) |
@@ -18,44 +18,44 @@ NYSE heute: geschlossen (Handelszeit 09:30 bis 13:00 Uhr ET).
 
 Zeitplan (Mo–Fr, an Handelstagen): Morgen-Scan ab ca. 8:00 Uhr ET, ORB-Scan ab ca. 10:15 Uhr ET, Labor live und Preisalarme alle 10 Minuten während der Handelszeit, Tagesbilanz nach Schluss, Labor-Rangliste nach Börsenschluss (ab ca. 16:20 Uhr ET).
 
-## Morgen-Scan – Schlusskurse vom Mi 25.11.2026
+## Morgen-Scan – Schlusskurse vom Fr 27.11.2026
 
-5.922 Aktien in der Liste · 5.922 Charts geladen · 1.467 liquide (ab 5 $ und 1.000.000 Aktien) · 1.465 gescannt · **374 passen zu einer Regel**
+5.922 Aktien in der Liste · 5.922 Charts geladen · 863 liquide (ab 5 $ und 1.000.000 Aktien) · 862 gescannt · **234 passen zu einer Regel**
 
 | Regel | Anzahl | Meistgehandelt |
 |---|---|---|
-| `breakout_20d` | 158 | INSM, HD, DIS, PG, MCD, TJX, T, VZ |
-| `bull_flag` | 12 | BILL, IBN, ATAT, ACHC, MBGL, SGRY, ENR, PGNY |
-| `reclaim_ma20` | 118 | V, QCOM, IBM, HPQ, SBUX, LMT, ABT, NEE |
-| `oversold` | 45 | SNDK, MSTR, INTU, COIN, DDOG, MPC, NTNX, CRCL |
-| `oversold_bounce` | 65 | MSTR, COIN, FCX, BMNR, CRCL, PBR, VALE, SCCO |
+| `breakout_20d` | 111 | AAPL, WMT, HD, INSM, DIS, LIN, PDD, T |
+| `bull_flag` | 5 | AVGO, BILL, GME, ELAN, MBGL |
+| `reclaim_ma20` | 89 | TSLA, META, PLTR, COHR, ABNB, MRNA, GE, MO |
+| `oversold` | 21 | SNDK, MSTR, INTU, CRCL, NTNX, BIDU, HIMS, CTVA |
+| `oversold_bounce` | 25 | MSTR, COIN, MPC, INTU, PBR, DDOG, CRCL, PBR.A |
 
 **Die 20 meistgehandelten Treffer** (Kurs × Umsatz):
 
 | Ticker | Kurs | RSI | Regeln |
 |---|---|---|---|
-| SNDK | 94,39 $ | 29,3 | `oversold` |
-| INSM | 170,31 $ | 82,9 | `breakout_20d` |
-| V | 424,39 $ | 58,9 | `reclaim_ma20` |
-| HD | 361,26 $ | 68,3 | `breakout_20d` |
-| MSTR | 79,96 $ | 27,2 | `oversold`, `oversold_bounce` |
-| QCOM | 168,66 $ | 49,7 | `reclaim_ma20` |
-| DIS | 125,60 $ | 68,7 | `breakout_20d` |
-| PG | 173,23 $ | 66,9 | `breakout_20d` |
-| MCD | 283,50 $ | 69,5 | `breakout_20d` |
-| TJX | 146,09 $ | 61,1 | `breakout_20d` |
-| IBM | 243,47 $ | 54,0 | `reclaim_ma20` |
-| HPQ | 31,15 $ | 57,5 | `reclaim_ma20` |
-| INTU | 271,72 $ | 29,8 | `oversold` |
-| COIN | 103,72 $ | 28,6 | `oversold`, `oversold_bounce` |
-| SBUX | 107,74 $ | 56,1 | `reclaim_ma20` |
-| T | 22,97 $ | 58,5 | `breakout_20d` |
-| LMT | 599,24 $ | 55,5 | `reclaim_ma20` |
-| VZ | 47,28 $ | 61,1 | `breakout_20d` |
-| RKT | 15,30 $ | 67,5 | `breakout_20d` |
-| DDOG | 158,25 $ | 30,0 | `oversold` |
+| TSLA | 400,00 $ | 56,4 | `reclaim_ma20` |
+| SNDK | 94,39 $ | 29,4 | `oversold` |
+| AAPL | 358,54 $ | 60,2 | `breakout_20d` |
+| META | 628,96 $ | 50,6 | `reclaim_ma20` |
+| AVGO | 312,34 $ | 44,7 | `bull_flag` |
+| PLTR | 172,17 $ | 51,2 | `reclaim_ma20` |
+| COHR | 223,79 $ | 50,9 | `reclaim_ma20` |
+| WMT | 133,13 $ | 72,5 | `breakout_20d` |
+| MSTR | 81,62 $ | 28,7 | `oversold`, `oversold_bounce` |
+| HD | 362,15 $ | 68,7 | `breakout_20d` |
+| ABNB | 179,16 $ | 53,3 | `reclaim_ma20` |
+| INSM | 170,44 $ | 83,1 | `breakout_20d` |
+| MRNA | 228,64 $ | 53,7 | `reclaim_ma20` |
+| DIS | 127,24 $ | 70,8 | `breakout_20d` |
+| LIN | 532,61 $ | 63,8 | `breakout_20d` |
+| PDD | 88,43 $ | 65,5 | `breakout_20d` |
+| COIN | 107,04 $ | 31,9 | `oversold_bounce` |
+| MPC | 359,80 $ | 36,1 | `oversold_bounce` |
+| GE | 323,94 $ | 52,5 | `reclaim_ma20` |
+| MO | 76,89 $ | 55,9 | `reclaim_ma20` |
 
-Alle 374 Treffer: [watchlist.json](watchlist.json)
+Alle 234 Treffer: [watchlist.json](watchlist.json)
 
 ## ORB-Scan – 2026-11-27 10:10 ET
 
@@ -100,33 +100,33 @@ Ein späterer Treffer liegt näher am aktuellen Kurs.
 
 ## News zu den ersten 10 Treffern (letzte 24 Stunden, nur neue)
 
-Bewegung seit gestern: DIS +2,52 % · HD +2,14 % · INSM +0,09 % · MCD +1,00 % · **MSTR +3,11 %** · PG +0,44 % · QCOM +2,24 % · **SNDK -5,57 %** · TJX +1,55 % · V +1,83 %
+Bewegung seit gestern: AAPL +0,83 % · **AVGO +3,82 %** · **COHR +14,07 %** · HD +0,25 % · **META +3,13 %** · MSTR +2,08 % · **PLTR +5,24 %** · **SNDK +15,96 %** · **TSLA +5,22 %** · WMT +0,90 %
 
-- 27.11. 07:09 Uhr ET · **V** · [What Is Visa (V) Doing With Stablecoin Payments In Europe And Asia?](https://finance.yahoo.com/markets/crypto/articles/visa-v-doing-stablecoin-payments-120939492.html?.tsrc=rss)
-- 27.11. 07:03 Uhr ET · **MSTR** · [Crypto Stocks Gain After Bitcoin Tops $61K In Tech Rebound, But Analysts Want A Move Above $62K](https://stocktwits.com/news-articles/markets/cryptocurrency/crypto-stocks-gain-after-bitcoin-tops-61-k-in-tech-rebound-but-analysts-want-a-move-above-62-k/cNbCsYgR9Ns?.tsrc=rss)
-- 27.11. 07:03 Uhr ET · **PG** · [The Dates That Matter Most For Procter & Gamble Stock](https://www.trefis.com/stock/pg/articles/629330/the-dates-that-matter-most-for-procter-gamble-stock/2026-11-27?.tsrc=rss)
-- 27.11. 07:00 Uhr ET · **SNDK** · [He was right about AI and still lost $35 billion](https://finance.yahoo.com/video/ai-still-lost-35-billion-120000023.html?.tsrc=rss)
-- 27.11. 06:50 Uhr ET · **QCOM** · [Why Is Qualcomm Stock Rallying Today?](https://investorshub.advfn.com/market-news/article/40788/why-is-qualcomm-stock-rallying-today?.tsrc=rss)
-- 27.11. 06:33 Uhr ET · **INSM** · [Sanofi Stock Surges 26% as $41 Billion Insmed Deal Boosts Confidence](https://finance.yahoo.com/markets/stocks/articles/sanofi-stock-surges-26-41-113324950.html?.tsrc=rss) · deal, people
-- 27.11. 06:18 Uhr ET · **SNDK** · [Micron vs. SanDisk: Which Is the Better AI Stock to Buy for 2027?](https://finance.yahoo.com/markets/stocks/articles/micron-vs-sandisk-better-ai-111815853.html?.tsrc=rss)
-- 27.11. 06:09 Uhr ET · **MCD** · [Can BROS' 100-Basis-Point SG&A Leverage Support 2026 Earnings Growth?](https://finance.yahoo.com/markets/stocks/articles/bros-100-basis-point-sg-110900892.html?.tsrc=rss) · earnings
-- 27.11. 06:01 Uhr ET · **SNDK** · [The Anatomy of an AI Rally: Anthropic Stock Quickly Finds Its Place](https://finance.yahoo.com/m/eac9c281-033c-3c73-8b9a-a27703a8cdc9/the-anatomy-of-an-ai-rally%3A.html?.tsrc=rss)
-- 27.11. 05:55 Uhr ET · **SNDK** · [Micron's Higher FY27 CapEx: Can Supply Security Boost Its Growth Further?](https://finance.yahoo.com/markets/stocks/articles/microns-higher-fy27-capex-supply-105500633.html?.tsrc=rss)
-- 27.11. 05:22 Uhr ET · **SNDK** · [Sandisk, Bloom, Marvell, AMD, Nvidia, HP, and More Stocks That Explain Today’s Market](https://finance.yahoo.com/m/977de44c-fcf5-3369-bcdd-0c3ddc7cfec9/sandisk%2C-bloom%2C-marvell%2C-amd%2C.html?.tsrc=rss)
-- 27.11. 01:45 Uhr ET · **V** · [Visa and NBX plan stablecoin-linked payment card](https://www.electronicpaymentsinternational.com/news/visa-and-nbx-plan-stablecoin-linked-payment-card/?.tsrc=rss)
-- 27.11. 01:44 Uhr ET · **INSM** · [The Zacks Analyst Blog Highlights Vera Therapeutics, BridgeBio Pharma, Revolution Medicines, Agios Pharmaceuticals and Stoke Therapeutics](https://finance.yahoo.com/healthcare/articles/zacks-analyst-blog-highlights-vera-064400990.html?.tsrc=rss) · deal
-- 26.11. 22:08 Uhr ET · **QCOM** · [SoftBank’s “Worst Sell-Off” Since ’08 Is Bad News for Arm. Here’s the Number That Matters](https://www.tikr.com/blog/softbanks-worst-sell-off-since-08-is-bad-news-for-arm-heres-the-number-that-matters?ref=yahoofinance&tlnk=yf-261127-3ggwv4gr&.tsrc=rss) · risk
-- 26.11. 19:00 Uhr ET · **HD** · [Home Depot shoppers can now dodge a classic cart disaster](https://www.thestreet.com/investing/stocks/home-depot-shoppers-can-now-dodge-a-classic-cart-disaster?.tsrc=rss)
-- 26.11. 18:45 Uhr ET · **PG** · [2 Dividend Stocks to Buy in November and 1 to Leave on the Shelf](https://www.fool.com/investing/2026/11/26/2-dividend-stocks-to-buy-in-november-and-1-to-leave-on-the-shelf/?.tsrc=rss) · capital
-- 26.11. 16:33 Uhr ET · **V** · [The Nasdaq Composite Is in a Correction, but These 3 Dividend Stocks Are Near 52-Week Highs. Here's Why They're Still Worth Buying Right Now.](https://www.fool.com/investing/2026/11/26/the-nasdaq-composite-is-in-a-correction-but-these-3-dividend-stocks-are-near-52-week-highs-here-s-why-they-re-still-worth-buying-right-now/?.tsrc=rss) · capital
-- 26.11. 16:33 Uhr ET · **DIS** · [Take-Two’s (TTWO) GTA 6 Could Be a Cash Cow for the Next Decade](https://finance.yahoo.com/markets/stocks/articles/two-ttwo-gta-6-could-213300568.html?.tsrc=rss)
-- 26.11. 16:22 Uhr ET · **DIS** · [Disney Stock Just Closed at Its Highest Level Since April 2022](https://247wallst.com/investing/2026/11/26/disney-stock-just-closed-at-its-highest-level-since-april-2022/?.tsrc=rss)
-- 26.11. 16:20 Uhr ET · **SNDK** · [Sandisk’s 8-for-1 Split Is Done. Here’s What Investors Should Do Next.](https://www.fool.com/investing/2026/11/26/sandisks-8-for-1-split-is-done-heres-what-investors-should-do-next/?.tsrc=rss) · capital
-- 26.11. 16:07 Uhr ET · **TJX** · [3 Dividend Stocks That Could Benefit From the Black Friday Shopping Rush](https://247wallst.com/investing/2026/11/26/3-dividend-stocks-that-could-benefit-from-the-black-friday-shopping-rush/?.tsrc=rss) · capital
-- 26.11. 15:46 Uhr ET · **V** · [Billionaire Chris Hohn’s TCI Has 30% of Its $49.6 Billion Stock Portfolio in GE Aerospace](https://247wallst.com/investing/2026/11/26/billionaire-chris-hohns-tci-has-30-of-its-49-6-billion-stock-portfolio-in-ge-aerospace/?.tsrc=rss)
-- 26.11. 15:29 Uhr ET · **PG** · [Here’s How Many Shares of Procter & Gamble You’d Need to Own to Collect $1,000 in Annual Dividends](https://www.fool.com/investing/2026/11/26/here-s-how-many-shares-of-procter-and-gamble-you-d-need-to-own-to-collect-usd1-000-in-annual-dividends/?.tsrc=rss) · capital
-- 26.11. 15:09 Uhr ET · **DIS** · [Walt Disney (DIS) Lifts Dividend On Strong Earnings, Is The Stock Still Cheap?](https://finance.yahoo.com/markets/stocks/articles/walt-disney-dis-lifts-dividend-200909244.html?.tsrc=rss) · earnings, capital
-- 26.11. 14:30 Uhr ET · **SNDK** · [Sandisk Trades at Under 3x Earnings After an 8-for-1 Split and a 70% Crash. Why SNDK Stock Isn’t Doomed Despite NAND Price Warnings.](https://www.barchart.com/story/news/9022920/sandisk-trades-at-under-3x-earnings-after-an-8-for-1-split-and-a-70-crash-why-sndk-stock-isnt-doomed-despite-nand-price-warnings?.tsrc=rss) · earnings
+- 30.11. 07:15 Uhr ET · **META** · [Nebius Projects $13B in 2027 Revenue at a $26B Market Cap—Here’s What Unlocks a Rebound](https://247wallst.com/investing/2026/11/30/nebius-projects-13b-in-2027-revenue-at-a-26b-market-cap-heres-what-unlocks-a-rebound/?.tsrc=rss)
+- 30.11. 07:15 Uhr ET · **SNDK** · [SanDisk’s 85.1% Flash Margins Trump Intel’s $1.9B Foundry Loss—For Now](https://247wallst.com/investing/2026/11/30/sandisks-85-1-flash-margins-trump-intels-1-9b-foundry-loss-for-now/?.tsrc=rss) · earnings
+- 30.11. 07:12 Uhr ET · **META** · [Warren Buffett’s $10 Billion Mistake Is a Lesson Today’s AI Investors Should Remember](https://247wallst.com/investing/2026/11/30/warren-buffetts-10-billion-mistake-is-a-lesson-todays-ai-investors-should-remember/?.tsrc=rss)
+- 30.11. 07:00 Uhr ET · **TSLA** · [Everyone is looking at Elon wrong](https://finance.yahoo.com/video/everyone-looking-elon-wrong-120000040.html?.tsrc=rss) · legal
+- 30.11. 06:58 Uhr ET · **TSLA** · [Tesla, SpaceX Near $3.4 Trillion All-Stock Merger Deal](https://finance.yahoo.com/markets/stocks/articles/tesla-spacex-near-3-4-115859803.html?.tsrc=rss) · deal
+- 30.11. 06:58 Uhr ET · **AVGO** · [Morgan Stanley just picked this AI chip stock over Nvidia as its new Top Pick](https://finance.yahoo.com/technology/ai/articles/morgan-stanley-just-picked-ai-115826629.html?.tsrc=rss) · analyst
+- 30.11. 06:55 Uhr ET · **MSTR** · [YieldMax® ETFs Announces Distributions on MSST, NVIT, and TEST](https://finance.yahoo.com/markets/options/articles/yieldmax-etfs-announces-distributions-msst-115500729.html?.tsrc=rss)
+- 30.11. 06:37 Uhr ET · **AVGO** · [This Week In AI Chips - AI Revolutionizes Fashion Logistics With NVIDIA-Powered Robotics](https://finance.yahoo.com/technology/ai/articles/week-ai-chips-ai-revolutionizes-113704961.html?.tsrc=rss)
+- 30.11. 06:35 Uhr ET · **META** · [JPMorgan Sees Meta’s 2027 Capex Hitting $255 Billion, Up 78%. That’s a Big Problem for Its Free Cash Flow](https://www.tikr.com/blog/jpmorgan-sees-metas-2027-capex-hitting-255-billion-up-78-thats-a-big-problem-for-its-free-cash-flow?ref=yahoofinance&tlnk=yf-261130-8qmj89w4&.tsrc=rss)
+- 30.11. 06:28 Uhr ET · **AVGO** · [Broadcom: The AI Chip Opportunity Wall Street May Be Underestimating](https://finance.yahoo.com/technology/ai/articles/broadcom-ai-chip-opportunity-wall-112852396.html?.tsrc=rss)
+- 30.11. 06:24 Uhr ET · **MSTR** · [Nvidia-Backed CoreWeave, Nebius Face Nasdaq 100 Axe — Today](https://finance.yahoo.com/m/43ef927e-4aea-3539-8018-bdf5c43fc34a/nvidia-backed-coreweave%2C.html?.tsrc=rss)
+- 30.11. 06:21 Uhr ET · **WMT** · [Beat the Market Like Zacks: McKesson, Accenture, Walmart in Focus](https://finance.yahoo.com/markets/stocks/articles/beat-market-zacks-mckesson-accenture-112100233.html?.tsrc=rss)
+- 30.11. 06:19 Uhr ET · **TSLA** · [SpaceX and Tesla Could Reach All-Stock Merger Agreement by Year-End, WSJ Reports](https://investorshub.advfn.com/market-news/article/40846/spacex-and-tesla-could-reach-all-stock-merger-agreement-by-year-end-wsj-reports?.tsrc=rss) · deal
+- 30.11. 06:18 Uhr ET · **TSLA** · [SpaceX and Tesla edge toward the biggest merger of all time with Elon Musk locked out of the talks](https://finance.yahoo.com/markets/stocks/articles/spacex-tesla-edge-toward-biggest-111812447.html?.tsrc=rss) · deal
+- 30.11. 06:13 Uhr ET · **TSLA** · [Tesla And SpaceX Are ‘Speeding Towards A Merger,’ Says CLSA — Analyst Sees 35% Premium For TSLA Holders](https://stocktwits.com/news-articles/markets/equity/tesla-and-space-x-are-speeding-towards-a-merger-says-clsa-analyst-sees-35-premium-for-tsla-holders/cNR4ftVR9Fm?.tsrc=rss) · analyst, deal
+- 30.11. 06:03 Uhr ET · **META** · [Meta Avoids EU Fine With Plan to Simplify User Complaint Process](https://finance.yahoo.com/technology/ai/articles/meta-avoids-eu-fine-plan-110331605.html?.tsrc=rss)
+- 30.11. 06:00 Uhr ET · **META** · [Acorns CEO: You should get to decide where your tax dollars go](https://finance.yahoo.com/video/acorns-ceo-decide-where-tax-110000465.html?.tsrc=rss) · people
+- 30.11. 05:58 Uhr ET · **TSLA** · [Why 2027 Is a Make-or-Break Year for These 3 Companies (Hint: Elon Musk Heads 2 of Them)](https://www.fool.com/investing/2026/11/30/why-2027-is-a-make-or-break-year-for-these-3-companies-hint-elon-musk-heads-2-of-them/?.tsrc=rss)
+- 30.11. 05:48 Uhr ET · **META** · [The Zacks Analyst Blog Highlights Alphabet, Meta, Bank of America, Comstock and Expion](https://finance.yahoo.com/markets/stocks/articles/zacks-analyst-blog-highlights-alphabet-104800562.html?.tsrc=rss)
+- 30.11. 05:43 Uhr ET · **TSLA** · [Elon Musk’s SpaceX Is Nearing a Deal for Tesla, and Musk Says the Vote ‘May or May Not Succeed.’ A 66-Year-Old Who Paid $2,389 on Tesla’s First Day Now Holds $600,000 of the Shares That Could Decide It](https://247wallst.com/investing/2026/11/30/elon-musks-spacex-is-nearing-a-deal-for-tesla-and-musk-says-the-vote-may-or-may-not-succeed-a-66-year-old-who-paid-2389-on-teslas-first-day-now-holds-600000-o/?.tsrc=rss) · deal
+- 30.11. 05:40 Uhr ET · **AAPL** · [SK hynix Is Growing More Than 10 Times Faster Than Apple. But Which Stock Is the Better Buy for 2027?](https://www.fool.com/coverage/better-buy/2026/11/30/sk-hynix-is-growing-more-than-10-times-faster-than-apple-but-which-stock-is-the-better-buy-for-2027/?.tsrc=rss)
+- 30.11. 05:39 Uhr ET · **TSLA** · [Electric Vehicles Today - Accelerating Growth in the EV Aftermarket Industry](https://finance.yahoo.com/markets/stocks/articles/electric-vehicles-today-accelerating-growth-103923789.html?.tsrc=rss)
+- 30.11. 05:30 Uhr ET · **AAPL** · [Amazon Has Never Paid a Dividend. Here's Why I'd Still Put $1,000 Into It in December.](https://www.fool.com/investing/2026/11/30/amazon-has-never-paid-a-dividend-heres-why-id-still-put-1000-into-it-in-december/?.tsrc=rss) · capital
+- 30.11. 05:21 Uhr ET · **TSLA** · [US Stock Futures Rise as AI Sentiment Improves, Nvidia CEO Prepares for Congressional Hearings and SpaceX-Tesla Merger Talks Advance: Dow Jones, S&P, Nasdaq, Wall Street](https://investorshub.advfn.com/market-news/article/40837/us-stock-futures-rise-as-ai-sentiment-improves-nvidia-ceo-prepares-for-congressional-hearings-and-spacex-tesla-merger-talks-advance-dow-jones-sp-nasdaq-wall-street?.tsrc=rss) · deal, people, macro
+- 30.11. 04:46 Uhr ET · **AVGO** · [Morgan Stanley’s Wilson Says Buy Stocks Before Fed Risks Clear](https://finance.yahoo.com/markets/stocks/articles/morgan-stanley-wilson-says-buy-094625148.html?.tsrc=rss) · macro
 
 ## Pelosi-Tracker (pelosi)
 

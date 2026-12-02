@@ -1,13 +1,13 @@
-Morgen-Scan – Di 01.12. 07:30 Uhr ET (13:30 Uhr MEZ)
+Morgen-Scan – Mi 02.12. 07:30 Uhr ET (13:30 Uhr MEZ)
 
-$ scan.py daily --json --out trader/watchlist.new.json  (Exit 0, 124 s)
+$ scan.py daily --json --out trader/watchlist.new.json  (Exit 0, 150 s)
 {
   "created_by": "trader-scanner",
-  "created_at": "2026-12-01T12:30:21Z",
+  "created_at": "2026-12-02T12:30:21Z",
   "mode": "daily",
-  "as_of": "2026-11-30 close",
+  "as_of": "2026-12-01 close",
   "universe": 5922,
-  "scanned": 1635,
+  "scanned": 1553,
   "failed": 0,
   "source": "yahoo",
   "filters": {
@@ -17,24 +17,24 @@ $ scan.py daily --json --out trader/watchlist.new.json  (Exit 0, 124 s)
   "note": "A scan is a list of charts that match a rule, not a list of stocks to buy.",
   "hits": [
     {
-      "symbol": "GOOGL",
+      "symbol": "MU",
       "setups": [
         "reclaim_ma20"
       ],
-      "price": 295.16,
-      "close_date": "2026-11-30",
-      "rsi": 51.2,
-      "volume": 69049943
+      "price": 731.58,
+      "close_date": "2026-12-01",
+      "rsi": 48.1,
+      "volume": 36746068
     },
     {
       "symbol": "TSLA",
       "setups": [
         "breakout_20d"
       ],
-      "price": 413.73,
-      "close_date": "2026-11-30",
-      "rsi": 60.0,
-      "volume": 45642813
+      "price": 424.46,
+      "close_date": "2026-12-01",
+      "rsi": 62.6,
+      "volume": 34990000
     },
     {
       "symbol": "SNDK",
@@ -43,1247 +43,1164 @@ $ scan.py daily --json --out trader/watchlist.new.json  (Exit 0, 124 s)
       ],
       "price": 94.39,
       "close_date": "2026-11-19",
-      "rsi": 29.4,
-      "volume": 142667243
+      "rsi": 29.5,
+      "volume": 136809390
     },
     {
-      "symbol": "SPCX",
-      "setups": [
-        "reclaim_ma20"
-      ],
-      "price": 137.92,
-      "close_date": "2026-11-30",
-      "rsi": 49.5,
-      "volume": 93034395
-    },
-    {
-      "symbol": "GOOG",
-      "setups": [
-        "reclaim_ma20"
-      ],
-      "price": 291.78,
-      "close_date": "2026-11-30",
-      "rsi": 50.8,
-      "volume": 43498638
-    },
-    {
-      "symbol": "AMZN",
-      "setups": [
-        "reclaim_ma20"
-      ],
-      "price": 258.74,
-      "close_date": "2026-11-30",
-      "rsi": 51.5,
-      "volume": 45178723
-    },
-    {
-      "symbol": "INTC",
-      "setups": [
-        "reclaim_ma20"
-      ],
-      "price": 59.2,
-      "close_date": "2026-11-30",
-      "rsi": 42.5,
-      "volume": 124868112
-    },
-    {
-      "symbol": "PANW",
+      "symbol": "GOOGL",
       "setups": [
         "breakout_20d"
       ],
-      "price": 403.96,
-      "close_date": "2026-11-30",
-      "rsi": 65.2,
-      "volume": 12208402
+      "price": 299.98,
+      "close_date": "2026-12-01",
+      "rsi": 53.7,
+      "volume": 41793715
+    },
+    {
+      "symbol": "META",
+      "setups": [
+        "breakout_20d"
+      ],
+      "price": 647.97,
+      "close_date": "2026-12-01",
+      "rsi": 55.0,
+      "volume": 14909227
     },
     {
       "symbol": "BE",
       "setups": [
+        "breakout_20d"
+      ],
+      "price": 227.22,
+      "close_date": "2026-12-01",
+      "rsi": 59.1,
+      "volume": 41292497
+    },
+    {
+      "symbol": "GOOG",
+      "setups": [
+        "breakout_20d"
+      ],
+      "price": 296.6,
+      "close_date": "2026-12-01",
+      "rsi": 53.5,
+      "volume": 30449409
+    },
+    {
+      "symbol": "AVGO",
+      "setups": [
         "reclaim_ma20"
       ],
-      "price": 192.42,
-      "close_date": "2026-11-30",
+      "price": 341.86,
+      "close_date": "2026-12-01",
+      "rsi": 53.7,
+      "volume": 26353693
+    },
+    {
+      "symbol": "MRVL",
+      "setups": [
+        "reclaim_ma20"
+      ],
+      "price": 153.67,
+      "close_date": "2026-12-01",
+      "rsi": 45.4,
+      "volume": 52959497
+    },
+    {
+      "symbol": "INTC",
+      "setups": [
+        "breakout_20d"
+      ],
+      "price": 62.54,
+      "close_date": "2026-12-01",
+      "rsi": 46.7,
+      "volume": 102920274
+    },
+    {
+      "symbol": "TSM",
+      "setups": [
+        "reclaim_ma20"
+      ],
+      "price": 378.32,
+      "close_date": "2026-12-01",
+      "rsi": 49.2,
+      "volume": 13740019
+    },
+    {
+      "symbol": "PLTR",
+      "setups": [
+        "breakout_20d"
+      ],
+      "price": 180.55,
+      "close_date": "2026-12-01",
+      "rsi": 56.8,
+      "volume": 27153659
+    },
+    {
+      "symbol": "SN",
+      "setups": [
+        "breakout_20d"
+      ],
+      "price": 240.42,
+      "close_date": "2026-12-01",
+      "rsi": 66.5,
+      "volume": 19243236
+    },
+    {
+      "symbol": "CBRS",
+      "setups": [
+        "breakout_20d"
+      ],
+      "price": 116.77,
+      "close_date": "2026-12-01",
+      "rsi": 55.7,
+      "volume": 34234070
+    },
+    {
+      "symbol": "DELL",
+      "setups": [
+        "reclaim_ma20"
+      ],
+      "price": 353.01,
+      "close_date": "2026-12-01",
+      "rsi": 48.0,
+      "volume": 9879371
+    },
+    {
+      "symbol": "LITE",
+      "setups": [
+        "reclaim_ma20"
+      ],
+      "price": 580.35,
+      "close_date": "2026-12-01",
+      "rsi": 46.0,
+      "volume": 5084930
+    },
+    {
+      "symbol": "SKHY",
+      "setups": [
+        "reclaim_ma20"
+      ],
+      "price": 133.98,
+      "close_date": "2026-12-01",
       "rsi": 51.1,
-      "volume": 25164460
+      "volume": 21753481
     },
     {
-      "symbol": "WDC",
+      "symbol": "GEV",
       "setups": [
         "reclaim_ma20"
       ],
-      "price": 321.63,
-      "close_date": "2026-11-30",
-      "rsi": 51.4,
-      "volume": 14879707
-    },
-    {
-      "symbol": "CRWD",
-      "setups": [
-        "reclaim_ma20"
-      ],
-      "price": 235.24,
-      "close_date": "2026-11-30",
-      "rsi": 52.2,
-      "volume": 17456713
-    },
-    {
-      "symbol": "MSTR",
-      "setups": [
-        "oversold"
-      ],
-      "price": 79.55,
-      "close_date": "2026-11-30",
-      "rsi": 28.0,
-      "volume": 50520769
-    },
-    {
-      "symbol": "CSCO",
-      "setups": [
-        "reclaim_ma20"
-      ],
-      "price": 98.13,
-      "close_date": "2026-11-30",
-      "rsi": 47.8,
-      "volume": 38974297
-    },
-    {
-      "symbol": "CAT",
-      "setups": [
-        "reclaim_ma20"
-      ],
-      "price": 572.28,
-      "close_date": "2026-11-30",
-      "rsi": 42.5,
-      "volume": 6464760
-    },
-    {
-      "symbol": "STX",
-      "setups": [
-        "reclaim_ma20"
-      ],
-      "price": 563.59,
-      "close_date": "2026-11-30",
+      "price": 802.72,
+      "close_date": "2026-12-01",
       "rsi": 50.1,
-      "volume": 6175220
+      "volume": 3425051
     },
     {
       "symbol": "COHR",
       "setups": [
         "breakout_20d"
       ],
-      "price": 242.64,
-      "close_date": "2026-11-30",
-      "rsi": 55.4,
-      "volume": 12831749
+      "price": 265.86,
+      "close_date": "2026-12-01",
+      "rsi": 60.3,
+      "volume": 9871606
     },
     {
-      "symbol": "SNOW",
+      "symbol": "CRWV",
       "setups": [
         "reclaim_ma20"
       ],
-      "price": 291.21,
-      "close_date": "2026-11-30",
-      "rsi": 50.2,
-      "volume": 10402831
+      "price": 51.03,
+      "close_date": "2026-12-01",
+      "rsi": 48.7,
+      "volume": 51000711
+    },
+    {
+      "symbol": "TXN",
+      "setups": [
+        "reclaim_ma20"
+      ],
+      "price": 295.0,
+      "close_date": "2026-12-01",
+      "rsi": 52.8,
+      "volume": 7777892
+    },
+    {
+      "symbol": "APP",
+      "setups": [
+        "breakout_20d"
+      ],
+      "price": 427.82,
+      "close_date": "2026-12-01",
+      "rsi": 67.6,
+      "volume": 5289971
+    },
+    {
+      "symbol": "MSTR",
+      "setups": [
+        "oversold_bounce"
+      ],
+      "price": 85.39,
+      "close_date": "2026-12-01",
+      "rsi": 34.1,
+      "volume": 26069582
     },
     {
       "symbol": "DIS",
       "setups": [
         "breakout_20d"
       ],
-      "price": 128.59,
-      "close_date": "2026-11-30",
-      "rsi": 72.5,
-      "volume": 23323507
+      "price": 130.98,
+      "close_date": "2026-12-01",
+      "rsi": 75.0,
+      "volume": 15946540
     },
     {
-      "symbol": "KLAC",
+      "symbol": "CVX",
       "setups": [
         "reclaim_ma20"
       ],
-      "price": 145.97,
-      "close_date": "2026-11-30",
-      "rsi": 47.9,
-      "volume": 18180834
+      "price": 213.61,
+      "close_date": "2026-12-01",
+      "rsi": 48.9,
+      "volume": 8841048
+    },
+    {
+      "symbol": "NXPI",
+      "setups": [
+        "breakout_20d"
+      ],
+      "price": 270.27,
+      "close_date": "2026-12-01",
+      "rsi": 59.4,
+      "volume": 5607872
+    },
+    {
+      "symbol": "JEM",
+      "setups": [
+        "breakout_20d",
+        "reclaim_ma20"
+      ],
+      "price": 14.03,
+      "close_date": "2026-12-01",
+      "rsi": 86.7,
+      "volume": 102619862
+    },
+    {
+      "symbol": "C",
+      "setups": [
+        "reclaim_ma20"
+      ],
+      "price": 119.09,
+      "close_date": "2026-12-01",
+      "rsi": 48.8,
+      "volume": 12075663
+    },
+    {
+      "symbol": "DDOG",
+      "setups": [
+        "reclaim_ma20"
+      ],
+      "price": 184.87,
+      "close_date": "2026-12-01",
+      "rsi": 46.4,
+      "volume": 7245071
+    },
+    {
+      "symbol": "INSM",
+      "setups": [
+        "breakout_20d",
+        "bull_flag"
+      ],
+      "price": 170.89,
+      "close_date": "2026-12-01",
+      "rsi": 83.0,
+      "volume": 7591177
+    },
+    {
+      "symbol": "GLW",
+      "setups": [
+        "reclaim_ma20"
+      ],
+      "price": 118.17,
+      "close_date": "2026-12-01",
+      "rsi": 52.0,
+      "volume": 10934538
+    },
+    {
+      "symbol": "VRT",
+      "setups": [
+        "reclaim_ma20"
+      ],
+      "price": 202.65,
+      "close_date": "2026-12-01",
+      "rsi": 51.7,
+      "volume": 6059699
     },
     {
       "symbol": "NET",
       "setups": [
         "breakout_20d"
       ],
-      "price": 331.75,
-      "close_date": "2026-11-30",
-      "rsi": 59.1,
-      "volume": 6567073
+      "price": 332.5,
+      "close_date": "2026-12-01",
+      "rsi": 59.4,
+      "volume": 3589776
     },
     {
-      "symbol": "ANET",
-      "setups": [
-        "reclaim_ma20"
-      ],
-      "price": 182.13,
-      "close_date": "2026-11-30",
-      "rsi": 50.0,
-      "volume": 10089443
-    },
-    {
-      "symbol": "APH",
-      "setups": [
-        "reclaim_ma20"
-      ],
-      "price": 79.28,
-      "close_date": "2026-11-30",
-      "rsi": 52.7,
-      "volume": 22060941
-    },
-    {
-      "symbol": "INSM",
+      "symbol": "AES",
       "setups": [
         "breakout_20d"
       ],
-      "price": 170.55,
-      "close_date": "2026-11-30",
-      "rsi": 83.0,
-      "volume": 9881975
+      "price": 15.04,
+      "close_date": "2026-12-01",
+      "rsi": 63.9,
+      "volume": 74496917
     },
     {
-      "symbol": "BA",
+      "symbol": "NEE",
       "setups": [
         "reclaim_ma20"
       ],
-      "price": 171.02,
-      "close_date": "2026-11-30",
-      "rsi": 49.3,
-      "volume": 8778755
+      "price": 85.73,
+      "close_date": "2026-12-01",
+      "rsi": 59.0,
+      "volume": 12922069
     },
     {
-      "symbol": "TIGO",
+      "symbol": "ETN",
       "setups": [
         "reclaim_ma20"
       ],
-      "price": 81.25,
-      "close_date": "2026-11-30",
-      "rsi": 50.2,
-      "volume": 17733983
+      "price": 351.36,
+      "close_date": "2026-12-01",
+      "rsi": 50.3,
+      "volume": 3116209
     },
     {
-      "symbol": "NXPI",
+      "symbol": "OMH",
       "setups": [
         "reclaim_ma20"
       ],
-      "price": 257.75,
-      "close_date": "2026-11-30",
-      "rsi": 54.1,
-      "volume": 5443914
+      "price": 11.22,
+      "close_date": "2026-12-01",
+      "rsi": 59.5,
+      "volume": 94776709
     },
     {
-      "symbol": "ZS",
+      "symbol": "VLO",
       "setups": [
-        "breakout_20d"
+        "reclaim_ma20"
       ],
-      "price": 260.46,
-      "close_date": "2026-11-30",
-      "rsi": 69.5,
-      "volume": 5180787
+      "price": 351.43,
+      "close_date": "2026-12-01",
+      "rsi": 46.1,
+      "volume": 2907712
     },
     {
       "symbol": "TTWO",
       "setups": [
         "breakout_20d"
       ],
-      "price": 237.61,
-      "close_date": "2026-11-30",
-      "rsi": 64.6,
-      "volume": 5525835
+      "price": 240.78,
+      "close_date": "2026-12-01",
+      "rsi": 66.0,
+      "volume": 4157430
+    },
+    {
+      "symbol": "ABNB",
+      "setups": [
+        "reclaim_ma20"
+      ],
+      "price": 184.54,
+      "close_date": "2026-12-01",
+      "rsi": 58.1,
+      "volume": 5397621
     },
     {
       "symbol": "INTU",
       "setups": [
-        "oversold"
+        "oversold_bounce"
       ],
-      "price": 270.54,
-      "close_date": "2026-11-30",
-      "rsi": 29.4,
-      "volume": 4766489
+      "price": 273.72,
+      "close_date": "2026-12-01",
+      "rsi": 31.7,
+      "volume": 3578591
     },
     {
-      "symbol": "OKTA",
-      "setups": [
-        "breakout_20d"
-      ],
-      "price": 216.2,
-      "close_date": "2026-11-30",
-      "rsi": 59.5,
-      "volume": 5951551
-    },
-    {
-      "symbol": "SMMT",
-      "setups": [
-        "breakout_20d",
-        "reclaim_ma20"
-      ],
-      "price": 20.41,
-      "close_date": "2026-11-30",
-      "rsi": 69.3,
-      "volume": 62980250
-    },
-    {
-      "symbol": "UNP",
+      "symbol": "MCHP",
       "setups": [
         "reclaim_ma20"
       ],
-      "price": 299.06,
-      "close_date": "2026-11-30",
-      "rsi": 53.7,
-      "volume": 4291651
-    },
-    {
-      "symbol": "BMY",
-      "setups": [
-        "reclaim_ma20"
-      ],
-      "price": 62.15,
-      "close_date": "2026-11-30",
-      "rsi": 52.6,
-      "volume": 20480512
-    },
-    {
-      "symbol": "COP",
-      "setups": [
-        "reclaim_ma20"
-      ],
-      "price": 138.48,
-      "close_date": "2026-11-30",
-      "rsi": 50.5,
-      "volume": 9060900
-    },
-    {
-      "symbol": "MSI",
-      "setups": [
-        "breakout_20d"
-      ],
-      "price": 546.75,
-      "close_date": "2026-11-30",
-      "rsi": 75.2,
-      "volume": 2225473
-    },
-    {
-      "symbol": "PWR",
-      "setups": [
-        "reclaim_ma20"
-      ],
-      "price": 596.25,
-      "close_date": "2026-11-30",
-      "rsi": 50.1,
-      "volume": 1999279
-    },
-    {
-      "symbol": "FN",
-      "setups": [
-        "reclaim_ma20"
-      ],
-      "price": 326.07,
-      "close_date": "2026-11-30",
-      "rsi": 48.6,
-      "volume": 3590924
-    },
-    {
-      "symbol": "DE",
-      "setups": [
-        "reclaim_ma20"
-      ],
-      "price": 658.96,
-      "close_date": "2026-11-30",
-      "rsi": 52.1,
-      "volume": 1753478
-    },
-    {
-      "symbol": "LOW",
-      "setups": [
-        "breakout_20d"
-      ],
-      "price": 236.67,
-      "close_date": "2026-11-30",
-      "rsi": 68.8,
-      "volume": 4486563
-    },
-    {
-      "symbol": "TRGP",
-      "setups": [
-        "reclaim_ma20"
-      ],
-      "price": 289.83,
-      "close_date": "2026-11-30",
-      "rsi": 51.5,
-      "volume": 3642726
-    },
-    {
-      "symbol": "CBRS",
-      "setups": [
-        "reclaim_ma20"
-      ],
-      "price": 99.56,
-      "close_date": "2026-11-30",
-      "rsi": 47.0,
-      "volume": 10437659
-    },
-    {
-      "symbol": "EOG",
-      "setups": [
-        "reclaim_ma20"
-      ],
-      "price": 151.52,
-      "close_date": "2026-11-30",
-      "rsi": 50.2,
-      "volume": 6695006
-    },
-    {
-      "symbol": "ALAB",
-      "setups": [
-        "reclaim_ma20"
-      ],
-      "price": 219.25,
-      "close_date": "2026-11-30",
-      "rsi": 47.4,
-      "volume": 4587294
-    },
-    {
-      "symbol": "NTRA",
-      "setups": [
-        "reclaim_ma20"
-      ],
-      "price": 319.99,
-      "close_date": "2026-11-30",
-      "rsi": 46.4,
-      "volume": 3085401
-    },
-    {
-      "symbol": "FTNT",
-      "setups": [
-        "breakout_20d"
-      ],
-      "price": 144.42,
-      "close_date": "2026-11-30",
-      "rsi": 53.9,
-      "volume": 6473809
-    },
-    {
-      "symbol": "PH",
-      "setups": [
-        "reclaim_ma20"
-      ],
-      "price": 930.88,
-      "close_date": "2026-11-30",
-      "rsi": 51.2,
-      "volume": 1000334
-    },
-    {
-      "symbol": "RKLB",
-      "setups": [
-        "reclaim_ma20"
-      ],
-      "price": 54.27,
-      "close_date": "2026-11-30",
-      "rsi": 49.6,
-      "volume": 17076216
-    },
-    {
-      "symbol": "KEYS",
-      "setups": [
-        "reclaim_ma20"
-      ],
-      "price": 287.3,
-      "close_date": "2026-11-30",
-      "rsi": 46.8,
-      "volume": 3116581
-    },
-    {
-      "symbol": "DVN",
-      "setups": [
-        "reclaim_ma20"
-      ],
-      "price": 43.93,
-      "close_date": "2026-11-30",
-      "rsi": 46.5,
-      "volume": 19016401
-    },
-    {
-      "symbol": "CIEN",
-      "setups": [
-        "reclaim_ma20"
-      ],
-      "price": 276.41,
-      "close_date": "2026-11-30",
-      "rsi": 48.2,
-      "volume": 2927128
-    },
-    {
-      "symbol": "SUNB",
-      "setups": [
-        "reclaim_ma20"
-      ],
-      "price": 79.79,
-      "close_date": "2026-11-30",
-      "rsi": 53.5,
-      "volume": 10139541
-    },
-    {
-      "symbol": "TT",
-      "setups": [
-        "reclaim_ma20"
-      ],
-      "price": 412.87,
-      "close_date": "2026-11-30",
-      "rsi": 47.2,
-      "volume": 1872796
-    },
-    {
-      "symbol": "JCI",
-      "setups": [
-        "reclaim_ma20"
-      ],
-      "price": 139.77,
-      "close_date": "2026-11-30",
-      "rsi": 48.7,
-      "volume": 5505215
-    },
-    {
-      "symbol": "VRSN",
-      "setups": [
-        "breakout_20d"
-      ],
-      "price": 323.26,
-      "close_date": "2026-11-30",
-      "rsi": 67.6,
-      "volume": 2278719
-    },
-    {
-      "symbol": "AME",
-      "setups": [
-        "reclaim_ma20"
-      ],
-      "price": 236.09,
-      "close_date": "2026-11-30",
-      "rsi": 50.1,
-      "volume": 3026262
-    },
-    {
-      "symbol": "VST",
-      "setups": [
-        "reclaim_ma20"
-      ],
-      "price": 126.87,
-      "close_date": "2026-11-30",
-      "rsi": 46.9,
-      "volume": 5604283
-    },
-    {
-      "symbol": "ON",
-      "setups": [
-        "reclaim_ma20"
-      ],
-      "price": 68.29,
-      "close_date": "2026-11-30",
-      "rsi": 49.3,
-      "volume": 10260958
-    },
-    {
-      "symbol": "AKAM",
-      "setups": [
-        "breakout_20d"
-      ],
-      "price": 94.1,
-      "close_date": "2026-11-30",
-      "rsi": 55.5,
-      "volume": 6703591
-    },
-    {
-      "symbol": "FOXA",
-      "setups": [
-        "reclaim_ma20"
-      ],
-      "price": 66.83,
-      "close_date": "2026-11-30",
-      "rsi": 53.9,
-      "volume": 9242728
-    },
-    {
-      "symbol": "CRCL",
-      "setups": [
-        "oversold"
-      ],
-      "price": 48.35,
-      "close_date": "2026-11-30",
-      "rsi": 28.5,
-      "volume": 12745397
-    },
-    {
-      "symbol": "RVMD",
-      "setups": [
-        "reclaim_ma20"
-      ],
-      "price": 179.38,
-      "close_date": "2026-11-30",
+      "price": 64.42,
+      "close_date": "2026-12-01",
       "rsi": 50.0,
-      "volume": 3367777
+      "volume": 14673374
     },
     {
-      "symbol": "RCL",
+      "symbol": "HPE",
       "setups": [
         "reclaim_ma20"
       ],
-      "price": 320.93,
-      "close_date": "2026-11-30",
-      "rsi": 55.8,
-      "volume": 1864977
+      "price": 46.67,
+      "close_date": "2026-12-01",
+      "rsi": 47.1,
+      "volume": 20170472
     },
     {
-      "symbol": "WULF",
+      "symbol": "PSX",
       "setups": [
         "reclaim_ma20"
       ],
-      "price": 11.91,
-      "close_date": "2026-11-30",
-      "rsi": 50.7,
-      "volume": 49961534
+      "price": 250.83,
+      "close_date": "2026-12-01",
+      "rsi": 47.0,
+      "volume": 3156991
     },
     {
-      "symbol": "EMR",
+      "symbol": "CMI",
       "setups": [
         "reclaim_ma20"
       ],
-      "price": 162.72,
-      "close_date": "2026-11-30",
-      "rsi": 52.0,
-      "volume": 3651101
+      "price": 456.17,
+      "close_date": "2026-12-01",
+      "rsi": 49.5,
+      "volume": 1602147
     },
     {
-      "symbol": "ITW",
+      "symbol": "TER",
       "setups": [
         "reclaim_ma20"
       ],
-      "price": 284.95,
-      "close_date": "2026-11-30",
-      "rsi": 54.9,
-      "volume": 2047444
-    },
-    {
-      "symbol": "CTVA",
-      "setups": [
-        "oversold"
-      ],
-      "price": 8.12,
-      "close_date": "2026-11-30",
-      "rsi": 25.3,
-      "volume": 70631669
-    },
-    {
-      "symbol": "APO",
-      "setups": [
-        "breakout_20d"
-      ],
-      "price": 123.58,
-      "close_date": "2026-11-30",
-      "rsi": 57.3,
-      "volume": 4623209
-    },
-    {
-      "symbol": "ENTG",
-      "setups": [
-        "reclaim_ma20"
-      ],
-      "price": 146.33,
-      "close_date": "2026-11-30",
-      "rsi": 52.7,
-      "volume": 3883537
-    },
-    {
-      "symbol": "EL",
-      "setups": [
-        "breakout_20d"
-      ],
-      "price": 114.94,
-      "close_date": "2026-11-30",
-      "rsi": 62.4,
-      "volume": 4926503
-    },
-    {
-      "symbol": "ROIV",
-      "setups": [
-        "breakout_20d"
-      ],
-      "price": 44.57,
-      "close_date": "2026-11-30",
-      "rsi": 72.0,
-      "volume": 12439762
-    },
-    {
-      "symbol": "LIND",
-      "setups": [
-        "breakout_20d",
-        "reclaim_ma20"
-      ],
-      "price": 40.56,
-      "close_date": "2026-11-30",
-      "rsi": 67.1,
-      "volume": 13603167
-    },
-    {
-      "symbol": "P",
-      "setups": [
-        "reclaim_ma20"
-      ],
-      "price": 106.15,
-      "close_date": "2026-11-30",
-      "rsi": 48.6,
-      "volume": 5182974
-    },
-    {
-      "symbol": "WMB",
-      "setups": [
-        "reclaim_ma20"
-      ],
-      "price": 67.66,
-      "close_date": "2026-11-30",
-      "rsi": 47.7,
-      "volume": 7724082
-    },
-    {
-      "symbol": "SLGL",
-      "setups": [
-        "breakout_20d",
-        "reclaim_ma20"
-      ],
-      "price": 193.84,
-      "close_date": "2026-11-30",
-      "rsi": 91.6,
-      "volume": 2625245
-    },
-    {
-      "symbol": "NOK",
-      "setups": [
-        "reclaim_ma20"
-      ],
-      "price": 7.91,
-      "close_date": "2026-11-30",
-      "rsi": 47.7,
-      "volume": 62079734
-    },
-    {
-      "symbol": "TPR",
-      "setups": [
-        "reclaim_ma20"
-      ],
-      "price": 130.25,
-      "close_date": "2026-11-30",
-      "rsi": 56.8,
-      "volume": 3729298
-    },
-    {
-      "symbol": "NVT",
-      "setups": [
-        "reclaim_ma20"
-      ],
-      "price": 112.7,
-      "close_date": "2026-11-30",
-      "rsi": 45.9,
-      "volume": 4282079
+      "price": 248.67,
+      "close_date": "2026-12-01",
+      "rsi": 47.6,
+      "volume": 2921813
     },
     {
       "symbol": "LYV",
       "setups": [
         "breakout_20d"
       ],
-      "price": 183.79,
-      "close_date": "2026-11-30",
-      "rsi": 59.2,
-      "volume": 2606463
+      "price": 189.09,
+      "close_date": "2026-12-01",
+      "rsi": 65.4,
+      "volume": 3840537
     },
     {
-      "symbol": "RDDT",
+      "symbol": "GM",
       "setups": [
         "reclaim_ma20"
       ],
-      "price": 95.6,
-      "close_date": "2026-11-30",
-      "rsi": 40.4,
-      "volume": 4975417
-    },
-    {
-      "symbol": "LSCC",
-      "setups": [
-        "reclaim_ma20"
-      ],
-      "price": 114.41,
-      "close_date": "2026-11-30",
-      "rsi": 53.8,
-      "volume": 3680647
-    },
-    {
-      "symbol": "BIP",
-      "setups": [
-        "breakout_20d"
-      ],
-      "price": 48.5,
-      "close_date": "2026-11-30",
-      "rsi": 81.5,
-      "volume": 8649415
-    },
-    {
-      "symbol": "ANF",
-      "setups": [
-        "breakout_20d"
-      ],
-      "price": 186.12,
-      "close_date": "2026-11-30",
-      "rsi": 69.9,
-      "volume": 2215675
-    },
-    {
-      "symbol": "KKR",
-      "setups": [
-        "reclaim_ma20"
-      ],
-      "price": 96.43,
-      "close_date": "2026-11-30",
+      "price": 85.62,
+      "close_date": "2026-12-01",
       "rsi": 53.5,
-      "volume": 4189522
+      "volume": 8042550
     },
     {
-      "symbol": "FLEX",
+      "symbol": "TRGP",
+      "setups": [
+        "breakout_20d"
+      ],
+      "price": 300.56,
+      "close_date": "2026-12-01",
+      "rsi": 58.0,
+      "volume": 2249857
+    },
+    {
+      "symbol": "HLT",
       "setups": [
         "reclaim_ma20"
       ],
-      "price": 75.27,
-      "close_date": "2026-11-30",
-      "rsi": 46.9,
-      "volume": 5337544
+      "price": 372.75,
+      "close_date": "2026-12-01",
+      "rsi": 59.6,
+      "volume": 1777974
     },
     {
-      "symbol": "OKE",
+      "symbol": "UPS",
+      "setups": [
+        "breakout_20d"
+      ],
+      "price": 115.3,
+      "close_date": "2026-12-01",
+      "rsi": 65.3,
+      "volume": 5744934
+    },
+    {
+      "symbol": "LNG",
+      "setups": [
+        "breakout_20d"
+      ],
+      "price": 320.22,
+      "close_date": "2026-12-01",
+      "rsi": 65.4,
+      "volume": 2059332
+    },
+    {
+      "symbol": "IONQ",
       "setups": [
         "reclaim_ma20"
       ],
-      "price": 87.9,
-      "close_date": "2026-11-30",
+      "price": 27.89,
+      "close_date": "2026-12-01",
+      "rsi": 49.3,
+      "volume": 23460744
+    },
+    {
+      "symbol": "CCL",
+      "setups": [
+        "reclaim_ma20"
+      ],
+      "price": 29.88,
+      "close_date": "2026-12-01",
+      "rsi": 58.4,
+      "volume": 21550718
+    },
+    {
+      "symbol": "HON",
+      "setups": [
+        "breakout_20d"
+      ],
+      "price": 233.86,
+      "close_date": "2026-12-01",
+      "rsi": 63.5,
+      "volume": 2642026
+    },
+    {
+      "symbol": "NTAP",
+      "setups": [
+        "reclaim_ma20"
+      ],
+      "price": 179.74,
+      "close_date": "2026-12-01",
+      "rsi": 48.9,
+      "volume": 3436425
+    },
+    {
+      "symbol": "EL",
+      "setups": [
+        "breakout_20d"
+      ],
+      "price": 116.46,
+      "close_date": "2026-12-01",
+      "rsi": 64.1,
+      "volume": 5191976
+    },
+    {
+      "symbol": "LOW",
+      "setups": [
+        "breakout_20d"
+      ],
+      "price": 236.7,
+      "close_date": "2026-12-01",
+      "rsi": 68.8,
+      "volume": 2550323
+    },
+    {
+      "symbol": "VIK",
+      "setups": [
+        "breakout_20d",
+        "bull_flag"
+      ],
+      "price": 101.03,
+      "close_date": "2026-12-01",
+      "rsi": 65.8,
+      "volume": 5940002
+    },
+    {
+      "symbol": "PDD",
+      "setups": [
+        "breakout_20d"
+      ],
+      "price": 88.7,
+      "close_date": "2026-12-01",
+      "rsi": 65.7,
+      "volume": 6703890
+    },
+    {
+      "symbol": "SMMT",
+      "setups": [
+        "breakout_20d"
+      ],
+      "price": 23.48,
+      "close_date": "2026-12-01",
+      "rsi": 73.9,
+      "volume": 25299163
+    },
+    {
+      "symbol": "FTNT",
+      "setups": [
+        "breakout_20d"
+      ],
+      "price": 145.5,
+      "close_date": "2026-12-01",
+      "rsi": 55.0,
+      "volume": 3999419
+    },
+    {
+      "symbol": "CLS",
+      "setups": [
+        "reclaim_ma20"
+      ],
+      "price": 230.29,
+      "close_date": "2026-12-01",
+      "rsi": 47.1,
+      "volume": 2420740
+    },
+    {
+      "symbol": "NCLH",
+      "setups": [
+        "breakout_20d",
+        "reclaim_ma20"
+      ],
+      "price": 19.05,
+      "close_date": "2026-12-01",
+      "rsi": 63.4,
+      "volume": 29261994
+    },
+    {
+      "symbol": "HONA",
+      "setups": [
+        "breakout_20d"
+      ],
+      "price": 170.65,
+      "close_date": "2026-12-01",
+      "rsi": 59.6,
+      "volume": 3261596
+    },
+    {
+      "symbol": "APLD",
+      "setups": [
+        "reclaim_ma20"
+      ],
+      "price": 15.29,
+      "close_date": "2026-12-01",
       "rsi": 48.0,
-      "volume": 4566776
+      "volume": 35824933
     },
     {
-      "symbol": "NTSK",
+      "symbol": "CMG",
       "setups": [
         "breakout_20d"
       ],
-      "price": 28.64,
-      "close_date": "2026-11-30",
-      "rsi": 70.0,
-      "volume": 13607026
+      "price": 38.34,
+      "close_date": "2026-12-01",
+      "rsi": 68.0,
+      "volume": 14200310
     },
     {
-      "symbol": "IEX",
-      "setups": [
-        "reclaim_ma20"
-      ],
-      "price": 231.66,
-      "close_date": "2026-11-30",
-      "rsi": 50.9,
-      "volume": 1655013
-    },
-    {
-      "symbol": "ILMN",
-      "setups": [
-        "reclaim_ma20"
-      ],
-      "price": 212.99,
-      "close_date": "2026-11-30",
-      "rsi": 46.1,
-      "volume": 1735765
-    },
-    {
-      "symbol": "RETO",
+      "symbol": "HUT",
       "setups": [
         "breakout_20d"
       ],
-      "price": 11.85,
-      "close_date": "2026-11-30",
-      "rsi": 70.7,
-      "volume": 30820106
+      "price": 64.92,
+      "close_date": "2026-12-01",
+      "rsi": 55.6,
+      "volume": 8354997
+    },
+    {
+      "symbol": "VRSN",
+      "setups": [
+        "breakout_20d"
+      ],
+      "price": 327.87,
+      "close_date": "2026-12-01",
+      "rsi": 71.1,
+      "volume": 1606727
+    },
+    {
+      "symbol": "AKAM",
+      "setups": [
+        "breakout_20d"
+      ],
+      "price": 96.5,
+      "close_date": "2026-12-01",
+      "rsi": 58.5,
+      "volume": 5456592
+    },
+    {
+      "symbol": "CVNA",
+      "setups": [
+        "reclaim_ma20"
+      ],
+      "price": 72.94,
+      "close_date": "2026-12-01",
+      "rsi": 57.1,
+      "volume": 7148361
+    },
+    {
+      "symbol": "NSC",
+      "setups": [
+        "reclaim_ma20"
+      ],
+      "price": 331.01,
+      "close_date": "2026-12-01",
+      "rsi": 54.4,
+      "volume": 1572367
+    },
+    {
+      "symbol": "ENTG",
+      "setups": [
+        "breakout_20d"
+      ],
+      "price": 155.19,
+      "close_date": "2026-12-01",
+      "rsi": 56.7,
+      "volume": 3351285
+    },
+    {
+      "symbol": "CRCL",
+      "setups": [
+        "oversold_bounce"
+      ],
+      "price": 49.52,
+      "close_date": "2026-12-01",
+      "rsi": 31.1,
+      "volume": 10464452
+    },
+    {
+      "symbol": "WWD",
+      "setups": [
+        "breakout_20d"
+      ],
+      "price": 366.65,
+      "close_date": "2026-12-01",
+      "rsi": 64.6,
+      "volume": 1350862
+    },
+    {
+      "symbol": "MTZ",
+      "setups": [
+        "reclaim_ma20"
+      ],
+      "price": 181.93,
+      "close_date": "2026-12-01",
+      "rsi": 53.5,
+      "volume": 2697107
+    },
+    {
+      "symbol": "TECH",
+      "setups": [
+        "breakout_20d"
+      ],
+      "price": 72.99,
+      "close_date": "2026-12-01",
+      "rsi": 62.6,
+      "volume": 6610732
+    },
+    {
+      "symbol": "SHEL",
+      "setups": [
+        "reclaim_ma20"
+      ],
+      "price": 97.46,
+      "close_date": "2026-12-01",
+      "rsi": 49.0,
+      "volume": 4926412
+    },
+    {
+      "symbol": "SLB",
+      "setups": [
+        "reclaim_ma20"
+      ],
+      "price": 49.58,
+      "close_date": "2026-12-01",
+      "rsi": 49.2,
+      "volume": 9641314
     },
     {
       "symbol": "RIOT",
       "setups": [
         "breakout_20d"
       ],
-      "price": 18.83,
-      "close_date": "2026-11-30",
-      "rsi": 59.9,
-      "volume": 19139222
+      "price": 19.89,
+      "close_date": "2026-12-01",
+      "rsi": 63.6,
+      "volume": 23700990
     },
     {
-      "symbol": "NTNX",
-      "setups": [
-        "oversold",
-        "oversold_bounce"
-      ],
-      "price": 46.82,
-      "close_date": "2026-11-30",
-      "rsi": 24.5,
-      "volume": 7670926
-    },
-    {
-      "symbol": "HDB",
+      "symbol": "U",
       "setups": [
         "breakout_20d"
       ],
-      "price": 28.75,
-      "close_date": "2026-11-30",
-      "rsi": 81.3,
-      "volume": 12456004
+      "price": 53.61,
+      "close_date": "2026-12-01",
+      "rsi": 65.6,
+      "volume": 8702732
     },
     {
-      "symbol": "HAL",
+      "symbol": "PCAR",
+      "setups": [
+        "breakout_20d"
+      ],
+      "price": 110.66,
+      "close_date": "2026-12-01",
+      "rsi": 58.9,
+      "volume": 4171652
+    },
+    {
+      "symbol": "AEP",
       "setups": [
         "reclaim_ma20"
       ],
-      "price": 32.44,
-      "close_date": "2026-11-30",
+      "price": 127.97,
+      "close_date": "2026-12-01",
+      "rsi": 53.3,
+      "volume": 3599004
+    },
+    {
+      "symbol": "CIFR",
+      "setups": [
+        "reclaim_ma20"
+      ],
+      "price": 6.87,
+      "close_date": "2026-12-01",
+      "rsi": 46.7,
+      "volume": 65656671
+    },
+    {
+      "symbol": "RIG",
+      "setups": [
+        "reclaim_ma20"
+      ],
+      "price": 5.21,
+      "close_date": "2026-12-01",
+      "rsi": 47.5,
+      "volume": 84999302
+    },
+    {
+      "symbol": "NDAQ",
+      "setups": [
+        "breakout_20d"
+      ],
+      "price": 111.29,
+      "close_date": "2026-12-01",
+      "rsi": 66.4,
+      "volume": 3945530
+    },
+    {
+      "symbol": "PLD",
+      "setups": [
+        "reclaim_ma20"
+      ],
+      "price": 128.1,
+      "close_date": "2026-12-01",
+      "rsi": 52.0,
+      "volume": 3414847
+    },
+    {
+      "symbol": "CHYM",
+      "setups": [
+        "breakout_20d"
+      ],
+      "price": 34.33,
+      "close_date": "2026-12-01",
+      "rsi": 64.2,
+      "volume": 12606444
+    },
+    {
+      "symbol": "HWM",
+      "setups": [
+        "breakout_20d"
+      ],
+      "price": 225.18,
+      "close_date": "2026-12-01",
+      "rsi": 56.3,
+      "volume": 1902701
+    },
+    {
+      "symbol": "PINS",
+      "setups": [
+        "breakout_20d"
+      ],
+      "price": 21.29,
+      "close_date": "2026-12-01",
+      "rsi": 60.8,
+      "volume": 19980235
+    },
+    {
+      "symbol": "ODFL",
+      "setups": [
+        "breakout_20d"
+      ],
+      "price": 183.01,
+      "close_date": "2026-12-01",
+      "rsi": 59.4,
+      "volume": 2260113
+    },
+    {
+      "symbol": "WSM",
+      "setups": [
+        "oversold"
+      ],
+      "price": 199.72,
+      "close_date": "2026-12-01",
+      "rsi": 28.9,
+      "volume": 2051929
+    },
+    {
+      "symbol": "TSEM",
+      "setups": [
+        "reclaim_ma20"
+      ],
+      "price": 148.43,
+      "close_date": "2026-12-01",
       "rsi": 49.3,
-      "volume": 10563093
+      "volume": 2646706
     },
     {
-      "symbol": "FROG",
-      "setups": [
-        "breakout_20d"
-      ],
-      "price": 116.89,
-      "close_date": "2026-11-30",
-      "rsi": 60.1,
-      "volume": 2741393
-    },
-    {
-      "symbol": "DRI",
-      "setups": [
-        "breakout_20d"
-      ],
-      "price": 244.26,
-      "close_date": "2026-11-30",
-      "rsi": 67.5,
-      "volume": 1306936
-    },
-    {
-      "symbol": "ENB",
+      "symbol": "GTLB",
       "setups": [
         "reclaim_ma20"
       ],
-      "price": 47.51,
-      "close_date": "2026-11-30",
-      "rsi": 51.8,
-      "volume": 6644620
+      "price": 47.57,
+      "close_date": "2026-12-01",
+      "rsi": 48.9,
+      "volume": 8250865
     },
     {
-      "symbol": "BILL",
-      "setups": [
-        "bull_flag"
-      ],
-      "price": 62.05,
-      "close_date": "2026-11-30",
-      "rsi": 69.0,
-      "volume": 5063944
-    },
-    {
-      "symbol": "HUT",
-      "setups": [
-        "reclaim_ma20"
-      ],
-      "price": 56.35,
-      "close_date": "2026-11-30",
-      "rsi": 48.2,
-      "volume": 5560434
-    },
-    {
-      "symbol": "S",
+      "symbol": "RBLX",
       "setups": [
         "breakout_20d"
       ],
-      "price": 25.89,
-      "close_date": "2026-11-30",
-      "rsi": 60.7,
-      "volume": 11646592
+      "price": 58.03,
+      "close_date": "2026-12-01",
+      "rsi": 64.6,
+      "volume": 6677405
     },
     {
-      "symbol": "RGEN",
+      "symbol": "AFRM",
       "setups": [
         "reclaim_ma20"
       ],
-      "price": 173.23,
-      "close_date": "2026-11-30",
-      "rsi": 51.5,
-      "volume": 1677864
+      "price": 65.53,
+      "close_date": "2026-12-01",
+      "rsi": 50.9,
+      "volume": 5869213
     },
     {
-      "symbol": "CLX",
+      "symbol": "FDX",
+      "setups": [
+        "reclaim_ma20"
+      ],
+      "price": 322.5,
+      "close_date": "2026-12-01",
+      "rsi": 58.2,
+      "volume": 1174822
+    },
+    {
+      "symbol": "BNY",
+      "setups": [
+        "reclaim_ma20"
+      ],
+      "price": 150.94,
+      "close_date": "2026-12-01",
+      "rsi": 55.1,
+      "volume": 2507286
+    },
+    {
+      "symbol": "AXTI",
+      "setups": [
+        "reclaim_ma20"
+      ],
+      "price": 40.03,
+      "close_date": "2026-12-01",
+      "rsi": 46.8,
+      "volume": 9297888
+    },
+    {
+      "symbol": "TEL",
       "setups": [
         "breakout_20d"
       ],
-      "price": 111.65,
-      "close_date": "2026-11-30",
-      "rsi": 71.7,
-      "volume": 2501736
+      "price": 221.15,
+      "close_date": "2026-12-01",
+      "rsi": 56.3,
+      "volume": 1655340
+    },
+    {
+      "symbol": "ROIV",
+      "setups": [
+        "breakout_20d"
+      ],
+      "price": 45.19,
+      "close_date": "2026-12-01",
+      "rsi": 73.4,
+      "volume": 8063807
+    },
+    {
+      "symbol": "ASX",
+      "setups": [
+        "reclaim_ma20"
+      ],
+      "price": 35.33,
+      "close_date": "2026-12-01",
+      "rsi": 51.3,
+      "volume": 10313638
+    },
+    {
+      "symbol": "BKR",
+      "setups": [
+        "reclaim_ma20"
+      ],
+      "price": 49.52,
+      "close_date": "2026-12-01",
+      "rsi": 49.4,
+      "volume": 7276788
     },
     {
       "symbol": "ITT",
       "setups": [
         "breakout_20d"
       ],
-      "price": 224.5,
-      "close_date": "2026-11-30",
-      "rsi": 64.1,
-      "volume": 1236781
+      "price": 228.6,
+      "close_date": "2026-12-01",
+      "rsi": 66.5,
+      "volume": 1564356
     },
     {
-      "symbol": "DINO",
-      "setups": [
-        "oversold_bounce"
-      ],
-      "price": 89.29,
-      "close_date": "2026-11-30",
-      "rsi": 32.8,
-      "volume": 3040063
-    },
-    {
-      "symbol": "CHKP",
+      "symbol": "ANF",
       "setups": [
         "breakout_20d"
       ],
-      "price": 169.06,
-      "close_date": "2026-11-30",
-      "rsi": 77.0,
-      "volume": 1590027
-    },
-    {
-      "symbol": "GNRC",
-      "setups": [
-        "breakout_20d"
-      ],
-      "price": 219.48,
-      "close_date": "2026-11-30",
-      "rsi": 60.8,
-      "volume": 12179
+      "price": 191.37,
+      "close_date": "2026-12-01",
+      "rsi": 72.0,
+      "
 …gekürzt
 
-$ news.py --tickers GOOGL TSLA SNDK SPCX GOOG AMZN INTC PANW BE WDC --json --hours 24 --no-sec  (Exit 0, 3 s)
+$ news.py --tickers MU TSLA SNDK GOOGL META BE GOOG AVGO MRVL INTC --json --hours 24 --no-sec  (Exit 0, 3 s)
 {
-  "checked": "2026-12-01T12:32:25.165428+00:00",
+  "checked": "2026-12-02T12:32:50.669190+00:00",
   "moves": [
     {
-      "ticker": "AMZN",
-      "price": 258.74,
-      "prev_close": 254.12,
-      "pct": 1.82,
-      "time": "2026-11-30T21:00:00+00:00",
-      "moving": false
+      "ticker": "AVGO",
+      "price": 341.86,
+      "prev_close": 324.3,
+      "pct": 5.41,
+      "time": "2026-12-01T21:00:01+00:00",
+      "moving": true
     },
     {
       "ticker": "BE",
-      "price": 192.42,
-      "prev_close": 163.02,
-      "pct": 18.03,
-      "time": "2026-11-30T21:00:03+00:00",
+      "price": 227.22,
+      "prev_close": 192.42,
+      "pct": 18.09,
+      "time": "2026-12-01T21:00:02+00:00",
       "moving": true
     },
     {
       "ticker": "GOOG",
-      "price": 291.78,
-      "prev_close": 272.44,
-      "pct": 7.1,
-      "time": "2026-11-30T21:00:01+00:00",
-      "moving": true
+      "price": 296.6,
+      "prev_close": 291.78,
+      "pct": 1.65,
+      "time": "2026-12-01T21:00:00+00:00",
+      "moving": false
     },
     {
       "ticker": "GOOGL",
-      "price": 295.16,
-      "prev_close": 274.96,
-      "pct": 7.35,
-      "time": "2026-11-30T21:00:01+00:00",
-      "moving": true
+      "price": 299.98,
+      "prev_close": 295.16,
+      "pct": 1.63,
+      "time": "2026-12-01T21:00:00+00:00",
+      "moving": false
     },
     {
       "ticker": "INTC",
-      "price": 59.2,
-      "prev_close": 57.4,
-      "pct": 3.14,
-      "time": "2026-11-30T21:00:01+00:00",
+      "price": 62.54,
+      "prev_close": 59.2,
+      "pct": 5.64,
+      "time": "2026-12-01T21:00:00+00:00",
       "moving": true
     },
     {
-      "ticker": "PANW",
-      "price": 403.96,
-      "prev_close": 366.76,
-      "pct": 10.14,
-      "time": "2026-11-30T21:00:00+00:00",
+      "ticker": "META",
+      "price": 647.97,
+      "prev_close": 633.47,
+      "pct": 2.29,
+      "time": "2026-12-01T21:00:01+00:00",
+      "moving": false
+    },
+    {
+      "ticker": "MRVL",
+      "price": 153.67,
+      "prev_close": 144.93,
+      "pct": 6.03,
+      "time": "2026-12-01T21:00:01+00:00",
+      "moving": true
+    },
+    {
+      "ticker": "MU",
+      "price": 731.58,
+      "prev_close": 690.46,
+      "pct": 5.96,
+      "time": "2026-12-01T21:00:01+00:00",
       "moving": true
     },
     {
       "ticker": "SNDK",
-      "price": 89.83,
-      "prev_close": 85.36,
-      "pct": 5.24,
-      "time": "2026-11-30T21:00:01+00:00",
-      "moving": true
-    },
-    {
-      "ticker": "SPCX",
-      "price": 137.92,
-      "prev_close": 133.59,
-      "pct": 3.24,
-      "time": "2026-11-30T21:00:00+00:00",
+      "price": 93.87,
+      "prev_close": 89.83,
+      "pct": 4.5,
+      "time": "2026-12-01T21:00:00+00:00",
       "moving": true
     },
     {
       "ticker": "TSLA",
-      "price": 413.73,
-      "prev_close": 400.0,
-      "pct": 3.43,
-      "time": "2026-11-30T21:00:01+00:00",
-      "moving": true
-    },
-    {
-      "ticker": "WDC",
-      "price": 321.63,
-      "prev_close": 292.11,
-      "pct": 10.11,
-      "time": "2026-11-30T21:00:00+00:00",
-      "moving": true
+      "price": 424.46,
+      "prev_close": 413.73,
+      "pct": 2.59,
+      "time": "2026-12-01T21:00:00+00:00",
+      "moving": false
     }
   ],
   "items": [
     {
-      "id": "rss:f7953e41-8841-3b7a-b76a-122499205c93",
+      "id": "rss:3090906b-957c-3bc0-aad6-0965df91f0fa",
       "source": "Yahoo Finance",
       "kind": "headline",
-      "ticker": "AMZN",
-      "title": "Amazon Is Bouncing on Black Friday After a Rough Week. Where\u2019s the Price Target?",
-      "summary": "Amazon shook off a brutal holiday week with a Black Friday rebound, but a $220 billion spending binge is draining its cash. Can one booming cloud business justify the bet, or is the market right to flinch?",
-      "link": "https://247wallst.com/investing/2026/12/01/amazon-is-bouncing-on-black-friday-after-a-rough-week-wheres-the-price-target/?.tsrc=rss",
-      "time": "2026-12-01T12:17:40+00:00",
+      "ticker": "GOOG",
+      "title": "Ranking the \"Magnificent Seven\" From Most to Least Attractive, Based on Future Cash Flow",
+      "summary": "Among Apple, Microsoft, Nvidia, Alphabet, Amazon, Meta Platforms, and Tesla, there are three standout bargains, one of which may be more trouble than it\u2019s worth.",
+      "link": "https://www.fool.com/investing/2026/12/02/ranking-the-magnificent-seven-from-most-to-least-attractive-based-on-future-cash-flow/?.tsrc=rss",
+      "time": "2026-12-02T12:26:02+00:00",
       "touches": [
-        "AMZN",
         "GOOG",
-        "GOOGL"
+        "TSLA"
       ],
-      "tags": [
-        "analyst"
-      ],
+      "tags": [],
       "new": true
     },
     {
-      "id": "rss:63ac8bb3-5d66-3ea9-8890-7808bcf3fb59",
+      "id": "rss:61aaac2e-8476-31af-9d8d-70f03d078665",
       "source": "Yahoo Finance",
       "kind": "headline",
-      "ticker": "AMZN",
-      "title": "Follow Ray Dalio and Bridgewater\u2019s Playbook on Broadcom\u2014Hold Core Shares, Buy Between $310-$325",
-      "summary": "While Ray Dalio's fund trimmed Microsoft, Alphabet, Amazon, and NVIDIA, it left its Broadcom stake nearly untouched. With AI sales tripling, insiders selling, and earnings days away, one narrow price band could decide who is right.",
-      "link": "https://247wallst.com/investing/2026/12/01/follow-ray-dalio-and-bridgewaters-playbook-on-broadcom-hold-core-shares-buy-between-310-325/?.tsrc=rss",
-      "time": "2026-12-01T12:15:06+00:00",
+      "ticker": "META",
+      "title": "If You Invest $1,000 in Meta Today, Here\u2019s What It Could Be Worth by 2029",
+      "summary": "Meta's ad machine is growing 26% while AI spending swallows free cash flow and legal bills pile up. Three scenarios show how far a $1,000 stake could stretch, and how easily the bear case could turn uglier.",
+      "link": "https://247wallst.com/investing/2026/12/02/if-you-invest-1000-in-meta-today-heres-what-it-could-be-worth-by-2029/?.tsrc=rss",
+      "time": "2026-12-02T12:17:44+00:00",
       "touches": [
-        "AMZN",
+        "META"
+      ],
+      "tags": [],
+      "new": true
+    },
+    {
+      "id": "rss:88563cf7-670d-3499-a42c-5f7950523b95",
+      "source": "Yahoo Finance",
+      "kind": "headline",
+      "ticker": "GOOG",
+      "title": "Zoom Just Declared Its First-Ever Dividend and Joins 3 Other Tech Dividend Newcomers",
+      "summary": "Tech giants that hoarded cash for buybacks are finally writing checks to shareholders. Four newcomers now pay dividends, but one has a leaner payout cushion, and a debt-fueled buyback or AI spending spree could decide whose raises survive.",
+      "link": "https://247wallst.com/investing/2026/12/02/zoom-just-declared-its-first-ever-dividend-and-joins-3-other-tech-dividend-newcomers/?.tsrc=rss",
+      "time": "2026-12-02T12:17:43+00:00",
+      "touches": [
         "GOOG",
-        "GOOGL"
-      ],
-      "tags": [
-        "earnings"
-      ],
-      "new": true
-    },
-    {
-      "id": "rss:c7e8db6d-7694-354f-8cd6-2deab123f2db",
-      "source": "Yahoo Finance",
-      "kind": "headline",
-      "ticker": "AMZN",
-      "title": "Amazon Stock Edges Higher as AWS Unveils New AI-Powered Cybersecurity Tool",
-      "summary": "Amazon Launches Powerful New Bug Detection Tool. Anthropic's Mythos Rivalry Heats Up",
-      "link": "https://finance.yahoo.com/technology/ai/articles/amazon-stock-edges-higher-aws-121224003.html?.tsrc=rss",
-      "time": "2026-12-01T12:12:24+00:00",
-      "touches": [
-        "AMZN"
-      ],
-      "tags": [],
-      "new": true
-    },
-    {
-      "id": "rss:74f1fa87-741e-34cd-921d-ca9b4bd94b56",
-      "source": "Yahoo Finance",
-      "kind": "headline",
-      "ticker": "BE",
-      "title": "SpaceX Taps Bloom Energy Fuel Cells for 4.3-Gigawatt AI Data Center",
-      "summary": "The Starbase site would train an AI model for SpaceX's planned orbital data-center network",
-      "link": "https://finance.yahoo.com/technology/ai/articles/spacex-taps-bloom-energy-fuel-120510670.html?.tsrc=rss",
-      "time": "2026-12-01T12:05:10+00:00",
-      "touches": [
-        "BE",
-        "SPCX"
-      ],
-      "tags": [],
-      "new": true
-    },
-    {
-      "id": "rss:f1515fd4-c983-3c64-a7ed-243ca5f223b9",
-      "source": "Yahoo Finance",
-      "kind": "headline",
-      "ticker": "INTC",
-      "title": "Trump Floats Taking a Government Stake in Nvidia",
-      "summary": "The government took a stake in Intel a little over a year ago",
-      "link": "https://finance.yahoo.com/markets/stocks/articles/trump-floats-taking-government-stake-120446993.html?.tsrc=rss",
-      "time": "2026-12-01T12:04:46+00:00",
-      "touches": [
-        "INTC"
-      ],
-      "tags": [],
-      "new": true
-    },
-    {
-      "id": "rss:dc3c4a91-6482-3276-936c-e72a1ff77143",
-      "source": "Yahoo Finance",
-      "kind": "headline",
-      "ticker": "SPCX",
-      "title": "SpaceX denies Starlink Iran report, but pricing questions linger",
-      "summary": "Elon Musk was reportedly furious about how SpaceX\u2019s network was being used. What came next landed on pilots and the Pentagon.",
-      "link": "https://www.thestreet.com/technology/spacex-starlink-wrong-hands-iran-elon-fumed?.tsrc=rss",
-      "time": "2026-12-01T12:03:00+00:00",
-      "touches": [
-        "SPCX"
-      ],
-      "tags": [],
-      "new": true
-    },
-    {
-      "id": "rss:1c339807-7c57-3b8a-bbc8-9520984e375a",
-      "source": "Yahoo Finance",
-      "kind": "headline",
-      "ticker": "SNDK",
-      "title": "5 Stocks That Will Go To The Moon in 2027",
-      "summary": "Wall Street has just had one of its wildest weeks of the year. A sell-off last week pushed the main indexes into correction, bringing the Nasdaq close to a bear market. Following Jensen Huang\u2019s reinstatement as CEO, the Nasdaq gained 6.5% to 24,089 and the S&P 500 rose 4.7% to 7,237 on November 23. However, [\u2026]",
-      "link": "https://finance.yahoo.com/markets/stocks/articles/5-stocks-moon-2027-120251274.html?.tsrc=rss",
-      "time": "2026-12-01T12:02:51+00:00",
-      "touches": [
-        "SNDK"
-      ],
-      "tags": [
-        "people"
-      ],
-      "new": true
-    },
-    {
-      "id": "rss:cd1e2b1b-5f92-3ed6-9569-c09c9d5b964e",
-      "source": "Yahoo Finance",
-      "kind": "headline",
-      "ticker": "AMZN",
-      "title": "Amazon.com, Inc. Announces Proposed Offering of $13\u00a0Billion Convertible Senior Notes",
-      "summary": "SEATTLE, December 01, 2026--Amazon.com, Inc. (NASDAQ:AMZN) today announced that it intends to offer, subject to market and other conditions, $13.0 billion aggregate principal amount of Convertible Senior Notes due 2030 (the \"notes\") in a private offering. The notes will be offered only to persons reasonably believed to be qualified institutional buyers in accordance with Rule 144A under the Securities Act of 1933, as amended (the \"Securities Act\"). Amazon also expects to grant the initial purcha",
-      "link": "https://finance.yahoo.com/markets/stocks/articles/amazon-com-inc-announces-proposed-120100390.html?.tsrc=rss",
-      "time": "2026-12-01T12:01:00+00:00",
-      "touches": [
-        "AMZN"
+        "GOOGL",
+        "META"
       ],
       "tags": [
         "capital"
@@ -1291,14 +1208,29 @@ $ news.py --tickers GOOGL TSLA SNDK SPCX GOOG AMZN INTC PANW BE WDC --json --hou
       "new": true
     },
     {
-      "id": "rss:ea635d0f-6b26-4f5d-88d4-a8996b5f785e",
+      "id": "rss:e0171fda-14ee-322d-9585-8d0ca0b8cb31",
+      "source": "Yahoo Finance",
+      "kind": "headline",
+      "ticker": "AVGO",
+      "title": "Broadcom Is Building OpenAI\u2019s Secret Answer to Nvidia So I Can\u2019t Stop Buying",
+      "summary": "Broadcom's stock keeps sliding while its AI business surges, and one investor treats every dip as a reason to buy. A custom chip for OpenAI may explain why, but a hidden concentration risk could still bite.",
+      "link": "https://247wallst.com/investing/2026/12/02/broadcom-is-building-openais-secret-answer-to-nvidia-so-i-cant-stop-buying/?.tsrc=rss",
+      "time": "2026-12-02T12:15:40+00:00",
+      "touches": [
+        "AVGO"
+      ],
+      "tags": [],
+      "new": true
+    },
+    {
+      "id": "rss:d95a7ad2-a4ea-3bf7-9bb7-a391c8d6bdff",
       "source": "Yahoo Finance",
       "kind": "headline",
       "ticker": "GOOG",
-      "title": "AI may have found a crack in quantum-proof encryption",
-      "summary": "A rumor that an AI lab had broken RSA spread over Thanksgiving week, but the reported result targets something else: the lattice math behind post-quantum encryption. Host Ejaaz Ahamadeen breaks down how encryption works, why quantum computers threaten it, why our security was only ever tested by humans, and three bets on what happens next.",
-      "link": "https://finance.yahoo.com/video/ai-may-found-crack-quantum-120000638.html?.tsrc=rss",
-      "time": "2026-12-01T12:00:00+00:00",
+      "title": "This Tech Company Is Quietly Growing Its AI Business. And No, It\u2019s Not Alphabet or Amazon.",
+      "summary": "Chinese tech giant Alibaba is quietly building a fast-growing AI cloud business.",
+      "link": "https://www.fool.com/investing/2026/12/02/this-tech-company-is-quietly-growing-its-ai-business-and-no-it-s-not-alphabet-or-amazon/?.tsrc=rss",
+      "time": "2026-12-02T12:15:02+00:00",
       "touches": [
         "GOOG",
         "GOOGL"
@@ -1307,66 +1239,115 @@ $ news.py --tickers GOOGL TSLA SNDK SPCX GOOG AMZN INTC PANW BE WDC --json --hou
       "new": true
     },
     {
-      "id": "rss:4d53ee20-4fd6-33a9-b5b1-ec8965ab62d4",
+      "id": "rss:ded9b7c5-b188-3d47-ae28-42e917af44a2",
       "source": "Yahoo Finance",
       "kind": "headline",
-      "ticker": "GOOG",
-      "title": "Stocks rise as traders build on tech rebound",
-      "summary": "Stock markets mostly advanced Tuesday, with technology firms once again on the front foot as investors returned to artificial intelligence names to kick off the final trading month of the year.Paris and Frankfurt both gained after data showed that eurozone inflation eased more than expected last month, and London also advanced at midday.",
-      "link": "https://finance.yahoo.com/markets/stocks/articles/most-asian-stocks-rise-traders-021234556.html?.tsrc=rss",
-      "time": "2026-12-01T11:59:51+00:00",
+      "ticker": "TSLA",
+      "title": "Musk Says Joining Tesla and SpaceX Is \u201cA Good Idea\u201d\u2014The Hidden Clue Is What Comes First",
+      "summary": "Elon Musk says a Tesla and SpaceX merger sounds smart, but the sequence of steps he laid out reveals the real obstacle. One company burns cash like a hyperscaler while the other guards its balance sheet, and the terms will show who holds the power.",
+      "link": "https://247wallst.com/investing/2026/12/02/musk-says-joining-tesla-and-spacex-is-a-good-idea-the-hidden-clue-is-what-comes-first/?.tsrc=rss",
+      "time": "2026-12-02T12:15:00+00:00",
       "touches": [
-        "GOOG",
-        "GOOGL",
-        "SPCX",
         "TSLA"
       ],
       "tags": [
+        "deal"
+      ],
+      "new": true
+    },
+    {
+      "id": "rss:82275d38-0294-30b5-bab6-642c270bda86",
+      "source": "Yahoo Finance",
+      "kind": "headline",
+      "ticker": "MRVL",
+      "title": "Marvell Stock Slides Despite Forecasting Data Center Sales to Double",
+      "summary": "Data center revenue jumped 75%",
+      "link": "https://finance.yahoo.com/markets/stocks/articles/marvell-stock-slides-despite-forecasting-121303366.html?.tsrc=rss",
+      "time": "2026-12-02T12:13:03+00:00",
+      "touches": [
+        "MRVL"
+      ],
+      "tags": [],
+      "new": true
+    },
+    {
+      "id": "rss:77c5c7b8-2b5c-340a-8fe3-728cacc35514",
+      "source": "Yahoo Finance",
+      "kind": "headline",
+      "ticker": "MRVL",
+      "title": "Lumentum (LITE) Stock Gets Fair Value Trim As Marvell Deal Splits Analyst Views",
+      "summary": "The updated fair value estimate for Lumentum Holdings has shifted from US$1,069.19 to US$1,022.38, signaling a small reset in the intrinsic price target that some investors track closely. This change sits against a more polarized analyst backdrop, where views now depend heavily on how you weigh the AI optics potential against integration risk and sector wide multiple moves after the proposed Marvell all stock deal. As you read on, you will see how these moving parts shape the evolving...",
+      "link": "https://finance.yahoo.com/markets/stocks/articles/lumentum-lite-stock-gets-fair-121023532.html?.tsrc=rss",
+      "time": "2026-12-02T12:10:23+00:00",
+      "touches": [
+        "MRVL"
+      ],
+      "tags": [
+        "analyst",
+        "deal"
+      ],
+      "new": true
+    },
+    {
+      "id": "rss:df13f027-81bb-32fa-b436-f6b13b69925c",
+      "source": "Yahoo Finance",
+      "kind": "headline",
+      "ticker": "BE",
+      "title": "Dow Jones Futures Rise, Techs Fall As Lawmakers Rip Nvidia CEO Jensen Huang; Warren Buffett Dies At 96",
+      "summary": "The market rally cleared a hurdle, with more to come. GitLab, Okta lead key overnight earnings. Warren Buffett has died at age 96.",
+      "link": "https://finance.yahoo.com/m/df13f027-81bb-32fa-b436-f6b13b69925c/dow-jones-futures-rise%2C-techs.html?.tsrc=rss",
+      "time": "2026-12-02T12:09:14+00:00",
+      "touches": [
+        "BE",
+        "MRVL"
+      ],
+      "tags": [
+        "earnings",
+        "people",
         "macro"
       ],
       "new": true
     },
     {
-      "id": "rss:f7616214-fafc-362b-b349-0f49be0e6c43",
+      "id": "rss:d2da9d3f-9a6d-3aea-b4c0-76ce5292ac5e",
       "source": "Yahoo Finance",
       "kind": "headline",
-      "ticker": "BE",
-      "title": "Bloom Energy Rockets On Huge SpaceX AI Data Center Order",
-      "summary": "Bloom Energy was Monday's top S&P 500 stock on news that SpaceX plans to use lots of its fuel cells for an AI data center project. Shares kept running early Tuesday.",
-      "link": "https://finance.yahoo.com/m/f7616214-fafc-362b-b349-0f49be0e6c43/bloom-energy-rockets-on-huge.html?.tsrc=rss",
-      "time": "2026-12-01T11:55:56+00:00",
+      "ticker": "MRVL",
+      "title": "Astera Labs Soars 18% in a Week. Is Amazon Selling Trainium to Outsiders Really That Good?",
+      "summary": "Key TakeawaysAstera Labs stock rose 18% in a week as AI chips rebounded and Amazon moved closer to selling Trainium systems to outside customers. Astera\u2019s switch would ride along, though those shipments start only in late 2027.",
+      "link": "https://www.tikr.com/blog/astera-labs-soars-18-in-a-week-is-amazon-selling-trainium-to-outsiders-really-that-good?ref=yahoofinance&tlnk=yf-261202-f38mj4w6&.tsrc=rss",
+      "time": "2026-12-02T12:06:17+00:00",
       "touches": [
-        "BE",
-        "SPCX"
+        "MRVL"
       ],
       "tags": [],
       "new": true
     },
     {
-      "id": "rss:12f3a675-bc4e-355c-a1f8-d1f4a4f69ef4",
+      "id": "rss:5bbc13aa-e277-3b5c-992a-bb1b034a449d",
       "source": "Yahoo Finance",
       "kind": "headline",
-      "ticker": "BE",
-      "title": "Why Bloom Energy Stock Jumps. SpaceX Gives the Fuel Cell Maker a Major Boost",
-      "summary": "SpaceX Needs Massive Power for Its AI Push. Bloom Energy Could Be a Major Winner",
-      "link": "https://finance.yahoo.com/markets/stocks/articles/why-bloom-energy-stock-jumps-115252244.html?.tsrc=rss",
-      "time": "2026-12-01T11:52:52+00:00",
+      "ticker": "GOOG",
+      "title": "Business Leaders Pay Tributes to Warren Buffett Following Billionaire Investor's Death",
+      "summary": "Leaders from the business world joined in remembering billionaire investor Warren Buffett, who passe",
+      "link": "https://finance.yahoo.com/markets/stocks/articles/business-leaders-pay-tributes-warren-120540965.html?.tsrc=rss",
+      "time": "2026-12-02T12:05:40+00:00",
       "touches": [
-        "BE",
-        "SPCX"
+        "GOOG",
+        "GOOGL"
       ],
       "tags": [],
       "new": true
     },
     {
-      "id": "rss:50d5f057-52bf-3c19-85be-b79d8039dc05",
+      "id": "rss:3144beba-a8d4-31ec-b8cd-4f64936db556",
       "source": "Yahoo Finance",
       "kind": "headline",
       "ticker": "TSLA",
-      "title": "Tesla Rival XPeng Smashes Monthly EV Delivery Record",
-      "summary": "An impressive sales milestone sets up a crucial December.",
-      "link": "https://finance.yahoo.com/markets/stocks/articles/tesla-rival-xpeng-smashes-monthly-114642101.html?.tsrc=rss",
-      "time": "2026-12-01T11:46:42+00:00",
+      "title": "Tesla's $29,990 Cybercab Raises a Big Question: Who Will Own the Robotaxi Fleet?",
+      "summary": "Self-driving technology gets all the attention, but the economics of ownership matter tremendously.",
+      "link": "https://www.fool.com/investing/2026/12/02/tesla-s-usd29-990-cybercab-raises-a-big-question-who-will-own-the-robotaxi-fleet/?.tsrc=rss",
+      "time": "2026-12-02T12:05:02+00:00",
       "touches": [
         "TSLA"
       ],
@@ -1374,60 +1355,64 @@ $ news.py --tickers GOOGL TSLA SNDK SPCX GOOG AMZN INTC PANW BE WDC --json --hou
       "new": true
     },
     {
-      "id": "rss:f73af91d-75a1-3bfd-b93e-78e3900ab7f5",
+      "id": "rss:9ed43469-c840-3a9f-bfdc-d25d454c64f8",
       "source": "Yahoo Finance",
       "kind": "headline",
-      "ticker": "BE",
-      "title": "Elon Musk's SpaceX Gives Bloom Energy Stock Massive Boost",
-      "summary": "A massive infrastructure project could reshape the company's fortunes.",
-      "link": "https://finance.yahoo.com/energy/articles/elon-musks-spacex-gives-bloom-114539069.html?.tsrc=rss",
-      "time": "2026-12-01T11:45:39+00:00",
+      "ticker": "TSLA",
+      "title": "Tesla says FSD V15 is 25x safer, but there's a catch",
+      "summary": "Deutsche Bank sees early promise in Tesla\u2019s newest self-driving software. Tesla still hasn\u2019t shared the number that would prove its biggest claim.",
+      "link": "https://www.thestreet.com/automotive/tesla-says-fsd-v15-is-25x-safer-but-theres-a-catch?.tsrc=rss",
+      "time": "2026-12-02T12:03:00+00:00",
       "touches": [
-        "BE",
-        "SPCX"
+        "TSLA"
       ],
       "tags": [],
       "new": true
     },
     {
-      "id": "rss:90fe8846-bd75-39c4-8989-84f2e6fd8611",
+      "id": "rss:4302bb0c-6cdb-3ec0-b1fb-801cc3b080a7",
       "source": "Yahoo Finance",
       "kind": "headline",
-      "ticker": "INTC",
-      "title": "Trump Reportedly \u2018Serious\u2019 About US Stake In Nvidia Ahead Of Jensen Huang\u2019s Capitol Hill Appearance",
-      "summary": "According to Semafor, President Donald Trump has not yet discussed the idea directly with Nvidia.",
-      "link": "https://stocktwits.com/news-articles/markets/equity/trump-serious-about-us-stake-in-nvidia-ahead-of-jensen-huang-s-capitol-hill-appearance/cNP6JviR9oi?.tsrc=rss",
-      "time": "2026-12-01T11:41:17+00:00",
+      "ticker": "MRVL",
+      "title": "Marvell Stock Falls Even as Its CEO Sees \u201cOver $22 Billion\u201d in Fiscal 2028 Sales",
+      "summary": "Marvell's CEO just lifted his fiscal 2028 outlook for the second time in two months, yet the stock slid after hours. The fine print of a pending all-stock deal may explain why investors flinched.",
+      "link": "https://247wallst.com/investing/2026/12/02/marvell-stock-falls-even-as-its-ceo-sees-over-22-billion-in-fiscal-2028-sales/?.tsrc=rss",
+      "time": "2026-12-02T12:02:16+00:00",
       "touches": [
+        "MRVL"
+      ],
+      "tags": [
+        "deal",
+        "people"
+      ],
+      "new": true
+    },
+    {
+      "id": "rss:b1bc9e73-bf28-4f3e-bd1e-beca4dcfa688",
+      "source": "Yahoo Finance",
+      "kind": "headline",
+      "ticker": "GOOG",
+      "title": "How Google went from an AI slump to number two",
+      "summary": "Two months ago, Google looked stuck in AI. Then it shipped four Gemini 4 models, and on Nov. 29 developers on OpenRouter spent more on Google's models than Anthropic's. Host Ejaaz Ahamadeen breaks down Sergey Brin's return, Google's own TPU chips, why it rents compute to its rivals, and why he now ranks it number two.",
+      "link": "https://finance.yahoo.com/video/google-went-ai-slump-number-120000112.html?.tsrc=rss",
+      "time": "2026-12-02T12:00:00+00:00",
+      "touches": [
+        "GOOG",
+        "GOOGL",
         "INTC"
       ],
       "tags": [],
       "new": true
     },
     {
-      "id": "rss:85ccf1a8-6710-3863-af7d-93704e179930",
-      "source": "Yahoo Finance",
-      "kind": "headline",
-      "ticker": "SPCX",
-      "title": "Could SpaceX And Anthropic's IPOs Undermine a Pillar of The Stock Market? Investment Firm Warns Of Potential 20% Drop.",
-      "summary": "Federal Reserve data shows a sharp reversal in corporate equity issuance. Investment firm GMO estimates that additional share sales could weigh on U.S. stocks.",
-      "link": "https://www.ibtimes.com/spacex-anthropic-ipos-stock-supply-risk-3810293?.tsrc=rss",
-      "time": "2026-12-01T11:41:01+00:00",
-      "touches": [
-        "SPCX"
-      ],
-      "tags": [],
-      "new": true
-    },
-    {
-      "id": "rss:16a5549c-6d43-3392-aa46-b58c24168366",
+      "id": "rss:3818fc95-03ed-361d-9db3-12d6dde12699",
       "source": "Yahoo Finance",
       "kind": "headline",
       "ticker": "TSLA",
-      "title": "This Week In Energy Transition - Innovative Shifts Driving the Future of Clean Energy",
-      "summary": "The energy and sustainability sector is experiencing a transformative shift driven by advancements in artificial intelligence, regulatory mandates, and innovative manufacturing technologies. According to BCC Research's Q3 2026 review, the solar energy market is on track to approach $1 trillion by 2031, underscoring significant growth potential. The hydrogen market is rapidly expanding, with the fuel cell market expected to more than double in size by 2031. Additionally, wireless EV charging...",
-      "link": "https://finance.yahoo.com/energy/articles/week-energy-transition-innovative-shifts-113700742.html?.tsrc=rss",
-      "time": "2026-12-01T11:37:00+00:00",
+      "title": "YieldMax\u00ae ETFs Announces Weekly Distributions for Group 2 ETFs",
+      "summary": "CHICAGO and MILWAUKEE and NEW YORK, Dec. 02, 2026 (GLOBE NEWSWIRE) -- YieldMax\u00ae ETFs today announced distributions for the YieldMax\u00ae Group 2 weekly pay ETFs. Group 2 Distribution Announcement Ex. & Record Date: December 3, 2026Payment Date: December 4, 2026 ETF Ticker1ETF NameDistribution FrequencyDistribution per ShareDistribution Rate2,4,530-DaySEC Yield3AIYYYieldMax\u00ae AI Option Income Strategy ETFWeekly$0.059950.76%3.16%AMDYYieldMax\u00ae AMD Option Income Strategy ETFWeekly$0.400258.34%3.67%AMZYYi",
+      "link": "https://finance.yahoo.com/news/yieldmax-etfs-announces-weekly-distributions-115500889.html?.tsrc=rss",
+      "time": "2026-12-02T11:55:00+00:00",
       "touches": [
         "TSLA"
       ],
@@ -1435,68 +1420,98 @@ $ news.py --tickers GOOGL TSLA SNDK SPCX GOOG AMZN INTC PANW BE WDC --json --hou
       "new": true
     },
     {
-      "id": "rss:9867c0c4-dc6b-3898-af3f-877dd1ca4a66",
+      "id": "rss:26d8ad9a-9d95-353a-9b90-30f4a609ef77",
       "source": "Yahoo Finance",
       "kind": "headline",
-      "ticker": "SNDK",
-      "title": "Jim Cramer Calls Micron \u201cComically Cheap.\u201d How Much of a $35 Billion Buyback Can It Actually Use?",
-      "summary": "Key TakeawaysJim Cramer\u2019s CNBC Investing Club called Micron \u201ccomically cheap\u201d at under 4x fiscal 2027 earnings estimates. From Dec.",
-      "link": "https://www.tikr.com/blog/jim-cramer-calls-micron-comically-cheap-how-much-of-a-35-billion-buyback-can-it-actually-use?ref=yahoofinance&tlnk=yf-261201-38h7hh5h&.tsrc=rss",
-      "time": "2026-12-01T11:35:38+00:00",
+      "ticker": "GOOG",
+      "title": "Cathie Wood Just Bought $6.1 Million of This Tumbling Crypto Stock",
+      "summary": "Cathie Wood Sees Opportunity in Robinhood as ARK Snaps Up 82,708 Shares",
+      "link": "https://finance.yahoo.com/markets/stocks/articles/cathie-wood-just-bought-6-115010767.html?.tsrc=rss",
+      "time": "2026-12-02T11:50:10+00:00",
       "touches": [
-        "SNDK"
+        "GOOG",
+        "GOOGL"
+      ],
+      "tags": [],
+      "new": true
+    },
+    {
+      "id": "rss:6701be20-74f1-3a0f-a4b4-96abe43748cd",
+      "source": "Yahoo Finance",
+      "kind": "headline",
+      "ticker": "TSLA",
+      "title": "How Much Could SpaceX Pay for Tesla Stock in a Merger?",
+      "summary": "There is already about 14% of \u2018premium\u2019 in Tesla stock for a SpaceX deal.",
+      "link": "https://finance.yahoo.com/m/6701be20-74f1-3a0f-a4b4-96abe43748cd/how-much-could-spacex-pay-for.html?.tsrc=rss",
+      "time": "2026-12-02T11:50:00+00:00",
+      "touches": [
+        "TSLA"
+      ],
+      "tags": [
+        "deal"
+      ],
+      "new": true
+    },
+    {
+      "id": "rss:914d634c-902d-3692-ad9a-d91188b1dc74",
+      "source": "Yahoo Finance",
+      "kind": "headline",
+      "ticker": "MRVL",
+      "title": "Marvell Shares Fall 7% as Lumentum Acquisition Concerns Overshadow Record Revenue and Improved Outlook",
+      "summary": "Marvell Technology (NASDAQ:MRVL) shares fell 7% in pre-market trading amid concerns over the regulatory outlook for its proposed $115 billion acquisition of optical components manufacturer Lumentum Holdings (NASDAQ:LITE), despite stronger-than-expected quarterly results and an increased long-term revenue forecast. Analysts at William Blair indicated that uncertainty surrounding the proposed transaction could continue to weigh on Marvell\u2019s share price.",
+      "link": "https://investorshub.advfn.com/market-news/article/41085/marvell-shares-fall-7-as-lumentum-acquisition-concerns-overshadow-record-revenue-and-improved-outlook?.tsrc=rss",
+      "time": "2026-12-02T11:47:16+00:00",
+      "touches": [
+        "MRVL"
       ],
       "tags": [
         "earnings",
-        "capital"
+        "deal"
       ],
       "new": true
     },
     {
-      "id": "rss:661e9da4-6ca9-340b-bc86-1b41e1abc771",
+      "id": "rss:6f2ea5af-98b3-3752-9232-94f8008050d5",
       "source": "Yahoo Finance",
       "kind": "headline",
       "ticker": "BE",
-      "title": "Social Buzz: Wallstreetbets Stocks Mostly Advancing Premarket Tuesday; Bloom Energy, Nvidia to Open Higher",
-      "summary": "The most-talked-about stocks in the Reddit subforum Wallstreetbets were mostly advancing hours befor",
-      "link": "https://finance.yahoo.com/markets/stocks/articles/social-buzz-wallstreetbets-stocks-mostly-113131385.html?.tsrc=rss",
-      "time": "2026-12-01T11:31:31+00:00",
+      "title": "SpaceX's $24 Billion AI Supercomputer Plan Sends Space Stocks Higher",
+      "summary": "Space Stocks Rally on SpaceX AI Data Center News. Rocket Lab Leads the Charge",
+      "link": "https://finance.yahoo.com/markets/stocks/articles/spacexs-24-billion-ai-supercomputer-113759613.html?.tsrc=rss",
+      "time": "2026-12-02T11:37:59+00:00",
       "touches": [
-        "BE",
-        "GOOG",
-        "GOOGL",
-        "SNDK",
-        "SPCX",
-        "TSLA"
+        "BE"
       ],
       "tags": [],
       "new": true
     },
     {
-      "id": "rss:dc45a4dd-1819-35c4-ac26-52685d29c72b",
+      "id": "rss:88d434d0-e71f-38ab-a217-10cb3ce7770e",
       "source": "Yahoo Finance",
       "kind": "headline",
-      "ticker": "SPCX",
-      "title": "Will SpaceX Stock Be Higher or Lower by the End of 2027? Here's My Honest Take.",
-      "summary": "SpaceX is growing faster than almost any company its size, and it's priced as if that will continue for years. That combination makes any prediction risky.",
-      "link": "https://www.fool.com/investing/2026/12/01/will-spacex-stock-be-higher-or-lower-by-the-end-of-2027-here-s-my-honest-take/?.tsrc=rss",
-      "time": "2026-12-01T11:31:02+00:00",
+      "ticker": "AVGO",
+      "title": "AI Chips Today - AI-Driven Market Boom Expected in Data Center Growth",
+      "summary": "Recent developments in the AI chips sector highlight significant growth potential within the data center accelerator market, as detailed in a BCC Research report. The market is projected to grow from $137.3 billion in 2026 to $392.9 billion by 2031, driven by surging demand for AI training and inference technologies. The Asia-Pacific region is anticipated to lead this expansion due to accelerated semiconductor manufacturing and extensive AI data center projects. Additionally, the growing...",
+      "link": "https://finance.yahoo.com/technology/ai/articles/ai-chips-today-ai-driven-113727590.html?.tsrc=rss",
+      "time": "2026-12-02T11:37:27+00:00",
       "touches": [
-        "SPCX"
+        "AVGO",
+        "MU"
       ],
       "tags": [],
       "new": true
     },
     {
-      "id": "rss:3c25b34f-b454-3db7-adf7-fe33353fc5e9",
+      "id": "rss:e9a6970c-786b-3b51-87c9-7c2a5f886750",
       "source": "Yahoo Finance",
       "kind": "headline",
-      "ticker": "GOOG",
-      "title": "Jefferies Doubles Down on Google Stock After Major AI Win",
-      "summary": "The search giant's biggest growth bet is gaining momentum.",
-      "link": "https://finance.yahoo.com/technology/ai/articles/jefferies-doubles-down-google-stock-113016609.html?.tsrc=rss",
-      "time": "2026-12-01T11:30:16+00:00",
+      "ticker": "AVGO",
+      "title": "Jim Cramer: \u201cAnthropic Is Very Much the Key, Not Nvidia.\u201d Its Stock Is Back Above $100",
+      "summary": "Key TakeawaysAnthropic closed at a record on Monday after briefly trading below its $83 IPO price last week, then set another record on Tuesday. Jim Cramer says Anthropic\u2019s stock now matters more than Nvidia\u2019s for the AI trade.",
+      "link": "https://www.tikr.com/blog/jim-cramer-anthropic-is-very-much-the-key-not-nvidia-its-stock-is-back-above-100?ref=yahoofinance&tlnk=yf-261202-ccm293qq&.tsrc=rss",
+      "time": "2026-12-02T11:36:27+00:00",
       "touches": [
+        "AVGO",
         "GOOG",
         "GOOGL"
       ],
@@ -1504,66 +1519,14 @@ $ news.py --tickers GOOGL TSLA SNDK SPCX GOOG AMZN INTC PANW BE WDC --json --hou
       "new": true
     },
     {
-      "id": "rss:d4dd4a76-2df7-3459-9d65-1e5269733c3b",
-      "source": "Yahoo Finance",
-      "kind": "headline",
-      "ticker": "AMZN",
-      "title": "Who Signed Google's $561 Billion Of Cloud Contracts?",
-      "summary": "Today's big story: Nvidia Stock At $153: Can Congress Sink It.",
-      "link": "https://www.trefis.com/stock/googl/articles/629444/who-signed-google-s-561-billion-of-cloud-contracts/2026-12-01?.tsrc=rss",
-      "time": "2026-12-01T11:21:45+00:00",
-      "touches": [
-        "AMZN",
-        "GOOG",
-        "GOOGL"
-      ],
-      "tags": [],
-      "new": true
-    },
-    {
-      "id": "rss:8cce9347-3c21-3969-b4c1-884785cce1d7",
-      "source": "Yahoo Finance",
-      "kind": "headline",
-      "ticker": "GOOGL",
-      "title": "Buy 3 Technology Stocks That Defied November's Market Turmoil",
-      "summary": "Despite November's AI market volatility, BILL, U and UI gained momentum, supported by strong business drivers and improving earnings estimates.",
-      "link": "https://finance.yahoo.com/markets/stocks/articles/buy-3-technology-stocks-defied-112100671.html?.tsrc=rss",
-      "time": "2026-12-01T11:21:00+00:00",
-      "touches": [
-        "GOOGL"
-      ],
-      "tags": [
-        "earnings"
-      ],
-      "new": true
-    },
-    {
-      "id": "rss:0f1602e4-7126-3b78-b230-fafc67bd7d67",
-      "source": "Yahoo Finance",
-      "kind": "headline",
-      "ticker": "GOOG",
-      "title": "Anthropic CEO Drops Bold Proposal That Could Reshape AI",
-      "summary": "Wall Street's biggest growth story could face new restrictions.",
-      "link": "https://finance.yahoo.com/technology/ai/articles/anthropic-ceo-drops-bold-proposal-112048735.html?.tsrc=rss",
-      "time": "2026-12-01T11:20:48+00:00",
-      "touches": [
-        "GOOG",
-        "GOOGL"
-      ],
-      "tags": [
-        "people"
-      ],
-      "new": true
-    },
-    {
-      "id": "rss:5d55c56c-a3a2-3ca1-9860-6c73bcbdb5d1",
+      "id": "rss:f2cdcaab-084c-3cbe-8e01-b9689b8f2116",
       "source": "Yahoo Finance",
       "kind": "headline",
       "ticker": "TSLA",
-      "title": "Can Tesla's Robots Save The AI Trade In 2027?",
-      "summary": "Today's big story: Nvidia Stock At $153: Can Congress Sink It.",
-      "link": "https://www.trefis.com/stock/tsla/articles/629578/can-tesla-s-robots-save-the-ai-trade-in-2027/2026-12-01?.tsrc=rss",
-      "time": "2026-12-01T11:19:41+00:00",
+      "title": "Texas Is a Capitalist Paradise. What Happens Now?",
+      "summary": "As Democrats prepare to take power in the state, businesses are bracing for the end of generous tax breaks and the arrival of new rules. How it could shake out.",
+      "link": "https://finance.yahoo.com/m/f2cdcaab-084c-3cbe-8e01-b9689b8f2116/texas-is-a-capitalist.html?.tsrc=rss",
+      "time": "2026-12-02T11:30:00+00:00",
       "touches": [
         "TSLA"
       ],
@@ -1571,14 +1534,16 @@ $ news.py --tickers GOOGL TSLA SNDK SPCX GOOG AMZN INTC PANW BE WDC --json --hou
       "new": true
     },
     {
-      "id": "rss:9d02010f-6e58-3655-9e0c-fa5a6867a63d",
+      "id": "rss:c35976e2-6e8b-382b-ab63-f310813a3e2d",
       "source": "Yahoo Finance",
       "kind": "headline",
-      "ticker": "AMZN",
-      "title": "Amazon drones take off in Mt. Juliet, Hermitage and Lebanon",
-      "summary": "Waiting for an Amazon package? Look up. Drone delivery has officially launched in the Nashville area. Here are the details you need to know.",
-      "link": "https://www.tennessean.com/story/money/tech/2026/12/01/amazon-prime-drones-delivering-nashville-mt-juliet-hermitage-lebanon/93019564007/?.tsrc=rss",
-    
+      "ticker": "MRVL",
+      "title": "Marvell CEO delivers a massive $22 billion AI forecast",
+      "summary": "Marvell expects more than $1 billion in annualized cost synergies following the Lumentum transaction.",
+      "link": "https://finance.yahoo.com/technology/ai/articles/marvell-ceo-delivers-massive-22-112424949.html?.tsrc=rss",
+      "time": "2026-12-02T11:24:24+00:00",
+      "touches": [
+        "MRVL"
 …gekürzt
 
 $ ptr.py new --json --state trader/state/pelosi.json --member pelosi  (Exit 1, 0 s)

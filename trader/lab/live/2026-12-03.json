@@ -1,16 +1,6 @@
 {
  "date": "2026-12-03",
  "charts": {
-  "BAC": [
-   [
-    0,
-    47.465
-   ],
-   [
-    1,
-    47.54
-   ]
-  ],
   "BOX": [
    [
     0,
@@ -19,6 +9,14 @@
    [
     1,
     48.7892
+   ],
+   [
+    2,
+    48.895
+   ],
+   [
+    3,
+    48.7
    ]
   ],
   "CHKP": [
@@ -29,6 +27,14 @@
    [
     1,
     171.28
+   ],
+   [
+    2,
+    170.79
+   ],
+   [
+    3,
+    170.96
    ]
   ],
   "CLSK": [
@@ -39,6 +45,14 @@
    [
     1,
     5.4282
+   ],
+   [
+    2,
+    5.38
+   ],
+   [
+    3,
+    5.415
    ]
   ],
   "COIN": [
@@ -49,6 +63,32 @@
    [
     1,
     98.777
+   ],
+   [
+    2,
+    97.56
+   ],
+   [
+    3,
+    97.67
+   ]
+  ],
+  "CORT": [
+   [
+    0,
+    72.445
+   ],
+   [
+    1,
+    73.51
+   ],
+   [
+    2,
+    74.375
+   ],
+   [
+    3,
+    74.86
    ]
   ],
   "CRWD": [
@@ -59,6 +99,14 @@
    [
     1,
     271.7223
+   ],
+   [
+    2,
+    267.32
+   ],
+   [
+    3,
+    265.955
    ]
   ],
   "CSCO": [
@@ -69,16 +117,32 @@
    [
     1,
     107.255
+   ],
+   [
+    2,
+    108.13
+   ],
+   [
+    3,
+    108.31
    ]
   ],
   "CVS": [
    [
     0,
-    84.325
+    84.3225
    ],
    [
     1,
     84.865
+   ],
+   [
+    2,
+    85.055
+   ],
+   [
+    3,
+    85.07
    ]
   ],
   "FTNT": [
@@ -89,6 +153,14 @@
    [
     1,
     165.12
+   ],
+   [
+    2,
+    165.165
+   ],
+   [
+    3,
+    163.055
    ]
   ],
   "HOOD": [
@@ -99,6 +171,50 @@
    [
     1,
     71.335
+   ],
+   [
+    2,
+    70.14
+   ],
+   [
+    3,
+    70.83
+   ]
+  ],
+  "IQV": [
+   [
+    0,
+    261.9
+   ],
+   [
+    1,
+    263.21
+   ],
+   [
+    2,
+    261.825
+   ],
+   [
+    3,
+    262.61
+   ]
+  ],
+  "IR": [
+   [
+    0,
+    88.31
+   ],
+   [
+    1,
+    88.215
+   ],
+   [
+    2,
+    88.54
+   ],
+   [
+    3,
+    88.91
    ]
   ],
   "OKTA": [
@@ -109,6 +225,14 @@
    [
     1,
     237.205
+   ],
+   [
+    2,
+    237.0
+   ],
+   [
+    3,
+    234.8
    ]
   ],
   "PANW": [
@@ -119,6 +243,14 @@
    [
     1,
     463.6899
+   ],
+   [
+    2,
+    461.805
+   ],
+   [
+    3,
+    457.6754
    ]
   ],
   "TENB": [
@@ -129,20 +261,18 @@
    [
     1,
     52.83
-   ]
-  ],
-  "ZS": [
-   [
-    0,
-    294.9572
    ],
    [
-    1,
-    302.27
+    2,
+    52.33
+   ],
+   [
+    3,
+    51.89
    ]
   ]
  },
- "as_of": "09:40 Uhr ET",
+ "as_of": "09:50 Uhr ET",
  "symbols": 433,
  "failed": 0,
  "focus": [
@@ -168,346 +298,464 @@
   "best-locker-3R": "Beste Signale (locker): News-Sprung ≥ 2 %, Volumen ≥ 2×, Schwankung ≥ 2 %, Einstieg bis 10:30 Uhr ET · nur der erste Kandidat des Tages · Ziel 3R"
  },
  "per_variant": {
-  "gap-2-v2-1.5R": {
-   "n": 4,
-   "open": 4,
-   "eur": -0.4,
+  "orb-15-mid-1R-v0": {
+   "n": 69,
+   "open": 69,
+   "eur": -6.9,
    "wins": 0
+  },
+  "orb-15-mid-1.5R-v0": {
+   "n": 69,
+   "open": 69,
+   "eur": -6.9,
+   "wins": 0
+  },
+  "orb-15-mid-2R-v0": {
+   "n": 69,
+   "open": 69,
+   "eur": -6.9,
+   "wins": 0
+  },
+  "orb-15-low-1R-v0": {
+   "n": 69,
+   "open": 69,
+   "eur": -6.9,
+   "wins": 0
+  },
+  "orb-15-low-1.5R-v0": {
+   "n": 69,
+   "open": 69,
+   "eur": -6.9,
+   "wins": 0
+  },
+  "orb-15-low-2R-v0": {
+   "n": 69,
+   "open": 69,
+   "eur": -6.9,
+   "wins": 0
+  },
+  "orb-15-low-2R-v0-ffrueh": {
+   "n": 69,
+   "open": 69,
+   "eur": -6.9,
+   "wins": 0
+  },
+  "gap-2-v2-1.5R": {
+   "n": 7,
+   "open": 7,
+   "eur": -3.82,
+   "wins": 2
   },
   "gap-2-v2-2R": {
-   "n": 4,
-   "open": 4,
-   "eur": -0.4,
-   "wins": 0
+   "n": 7,
+   "open": 7,
+   "eur": -3.82,
+   "wins": 2
   },
   "gap-2-v2-3R": {
-   "n": 4,
-   "open": 4,
-   "eur": -0.4,
-   "wins": 0
+   "n": 7,
+   "open": 7,
+   "eur": -3.82,
+   "wins": 2
   },
   "gap-4-v2-1.5R": {
-   "n": 4,
-   "open": 4,
-   "eur": -0.4,
-   "wins": 0
+   "n": 7,
+   "open": 7,
+   "eur": -3.82,
+   "wins": 2
   },
   "gap-4-v2-2R": {
-   "n": 4,
-   "open": 4,
-   "eur": -0.4,
-   "wins": 0
+   "n": 7,
+   "open": 7,
+   "eur": -3.82,
+   "wins": 2
   },
   "gap-4-v2-3R": {
-   "n": 4,
-   "open": 4,
-   "eur": -0.4,
-   "wins": 0
+   "n": 7,
+   "open": 7,
+   "eur": -3.82,
+   "wins": 2
   },
   "sip-top20-atr0.1-eod": {
    "n": 13,
-   "open": 11,
-   "eur": -2.79,
-   "wins": 9
+   "open": 1,
+   "eur": -8.67,
+   "wins": 1
   },
   "sip-top20-atr0.1-2R": {
    "n": 13,
-   "open": 11,
-   "eur": -2.79,
-   "wins": 9
+   "open": 1,
+   "eur": -8.67,
+   "wins": 1
   },
   "sip-top20-atr0.2-eod": {
    "n": 13,
-   "open": 11,
-   "eur": -2.79,
-   "wins": 9
+   "open": 3,
+   "eur": -11.56,
+   "wins": 2
   },
   "sip-top20-atr0.2-2R": {
    "n": 13,
-   "open": 11,
-   "eur": -2.79,
-   "wins": 9
+   "open": 3,
+   "eur": -11.56,
+   "wins": 2
   },
   "gap-2-v2-2R-fv4": {
    "n": 4,
    "open": 4,
-   "eur": -0.4,
-   "wins": 0
+   "eur": -4.09,
+   "wins": 1
   },
   "gap-2-v2-2R-fv2": {
-   "n": 4,
-   "open": 4,
-   "eur": -0.4,
-   "wins": 0
+   "n": 7,
+   "open": 7,
+   "eur": -3.82,
+   "wins": 2
   },
   "gap-2-v2-2R-ffrueh": {
-   "n": 4,
-   "open": 4,
-   "eur": -0.4,
-   "wins": 0
+   "n": 7,
+   "open": 7,
+   "eur": -3.82,
+   "wins": 2
   },
   "sip-top20-atr0.1-eod-fv4": {
-   "n": 9,
-   "open": 8,
-   "eur": -1.1,
-   "wins": 6
+   "n": 10,
+   "open": 0,
+   "eur": -6.93,
+   "wins": 0
   },
   "sip-top20-atr0.1-eod-fv2": {
    "n": 13,
-   "open": 11,
-   "eur": -2.79,
-   "wins": 9
+   "open": 1,
+   "eur": -8.67,
+   "wins": 1
   },
   "sip-top20-atr0.1-eod-ffrueh": {
-   "n": 7,
-   "open": 6,
-   "eur": -2.34,
-   "wins": 4
+   "n": 6,
+   "open": 0,
+   "eur": -6.08,
+   "wins": 0
+  },
+  "gap-2-v3-1.5R": {
+   "n": 4,
+   "open": 4,
+   "eur": -1.32,
+   "wins": 2
+  },
+  "gap-2-v3-2R": {
+   "n": 4,
+   "open": 4,
+   "eur": -1.32,
+   "wins": 2
+  },
+  "gap-2-v3-3R": {
+   "n": 4,
+   "open": 4,
+   "eur": -1.32,
+   "wins": 2
+  },
+  "gap-4-v3-1.5R": {
+   "n": 4,
+   "open": 4,
+   "eur": -1.32,
+   "wins": 2
+  },
+  "gap-4-v3-2R": {
+   "n": 4,
+   "open": 4,
+   "eur": -1.32,
+   "wins": 2
+  },
+  "gap-4-v3-3R": {
+   "n": 4,
+   "open": 4,
+   "eur": -1.32,
+   "wins": 2
   },
   "best-streng-2R": {
    "n": 1,
    "open": 1,
-   "eur": -0.1,
+   "eur": -1.4,
    "wins": 0
   },
   "best-streng-3R": {
    "n": 1,
    "open": 1,
-   "eur": -0.1,
+   "eur": -1.4,
    "wins": 0
   },
   "sip-top10-atr0.1-eod": {
    "n": 6,
-   "open": 5,
-   "eur": -1.12,
-   "wins": 4
+   "open": 1,
+   "eur": -2.49,
+   "wins": 1
   },
   "sip-top10-atr0.1-2R": {
    "n": 6,
-   "open": 5,
-   "eur": -1.12,
-   "wins": 4
+   "open": 1,
+   "eur": -2.49,
+   "wins": 1
   },
   "sip-top10-atr0.2-eod": {
    "n": 6,
-   "open": 5,
-   "eur": -1.12,
-   "wins": 4
+   "open": 2,
+   "eur": -3.15,
+   "wins": 2
   },
   "sip-top10-atr0.2-2R": {
    "n": 6,
+   "open": 2,
+   "eur": -3.15,
+   "wins": 2
+  },
+  "orb-15-mid-1R-v1.5": {
+   "n": 8,
+   "open": 8,
+   "eur": -0.8,
+   "wins": 0
+  },
+  "orb-15-mid-1.5R-v1.5": {
+   "n": 8,
+   "open": 8,
+   "eur": -0.8,
+   "wins": 0
+  },
+  "orb-15-mid-2R-v1.5": {
+   "n": 8,
+   "open": 8,
+   "eur": -0.8,
+   "wins": 0
+  },
+  "orb-15-low-1R-v1.5": {
+   "n": 8,
+   "open": 8,
+   "eur": -0.8,
+   "wins": 0
+  },
+  "orb-15-low-1.5R-v1.5": {
+   "n": 8,
+   "open": 8,
+   "eur": -0.8,
+   "wins": 0
+  },
+  "orb-15-low-2R-v1.5": {
+   "n": 8,
+   "open": 8,
+   "eur": -0.8,
+   "wins": 0
+  },
+  "orb-15-low-2R-v0-fv2": {
+   "n": 5,
    "open": 5,
-   "eur": -1.12,
-   "wins": 4
-  },
-  "gap-2-v3-1.5R": {
-   "n": 2,
-   "open": 2,
-   "eur": -0.2,
-   "wins": 0
-  },
-  "gap-2-v3-2R": {
-   "n": 2,
-   "open": 2,
-   "eur": -0.2,
-   "wins": 0
-  },
-  "gap-2-v3-3R": {
-   "n": 2,
-   "open": 2,
-   "eur": -0.2,
-   "wins": 0
-  },
-  "gap-4-v3-1.5R": {
-   "n": 2,
-   "open": 2,
-   "eur": -0.2,
-   "wins": 0
-  },
-  "gap-4-v3-2R": {
-   "n": 2,
-   "open": 2,
-   "eur": -0.2,
-   "wins": 0
-  },
-  "gap-4-v3-3R": {
-   "n": 2,
-   "open": 2,
-   "eur": -0.2,
+   "eur": -0.5,
    "wins": 0
   },
   "best-locker-2R": {
    "n": 1,
    "open": 1,
-   "eur": -0.1,
-   "wins": 0
+   "eur": 0.88,
+   "wins": 1
   },
   "best-locker-3R": {
    "n": 1,
    "open": 1,
-   "eur": -0.1,
+   "eur": 0.88,
+   "wins": 1
+  },
+  "orb-15-low-2R-v0-fv4": {
+   "n": 2,
+   "open": 2,
+   "eur": -0.2,
    "wins": 0
   }
  },
- "n_trades": 157,
- "n_open": 141,
+ "n_trades": 731,
+ "n_open": 641,
  "lukas": [],
  "lukas_n": 0,
  "accounts": {
-  "gap-2-v2-1.5R": [
-   99.92,
+  "orb-15-mid-1R-v0": [
+   99.9,
    91.92
+  ],
+  "orb-15-mid-1.5R-v0": [
+   99.9,
+   91.92
+  ],
+  "orb-15-mid-2R-v0": [
+   99.9,
+   91.92
+  ],
+  "orb-15-low-1R-v0": [
+   99.9,
+   91.92
+  ],
+  "orb-15-low-1.5R-v0": [
+   99.9,
+   91.92
+  ],
+  "orb-15-low-2R-v0": [
+   99.9,
+   91.92
+  ],
+  "orb-15-low-2R-v0-ffrueh": [
+   99.9,
+   91.92
+  ],
+  "gap-2-v2-1.5R": [
+   99.15,
+   91.18
   ],
   "gap-2-v2-2R": [
-   99.92,
-   91.92
+   99.15,
+   91.18
   ],
   "gap-2-v2-3R": [
-   99.92,
-   91.92
+   99.15,
+   91.18
   ],
   "gap-4-v2-1.5R": [
-   99.92,
-   91.92
+   99.15,
+   91.18
   ],
   "gap-4-v2-2R": [
-   99.92,
-   91.92
+   99.15,
+   91.18
   ],
   "gap-4-v2-3R": [
-   99.92,
-   91.92
+   99.15,
+   91.18
   ],
   "sip-top20-atr0.1-eod": [
-   100.2,
-   92.13
+   99.39,
+   91.46
   ],
   "sip-top20-atr0.1-2R": [
-   100.2,
-   92.13
+   99.39,
+   91.46
   ],
   "sip-top20-atr0.2-eod": [
-   100.2,
-   92.13
+   99.04,
+   90.97
   ],
   "sip-top20-atr0.2-2R": [
-   100.2,
-   92.13
+   99.04,
+   90.97
   ],
   "gap-2-v2-2R-fv4": [
-   99.92,
-   91.92
+   99.18,
+   91.18
   ],
   "gap-2-v2-2R-fv2": [
-   99.92,
-   91.92
+   99.15,
+   91.18
   ],
   "gap-2-v2-2R-ffrueh": [
-   99.92,
-   91.92
+   99.15,
+   91.18
   ],
   "sip-top20-atr0.1-eod-fv4": [
-   100.2,
-   92.17
+   99.39,
+   91.46
   ],
   "sip-top20-atr0.1-eod-fv2": [
-   100.2,
-   92.13
+   99.39,
+   91.46
   ],
   "sip-top20-atr0.1-eod-ffrueh": [
-   100.0,
-   92.13
-  ],
-  "best-streng-2R": [
-   99.98,
-   97.98
-  ],
-  "best-streng-3R": [
-   99.98,
-   97.98
-  ],
-  "sip-top10-atr0.1-eod": [
-   99.98,
-   91.97
-  ],
-  "sip-top10-atr0.1-2R": [
-   99.98,
-   91.97
-  ],
-  "sip-top10-atr0.2-eod": [
-   99.98,
-   91.97
-  ],
-  "sip-top10-atr0.2-2R": [
-   99.98,
-   91.97
+   98.92,
+   91.31
   ],
   "gap-2-v3-1.5R": [
-   99.96,
-   95.96
+   99.74,
+   91.74
   ],
   "gap-2-v3-2R": [
-   99.96,
-   95.96
+   99.74,
+   91.74
   ],
   "gap-2-v3-3R": [
-   99.96,
-   95.96
+   99.74,
+   91.74
   ],
   "gap-4-v3-1.5R": [
-   99.96,
-   95.96
+   99.74,
+   91.74
   ],
   "gap-4-v3-2R": [
-   99.96,
-   95.96
+   99.74,
+   91.74
   ],
   "gap-4-v3-3R": [
-   99.96,
-   95.96
+   99.74,
+   91.74
+  ],
+  "best-streng-2R": [
+   99.72,
+   97.72
+  ],
+  "best-streng-3R": [
+   99.72,
+   97.72
+  ],
+  "sip-top10-atr0.1-eod": [
+   99.4,
+   91.61
+  ],
+  "sip-top10-atr0.1-2R": [
+   99.4,
+   91.61
+  ],
+  "sip-top10-atr0.2-eod": [
+   99.26,
+   91.47
+  ],
+  "sip-top10-atr0.2-2R": [
+   99.26,
+   91.47
+  ],
+  "orb-15-mid-1R-v1.5": [
+   99.9,
+   91.92
+  ],
+  "orb-15-mid-1.5R-v1.5": [
+   99.9,
+   91.92
+  ],
+  "orb-15-mid-2R-v1.5": [
+   99.9,
+   91.92
+  ],
+  "orb-15-low-1R-v1.5": [
+   99.9,
+   91.92
+  ],
+  "orb-15-low-1.5R-v1.5": [
+   99.9,
+   91.92
+  ],
+  "orb-15-low-2R-v1.5": [
+   99.9,
+   91.92
+  ],
+  "orb-15-low-2R-v0-fv2": [
+   99.9,
+   91.92
   ],
   "best-locker-2R": [
-   99.98,
-   97.98
+   100.18,
+   98.18
   ],
   "best-locker-3R": [
-   99.98,
-   97.98
+   100.18,
+   98.18
+  ],
+  "orb-15-low-2R-v0-fv4": [
+   99.96,
+   95.96
   ]
  },
  "trades": [
-  {
-   "entry": 47.5037,
-   "stop": 47.2905,
-   "target": 47.9302,
-   "exit": 47.5162,
-   "why": "Schluss",
-   "r": 0.059,
-   "pct": 0.026,
-   "in_k": 1,
-   "out_k": 1,
-   "open": true,
-   "variant": "sip-top20-atr0.2-2R",
-   "strategy": "sip",
-   "symbol": "BAC",
-   "in_at": "9:40",
-   "out_at": null,
-   "last": 47.54,
-   "eur": 0.03,
-   "key": "sip-top20-atr0.2-2R|BAC",
-   "f": {
-    "k": 1,
-    "gap": -2.8,
-    "rv": 2.92,
-    "mkt": true,
-    "atrp": 2.24,
-    "risk": 0.45,
-    "price": 47.5,
-    "dow": 3
-   },
-   "told_in": true,
-   "told_out": false
-  },
   {
    "entry": 49.2846,
    "stop": 48.9944,
@@ -524,13 +772,13 @@
    "symbol": "BOX",
    "in_at": "9:40",
    "out_at": "9:40",
-   "last": 48.7892,
+   "last": 48.7,
    "eur": -1.05,
    "key": "sip-top20-atr0.2-2R|BOX",
    "f": {
     "k": 1,
-    "gap": 9.3,
-    "rv": 36.96,
+    "gap": 10.08,
+    "rv": 36.87,
     "mkt": true,
     "atrp": 2.94,
     "risk": 0.59,
@@ -544,20 +792,20 @@
    "entry": 171.0855,
    "stop": 170.0556,
    "target": 173.1453,
-   "exit": 171.1944,
-   "why": "Schluss",
-   "r": 0.106,
-   "pct": 0.064,
+   "exit": 169.9706,
+   "why": "Stopp",
+   "r": -1.083,
+   "pct": -0.652,
    "in_k": 1,
-   "out_k": 1,
-   "open": true,
+   "out_k": 3,
+   "open": false,
    "variant": "sip-top20-atr0.2-2R",
    "strategy": "sip",
    "symbol": "CHKP",
    "in_at": "9:40",
-   "out_at": null,
-   "last": 171.28,
-   "eur": 0.06,
+   "out_at": "9:50",
+   "last": 170.96,
+   "eur": -0.65,
    "key": "sip-top20-atr0.2-2R|CHKP",
    "f": {
     "k": 1,
@@ -570,26 +818,26 @@
     "dow": 3
    },
    "told_in": true,
-   "told_out": false
+   "told_out": true
   },
   {
    "entry": 5.4627,
    "stop": 5.3225,
    "target": 5.7433,
-   "exit": 5.4255,
+   "exit": 5.4123,
    "why": "Schluss",
-   "r": -0.266,
-   "pct": -0.682,
+   "r": -0.36,
+   "pct": -0.923,
    "in_k": 1,
-   "out_k": 1,
+   "out_k": 3,
    "open": true,
    "variant": "sip-top20-atr0.2-2R",
    "strategy": "sip",
    "symbol": "CLSK",
    "in_at": "9:40",
    "out_at": null,
-   "last": 5.4282,
-   "eur": -0.68,
+   "last": 5.415,
+   "eur": -0.92,
    "key": "sip-top20-atr0.2-2R|CLSK",
    "f": {
     "k": 1,
@@ -608,20 +856,20 @@
    "entry": 98.6393,
    "stop": 97.1776,
    "target": 101.5626,
-   "exit": 98.7276,
-   "why": "Schluss",
-   "r": 0.06,
-   "pct": 0.09,
+   "exit": 97.1291,
+   "why": "Stopp",
+   "r": -1.033,
+   "pct": -1.531,
    "in_k": 1,
-   "out_k": 1,
-   "open": true,
+   "out_k": 3,
+   "open": false,
    "variant": "sip-top20-atr0.2-2R",
    "strategy": "sip",
    "symbol": "COIN",
    "in_at": "9:40",
-   "out_at": null,
-   "last": 98.777,
-   "eur": 0.09,
+   "out_at": "9:50",
+   "last": 97.67,
+   "eur": -1.53,
    "key": "sip-top20-atr0.2-2R|COIN",
    "f": {
     "k": 1,
@@ -634,26 +882,26 @@
     "dow": 3
    },
    "told_in": true,
-   "told_out": false
+   "told_out": true
   },
   {
    "entry": 271.8582,
    "stop": 260.0,
    "target": 295.5745,
-   "exit": 271.5864,
+   "exit": 265.822,
    "why": "Schluss",
-   "r": -0.023,
-   "pct": -0.1,
+   "r": -0.509,
+   "pct": -2.22,
    "in_k": 1,
-   "out_k": 1,
+   "out_k": 3,
    "open": true,
    "variant": "gap-2-v2-2R",
    "strategy": "gap",
    "symbol": "CRWD",
    "in_at": "9:40",
    "out_at": null,
-   "last": 271.7223,
-   "eur": -0.1,
+   "last": 265.955,
+   "eur": -2.22,
    "key": "gap-2-v2-2R|CRWD",
    "f": {
     "k": 1,
@@ -672,20 +920,20 @@
    "entry": 271.8582,
    "stop": 260.0,
    "target": 295.5745,
-   "exit": 271.5864,
+   "exit": 265.822,
    "why": "Schluss",
-   "r": -0.023,
-   "pct": -0.1,
+   "r": -0.509,
+   "pct": -2.22,
    "in_k": 1,
-   "out_k": 1,
+   "out_k": 3,
    "open": true,
    "variant": "gap-2-v2-2R-ffrueh",
    "strategy": "gap",
    "symbol": "CRWD",
    "in_at": "9:40",
    "out_at": null,
-   "last": 271.7223,
-   "eur": -0.1,
+   "last": 265.955,
+   "eur": -2.22,
    "key": "gap-2-v2-2R-ffrueh|CRWD",
    "f": {
     "k": 1,
@@ -704,20 +952,20 @@
    "entry": 271.8582,
    "stop": 260.0,
    "target": 295.5745,
-   "exit": 271.5864,
+   "exit": 265.822,
    "why": "Schluss",
-   "r": -0.023,
-   "pct": -0.1,
+   "r": -0.509,
+   "pct": -2.22,
    "in_k": 1,
-   "out_k": 1,
+   "out_k": 3,
    "open": true,
    "variant": "gap-2-v2-2R-fv2",
    "strategy": "gap",
    "symbol": "CRWD",
    "in_at": "9:40",
    "out_at": null,
-   "last": 271.7223,
-   "eur": -0.1,
+   "last": 265.955,
+   "eur": -2.22,
    "key": "gap-2-v2-2R-fv2|CRWD",
    "f": {
     "k": 1,
@@ -736,20 +984,20 @@
    "entry": 271.8582,
    "stop": 260.0,
    "target": 307.4326,
-   "exit": 271.5864,
+   "exit": 265.822,
    "why": "Schluss",
-   "r": -0.023,
-   "pct": -0.1,
+   "r": -0.509,
+   "pct": -2.22,
    "in_k": 1,
-   "out_k": 1,
+   "out_k": 3,
    "open": true,
    "variant": "gap-2-v2-3R",
    "strategy": "gap",
    "symbol": "CRWD",
    "in_at": "9:40",
    "out_at": null,
-   "last": 271.7223,
-   "eur": -0.1,
+   "last": 265.955,
+   "eur": -2.22,
    "key": "gap-2-v2-3R|CRWD",
    "f": {
     "k": 1,
@@ -768,20 +1016,20 @@
    "entry": 271.2455,
    "stop": 268.1788,
    "target": 277.379,
-   "exit": 271.5864,
-   "why": "Schluss",
-   "r": 0.111,
-   "pct": 0.126,
+   "exit": 268.0447,
+   "why": "Stopp",
+   "r": -1.044,
+   "pct": -1.18,
    "in_k": 1,
-   "out_k": 1,
-   "open": true,
+   "out_k": 2,
+   "open": false,
    "variant": "sip-top20-atr0.2-2R",
    "strategy": "sip",
    "symbol": "CRWD",
    "in_at": "9:40",
-   "out_at": null,
-   "last": 271.7223,
-   "eur": 0.13,
+   "out_at": "9:45",
+   "last": 265.955,
+   "eur": -1.18,
    "key": "sip-top20-atr0.2-2R|CRWD",
    "f": {
     "k": 1,
@@ -794,26 +1042,26 @@
     "dow": 3
    },
    "told_in": true,
-   "told_out": false
+   "told_out": true
   },
   {
    "entry": 107.3086,
    "stop": 104.93,
    "target": 114.4445,
-   "exit": 107.2014,
+   "exit": 108.2558,
    "why": "Schluss",
-   "r": -0.045,
-   "pct": -0.1,
+   "r": 0.398,
+   "pct": 0.883,
    "in_k": 1,
-   "out_k": 1,
+   "out_k": 3,
    "open": true,
    "variant": "best-locker-3R",
    "strategy": "best",
    "symbol": "CSCO",
    "in_at": "9:40",
    "out_at": null,
-   "last": 107.255,
-   "eur": -0.1,
+   "last": 108.31,
+   "eur": 0.88,
    "key": "best-locker-3R|CSCO",
    "f": {
     "k": 1,
@@ -832,20 +1080,20 @@
    "entry": 107.3086,
    "stop": 104.93,
    "target": 112.0659,
-   "exit": 107.2014,
+   "exit": 108.2558,
    "why": "Schluss",
-   "r": -0.045,
-   "pct": -0.1,
+   "r": 0.398,
+   "pct": 0.883,
    "in_k": 1,
-   "out_k": 1,
+   "out_k": 3,
    "open": true,
    "variant": "gap-2-v2-2R",
    "strategy": "gap",
    "symbol": "CSCO",
    "in_at": "9:40",
    "out_at": null,
-   "last": 107.255,
-   "eur": -0.1,
+   "last": 108.31,
+   "eur": 0.88,
    "key": "gap-2-v2-2R|CSCO",
    "f": {
     "k": 1,
@@ -864,20 +1112,20 @@
    "entry": 107.3086,
    "stop": 104.93,
    "target": 112.0659,
-   "exit": 107.2014,
+   "exit": 108.2558,
    "why": "Schluss",
-   "r": -0.045,
-   "pct": -0.1,
+   "r": 0.398,
+   "pct": 0.883,
    "in_k": 1,
-   "out_k": 1,
+   "out_k": 3,
    "open": true,
    "variant": "gap-2-v2-2R-ffrueh",
    "strategy": "gap",
    "symbol": "CSCO",
    "in_at": "9:40",
    "out_at": null,
-   "last": 107.255,
-   "eur": -0.1,
+   "last": 108.31,
+   "eur": 0.88,
    "key": "gap-2-v2-2R-ffrueh|CSCO",
    "f": {
     "k": 1,
@@ -896,20 +1144,20 @@
    "entry": 107.3086,
    "stop": 104.93,
    "target": 112.0659,
-   "exit": 107.2014,
+   "exit": 108.2558,
    "why": "Schluss",
-   "r": -0.045,
-   "pct": -0.1,
+   "r": 0.398,
+   "pct": 0.883,
    "in_k": 1,
-   "out_k": 1,
+   "out_k": 3,
    "open": true,
    "variant": "gap-2-v2-2R-fv2",
    "strategy": "gap",
    "symbol": "CSCO",
    "in_at": "9:40",
    "out_at": null,
-   "last": 107.255,
-   "eur": -0.1,
+   "last": 108.31,
+   "eur": 0.88,
    "key": "gap-2-v2-2R-fv2|CSCO",
    "f": {
     "k": 1,
@@ -928,20 +1176,20 @@
    "entry": 107.3086,
    "stop": 104.93,
    "target": 114.4445,
-   "exit": 107.2014,
+   "exit": 108.2558,
    "why": "Schluss",
-   "r": -0.045,
-   "pct": -0.1,
+   "r": 0.398,
+   "pct": 0.883,
    "in_k": 1,
-   "out_k": 1,
+   "out_k": 3,
    "open": true,
    "variant": "gap-2-v2-3R",
    "strategy": "gap",
    "symbol": "CSCO",
    "in_at": "9:40",
    "out_at": null,
-   "last": 107.255,
-   "eur": -0.1,
+   "last": 108.31,
+   "eur": 0.88,
    "key": "gap-2-v2-3R|CSCO",
    "f": {
     "k": 1,
@@ -960,20 +1208,20 @@
    "entry": 107.3086,
    "stop": 104.93,
    "target": 110.8766,
-   "exit": 107.2014,
+   "exit": 108.2558,
    "why": "Schluss",
-   "r": -0.045,
-   "pct": -0.1,
+   "r": 0.398,
+   "pct": 0.883,
    "in_k": 1,
-   "out_k": 1,
+   "out_k": 3,
    "open": true,
    "variant": "gap-2-v3-1.5R",
    "strategy": "gap",
    "symbol": "CSCO",
    "in_at": "9:40",
    "out_at": null,
-   "last": 107.255,
-   "eur": -0.1,
+   "last": 108.31,
+   "eur": 0.88,
    "key": "gap-2-v3-1.5R|CSCO",
    "f": {
     "k": 1,
@@ -992,20 +1240,20 @@
    "entry": 107.3086,
    "stop": 104.93,
    "target": 112.0659,
-   "exit": 107.2014,
+   "exit": 108.2558,
    "why": "Schluss",
-   "r": -0.045,
-   "pct": -0.1,
+   "r": 0.398,
+   "pct": 0.883,
    "in_k": 1,
-   "out_k": 1,
+   "out_k": 3,
    "open": true,
    "variant": "gap-2-v3-2R",
    "strategy": "gap",
    "symbol": "CSCO",
    "in_at": "9:40",
    "out_at": null,
-   "last": 107.255,
-   "eur": -0.1,
+   "last": 108.31,
+   "eur": 0.88,
    "key": "gap-2-v3-2R|CSCO",
    "f": {
     "k": 1,
@@ -1024,20 +1272,20 @@
    "entry": 107.3086,
    "stop": 104.93,
    "target": 114.4445,
-   "exit": 107.2014,
+   "exit": 108.2558,
    "why": "Schluss",
-   "r": -0.045,
-   "pct": -0.1,
+   "r": 0.398,
+   "pct": 0.883,
    "in_k": 1,
-   "out_k": 1,
+   "out_k": 3,
    "open": true,
    "variant": "gap-2-v3-3R",
    "strategy": "gap",
    "symbol": "CSCO",
    "in_at": "9:40",
    "out_at": null,
-   "last": 107.255,
-   "eur": -0.1,
+   "last": 108.31,
+   "eur": 0.88,
    "key": "gap-2-v3-3R|CSCO",
    "f": {
     "k": 1,
@@ -1056,20 +1304,20 @@
    "entry": 107.3086,
    "stop": 104.93,
    "target": 110.8766,
-   "exit": 107.2014,
+   "exit": 108.2558,
    "why": "Schluss",
-   "r": -0.045,
-   "pct": -0.1,
+   "r": 0.398,
+   "pct": 0.883,
    "in_k": 1,
-   "out_k": 1,
+   "out_k": 3,
    "open": true,
    "variant": "gap-4-v3-1.5R",
    "strategy": "gap",
    "symbol": "CSCO",
    "in_at": "9:40",
    "out_at": null,
-   "last": 107.255,
-   "eur": -0.1,
+   "last": 108.31,
+   "eur": 0.88,
    "key": "gap-4-v3-1.5R|CSCO",
    "f": {
     "k": 1,
@@ -1088,20 +1336,20 @@
    "entry": 107.3086,
    "stop": 104.93,
    "target": 112.0659,
-   "exit": 107.2014,
+   "exit": 108.2558,
    "why": "Schluss",
-   "r": -0.045,
-   "pct": -0.1,
+   "r": 0.398,
+   "pct": 0.883,
    "in_k": 1,
-   "out_k": 1,
+   "out_k": 3,
    "open": true,
    "variant": "gap-4-v3-2R",
    "strategy": "gap",
    "symbol": "CSCO",
    "in_at": "9:40",
    "out_at": null,
-   "last": 107.255,
-   "eur": -0.1,
+   "last": 108.31,
+   "eur": 0.88,
    "key": "gap-4-v3-2R|CSCO",
    "f": {
     "k": 1,
@@ -1120,20 +1368,20 @@
    "entry": 107.3086,
    "stop": 104.93,
    "target": 114.4445,
-   "exit": 107.2014,
+   "exit": 108.2558,
    "why": "Schluss",
-   "r": -0.045,
-   "pct": -0.1,
+   "r": 0.398,
+   "pct": 0.883,
    "in_k": 1,
-   "out_k": 1,
+   "out_k": 3,
    "open": true,
    "variant": "gap-4-v3-3R",
    "strategy": "gap",
    "symbol": "CSCO",
    "in_at": "9:40",
    "out_at": null,
-   "last": 107.255,
-   "eur": -0.1,
+   "last": 108.31,
+   "eur": 0.88,
    "key": "gap-4-v3-3R|CSCO",
    "f": {
     "k": 1,
@@ -1152,25 +1400,25 @@
    "entry": 84.7023,
    "stop": 84.15,
    "target": 85.8069,
-   "exit": 84.8226,
+   "exit": 85.0275,
    "why": "Schluss",
-   "r": 0.218,
-   "pct": 0.142,
+   "r": 0.589,
+   "pct": 0.384,
    "in_k": 1,
-   "out_k": 1,
+   "out_k": 3,
    "open": true,
    "variant": "sip-top20-atr0.2-2R",
    "strategy": "sip",
    "symbol": "CVS",
    "in_at": "9:40",
    "out_at": null,
-   "last": 84.865,
-   "eur": 0.14,
+   "last": 85.07,
+   "eur": 0.38,
    "key": "sip-top20-atr0.2-2R|CVS",
    "f": {
     "k": 1,
-    "gap": -0.4,
-    "rv": 6.03,
+    "gap": -0.23,
+    "rv": 6.0,
     "mkt": true,
     "atrp": 3.26,
     "risk": 0.65,
@@ -1184,20 +1432,20 @@
    "entry": 165.2026,
    "stop": 158.335,
    "target": 178.9377,
-   "exit": 165.0374,
+   "exit": 162.9735,
    "why": "Schluss",
-   "r": -0.024,
-   "pct": -0.1,
+   "r": -0.325,
+   "pct": -1.349,
    "in_k": 1,
-   "out_k": 1,
+   "out_k": 3,
    "open": true,
    "variant": "gap-2-v2-2R",
    "strategy": "gap",
    "symbol": "FTNT",
    "in_at": "9:40",
    "out_at": null,
-   "last": 165.12,
-   "eur": -0.1,
+   "last": 163.055,
+   "eur": -1.35,
    "key": "gap-2-v2-2R|FTNT",
    "f": {
     "k": 1,
@@ -1216,20 +1464,20 @@
    "entry": 165.2026,
    "stop": 158.335,
    "target": 178.9377,
-   "exit": 165.0374,
+   "exit": 162.9735,
    "why": "Schluss",
-   "r": -0.024,
-   "pct": -0.1,
+   "r": -0.325,
+   "pct": -1.349,
    "in_k": 1,
-   "out_k": 1,
+   "out_k": 3,
    "open": true,
    "variant": "gap-2-v2-2R-ffrueh",
    "strategy": "gap",
    "symbol": "FTNT",
    "in_at": "9:40",
    "out_at": null,
-   "last": 165.12,
-   "eur": -0.1,
+   "last": 163.055,
+   "eur": -1.35,
    "key": "gap-2-v2-2R-ffrueh|FTNT",
    "f": {
     "k": 1,
@@ -1248,20 +1496,20 @@
    "entry": 165.2026,
    "stop": 158.335,
    "target": 178.9377,
-   "exit": 165.0374,
+   "exit": 162.9735,
    "why": "Schluss",
-   "r": -0.024,
-   "pct": -0.1,
+   "r": -0.325,
+   "pct": -1.349,
    "in_k": 1,
-   "out_k": 1,
+   "out_k": 3,
    "open": true,
    "variant": "gap-2-v2-2R-fv2",
    "strategy": "gap",
    "symbol": "FTNT",
    "in_at": "9:40",
    "out_at": null,
-   "last": 165.12,
-   "eur": -0.1,
+   "last": 163.055,
+   "eur": -1.35,
    "key": "gap-2-v2-2R-fv2|FTNT",
    "f": {
     "k": 1,
@@ -1280,20 +1528,20 @@
    "entry": 165.2026,
    "stop": 158.335,
    "target": 185.8052,
-   "exit": 165.0374,
+   "exit": 162.9735,
    "why": "Schluss",
-   "r": -0.024,
-   "pct": -0.1,
+   "r": -0.325,
+   "pct": -1.349,
    "in_k": 1,
-   "out_k": 1,
+   "out_k": 3,
    "open": true,
    "variant": "gap-2-v2-3R",
    "strategy": "gap",
    "symbol": "FTNT",
    "in_at": "9:40",
    "out_at": null,
-   "last": 165.12,
-   "eur": -0.1,
+   "last": 163.055,
+   "eur": -1.35,
    "key": "gap-2-v2-3R|FTNT",
    "f": {
     "k": 1,
@@ -1312,20 +1560,20 @@
    "entry": 165.2026,
    "stop": 158.335,
    "target": 175.5039,
-   "exit": 165.0374,
+   "exit": 162.9735,
    "why": "Schluss",
-   "r": -0.024,
-   "pct": -0.1,
+   "r": -0.325,
+   "pct": -1.349,
    "in_k": 1,
-   "out_k": 1,
+   "out_k": 3,
    "open": true,
    "variant": "gap-2-v3-1.5R",
    "strategy": "gap",
    "symbol": "FTNT",
    "in_at": "9:40",
    "out_at": null,
-   "last": 165.12,
-   "eur": -0.1,
+   "last": 163.055,
+   "eur": -1.35,
    "key": "gap-2-v3-1.5R|FTNT",
    "f": {
     "k": 1,
@@ -1344,20 +1592,20 @@
    "entry": 165.2026,
    "stop": 158.335,
    "target": 178.9377,
-   "exit": 165.0374,
+   "exit": 162.9735,
    "why": "Schluss",
-   "r": -0.024,
-   "pct": -0.1,
+   "r": -0.325,
+   "pct": -1.349,
    "in_k": 1,
-   "out_k": 1,
+   "out_k": 3,
    "open": true,
    "variant": "gap-2-v3-2R",
    "strategy": "gap",
    "symbol": "FTNT",
    "in_at": "9:40",
    "out_at": null,
-   "last": 165.12,
-   "eur": -0.1,
+   "last": 163.055,
+   "eur": -1.35,
    "key": "gap-2-v3-2R|FTNT",
    "f": {
     "k": 1,
@@ -1376,20 +1624,20 @@
    "entry": 165.2026,
    "stop": 158.335,
    "target": 185.8052,
-   "exit": 165.0374,
+   "exit": 162.9735,
    "why": "Schluss",
-   "r": -0.024,
-   "pct": -0.1,
+   "r": -0.325,
+   "pct": -1.349,
    "in_k": 1,
-   "out_k": 1,
+   "out_k": 3,
    "open": true,
    "variant": "gap-2-v3-3R",
    "strategy": "gap",
    "symbol": "FTNT",
    "in_at": "9:40",
    "out_at": null,
-   "last": 165.12,
-   "eur": -0.1,
+   "last": 163.055,
+   "eur": -1.35,
    "key": "gap-2-v3-3R|FTNT",
    "f": {
     "k": 1,
@@ -1408,20 +1656,20 @@
    "entry": 165.2026,
    "stop": 158.335,
    "target": 175.5039,
-   "exit": 165.0374,
+   "exit": 162.9735,
    "why": "Schluss",
-   "r": -0.024,
-   "pct": -0.1,
+   "r": -0.325,
+   "pct": -1.349,
    "in_k": 1,
-   "out_k": 1,
+   "out_k": 3,
    "open": true,
    "variant": "gap-4-v3-1.5R",
    "strategy": "gap",
    "symbol": "FTNT",
    "in_at": "9:40",
    "out_at": null,
-   "last": 165.12,
-   "eur": -0.1,
+   "last": 163.055,
+   "eur": -1.35,
    "key": "gap-4-v3-1.5R|FTNT",
    "f": {
     "k": 1,
@@ -1440,20 +1688,20 @@
    "entry": 165.2026,
    "stop": 158.335,
    "target": 178.9377,
-   "exit": 165.0374,
+   "exit": 162.9735,
    "why": "Schluss",
-   "r": -0.024,
-   "pct": -0.1,
+   "r": -0.325,
+   "pct": -1.349,
    "in_k": 1,
-   "out_k": 1,
+   "out_k": 3,
    "open": true,
    "variant": "gap-4-v3-2R",
    "strategy": "gap",
    "symbol": "FTNT",
    "in_at": "9:40",
    "out_at": null,
-   "last": 165.12,
-   "eur": -0.1,
+   "last": 163.055,
+   "eur": -1.35,
    "key": "gap-4-v3-2R|FTNT",
    "f": {
     "k": 1,
@@ -1472,20 +1720,20 @@
    "entry": 165.2026,
    "stop": 158.335,
    "target": 185.8052,
-   "exit": 165.0374,
+   "exit": 162.9735,
    "why": "Schluss",
-   "r": -0.024,
-   "pct": -0.1,
+   "r": -0.325,
+   "pct": -1.349,
    "in_k": 1,
-   "out_k": 1,
+   "out_k": 3,
    "open": true,
    "variant": "gap-4-v3-3R",
    "strategy": "gap",
    "symbol": "FTNT",
    "in_at": "9:40",
    "out_at": null,
-   "last": 165.12,
-   "eur": -0.1,
+   "last": 163.055,
+   "eur": -1.35,
    "key": "gap-4-v3-3R|FTNT",
    "f": {
     "k": 1,
@@ -1504,20 +1752,20 @@
    "entry": 164.9424,
    "stop": 163.6396,
    "target": 167.5481,
-   "exit": 165.0374,
-   "why": "Schluss",
-   "r": 0.073,
-   "pct": 0.058,
+   "exit": 163.5578,
+   "why": "Stopp",
+   "r": -1.063,
+   "pct": -0.839,
    "in_k": 1,
-   "out_k": 1,
-   "open": true,
+   "out_k": 3,
+   "open": false,
    "variant": "sip-top20-atr0.2-2R",
    "strategy": "sip",
    "symbol": "FTNT",
    "in_at": "9:40",
-   "out_at": null,
-   "last": 165.12,
-   "eur": 0.06,
+   "out_at": "9:50",
+   "last": 163.055,
+   "eur": -0.84,
    "key": "sip-top20-atr0.2-2R|FTNT",
    "f": {
     "k": 1,
@@ -1530,26 +1778,26 @@
     "dow": 3
    },
    "told_in": true,
-   "told_out": false
+   "told_out": true
   },
   {
    "entry": 71.0755,
    "stop": 70.1036,
    "target": 73.0193,
-   "exit": 71.2993,
-   "why": "Schluss",
-   "r": 0.23,
-   "pct": 0.315,
+   "exit": 70.0686,
+   "why": "Stopp",
+   "r": -1.036,
+   "pct": -1.417,
    "in_k": 1,
-   "out_k": 1,
-   "open": true,
+   "out_k": 2,
+   "open": false,
    "variant": "sip-top20-atr0.2-2R",
    "strategy": "sip",
    "symbol": "HOOD",
    "in_at": "9:40",
-   "out_at": null,
-   "last": 71.335,
-   "eur": 0.32,
+   "out_at": "9:45",
+   "last": 70.83,
+   "eur": -1.42,
    "key": "sip-top20-atr0.2-2R|HOOD",
    "f": {
     "k": 1,
@@ -1559,6 +1807,70 @@
     "atrp": 6.84,
     "risk": 1.37,
     "price": 71.08,
+    "dow": 3
+   },
+   "told_in": true,
+   "told_out": true
+  },
+  {
+   "entry": 262.9814,
+   "stop": 261.4242,
+   "target": 266.0959,
+   "exit": 261.2935,
+   "why": "Stopp",
+   "r": -1.084,
+   "pct": -0.642,
+   "in_k": 1,
+   "out_k": 3,
+   "open": false,
+   "variant": "sip-top20-atr0.2-2R",
+   "strategy": "sip",
+   "symbol": "IQV",
+   "in_at": "9:40",
+   "out_at": "9:50",
+   "last": 262.61,
+   "eur": -0.64,
+   "key": "sip-top20-atr0.2-2R|IQV",
+   "f": {
+    "k": 1,
+    "gap": -5.24,
+    "rv": 5.32,
+    "mkt": true,
+    "atrp": 2.96,
+    "risk": 0.59,
+    "price": 262.98,
+    "dow": 3
+   },
+   "told_in": true,
+   "told_out": true
+  },
+  {
+   "entry": 88.3992,
+   "stop": 87.7924,
+   "target": 89.6127,
+   "exit": 88.8655,
+   "why": "Schluss",
+   "r": 0.769,
+   "pct": 0.528,
+   "in_k": 1,
+   "out_k": 3,
+   "open": true,
+   "variant": "sip-top20-atr0.2-2R",
+   "strategy": "sip",
+   "symbol": "IR",
+   "in_at": "9:40",
+   "out_at": null,
+   "last": 88.91,
+   "eur": 0.53,
+   "key": "sip-top20-atr0.2-2R|IR",
+   "f": {
+    "k": 1,
+    "gap": 0.15,
+    "rv": 3.38,
+    "mkt": true,
+    "atrp": 3.43,
+    "risk": 0.69,
+    "price": 88.4,
     "dow": 3
    },
    "told_in": true,
@@ -1580,7 +1892,7 @@
    "symbol": "OKTA",
    "in_at": "9:40",
    "out_at": "9:40",
-   "last": 237.205,
+   "last": 234.8,
    "eur": -1.92,
    "key": "sip-top20-atr0.2-2R|OKTA",
    "f": {
@@ -1600,20 +1912,20 @@
    "entry": 463.9218,
    "stop": 444.9125,
    "target": 501.9403,
-   "exit": 463.4581,
+   "exit": 457.4466,
    "why": "Schluss",
-   "r": -0.024,
-   "pct": -0.1,
+   "r": -0.341,
+   "pct": -1.396,
    "in_k": 1,
-   "out_k": 1,
+   "out_k": 3,
    "open": true,
    "variant": "gap-2-v2-2R",
    "strategy": "gap",
    "symbol": "PANW",
    "in_at": "9:40",
    "out_at": null,
-   "last": 463.6899,
-   "eur": -0.1,
+   "last": 457.6754,
+   "eur": -1.4,
    "key": "gap-2-v2-2R|PANW",
    "f": {
     "k": 1,
@@ -1632,20 +1944,20 @@
    "entry": 463.9218,
    "stop": 444.9125,
    "target": 501.9403,
-   "exit": 463.4581,
+   "exit": 457.4466,
    "why": "Schluss",
-   "r": -0.024,
-   "pct": -0.1,
+   "r": -0.341,
+   "pct": -1.396,
    "in_k": 1,
-   "out_k": 1,
+   "out_k": 3,
    "open": true,
    "variant": "gap-2-v2-2R-ffrueh",
    "strategy": "gap",
    "symbol": "PANW",
    "in_at": "9:40",
    "out_at": null,
-   "last": 463.6899,
-   "eur": -0.1,
+   "last": 457.6754,
+   "eur": -1.4,
    "key": "gap-2-v2-2R-ffrueh|PANW",
    "f": {
     "k": 1,
@@ -1664,20 +1976,20 @@
    "entry": 463.9218,
    "stop": 444.9125,
    "target": 501.9403,
-   "exit": 463.4581,
+   "exit": 457.4466,
    "why": "Schluss",
-   "r": -0.024,
-   "pct": -0.1,
+   "r": -0.341,
+   "pct": -1.396,
    "in_k": 1,
-   "out_k": 1,
+   "out_k": 3,
    "open": true,
    "variant": "gap-2-v2-2R-fv2",
    "strategy": "gap",
    "symbol": "PANW",
    "in_at": "9:40",
    "out_at": null,
-   "last": 463.6899,
-   "eur": -0.1,
+   "last": 457.6754,
+   "eur": -1.4,
    "key": "gap-2-v2-2R-fv2|PANW",
    "f": {
     "k": 1,
@@ -1696,20 +2008,20 @@
    "entry": 463.9218,
    "stop": 444.9125,
    "target": 520.9495,
-   "exit": 463.4581,
+   "exit": 457.4466,
    "why": "Schluss",
-   "r": -0.024,
-   "pct": -0.1,
+   "r": -0.341,
+   "pct": -1.396,
    "in_k": 1,
-   "out_k": 1,
+   "out_k": 3,
    "open": true,
    "variant": "gap-2-v2-3R",
    "strategy": "gap",
    "symbol": "PANW",
    "in_at": "9:40",
    "out_at": null,
-   "last": 463.6899,
-   "eur": -0.1,
+   "last": 457.6754,
+   "eur": -1.4,
    "key": "gap-2-v2-3R|PANW",
    "f": {
     "k": 1,
@@ -1725,23 +2037,215 @@
    "told_out": false
   },
   {
+   "entry": 463.9218,
+   "stop": 444.9125,
+   "target": 492.4356,
+   "exit": 457.4466,
+   "why": "Schluss",
+   "r": -0.341,
+   "pct": -1.396,
+   "in_k": 1,
+   "out_k": 3,
+   "open": true,
+   "variant": "gap-2-v3-1.5R",
+   "strategy": "gap",
+   "symbol": "PANW",
+   "in_at": "9:40",
+   "out_at": null,
+   "last": 457.6754,
+   "eur": -1.4,
+   "key": "gap-2-v3-1.5R|PANW",
+   "f": {
+    "k": 1,
+    "gap": 10.29,
+    "rv": 5.82,
+    "mkt": true,
+    "atrp": 4.9,
+    "risk": 4.1,
+    "price": 463.92,
+    "dow": 3
+   },
+   "told_in": false,
+   "told_out": false
+  },
+  {
+   "entry": 463.9218,
+   "stop": 444.9125,
+   "target": 501.9403,
+   "exit": 457.4466,
+   "why": "Schluss",
+   "r": -0.341,
+   "pct": -1.396,
+   "in_k": 1,
+   "out_k": 3,
+   "open": true,
+   "variant": "gap-2-v3-2R",
+   "strategy": "gap",
+   "symbol": "PANW",
+   "in_at": "9:40",
+   "out_at": null,
+   "last": 457.6754,
+   "eur": -1.4,
+   "key": "gap-2-v3-2R|PANW",
+   "f": {
+    "k": 1,
+    "gap": 10.29,
+    "rv": 5.82,
+    "mkt": true,
+    "atrp": 4.9,
+    "risk": 4.1,
+    "price": 463.92,
+    "dow": 3
+   },
+   "told_in": false,
+   "told_out": false
+  },
+  {
+   "entry": 463.9218,
+   "stop": 444.9125,
+   "target": 520.9495,
+   "exit": 457.4466,
+   "why": "Schluss",
+   "r": -0.341,
+   "pct": -1.396,
+   "in_k": 1,
+   "out_k": 3,
+   "open": true,
+   "variant": "gap-2-v3-3R",
+   "strategy": "gap",
+   "symbol": "PANW",
+   "in_at": "9:40",
+   "out_at": null,
+   "last": 457.6754,
+   "eur": -1.4,
+   "key": "gap-2-v3-3R|PANW",
+   "f": {
+    "k": 1,
+    "gap": 10.29,
+    "rv": 5.82,
+    "mkt": true,
+    "atrp": 4.9,
+    "risk": 4.1,
+    "price": 463.92,
+    "dow": 3
+   },
+   "told_in": false,
+   "told_out": false
+  },
+  {
+   "entry": 463.9218,
+   "stop": 444.9125,
+   "target": 492.4356,
+   "exit": 457.4466,
+   "why": "Schluss",
+   "r": -0.341,
+   "pct": -1.396,
+   "in_k": 1,
+   "out_k": 3,
+   "open": true,
+   "variant": "gap-4-v3-1.5R",
+   "strategy": "gap",
+   "symbol": "PANW",
+   "in_at": "9:40",
+   "out_at": null,
+   "last": 457.6754,
+   "eur": -1.4,
+   "key": "gap-4-v3-1.5R|PANW",
+   "f": {
+    "k": 1,
+    "gap": 10.29,
+    "rv": 5.82,
+    "mkt": true,
+    "atrp": 4.9,
+    "risk": 4.1,
+    "price": 463.92,
+    "dow": 3
+   },
+   "told_in": true,
+   "told_out": false
+  },
+  {
+   "entry": 463.9218,
+   "stop": 444.9125,
+   "target": 501.9403,
+   "exit": 457.4466,
+   "why": "Schluss",
+   "r": -0.341,
+   "pct": -1.396,
+   "in_k": 1,
+   "out_k": 3,
+   "open": true,
+   "variant": "gap-4-v3-2R",
+   "strategy": "gap",
+   "symbol": "PANW",
+   "in_at": "9:40",
+   "out_at": null,
+   "last": 457.6754,
+   "eur": -1.4,
+   "key": "gap-4-v3-2R|PANW",
+   "f": {
+    "k": 1,
+    "gap": 10.29,
+    "rv": 5.82,
+    "mkt": true,
+    "atrp": 4.9,
+    "risk": 4.1,
+    "price": 463.92,
+    "dow": 3
+   },
+   "told_in": true,
+   "told_out": false
+  },
+  {
+   "entry": 463.9218,
+   "stop": 444.9125,
+   "target": 520.9495,
+   "exit": 457.4466,
+   "why": "Schluss",
+   "r": -0.341,
+   "pct": -1.396,
+   "in_k": 1,
+   "out_k": 3,
+   "open": true,
+   "variant": "gap-4-v3-3R",
+   "strategy": "gap",
+   "symbol": "PANW",
+   "in_at": "9:40",
+   "out_at": null,
+   "last": 457.6754,
+   "eur": -1.4,
+   "key": "gap-4-v3-3R|PANW",
+   "f": {
+    "k": 1,
+    "gap": 10.29,
+    "rv": 5.82,
+    "mkt": true,
+    "atrp": 4.9,
+    "risk": 4.1,
+    "price": 463.92,
+    "dow": 3
+   },
+   "told_in": true,
+   "told_out": false
+  },
+  {
    "entry": 462.0309,
    "stop": 457.4805,
    "target": 471.1317,
-   "exit": 463.4581,
-   "why": "Schluss",
-   "r": 0.314,
-   "pct": 0.309,
+   "exit": 457.2517,
+   "why": "Stopp",
+   "r": -1.05,
+   "pct": -1.034,
    "in_k": 1,
-   "out_k": 1,
-   "open": true,
+   "out_k": 3,
+   "open": false,
    "variant": "sip-top20-atr0.2-2R",
    "strategy": "sip",
    "symbol": "PANW",
    "in_at": "9:40",
-   "out_at": null,
-   "last": 463.6899,
-   "eur": 0.31,
+   "out_at": "9:50",
+   "last": 457.6754,
+   "eur": -1.03,
    "key": "sip-top20-atr0.2-2R|PANW",
    "f": {
     "k": 1,
@@ -1754,26 +2258,154 @@
     "dow": 3
    },
    "told_in": true,
+   "told_out": true
+  },
+  {
+   "entry": 25.3327,
+   "stop": 24.53,
+   "target": 26.938,
+   "exit": 25.2873,
+   "why": "Schluss",
+   "r": -0.056,
+   "pct": -0.179,
+   "in_k": 1,
+   "out_k": 3,
+   "open": true,
+   "variant": "gap-2-v2-2R",
+   "strategy": "gap",
+   "symbol": "SAIL",
+   "in_at": "9:40",
+   "out_at": null,
+   "last": 25.3,
+   "eur": -0.18,
+   "key": "gap-2-v2-2R|SAIL",
+   "f": {
+    "k": 1,
+    "gap": 5.89,
+    "rv": 3.61,
+    "mkt": true,
+    "atrp": 5.35,
+    "risk": 3.17,
+    "price": 25.33,
+    "dow": 3
+   },
+   "told_in": false,
+   "told_out": false
+  },
+  {
+   "entry": 25.3327,
+   "stop": 24.53,
+   "target": 26.938,
+   "exit": 25.2873,
+   "why": "Schluss",
+   "r": -0.056,
+   "pct": -0.179,
+   "in_k": 1,
+   "out_k": 3,
+   "open": true,
+   "variant": "gap-2-v2-2R-ffrueh",
+   "strategy": "gap",
+   "symbol": "SAIL",
+   "in_at": "9:40",
+   "out_at": null,
+   "last": 25.3,
+   "eur": -0.18,
+   "key": "gap-2-v2-2R-ffrueh|SAIL",
+   "f": {
+    "k": 1,
+    "gap": 5.89,
+    "rv": 3.61,
+    "mkt": true,
+    "atrp": 5.35,
+    "risk": 3.17,
+    "price": 25.33,
+    "dow": 3
+   },
+   "told_in": false,
+   "told_out": false
+  },
+  {
+   "entry": 25.3327,
+   "stop": 24.53,
+   "target": 26.938,
+   "exit": 25.2873,
+   "why": "Schluss",
+   "r": -0.056,
+   "pct": -0.179,
+   "in_k": 1,
+   "out_k": 3,
+   "open": true,
+   "variant": "gap-2-v2-2R-fv2",
+   "strategy": "gap",
+   "symbol": "SAIL",
+   "in_at": "9:40",
+   "out_at": null,
+   "last": 25.3,
+   "eur": -0.18,
+   "key": "gap-2-v2-2R-fv2|SAIL",
+   "f": {
+    "k": 1,
+    "gap": 5.89,
+    "rv": 3.61,
+    "mkt": true,
+    "atrp": 5.35,
+    "risk": 3.17,
+    "price": 25.33,
+    "dow": 3
+   },
+   "told_in": false,
+   "told_out": false
+  },
+  {
+   "entry": 25.3327,
+   "stop": 24.53,
+   "target": 27.7406,
+   "exit": 25.2873,
+   "why": "Schluss",
+   "r": -0.056,
+   "pct": -0.179,
+   "in_k": 1,
+   "out_k": 3,
+   "open": true,
+   "variant": "gap-2-v2-3R",
+   "strategy": "gap",
+   "symbol": "SAIL",
+   "in_at": "9:40",
+   "out_at": null,
+   "last": 25.3,
+   "eur": -0.18,
+   "key": "gap-2-v2-3R|SAIL",
+   "f": {
+    "k": 1,
+    "gap": 5.89,
+    "rv": 3.61,
+    "mkt": true,
+    "atrp": 5.35,
+    "risk": 3.17,
+    "price": 25.33,
+    "dow": 3
+   },
+   "told_in": false,
    "told_out": false
   },
   {
    "entry": 53.0265,
    "stop": 52.3674,
    "target": 54.3446,
-   "exit": 52.8036,
-   "why": "Schluss",
-   "r": -0.338,
-   "pct": -0.42,
+   "exit": 52.3413,
+   "why": "Stopp",
+   "r": -1.04,
+   "pct": -1.292,
    "in_k": 1,
-   "out_k": 1,
-   "open": true,
+   "out_k": 2,
+   "open": false,
    "variant": "sip-top20-atr0.2-2R",
    "strategy": "sip",
    "symbol": "TENB",
    "in_at": "9:40",
-   "out_at": null,
-   "last": 52.83,
-   "eur": -0.42,
+   "out_at": "9:45",
+   "last": 51.89,
+   "eur": -1.29,
    "key": "sip-top20-atr0.2-2R|TENB",
    "f": {
     "k": 1,
@@ -1786,38 +2418,454 @@
     "dow": 3
    },
    "told_in": true,
+   "told_out": true
+  },
+  {
+   "entry": 74.4122,
+   "stop": 72.445,
+   "target": 78.3466,
+   "exit": 74.8226,
+   "why": "Schluss",
+   "r": 0.209,
+   "pct": 0.551,
+   "in_k": 2,
+   "out_k": 3,
+   "open": true,
+   "variant": "gap-2-v2-2R",
+   "strategy": "gap",
+   "symbol": "CORT",
+   "in_at": "9:45",
+   "out_at": null,
+   "last": 74.86,
+   "eur": 0.55,
+   "key": "gap-2-v2-2R|CORT",
+   "f": {
+    "k": 2,
+    "gap": 5.87,
+    "rv": 2.85,
+    "mkt": true,
+    "atrp": 4.47,
+    "risk": 2.64,
+    "price": 74.41,
+    "dow": 3
+   },
+   "told_in": false,
    "told_out": false
   },
   {
-   "entry": 301.7058,
-   "stop": 298.3725,
-   "target": 308.3722,
-   "exit": 302.1189,
+   "entry": 74.4122,
+   "stop": 72.445,
+   "target": 78.3466,
+   "exit": 74.8226,
    "why": "Schluss",
-   "r": 0.124,
-   "pct": 0.137,
-   "in_k": 1,
-   "out_k": 1,
+   "r": 0.209,
+   "pct": 0.551,
+   "in_k": 2,
+   "out_k": 3,
    "open": true,
-   "variant": "sip-top20-atr0.2-2R",
-   "strategy": "sip",
-   "symbol": "ZS",
-   "in_at": "9:40",
+   "variant": "gap-2-v2-2R-ffrueh",
+   "strategy": "gap",
+   "symbol": "CORT",
+   "in_at": "9:45",
    "out_at": null,
-   "last": 302.27,
-   "eur": 0.14,
-   "key": "sip-top20-atr0.2-2R|ZS",
+   "last": 74.86,
+   "eur": 0.55,
+   "key": "gap-2-v2-2R-ffrueh|CORT",
    "f": {
-    "k": 1,
-    "gap": 9.08,
-    "rv": 3.62,
+    "k": 2,
+    "gap": 5.87,
+    "rv": 2.85,
     "mkt": true,
-    "atrp": 5.52,
-    "risk": 1.1,
-    "price": 301.71,
+    "atrp": 4.47,
+    "risk": 2.64,
+    "price": 74.41,
+    "dow": 3
+   },
+   "told_in": false,
+   "told_out": false
+  },
+  {
+   "entry": 74.4122,
+   "stop": 72.445,
+   "target": 78.3466,
+   "exit": 74.8226,
+   "why": "Schluss",
+   "r": 0.209,
+   "pct": 0.551,
+   "in_k": 2,
+   "out_k": 3,
+   "open": true,
+   "variant": "gap-2-v2-2R-fv2",
+   "strategy": "gap",
+   "symbol": "CORT",
+   "in_at": "9:45",
+   "out_at": null,
+   "last": 74.86,
+   "eur": 0.55,
+   "key": "gap-2-v2-2R-fv2|CORT",
+   "f": {
+    "k": 2,
+    "gap": 5.87,
+    "rv": 2.85,
+    "mkt": true,
+    "atrp": 4.47,
+    "risk": 2.64,
+    "price": 74.41,
+    "dow": 3
+   },
+   "told_in": false,
+   "told_out": false
+  },
+  {
+   "entry": 74.4122,
+   "stop": 72.445,
+   "target": 80.3138,
+   "exit": 74.8226,
+   "why": "Schluss",
+   "r": 0.209,
+   "pct": 0.551,
+   "in_k": 2,
+   "out_k": 3,
+   "open": true,
+   "variant": "gap-2-v2-3R",
+   "strategy": "gap",
+   "symbol": "CORT",
+   "in_at": "9:45",
+   "out_at": null,
+   "last": 74.86,
+   "eur": 0.55,
+   "key": "gap-2-v2-3R|CORT",
+   "f": {
+    "k": 2,
+    "gap": 5.87,
+    "rv": 2.85,
+    "mkt": true,
+    "atrp": 4.47,
+    "risk": 2.64,
+    "price": 74.41,
+    "dow": 3
+   },
+   "told_in": false,
+   "told_out": false
+  },
+  {
+   "entry": 74.4122,
+   "stop": 72.445,
+   "target": 77.363,
+   "exit": 74.8226,
+   "why": "Schluss",
+   "r": 0.209,
+   "pct": 0.551,
+   "in_k": 2,
+   "out_k": 3,
+   "open": true,
+   "variant": "gap-2-v3-1.5R",
+   "strategy": "gap",
+   "symbol": "CORT",
+   "in_at": "9:45",
+   "out_at": null,
+   "last": 74.86,
+   "eur": 0.55,
+   "key": "gap-2-v3-1.5R|CORT",
+   "f": {
+    "k": 2,
+    "gap": 5.87,
+    "rv": 2.85,
+    "mkt": true,
+    "atrp": 4.47,
+    "risk": 2.64,
+    "price": 74.41,
+    "dow": 3
+   },
+   "told_in": false,
+   "told_out": false
+  },
+  {
+   "entry": 74.4122,
+   "stop": 72.445,
+   "target": 78.3466,
+   "exit": 74.8226,
+   "why": "Schluss",
+   "r": 0.209,
+   "pct": 0.551,
+   "in_k": 2,
+   "out_k": 3,
+   "open": true,
+   "variant": "gap-2-v3-2R",
+   "strategy": "gap",
+   "symbol": "CORT",
+   "in_at": "9:45",
+   "out_at": null,
+   "last": 74.86,
+   "eur": 0.55,
+   "key": "gap-2-v3-2R|CORT",
+   "f": {
+    "k": 2,
+    "gap": 5.87,
+    "rv": 2.85,
+    "mkt": true,
+    "atrp": 4.47,
+    "risk": 2.64,
+    "price": 74.41,
+    "dow": 3
+   },
+   "told_in": false,
+   "told_out": false
+  },
+  {
+   "entry": 74.4122,
+   "stop": 72.445,
+   "target": 80.3138,
+   "exit": 74.8226,
+   "why": "Schluss",
+   "r": 0.209,
+   "pct": 0.551,
+   "in_k": 2,
+   "out_k": 3,
+   "open": true,
+   "variant": "gap-2-v3-3R",
+   "strategy": "gap",
+   "symbol": "CORT",
+   "in_at": "9:45",
+   "out_at": null,
+   "last": 74.86,
+   "eur": 0.55,
+   "key": "gap-2-v3-3R|CORT",
+   "f": {
+    "k": 2,
+    "gap": 5.87,
+    "rv": 2.85,
+    "mkt": true,
+    "atrp": 4.47,
+    "risk": 2.64,
+    "price": 74.41,
+    "dow": 3
+   },
+   "told_in": false,
+   "told_out": false
+  },
+  {
+   "entry": 74.4122,
+   "stop": 72.445,
+   "target": 77.363,
+   "exit": 74.8226,
+   "why": "Schluss",
+   "r": 0.209,
+   "pct": 0.551,
+   "in_k": 2,
+   "out_k": 3,
+   "open": true,
+   "variant": "gap-4-v3-1.5R",
+   "strategy": "gap",
+   "symbol": "CORT",
+   "in_at": "9:45",
+   "out_at": null,
+   "last": 74.86,
+   "eur": 0.55,
+   "key": "gap-4-v3-1.5R|CORT",
+   "f": {
+    "k": 2,
+    "gap": 5.87,
+    "rv": 2.85,
+    "mkt": true,
+    "atrp": 4.47,
+    "risk": 2.64,
+    "price": 74.41,
     "dow": 3
    },
    "told_in": true,
+   "told_out": false
+  },
+  {
+   "entry": 74.4122,
+   "stop": 72.445,
+   "target": 78.3466,
+   "exit": 74.8226,
+   "why": "Schluss",
+   "r": 0.209,
+   "pct": 0.551,
+   "in_k": 2,
+   "out_k": 3,
+   "open": true,
+   "variant": "gap-4-v3-2R",
+   "strategy": "gap",
+   "symbol": "CORT",
+   "in_at": "9:45",
+   "out_at": null,
+   "last": 74.86,
+   "eur": 0.55,
+   "key": "gap-4-v3-2R|CORT",
+   "f": {
+    "k": 2,
+    "gap": 5.87,
+    "rv": 2.85,
+    "mkt": true,
+    "atrp": 4.47,
+    "risk": 2.64,
+    "price": 74.41,
+    "dow": 3
+   },
+   "told_in": true,
+   "told_out": false
+  },
+  {
+   "entry": 74.4122,
+   "stop": 72.445,
+   "target": 80.3138,
+   "exit": 74.8226,
+   "why": "Schluss",
+   "r": 0.209,
+   "pct": 0.551,
+   "in_k": 2,
+   "out_k": 3,
+   "open": true,
+   "variant": "gap-4-v3-3R",
+   "strategy": "gap",
+   "symbol": "CORT",
+   "in_at": "9:45",
+   "out_at": null,
+   "last": 74.86,
+   "eur": 0.55,
+   "key": "gap-4-v3-3R|CORT",
+   "f": {
+    "k": 2,
+    "gap": 5.87,
+    "rv": 2.85,
+    "mkt": true,
+    "atrp": 4.47,
+    "risk": 2.64,
+    "price": 74.41,
+    "dow": 3
+   },
+   "told_in": true,
+   "told_out": false
+  },
+  {
+   "entry": 6.9285,
+   "stop": 6.8,
+   "target": 7.1854,
+   "exit": 6.9215,
+   "why": "Schluss",
+   "r": -0.054,
+   "pct": -0.1,
+   "in_k": 3,
+   "out_k": 3,
+   "open": true,
+   "variant": "gap-2-v2-2R",
+   "strategy": "gap",
+   "symbol": "NWL",
+   "in_at": "9:50",
+   "out_at": null,
+   "last": 6.925,
+   "eur": -0.1,
+   "key": "gap-2-v2-2R|NWL",
+   "f": {
+    "k": 3,
+    "gap": 15.57,
+    "rv": 2.23,
+    "mkt": true,
+    "atrp": 3.29,
+    "risk": 1.85,
+    "price": 6.93,
+    "dow": 3
+   },
+   "told_in": false,
+   "told_out": false
+  },
+  {
+   "entry": 6.9285,
+   "stop": 6.8,
+   "target": 7.1854,
+   "exit": 6.9215,
+   "why": "Schluss",
+   "r": -0.054,
+   "pct": -0.1,
+   "in_k": 3,
+   "out_k": 3,
+   "open": true,
+   "variant": "gap-2-v2-2R-ffrueh",
+   "strategy": "gap",
+   "symbol": "NWL",
+   "in_at": "9:50",
+   "out_at": null,
+   "last": 6.925,
+   "eur": -0.1,
+   "key": "gap-2-v2-2R-ffrueh|NWL",
+   "f": {
+    "k": 3,
+    "gap": 15.57,
+    "rv": 2.23,
+    "mkt": true,
+    "atrp": 3.29,
+    "risk": 1.85,
+    "price": 6.93,
+    "dow": 3
+   },
+   "told_in": false,
+   "told_out": false
+  },
+  {
+   "entry": 6.9285,
+   "stop": 6.8,
+   "target": 7.1854,
+   "exit": 6.9215,
+   "why": "Schluss",
+   "r": -0.054,
+   "pct": -0.1,
+   "in_k": 3,
+   "out_k": 3,
+   "open": true,
+   "variant": "gap-2-v2-2R-fv2",
+   "strategy": "gap",
+   "symbol": "NWL",
+   "in_at": "9:50",
+   "out_at": null,
+   "last": 6.925,
+   "eur": -0.1,
+   "key": "gap-2-v2-2R-fv2|NWL",
+   "f": {
+    "k": 3,
+    "gap": 15.57,
+    "rv": 2.23,
+    "mkt": true,
+    "atrp": 3.29,
+    "risk": 1.85,
+    "price": 6.93,
+    "dow": 3
+   },
+   "told_in": false,
+   "told_out": false
+  },
+  {
+   "entry": 6.9285,
+   "stop": 6.8,
+   "target": 7.3139,
+   "exit": 6.9215,
+   "why": "Schluss",
+   "r": -0.054,
+   "pct": -0.1,
+   "in_k": 3,
+   "out_k": 3,
+   "open": true,
+   "variant": "gap-2-v2-3R",
+   "strategy": "gap",
+   "symbol": "NWL",
+   "in_at": "9:50",
+   "out_at": null,
+   "last": 6.925,
+   "eur": -0.1,
+   "key": "gap-2-v2-3R|NWL",
+   "f": {
+    "k": 3,
+    "gap": 15.57,
+    "rv": 2.23,
+    "mkt": true,
+    "atrp": 3.29,
+    "risk": 1.85,
+    "price": 6.93,
+    "dow": 3
+   },
+   "told_in": false,
    "told_out": false
   }
  ]

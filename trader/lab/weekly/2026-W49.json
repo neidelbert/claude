@@ -1,0 +1,121 @@
+{
+  "week": "2026-W49",
+  "from": "2026-11-30",
+  "to": "2026-12-04",
+  "live_days": 5,
+  "trades": 18237,
+  "best": [
+    {
+      "id": "bounce-gapdown3-pct1.5-1R",
+      "label": "Erholung: Lücke nach unten ≥ 3 % · Stopp 1,5 % darunter · Ziel 1R",
+      "eur": 37.74,
+      "n": 99
+    },
+    {
+      "id": "bounce-gapdown3-pct1.5-2R",
+      "label": "Erholung: Lücke nach unten ≥ 3 % · Stopp 1,5 % darunter · Ziel 2R",
+      "eur": 33.4,
+      "n": 99
+    },
+    {
+      "id": "bounce-gapdown3-daylow-1R",
+      "label": "Erholung: Lücke nach unten ≥ 3 % · Stopp Tagestief · Ziel 1R",
+      "eur": 23.88,
+      "n": 99
+    }
+  ],
+  "worst": [
+    {
+      "id": "orb-15-mid-1R-v0",
+      "label": "Opening-Range-Ausbruch 15 Min · Stopp Mitte der Spanne · Ziel 1R",
+      "eur": -202.3,
+      "n": 1171
+    },
+    {
+      "id": "orb-15-mid-1.5R-v0",
+      "label": "Opening-Range-Ausbruch 15 Min · Stopp Mitte der Spanne · Ziel 1,5R",
+      "eur": -191.71,
+      "n": 1171
+    },
+    {
+      "id": "orb-15-mid-2R-v0",
+      "label": "Opening-Range-Ausbruch 15 Min · Stopp Mitte der Spanne · Ziel 2R",
+      "eur": -191.28,
+      "n": 1171
+    }
+  ],
+  "share_positive": 24,
+  "champion": "News-Sprung: Lücke ≥ 4 % · Volumen ≥ 3× · Ziel 2R",
+  "passed": 15,
+  "decisions": {
+    "ja": 0,
+    "nein": 0
+  },
+  "lukas": {
+    "n": 0,
+    "eur": 0.0
+  },
+  "changes": [
+    {
+      "date": "2026-12-01",
+      "kind": "passed",
+      "id": "gap-2-v2-1.5R",
+      "text": "Neu bestanden: News-Sprung: Lücke ≥ 2 % · Volumen ≥ 2× · Ziel 1,5R."
+    },
+    {
+      "date": "2026-12-01",
+      "kind": "passed",
+      "id": "gap-4-v2-1.5R",
+      "text": "Neu bestanden: News-Sprung: Lücke ≥ 4 % · Volumen ≥ 2× · Ziel 1,5R."
+    },
+    {
+      "date": "2026-12-02",
+      "kind": "failed",
+      "id": "bounce-gapdown3-daylow-2R-fv4",
+      "text": "Nicht mehr bestanden: Erholung: Lücke nach unten ≥ 3 % · Stopp Tagestief · Ziel 2R · nur bei Volumen über 4× normal (an den neuen Prüftagen nicht mehr im Plus)."
+    },
+    {
+      "date": "2026-12-02",
+      "kind": "failed",
+      "id": "gap-4-v2-2R",
+      "text": "Nicht mehr bestanden: News-Sprung: Lücke ≥ 4 % · Volumen ≥ 2× · Ziel 2R (an den neuen Prüftagen nicht mehr im Plus)."
+    },
+    {
+      "date": "2026-12-02",
+      "kind": "failed",
+      "id": "gap-4-v2-1.5R",
+      "text": "Nicht mehr bestanden: News-Sprung: Lücke ≥ 4 % · Volumen ≥ 2× · Ziel 1,5R (an den neuen Prüftagen nicht mehr im Plus)."
+    },
+    {
+      "date": "2026-12-02",
+      "kind": "failed",
+      "id": "gap-4-v2-3R",
+      "text": "Nicht mehr bestanden: News-Sprung: Lücke ≥ 4 % · Volumen ≥ 2× · Ziel 3R (an den neuen Prüftagen nicht mehr im Plus)."
+    },
+    {
+      "date": "2026-12-03",
+      "kind": "passed",
+      "id": "gap-4-v2-2R",
+      "text": "Neu bestanden: News-Sprung: Lücke ≥ 4 % · Volumen ≥ 2× · Ziel 2R."
+    },
+    {
+      "date": "2026-12-03",
+      "kind": "passed",
+      "id": "gap-4-v2-1.5R",
+      "text": "Neu bestanden: News-Sprung: Lücke ≥ 4 % · Volumen ≥ 2× · Ziel 1,5R."
+    },
+    {
+      "date": "2026-12-03",
+      "kind": "passed",
+      "id": "gap-4-v2-3R",
+      "text": "Neu bestanden: News-Sprung: Lücke ≥ 4 % · Volumen ≥ 2× · Ziel 3R."
+    },
+    {
+      "date": "2026-12-04",
+      "kind": "passed",
+      "id": "bounce-gapdown3-daylow-2R-ffrueh",
+      "text": "Neu bestanden: Erholung: Lücke nach unten ≥ 3 % · Stopp Tagestief · Ziel 2R · nur bis 12 Uhr ET und Stopp mindestens 0,5 % entfernt."
+    }
+  ],
+  "lesson": "Eine Woche ist sehr kurz. Wichtig ist nicht, ob sie im Plus war, sondern ob die Regeln eingehalten wurden und ob die Top-Varianten auch an neuen Tagen halten, was die Prüftage versprochen haben."
+}

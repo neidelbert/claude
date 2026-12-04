@@ -1,6 +1,6 @@
 # Trader-Übersicht
 
-Stand: Fr 04.12. 11:31 Uhr ET (17:31 Uhr MEZ) · wird bei jedem Lauf neu gebaut.
+Stand: Fr 04.12. 11:41 Uhr ET (17:41 Uhr MEZ) · wird bei jedem Lauf neu gebaut.
 
 NYSE heute: offen (Handelszeit 09:30 bis 16:00 Uhr ET).
 
@@ -10,7 +10,7 @@ NYSE heute: offen (Handelszeit 09:30 bis 16:00 Uhr ET).
 |---|---|---|
 | Morgen-Scan | Fr 04.12. 07:30 Uhr ET (13:30 Uhr MEZ) | OK – 371 Treffer ([Lauf](https://github.com/neidelbert/claude/actions/runs/47300555901)) |
 | ORB-Scan | Fr 04.12. 10:10 Uhr ET (16:10 Uhr MEZ) | OK – 65 Treffer ([Lauf](https://github.com/neidelbert/claude/actions/runs/47300555901)) |
-| Labor live | Fr 04.12. 11:30 Uhr ET (17:30 Uhr MEZ) | OK – 2.489 Trades, 1.863 offen ([Lauf](https://github.com/neidelbert/claude/actions/runs/47318332328)) |
+| Labor live | Fr 04.12. 11:40 Uhr ET (17:40 Uhr MEZ) | OK – 2.662 Trades, 2.004 offen ([Lauf](https://github.com/neidelbert/claude/actions/runs/47318332328)) |
 | Labor | Do 03.12. 16:20 Uhr ET (22:20 Uhr MEZ) | OK – 14 von 80 bestanden ([Lauf](https://github.com/neidelbert/claude/actions/runs/47142155136)) |
 | Preisalarme | noch nie | – |
 | Ticker-Analyse | Do 22.10. 18:34 Uhr ET (00:34 Uhr MESZ) | OK – AAPL: abgelaufen ([Lauf](https://github.com/neidelbert/claude/actions/runs/39865972957)) |
@@ -148,44 +148,44 @@ Meldungen kommen Tage bis Wochen nach dem Handel und nennen nur Betragsspannen.
 - 22.10. 16:11 Uhr ET · [Resideo Announces Expected Q1 Software Update to Honeywell Home Smart Thermostats for Compatibility with Apple HomeView](https://finance.yahoo.com/technology/articles/resideo-announces-expected-q1-software-201100727.html?.tsrc=rss)
 - 22.10. 15:51 Uhr ET · [How much Apple stock does CEO John Ternus actually own?](https://www.thestreet.com/personalities/how-much-apple-stock-does-john-ternus-own?.tsrc=rss)
 
-## Labor live – Fr 04.12.2026, Stand 11:30 Uhr ET
+## Labor live – Fr 04.12.2026, Stand 11:40 Uhr ET
 
-432 Aktien beobachtet · 2.489 Spielgeld-Trades aller Varianten · 1.863 offen
+432 Aktien beobachtet · 2.662 Spielgeld-Trades aller Varianten · 2.004 offen
 
 | Top-Variante | Trades | offen | € bei 100 €/Trade |
 |---|---|---|---|
-| News-Sprung: Lücke ≥ 4 % · Volumen ≥ 3× · Ziel 2R | 2 | 2 | -2,27 € |
-| News-Sprung: Lücke ≥ 4 % · Volumen ≥ 3× · Ziel 3R | 2 | 2 | -2,27 € |
-| News-Sprung: Lücke ≥ 4 % · Volumen ≥ 3× · Ziel 1,5R | 2 | 2 | -2,27 € |
-| Ausbruch 30 Min · nur Top 10 nach Volumen · Stopp Tief der Spanne · Ziel 2R | 2 | 2 | -0,48 € |
-| Opening-Range-Ausbruch 30 Min · Stopp Tief der Spanne · Ziel 2R · nur bei Volumen über 4× normal | 2 | 2 | -0,48 € |
+| News-Sprung: Lücke ≥ 4 % · Volumen ≥ 3× · Ziel 2R | 2 | 2 | -3,05 € |
+| News-Sprung: Lücke ≥ 4 % · Volumen ≥ 3× · Ziel 3R | 2 | 2 | -3,05 € |
+| News-Sprung: Lücke ≥ 4 % · Volumen ≥ 3× · Ziel 1,5R | 2 | 2 | -3,05 € |
+| Ausbruch 30 Min · nur Top 10 nach Volumen · Stopp Tief der Spanne · Ziel 2R | 2 | 2 | -0,55 € |
+| Opening-Range-Ausbruch 30 Min · Stopp Tief der Spanne · Ziel 2R · nur bei Volumen über 4× normal | 2 | 2 | -0,55 € |
 | Ausbruch 30 Min · Volumen ≥ 1,5× · nur wenn der Gesamtmarkt (SPY) im Plus ist · Ziel 2R | 0 | 0 | 0,00 € |
-| Erholung: Lücke nach unten ≥ 3 % · Stopp Tagestief · Ziel 2R | 31 | 30 | 18,49 € |
-| Stocks in Play (Studie): Top 20 nach Startvolumen · Stopp 20 % ATR · Ziel 2R | 12 | 1 | -6,77 € |
+| Erholung: Lücke nach unten ≥ 3 % · Stopp Tagestief · Ziel 2R | 33 | 31 | 25,54 € |
+| Stocks in Play (Studie): Top 20 nach Startvolumen · Stopp 20 % ATR · Ziel 2R | 12 | 1 | -6,81 € |
 | Beste Signale (locker): News-Sprung ≥ 2 %, Volumen ≥ 2×, Schwankung ≥ 2 %, Einstieg bis 10:30 Uhr ET · nur der erste Kandidat des Tages · Ziel 3R | 1 | 0 | -1,39 € |
 
 | Aktie | Regel | Einstieg | Stopp | Ziel | Stand | Ergebnis |
 |---|---|---|---|---|---|---|
-| COHR | Erholung: Lücke nach unten ≥ 3 % | 10:45 244,07 $ | 238,70 $ | 254,82 $ | offen, Kurs 249,60 $ | 2,22 € |
-| MRVL | Erholung: Lücke nach unten ≥ 3 % | 10:45 151,47 $ | 147,83 $ | 158,74 $ | offen, Kurs 153,67 $ | 1,41 € |
-| MU | Erholung: Lücke nach unten ≥ 3 % | 10:45 719,27 $ | 705,63 $ | 746,55 $ | offen, Kurs 730,33 $ | 1,49 € |
-| ON | Erholung: Lücke nach unten ≥ 3 % | 10:45 67,73 $ | 66,69 $ | 69,82 $ | offen, Kurs 68,42 $ | 0,96 € |
-| AMAT | Erholung: Lücke nach unten ≥ 3 % | 10:55 322,18 $ | 318,34 $ | 329,86 $ | offen, Kurs 324,53 $ | 0,68 € |
-| KLAC | Erholung: Lücke nach unten ≥ 3 % | 10:55 145,59 $ | 143,44 $ | 149,90 $ | offen, Kurs 146,23 $ | 0,39 € |
-| LRCX | Erholung: Lücke nach unten ≥ 3 % | 10:55 196,74 $ | 194,10 $ | 202,01 $ | offen, Kurs 198,06 $ | 0,62 € |
-| VSXY | Opening-Range-Ausbruch 30 Min | 10:55 77,37 $ | 72,77 $ | 86,57 $ | offen, Kurs 76,51 $ | -1,16 € |
-| VSXY | Ausbruch 30 Min | 10:55 77,37 $ | 72,77 $ | 86,57 $ | offen, Kurs 76,51 $ | -1,16 € |
-| ASST | Erholung: Lücke nach unten ≥ 3 % | 11:10 10,95 $ | 10,43 $ | 11,99 $ | offen, Kurs 10,89 $ | -0,56 € |
-| NVDA | Erholung: Lücke nach unten ≥ 3 % | 11:10 138,21 $ | 136,51 $ | 141,61 $ | offen, Kurs 138,45 $ | 0,12 € |
-| IBKR | Erholung: Lücke nach unten ≥ 3 % | 11:15 75,86 $ | 74,91 $ | 77,76 $ | offen, Kurs 75,89 $ | -0,01 € |
-| SMCI | Erholung: Lücke nach unten ≥ 3 % | 11:15 24,38 $ | 23,73 $ | 25,69 $ | offen, Kurs 24,52 $ | 0,52 € |
-| ALAB | Erholung: Lücke nach unten ≥ 3 % | 11:20 199,35 $ | 194,00 $ | 210,05 $ | offen, Kurs 200,63 $ | 0,59 € |
-| CRWV | Erholung: Lücke nach unten ≥ 3 % | 11:20 48,52 $ | 46,98 $ | 51,61 $ | offen, Kurs 48,59 $ | 0,09 € |
-| FCEL | Erholung: Lücke nach unten ≥ 3 % | 11:25 10,60 $ | 10,29 $ | 11,21 $ | offen, Kurs 10,65 $ | 0,47 € |
-| INTC | Erholung: Lücke nach unten ≥ 3 % | 11:25 58,78 $ | 57,68 $ | 60,97 $ | offen, Kurs 58,94 $ | 0,21 € |
-| TXN | Erholung: Lücke nach unten ≥ 3 % | 11:25 285,22 $ | 282,01 $ | 291,64 $ | offen, Kurs 285,88 $ | 0,18 € |
-| AMD | Erholung: Lücke nach unten ≥ 3 % | 11:30 450,58 $ | 441,35 $ | 469,04 $ | offen, Kurs 450,36 $ | -0,10 € |
-| RIOT | Erholung: Lücke nach unten ≥ 3 % | 11:30 19,09 $ | 18,38 $ | 20,50 $ | offen, Kurs 19,08 $ | -0,10 € |
+| MU | Erholung: Lücke nach unten ≥ 3 % | 10:45 719,27 $ | 705,63 $ | 746,55 $ | offen, Kurs 729,70 $ | 1,40 € |
+| ON | Erholung: Lücke nach unten ≥ 3 % | 10:45 67,73 $ | 66,69 $ | 69,82 $ | offen, Kurs 68,30 $ | 0,79 € |
+| AMAT | Erholung: Lücke nach unten ≥ 3 % | 10:55 322,18 $ | 318,34 $ | 329,86 $ | offen, Kurs 325,37 $ | 0,94 € |
+| KLAC | Erholung: Lücke nach unten ≥ 3 % | 10:55 145,59 $ | 143,44 $ | 149,90 $ | offen, Kurs 146,44 $ | 0,53 € |
+| LRCX | Erholung: Lücke nach unten ≥ 3 % | 10:55 196,74 $ | 194,10 $ | 202,01 $ | offen, Kurs 198,49 $ | 0,84 € |
+| VSXY | Opening-Range-Ausbruch 30 Min | 10:55 77,37 $ | 72,77 $ | 86,57 $ | offen, Kurs 76,48 $ | -1,20 € |
+| VSXY | Ausbruch 30 Min | 10:55 77,37 $ | 72,77 $ | 86,57 $ | offen, Kurs 76,48 $ | -1,20 € |
+| ASST | Erholung: Lücke nach unten ≥ 3 % | 11:10 10,95 $ | 10,43 $ | 11,99 $ | offen, Kurs 10,81 $ | -1,33 € |
+| NVDA | Erholung: Lücke nach unten ≥ 3 % | 11:10 138,21 $ | 136,51 $ | 141,61 $ | offen, Kurs 138,78 $ | 0,36 € |
+| IBKR | Erholung: Lücke nach unten ≥ 3 % | 11:15 75,86 $ | 74,91 $ | 77,76 $ | offen, Kurs 75,75 $ | -0,19 € |
+| SMCI | Erholung: Lücke nach unten ≥ 3 % | 11:15 24,38 $ | 23,73 $ | 25,69 $ | offen, Kurs 24,64 $ | 1,03 € |
+| ALAB | Erholung: Lücke nach unten ≥ 3 % | 11:20 199,35 $ | 194,00 $ | 210,05 $ | offen, Kurs 201,63 $ | 1,09 € |
+| CRWV | Erholung: Lücke nach unten ≥ 3 % | 11:20 48,52 $ | 46,98 $ | 51,61 $ | offen, Kurs 48,77 $ | 0,46 € |
+| FCEL | Erholung: Lücke nach unten ≥ 3 % | 11:25 10,60 $ | 10,29 $ | 11,21 $ | offen, Kurs 10,57 $ | -0,29 € |
+| INTC | Erholung: Lücke nach unten ≥ 3 % | 11:25 58,78 $ | 57,68 $ | 60,97 $ | offen, Kurs 59,33 $ | 0,89 € |
+| TXN | Erholung: Lücke nach unten ≥ 3 % | 11:25 285,22 $ | 282,01 $ | 291,64 $ | offen, Kurs 285,62 $ | 0,09 € |
+| AMD | Erholung: Lücke nach unten ≥ 3 % | 11:30 450,58 $ | 441,35 $ | 469,04 $ | offen, Kurs 452,04 $ | 0,27 € |
+| RIOT | Erholung: Lücke nach unten ≥ 3 % | 11:30 19,09 $ | 18,38 $ | 20,50 $ | offen, Kurs 19,19 $ | 0,49 € |
+| SFNC | Erholung: Lücke nach unten ≥ 3 % | 11:35 20,65 $ | 20,56 $ | 20,82 $ | offen, Kurs 20,64 $ | -0,08 € |
+| TSM | Erholung: Lücke nach unten ≥ 3 % | 11:40 360,01 $ | 356,34 $ | 367,35 $ | offen, Kurs 359,83 $ | -0,10 € |
 
 ## Labor (Testphase, Spielgeld ohne Limit)
 

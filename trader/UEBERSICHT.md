@@ -1,14 +1,14 @@
 # Trader-Übersicht
 
-Stand: Do 03.12. 16:22 Uhr ET (22:22 Uhr MEZ) · wird bei jedem Lauf neu gebaut.
+Stand: Fr 04.12. 07:32 Uhr ET (13:32 Uhr MEZ) · wird bei jedem Lauf neu gebaut.
 
-NYSE heute: geschlossen (Handelszeit 09:30 bis 16:00 Uhr ET).
+NYSE heute: vor der Eröffnung (Handelszeit 09:30 bis 16:00 Uhr ET).
 
 ## Systemstatus
 
 | Teil | Letzter Lauf | Ergebnis |
 |---|---|---|
-| Morgen-Scan | Do 03.12. 07:30 Uhr ET (13:30 Uhr MEZ) | OK – 368 Treffer ([Lauf](https://github.com/neidelbert/claude/actions/runs/47037011560)) |
+| Morgen-Scan | Fr 04.12. 07:30 Uhr ET (13:30 Uhr MEZ) | OK – 371 Treffer ([Lauf](https://github.com/neidelbert/claude/actions/runs/47300555901)) |
 | ORB-Scan | Do 03.12. 10:10 Uhr ET (16:10 Uhr MEZ) | OK – 114 Treffer ([Lauf](https://github.com/neidelbert/claude/actions/runs/47128976612)) |
 | Labor live | Do 03.12. 16:00 Uhr ET (22:00 Uhr MEZ) | OK – Tagesbilanz: 4.845 Trades ([Lauf](https://github.com/neidelbert/claude/actions/runs/47142155136)) |
 | Labor | Do 03.12. 16:20 Uhr ET (22:20 Uhr MEZ) | OK – 14 von 80 bestanden ([Lauf](https://github.com/neidelbert/claude/actions/runs/47142155136)) |
@@ -18,44 +18,44 @@ NYSE heute: geschlossen (Handelszeit 09:30 bis 16:00 Uhr ET).
 
 Zeitplan (Mo–Fr, an Handelstagen): Morgen-Scan ab ca. 8:00 Uhr ET, ORB-Scan ab ca. 10:15 Uhr ET, Labor live und Preisalarme alle 10 Minuten während der Handelszeit, Tagesbilanz nach Schluss, Labor-Rangliste nach Börsenschluss (ab ca. 16:20 Uhr ET).
 
-## Morgen-Scan – Schlusskurse vom Mi 02.12.2026
+## Morgen-Scan – Schlusskurse vom Do 03.12.2026
 
-5.922 Aktien in der Liste · 5.922 Charts geladen · 1.468 liquide (ab 5 $ und 1.000.000 Aktien) · 1.462 gescannt · **368 passen zu einer Regel**
+5.913 Aktien in der Liste · 5.913 Charts geladen · 1.474 liquide (ab 5 $ und 1.000.000 Aktien) · 1.473 gescannt · **371 passen zu einer Regel**
 
 | Regel | Anzahl | Meistgehandelt |
 |---|---|---|
-| `breakout_20d` | 186 | TSLA, PLTR, PANW, RKT, AMGN, DIS, CBRS, PG |
-| `bull_flag` | 21 | INSM, VIK, KYMR, CHKP, BILL, DBX, ACM, CBRL |
-| `reclaim_ma20` | 136 | LLY, COST, TMO, HOOD, MCD, DASH, SU, CVS |
-| `oversold` | 25 | NOW, WSM, CTVA, NTNX, ACIW, HIMS, EMBJ, CBSH |
-| `oversold_bounce` | 14 | HALO, EMBJ, CLMT, CAI, SNEX, CVI, GNW, GPRE |
+| `breakout_20d` | 216 | TSLA, PANW, INTC, CRWD, NET, IBM, CSCO, DELL |
+| `bull_flag` | 16 | INSM, VIK, PDD, KYMR, BILL, MOD, DBX, SNY |
+| `reclaim_ma20` | 94 | AMD, TSM, NBIS, LRCX, TXN, ACN, ARM, QCOM |
+| `oversold` | 47 | SNDK, MSTR, NOW, CRCL, VSXY, HRL, WSM, ASST |
+| `oversold_bounce` | 14 | WSM, CTVA, NTNX, HIMS, RSI, ACIW, SNEX, CDP |
 
 **Die 20 meistgehandelten Treffer** (Kurs × Umsatz):
 
 | Ticker | Kurs | RSI | Regeln |
 |---|---|---|---|
-| TSLA | 424,59 $ | 62,5 | `breakout_20d` |
-| LLY | 1.410,55 $ | 58,6 | `reclaim_ma20` |
-| PLTR | 183,84 $ | 58,4 | `breakout_20d` |
-| COST | 1.090,29 $ | 60,1 | `reclaim_ma20` |
-| PANW | 404,58 $ | 64,6 | `breakout_20d` |
-| RKT | 15,58 $ | 65,8 | `breakout_20d` |
-| AMGN | 482,40 $ | 62,7 | `breakout_20d` |
-| DIS | 131,35 $ | 75,4 | `breakout_20d` |
-| CBRS | 122,29 $ | 58,1 | `breakout_20d` |
-| TMO | 702,50 $ | 55,0 | `reclaim_ma20` |
-| INSM | 170,60 $ | 82,6 | `bull_flag` |
-| PG | 174,32 $ | 66,8 | `breakout_20d` |
-| ARGX | 1.145,67 $ | 78,3 | `breakout_20d` |
-| NOW | 90,04 $ | 29,3 | `oversold` |
-| HOOD | 75,42 $ | 45,6 | `reclaim_ma20` |
-| PWR | 679,75 $ | 61,7 | `breakout_20d` |
-| REGN | 998,61 $ | 66,3 | `breakout_20d` |
-| MCD | 278,60 $ | 58,7 | `reclaim_ma20` |
-| GTLB | 53,71 $ | 66,4 | `breakout_20d` |
-| DASH | 175,69 $ | 52,1 | `reclaim_ma20` |
+| SNDK | 94,39 $ | 28,9 | `oversold` |
+| AMD | 490,43 $ | 50,9 | `reclaim_ma20` |
+| TSLA | 424,76 $ | 62,9 | `breakout_20d` |
+| PANW | 461,91 $ | 74,2 | `breakout_20d` |
+| MSTR | 70,96 $ | 27,2 | `oversold` |
+| INTC | 63,06 $ | 47,7 | `breakout_20d` |
+| CRWD | 271,62 $ | 65,5 | `breakout_20d` |
+| NET | 373,65 $ | 67,7 | `breakout_20d` |
+| IBM | 274,67 $ | 72,1 | `breakout_20d` |
+| TSM | 376,05 $ | 48,7 | `reclaim_ma20` |
+| CSCO | 109,06 $ | 62,1 | `breakout_20d` |
+| NBIS | 114,85 $ | 46,9 | `reclaim_ma20` |
+| DELL | 376,18 $ | 52,1 | `breakout_20d` |
+| LRCX | 210,94 $ | 47,1 | `reclaim_ma20` |
+| NOW | 87,75 $ | 27,5 | `oversold` |
+| GEV | 841,39 $ | 54,9 | `breakout_20d` |
+| ZS | 302,75 $ | 78,2 | `breakout_20d` |
+| INSM | 170,50 $ | 82,4 | `bull_flag` |
+| BIIB | 308,25 $ | 76,8 | `breakout_20d` |
+| FTNT | 164,58 $ | 67,6 | `breakout_20d` |
 
-Alle 368 Treffer: [watchlist.json](watchlist.json)
+Alle 371 Treffer: [watchlist.json](watchlist.json)
 
 ## ORB-Scan – 2026-12-03 10:10 ET
 
@@ -100,33 +100,33 @@ Ein späterer Treffer liegt näher am aktuellen Kurs.
 
 ## News zu den ersten 10 Treffern (letzte 24 Stunden, nur neue)
 
-Bewegung seit gestern: **AMGN +3,38 %** · **CBRS +4,73 %** · COST +1,23 % · DIS +0,28 % · LLY +2,44 % · PANW +1,76 % · PLTR +1,82 % · **RKT +3,38 %** · **TMO +3,77 %** · TSLA +0,03 %
+Bewegung seit gestern: **AMD +7,14 %** · **CRWD +13,53 %** · **IBM +8,71 %** · **INTC +4,23 %** · **MSTR -15,49 %** · **NET +13,23 %** · **PANW +14,17 %** · **SNDK +12,27 %** · TSLA +0,04 % · TSM +1,47 %
 
-- 03.12. 07:03 Uhr ET · **PANW** · [Quantum, security stocks rally as crypto shares sink on encryption warning](https://finance.yahoo.com/technology/ai/articles/quantum-security-stocks-rally-crypto-120347180.html?.tsrc=rss)
-- 03.12. 06:51 Uhr ET · **PANW** · [Why Is Palo Alto Networks Stock Surging Today?](https://investorshub.advfn.com/market-news/article/41175/why-is-palo-alto-networks-stock-surging-today?.tsrc=rss)
-- 03.12. 06:50 Uhr ET · **DIS** · [Own Disney by Dec. 16 to Qualify for Its Semiannual Dividend. Here's How Many Shares You'd Need for $5,000 in Yearly Dividends.](https://www.fool.com/investing/2026/12/03/own-disney-dec-16-qualify-semiannual-dividend-how-many-shares-need-usd5000-yearly-dividends/?.tsrc=rss) · capital
-- 03.12. 06:42 Uhr ET · **RKT** · [Why Wealthy Investors Own 500 Individual Stocks Instead of an S&P 500 Fund: The Losers Erase the Tax Bill on the Winners](https://247wallst.com/personal-finance/2026/12/03/why-wealthy-investors-own-500-individual-stocks-instead-of-an-sp-500-fund-the-losers-erase-the-tax-bill-on-the-winners/?.tsrc=rss) · capital
-- 03.12. 06:36 Uhr ET · **LLY** · [Podcast: What’s next for the obesity sector in 2027?](https://www.pharmaceutical-technology.com/features/podcast-whats-next-for-the-obesity-sector-in-2027/?.tsrc=rss) · earnings
-- 03.12. 06:36 Uhr ET · **TSLA** · [Energy Transition Update - Noon Energy Unveils Breakthrough 100-Hour Storage System](https://finance.yahoo.com/energy/articles/energy-transition-noon-energy-unveils-113656509.html?.tsrc=rss)
-- 03.12. 06:30 Uhr ET · **TSLA** · [Tesla Stocks Slip 1.15% as Terafab Chip Plant Faces Delays](https://finance.yahoo.com/markets/stocks/articles/tesla-stocks-slip-1-15-113009911.html?.tsrc=rss)
-- 03.12. 06:22 Uhr ET · **COST** · [MAMA to Report Q3 Earnings: What to Expect From the Stock?](https://finance.yahoo.com/markets/stocks/articles/mama-report-q3-earnings-expect-112200493.html?.tsrc=rss) · earnings
-- 03.12. 06:20 Uhr ET · **TSLA** · [Musk Says “RAM Is Super Expensive,” So Tesla Cut Its Next Chip’s Memory 25%. What It Means for Micron](https://www.tikr.com/blog/musk-says-ram-is-super-expensive-so-tesla-cut-its-next-chips-memory-25-what-it-means-for-micron?ref=yahoofinance&tlnk=yf-261203-w4hj8pg2&.tsrc=rss)
-- 03.12. 06:15 Uhr ET · **TSLA** · [Tesla's Expensive Stock Means SpaceX Risks Overpaying in Merger](https://finance.yahoo.com/markets/stocks/articles/tesla-expensive-stock-means-spacex-111535069.html?.tsrc=rss) · deal
-- 03.12. 06:11 Uhr ET · **LLY** · [Novo Nordisk Secures FDA Approval for Higher-Dose 25 mg Ozempic Tablet](https://investorshub.advfn.com/market-news/article/41154/novo-nordisk-secures-fda-approval-for-higher-dose-25-mg-ozempic-tablet?.tsrc=rss) · regulatory
-- 03.12. 06:09 Uhr ET · **PANW** · [CrowdStrike, Rigetti, IonQ and D-Wave Stocks Soar as Tech Companies Back New Cybersecurity Standards](https://finance.yahoo.com/technology/articles/crowdstrike-rigetti-ionq-d-wave-110958242.html?.tsrc=rss)
-- 03.12. 05:50 Uhr ET · **TSLA** · [SpaceX Is Trading Around Its $135 IPO Price. Here’s What a $5,000 Investment Could Be Worth By 2027.](https://www.fool.com/investing/2026/12/03/spacex-is-trading-around-its-usd135-ipo-price-here-s-what-a-usd5-000-investment-could-be-worth-by-2027/?.tsrc=rss) · deal
-- 03.12. 05:25 Uhr ET · **PANW** · [The NSA just issued a chilling security warning. CrowdStrike, Cloudflare and Palo Alto Networks stocks are soaring](https://finance.yahoo.com/markets/article/the-nsa-just-issued-a-chilling-security-warning-crowdstrike-cloudflare-and-palo-alto-networks-stocks-are-soaring-102536720.html?.tsrc=rss)
-- 03.12. 05:15 Uhr ET · **TSLA** · [A Decade of Mergers Offer a Troubling Preview for SpaceX and Tesla](https://finance.yahoo.com/m/e3df6451-b247-31ff-bd1d-50d688f44eb4/a-decade-of-mergers-offer-a.html?.tsrc=rss) · analyst
-- 03.12. 05:11 Uhr ET · **LLY** · [Eli Lilly's Neuroscience Portfolio Provides Growing Top-Line Support](https://finance.yahoo.com/healthcare/articles/eli-lillys-neuroscience-portfolio-provides-101100802.html?.tsrc=rss)
-- 03.12. 05:10 Uhr ET · **TSLA** · [Elon Musk just perfectly explained why bitcoin prices have plunged](https://finance.yahoo.com/markets/crypto/article/elon-musk-just-perfectly-explained-why-bitcoin-prices-have-plunged-101006041.html?.tsrc=rss)
-- 03.12. 05:05 Uhr ET · **TSLA** · [If SpaceX and Tesla Strike a Year-End Merger Deal, Here's What a $10,000 Investment in the $3.5 Trillion Combined Company Could Be Worth by 2030](https://www.fool.com/investing/2026/12/03/if-spacex-tesla-year-end-merger-deal-what-usd10-000-investment-in-combined-company-worth-2030/?.tsrc=rss) · deal
-- 03.12. 04:50 Uhr ET · **TSLA** · [Tesla Soars 12% in a Week as CLSA Says It and SpaceX Are “Speeding Towards a Merger”](https://www.tikr.com/blog/tesla-soars-12-in-a-week-as-clsa-says-it-and-spacex-are-speeding-towards-a-merger?ref=yahoofinance&tlnk=yf-261203-5pp4fr9f&.tsrc=rss) · analyst, deal
-- 03.12. 04:15 Uhr ET · **CBRS** · [3 Founder Run Stocks With Revenue Growth Up To 48%](https://finance.yahoo.com/markets/stocks/articles/3-founder-run-stocks-revenue-091551590.html?.tsrc=rss)
-- 03.12. 04:11 Uhr ET · **PANW** · [CrowdStrike Calls Zscaler “Immediately Accretive” to Free Cash Flow per Share. Stock Pay Tells a Different Story](https://www.tikr.com/blog/crowdstrike-calls-zscaler-immediately-accretive-to-free-cash-flow-per-share-stock-pay-tells-a-different-story?ref=yahoofinance&tlnk=yf-261203-wrcr3m78&.tsrc=rss) · deal, people
-- 03.12. 04:04 Uhr ET · **TSLA** · [Update: Market Chatter: Tesla, SpaceX Joint Venture Terafab Faces Delays to Kickstart Chip Manufacturing](https://finance.yahoo.com/technology/ai/articles/market-chatter-tesla-spacex-joint-090446796.html?.tsrc=rss)
-- 03.12. 03:14 Uhr ET · **AMGN** · [Stock Market News for Dec 3, 2026](https://finance.yahoo.com/markets/stocks/articles/stock-market-news-dec-3-081400488.html?.tsrc=rss)
-- 03.12. 03:01 Uhr ET · **PLTR** · [Cathie Wood’s ARK Invest Sells Fintech Stock That Is Up 21% This Quarter, Trims NVDA, CRWD, PLTR Stakes](https://stocktwits.com/news-articles/markets/equity/cathie-wood-s-ark-invest-sells-fintech-stock-that-is-up-21-this-quarter-trims-nvda-crwd-pltr-stakes/cN55SOTR9qV?.tsrc=rss)
-- 03.12. 01:16 Uhr ET · **COST** · [Michael Burry Is Shorting Coca-Cola on Expectation of “Measly Returns.” Its Price/Mix Growth Is Already Slowing](https://www.tikr.com/blog/michael-burry-is-shorting-coca-cola-on-expectation-of-measly-returns-its-price-mix-growth-is-already-slowing?ref=yahoofinance&tlnk=yf-261203-m5r9vvp5&.tsrc=rss) · earnings
+- 04.12. 07:13 Uhr ET · **TSLA** · [Tesla’s Model 3 Was The Highest-Registered Car In The UK In November – But Chinese Automakers Keep Pressure On](https://stocktwits.com/news-articles/markets/equity/tesla-model-3-was-the-highest-registered-car-in-the-uk-in-november-but-chinese-automakers-keep-pressure-on/cN54wEwR9rH?.tsrc=rss)
+- 04.12. 07:12 Uhr ET · **TSLA** · [SpaceX Stocks Move Lower as ARK Adds Shares Ahead of Tesla Meeting](https://finance.yahoo.com/markets/stocks/articles/spacex-stocks-move-lower-ark-121258283.html?.tsrc=rss)
+- 04.12. 07:12 Uhr ET · **MSTR** · [Strategy Stocks Plunge 14.92% as Bitcoin Sinks to a Two-Year Low on Encryption Fears](https://finance.yahoo.com/markets/stocks/articles/strategy-stocks-plunge-14-92-121239898.html?.tsrc=rss)
+- 04.12. 07:12 Uhr ET · **CRWD** · [Dow Jones Futures Rise But Techs Tumble As OpenAI News Hit Anthropic, Nvidia, Other AI Stocks](https://finance.yahoo.com/m/5f57383d-d872-3c97-b1dd-a5bcf9a1aa43/dow-jones-futures-rise-but.html?.tsrc=rss) · macro
+- 04.12. 07:12 Uhr ET · **NET** · [Microsoft Stocks Fall 1.9% Despite Snowflake's Multi-Billion-Dollar Azure Commitment](https://finance.yahoo.com/markets/stocks/articles/microsoft-stocks-fall-1-9-121229448.html?.tsrc=rss) · deal
+- 04.12. 07:12 Uhr ET · **CRWD** · [Zscaler Stocks Jump 11.56% as Security Rally Lifts Its CrowdStrike Deal Value](https://finance.yahoo.com/markets/stocks/articles/zscaler-stocks-jump-11-56-121216012.html?.tsrc=rss) · deal
+- 04.12. 07:11 Uhr ET · **NET** · [Cloudflare Stocks Jump 11.54% After Joining Big Tech's Post-Quantum Call](https://finance.yahoo.com/markets/stocks/articles/cloudflare-stocks-jump-11-54-121124434.html?.tsrc=rss) · people
+- 04.12. 07:10 Uhr ET · **NET** · [Does Cloudflare Stock's Run Still Make Sense Now?](https://www.trefis.com/stock/net/articles/631340/does-cloudflare-stock-s-run-still-make-sense-now/2026-12-04?.tsrc=rss)
+- 04.12. 07:10 Uhr ET · **TSLA** · [Tesla Stocks Move Lower Before Shareholder Vote With No SpaceX Deal on Ballot](https://finance.yahoo.com/markets/stocks/articles/tesla-stocks-move-lower-shareholder-121036053.html?.tsrc=rss) · deal
+- 04.12. 07:10 Uhr ET · **TSLA** · [Elon Musk addresses a growing fear among Bitcoin investors](https://finance.yahoo.com/markets/crypto/articles/elon-musk-addresses-growing-fear-121008206.html?.tsrc=rss)
+- 04.12. 07:06 Uhr ET · **MSTR** · [Robinhood Stocks Fall 4.51% After Paring an Early 11% Crypto-Driven Drop](https://finance.yahoo.com/markets/stocks/articles/robinhood-stocks-fall-4-51-120645167.html?.tsrc=rss)
+- 04.12. 07:05 Uhr ET · **SNDK** · [OpenAI Revenue Report Revives Artificial Intelligence Fears; AI Stocks Fall](https://finance.yahoo.com/m/efed5da5-0a61-3c28-b0f3-42ca1bd67437/openai-revenue-report-revives.html?.tsrc=rss)
+- 04.12. 07:03 Uhr ET · **TSLA** · [Bank of America weighs in on Tesla and SpaceX merger talks](https://www.thestreet.com/investing/stocks/bank-of-america-weighs-in-on-tesla-and-spacex-merger-talks?.tsrc=rss) · deal
+- 04.12. 07:02 Uhr ET · **TSM** · [Here's how TSMC's expansion is going in north Phoenix](https://www.azcentral.com/videos/money/business/tech/2026/12/04/update-taiwan-semiconductor-manufacturing-company-expansion-phoenix/93060202007/?.tsrc=rss)
+- 04.12. 07:00 Uhr ET · **NET** · [Why 8 tech rivals just issued the same encryption warning](https://finance.yahoo.com/video/why-8-tech-rivals-just-120000800.html?.tsrc=rss)
+- 04.12. 06:50 Uhr ET · **MSTR** · [Missouri S&T and NuScale Power to Collaborate in the Pursuit of Advancing Nuclear Research and Workforce Training](https://finance.yahoo.com/energy/articles/missouri-t-nuscale-power-collaborate-115000370.html?.tsrc=rss)
+- 04.12. 06:47 Uhr ET · **INTC** · [Does Intel's Server Boom Outweigh Its PC Slump?](https://www.trefis.com/stock/intc/articles/631348/does-intel-s-server-boom-outweigh-its-pc-slump/2026-12-04?.tsrc=rss)
+- 04.12. 06:44 Uhr ET · **TSLA** · [Tesla Shareholders Re-Elect Three Directors and Approve Executive Compensation at Annual Meeting](https://investorshub.advfn.com/market-news/article/41284/tesla-shareholders-re-elect-three-directors-and-approve-executive-compensation-at-annual-meeting?.tsrc=rss) · people
+- 04.12. 06:43 Uhr ET · **TSLA** · [Tesla At $425 Prices In Four Centuries Of Profit](https://www.trefis.com/stock/tsla/articles/631307/tesla-at-425-prices-in-four-centuries-of-profit/2026-12-04?.tsrc=rss) · deal
+- 04.12. 06:40 Uhr ET · **AMD** · [AI Chips Update - Enhancing AI Safety: ALICE and NVIDIA Collaborate on Datasets](https://finance.yahoo.com/technology/ai/articles/ai-chips-enhancing-ai-safety-114026456.html?.tsrc=rss)
+- 04.12. 06:38 Uhr ET · **NET** · [Cathie Wood buys $36.7 million worth of crypto dip](https://www.thestreet.com/crypto/investing/cathie-wood-buys-36-7-million-worth-of-crypto-dip?.tsrc=rss) · people
+- 04.12. 06:33 Uhr ET · **MSTR** · [Bitcoin Nears $50K, Hits Over 2-Year Low As Quantum Fears, Metaplanet Sale Plan Trigger $3B In Liquidations](https://stocktwits.com/news-articles/markets/cryptocurrency/bitcoin-price-50k-quantum-fears-metaplanet-btc-sale-liquidations/cN54H2xR9rM?.tsrc=rss)
+- 04.12. 06:29 Uhr ET · **TSLA** · [Tesla Stock Flashes Signal That Preceded a 12% Rally(edit1)](https://finance.yahoo.com/markets/stocks/articles/tesla-stock-flashes-signal-preceded-112925351.html?.tsrc=rss)
+- 04.12. 06:28 Uhr ET · **AMD** · [Anthropic Stock Will Join the Nasdaq 100 Early. There’s More Good News.](https://finance.yahoo.com/m/61368f56-8916-3e60-b060-beb7c4056e0d/anthropic-stock-will-join-the.html?.tsrc=rss)
+- 04.12. 06:25 Uhr ET · **AMD** · [Nvidia, AMD and Micron stocks tumble as a new AI fear grips Wall Street](https://finance.yahoo.com/technology/ai/articles/nvidia-amd-micron-stocks-tumble-112516509.html?.tsrc=rss)
 
 ## Pelosi-Tracker (pelosi)
 

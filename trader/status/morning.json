@@ -1,24 +1,24 @@
 {
   "part": "morning",
   "ok": true,
-  "summary": "371 Treffer",
-  "ran_at": "2026-12-04T12:30:20Z",
-  "date_et": "2026-12-04",
+  "summary": "342 Treffer",
+  "ran_at": "2026-12-07T12:30:20Z",
+  "date_et": "2026-12-07",
   "steps": [
     {
       "name": "Aktienliste",
       "ok": true,
-      "detail": "neu geladen: 5.913 Aktien"
+      "detail": "vom Fr 04.12.2026"
     },
     {
       "name": "Daily-Scan",
       "ok": true,
-      "detail": "5.913 von 5.913 Charts geladen, 1.473 gescannt, 371 Treffer"
+      "detail": "5.913 von 5.913 Charts geladen, 1.377 gescannt, 342 Treffer"
     },
     {
       "name": "News",
       "ok": true,
-      "detail": "132 neue Meldungen zu 10 Tickern"
+      "detail": "70 neue Meldungen zu 10 Tickern"
     },
     {
       "name": "Pelosi-Tracker",
@@ -29,645 +29,144 @@
   "data": {
     "universe_date": "2026-12-04",
     "daily": {
-      "as_of": "2026-12-03 close",
+      "as_of": "2026-12-04 close",
       "universe": 5913,
       "fetched": 5913,
-      "liquid": 1474,
-      "scanned": 1473,
+      "liquid": 1379,
+      "scanned": 1377,
       "failed": 0,
-      "hits": 371,
+      "hits": 342,
       "per_setup": {
-        "breakout_20d": 216,
-        "bull_flag": 16,
-        "reclaim_ma20": 94,
+        "breakout_20d": 184,
+        "bull_flag": 36,
+        "reclaim_ma20": 80,
         "oversold": 47,
-        "oversold_bounce": 14
+        "oversold_bounce": 15
       }
     },
     "news": {
       "tickers": [
-        "SNDK",
-        "AMD",
-        "TSLA",
+        "MSFT",
         "PANW",
         "MSTR",
-        "INTC",
-        "CRWD",
+        "LLY",
+        "CSCO",
         "NET",
-        "IBM",
-        "TSM"
+        "BRK.B",
+        "CRM",
+        "FTNT",
+        "COIN"
       ],
       "items": [
         {
-          "id": "rss:ac5a7983-5683-349b-8a59-9022083a9ac6",
+          "id": "rss:a8bd1137-319b-460c-88fe-bc9b8714ca10",
           "source": "Yahoo Finance",
           "kind": "headline",
-          "ticker": "TSLA",
-          "title": "Tesla’s Model 3 Was The Highest-Registered Car In The UK In November – But Chinese Automakers Keep Pressure On",
-          "summary": "Tesla’s UK registrations rose 37.5% in November, while Geely’s surged 589% and Chery recorded a 190.9% increase",
-          "link": "https://stocktwits.com/news-articles/markets/equity/tesla-model-3-was-the-highest-registered-car-in-the-uk-in-november-but-chinese-automakers-keep-pressure-on/cN54wEwR9rH?.tsrc=rss",
-          "time": "2026-12-04T12:13:30+00:00",
+          "ticker": "MSFT",
+          "title": "Is Apple the new Coca-Cola? Wall Street analyst gives tech stock a surprising new label.",
+          "summary": "Apple as the safehaven trade.",
+          "link": "https://finance.yahoo.com/markets/stocks/article/is-apple-the-new-coca-cola-wall-street-analyst-gives-tech-stock-a-surprising-new-label-122250096.html?.tsrc=rss",
+          "time": "2026-12-07T12:22:50+00:00",
           "touches": [
-            "TSLA"
+            "MSFT"
           ],
           "tags": [],
           "new": true
         },
         {
-          "id": "rss:3ad81c8c-da87-3621-b7e7-bd92abbe532b",
+          "id": "rss:6d86c8a2-3a91-30aa-b93b-e27e26666815",
           "source": "Yahoo Finance",
           "kind": "headline",
-          "ticker": "TSLA",
-          "title": "SpaceX Stocks Move Lower as ARK Adds Shares Ahead of Tesla Meeting",
-          "summary": "Cathie Wood's ARKW bought 24,458 SpaceX shares while trimming Tesla, as both boards weigh a combination with no terms public.",
-          "link": "https://finance.yahoo.com/markets/stocks/articles/spacex-stocks-move-lower-ark-121258283.html?.tsrc=rss",
-          "time": "2026-12-04T12:12:58+00:00",
+          "ticker": "MSFT",
+          "title": "Microsoft Stock Just Had Its Worst Week Since 2020 as Nadella Posts AI Essay",
+          "summary": "Satya Nadella says cheaper intelligence will get used more, but that same idea could squeeze what Microsoft earns on every AI task. One number from Copilot may reveal which side of the argument is winning.",
+          "link": "https://247wallst.com/investing/2026/12/07/microsoft-stock-just-had-its-worst-week-since-2020-as-nadella-posts-ai-essay/?.tsrc=rss",
+          "time": "2026-12-07T12:22:40+00:00",
           "touches": [
-            "TSLA"
+            "MSFT"
           ],
           "tags": [],
           "new": true
         },
         {
-          "id": "rss:270f5b12-95e4-3492-8989-5e1478a38362",
+          "id": "rss:d3c9bdc6-8869-320c-9958-c409bc8e9329",
           "source": "Yahoo Finance",
           "kind": "headline",
-          "ticker": "MSTR",
-          "title": "Strategy Stocks Plunge 14.92% as Bitcoin Sinks to a Two-Year Low on Encryption Fears",
-          "summary": "Bitcoin fell below $53,000 after the NSA warning, pushing Strategy's 852,500 coins further below their $75,424 average cost.",
-          "link": "https://finance.yahoo.com/markets/stocks/articles/strategy-stocks-plunge-14-92-121239898.html?.tsrc=rss",
-          "time": "2026-12-04T12:12:39+00:00",
+          "ticker": "MSFT",
+          "title": "Canarys Automations Ltd (NSE:CANARYS) (Q2 2027) Earnings Call Highlights: AI-Driven Margin ...",
+          "summary": "AI-generated: Canarys Automations Ltd (NSE:CANARYS) targets 30-40% revenue growth over the next 2-3 years through AI and cloud solutions, even as elevated receivables and low EBITDA margins weigh on near-term",
+          "link": "https://finance.yahoo.com/technology/ai/articles/canarys-automations-ltd-nse-canarys-122018761.html?.tsrc=rss",
+          "time": "2026-12-07T12:20:18+00:00",
           "touches": [
-            "MSTR"
-          ],
-          "tags": [],
-          "new": true
-        },
-        {
-          "id": "rss:5f57383d-d872-3c97-b1dd-a5bcf9a1aa43",
-          "source": "Yahoo Finance",
-          "kind": "headline",
-          "ticker": "CRWD",
-          "title": "Dow Jones Futures Rise But Techs Tumble As OpenAI News Hit Anthropic, Nvidia, Other AI Stocks",
-          "summary": "Tech futures tumble as OpenAI news hits Anthropic, Nvidia on renewed AI fears. The jobs report looms.",
-          "link": "https://finance.yahoo.com/m/5f57383d-d872-3c97-b1dd-a5bcf9a1aa43/dow-jones-futures-rise-but.html?.tsrc=rss",
-          "time": "2026-12-04T12:12:38+00:00",
-          "touches": [
-            "CRWD",
-            "NET",
-            "PANW"
+            "MSFT"
           ],
           "tags": [
-            "macro"
+            "earnings"
           ],
           "new": true
         },
         {
-          "id": "rss:e98c5011-76d1-398c-87f9-b9eea379c628",
+          "id": "rss:d276d23d-0d58-3053-8c59-8ebf8c7446ca",
           "source": "Yahoo Finance",
           "kind": "headline",
-          "ticker": "NET",
-          "title": "Microsoft Stocks Fall 1.9% Despite Snowflake's Multi-Billion-Dollar Azure Commitment",
-          "summary": "Snowflake expanded its Microsoft deal while Microsoft joined Big Tech in backing the NSA's call for faster post-quantum migration.",
-          "link": "https://finance.yahoo.com/markets/stocks/articles/microsoft-stocks-fall-1-9-121229448.html?.tsrc=rss",
-          "time": "2026-12-04T12:12:29+00:00",
+          "ticker": "MSFT",
+          "title": "Snowflake Is Jumping After Earnings and Up 30% This Year. Can the Rally Keep Going?",
+          "summary": "Snowflake's revenue growth is speeding up and Microsoft and Oracle are lining up behind it, yet an earnings miss, thinner margins, and a history of post-report fades keep the bears circling. Which side has the stronger case?",
+          "link": "https://247wallst.com/investing/2026/12/07/snowflake-is-jumping-after-earnings-and-up-30-this-year-can-the-rally-keep-going/?.tsrc=rss",
+          "time": "2026-12-07T12:17:14+00:00",
           "touches": [
-            "NET"
+            "MSFT"
           ],
           "tags": [
-            "deal"
+            "earnings"
           ],
           "new": true
         },
         {
-          "id": "rss:bee337c7-89de-3a88-bb94-e0512d381574",
+          "id": "rss:fa3ebd4e-f1dd-3dd8-82c9-c61ba7a505c0",
           "source": "Yahoo Finance",
           "kind": "headline",
-          "ticker": "CRWD",
-          "title": "Zscaler Stocks Jump 11.56% as Security Rally Lifts Its CrowdStrike Deal Value",
-          "summary": "With an all-share takeover pending, Zscaler now trades about 2% below the value implied by CrowdStrike's share price.",
-          "link": "https://finance.yahoo.com/markets/stocks/articles/zscaler-stocks-jump-11-56-121216012.html?.tsrc=rss",
-          "time": "2026-12-04T12:12:16+00:00",
+          "ticker": "COIN",
+          "title": "Binance Puts $10 Million Into Post-Quantum Grants After OKX’s Call for an Industry Fund",
+          "summary": "Star Xu wants exchanges to pool cash and engineers for Bitcoin and Ethereum’s quantum upgrade. Binance’s answer: grants picked by outside experts and a reshuffle of its cold wallets.",
+          "link": "https://unchainedcrypto.com/binance-puts-10-million-into-post-quantum-grants-after-okxs-call-for-an-industry-fund/?.tsrc=rss",
+          "time": "2026-12-07T12:15:58+00:00",
           "touches": [
-            "CRWD"
+            "COIN"
           ],
           "tags": [
-            "deal"
+            "analyst"
           ],
           "new": true
         },
         {
-          "id": "rss:aaf9e002-9b33-3440-861e-9a0f8fc27da2",
+          "id": "rss:f906ae42-ea42-393e-906e-b33909b3421e",
           "source": "Yahoo Finance",
           "kind": "headline",
-          "ticker": "NET",
-          "title": "Cloudflare Stocks Jump 11.54% After Joining Big Tech's Post-Quantum Call",
-          "summary": "Cloudflare signed the industry statement backing faster migration, while its CEO said there is still time before any techniques are released.",
-          "link": "https://finance.yahoo.com/markets/stocks/articles/cloudflare-stocks-jump-11-54-121124434.html?.tsrc=rss",
-          "time": "2026-12-04T12:11:24+00:00",
+          "ticker": "MSFT",
+          "title": "CoreWeave, Nebius Stocks Slip as Neocloud Forecast Loses $515 Billion",
+          "summary": "Bloomberg Intelligence now sees neocloud capex at $754.8 billion through 2030, down from $1.27 trillion",
+          "link": "https://finance.yahoo.com/markets/stocks/articles/coreweave-nebius-stocks-slip-neocloud-121139078.html?.tsrc=rss",
+          "time": "2026-12-07T12:11:39+00:00",
           "touches": [
-            "NET"
+            "MSFT"
           ],
           "tags": [
-            "people"
+            "earnings"
           ],
           "new": true
         },
         {
-          "id": "rss:cbfe5aa8-bc51-32da-9f8d-0cbbcb77123e",
+          "id": "rss:b2111f86-e3b5-3693-8f9d-6333a6c218b8",
           "source": "Yahoo Finance",
           "kind": "headline",
-          "ticker": "NET",
-          "title": "Does Cloudflare Stock's Run Still Make Sense Now?",
-          "summary": "If you're weighing Cloudflare stock after its long climb, the price you'd pay already counts on two things going right. The company has to keep its sales growing faster, as it has for most of the past year. It also has to start making a profit on the figures it files, which it hasn't done yet. The growth is there so far. The profit is a goal the company set for the three months ending in December, which is why that quarter matters so much for anyone buying now.",
-          "link": "https://www.trefis.com/stock/net/articles/631340/does-cloudflare-stock-s-run-still-make-sense-now/2026-12-04?.tsrc=rss",
-          "time": "2026-12-04T12:10:45+00:00",
+          "ticker": "LLY",
+          "title": "BlossomHill Therapeutics Announces Senior Leadership Changes",
+          "summary": "Ashley Preston, Ph.D., promoted to Chief Development Officer Vinayak Vittal, Ph.D., joins the company as Senior Vice President, Business Development Geoff Oxnard, M.D., Chief Medical Officer, to depart company SAN DIEGO, Dec. 07, 2026 (GLOBE NEWSWIRE) -- BlossomHill Therapeutics, Inc. (Nasdaq: BLSM), a clinical-stage biopharmaceutical company applying an intentional, chemistry-based approach to design and develop innovative small molecule medicines for the treatment of cancer, today announced th",
+          "link": "https://finance.yahoo.com/healthcare/articles/blossomhill-therapeutics-announces-senior-leadership-121000312.html?.tsrc=rss",
+          "time": "2026-12-07T12:10:00+00:00",
           "touches": [
-            "NET"
-          ],
-          "tags": [],
-          "new": true
-        },
-        {
-          "id": "rss:da747220-d62f-3805-b5cc-b092c6e6a1a5",
-          "source": "Yahoo Finance",
-          "kind": "headline",
-          "ticker": "TSLA",
-          "title": "Tesla Stocks Move Lower Before Shareholder Vote With No SpaceX Deal on Ballot",
-          "summary": "Holders vote on three directors, say-on-pay and the auditor at 3 p.m. Central, while merger talks remain outside the proxy.",
-          "link": "https://finance.yahoo.com/markets/stocks/articles/tesla-stocks-move-lower-shareholder-121036053.html?.tsrc=rss",
-          "time": "2026-12-04T12:10:36+00:00",
-          "touches": [
-            "TSLA"
-          ],
-          "tags": [
-            "deal"
-          ],
-          "new": true
-        },
-        {
-          "id": "rss:e49b84dc-efc7-3265-8574-c24718d06096",
-          "source": "Yahoo Finance",
-          "kind": "headline",
-          "ticker": "TSLA",
-          "title": "Elon Musk addresses a growing fear among Bitcoin investors",
-          "summary": "Bitcoin faces renewed pressure as investors weigh potential cryptographic security risks.",
-          "link": "https://finance.yahoo.com/markets/crypto/articles/elon-musk-addresses-growing-fear-121008206.html?.tsrc=rss",
-          "time": "2026-12-04T12:10:08+00:00",
-          "touches": [
-            "TSLA"
-          ],
-          "tags": [],
-          "new": true
-        },
-        {
-          "id": "rss:46f74810-b583-333b-bb99-30cd7a72be97",
-          "source": "Yahoo Finance",
-          "kind": "headline",
-          "ticker": "MSTR",
-          "title": "Robinhood Stocks Fall 4.51% After Paring an Early 11% Crypto-Driven Drop",
-          "summary": "Robinhood sank with crypto names on the NSA warning but recovered more than half the loss as buyers separated it from pure bitcoin plays.",
-          "link": "https://finance.yahoo.com/markets/stocks/articles/robinhood-stocks-fall-4-51-120645167.html?.tsrc=rss",
-          "time": "2026-12-04T12:06:45+00:00",
-          "touches": [
-            "MSTR"
-          ],
-          "tags": [],
-          "new": true
-        },
-        {
-          "id": "rss:efed5da5-0a61-3c28-b0f3-42ca1bd67437",
-          "source": "Yahoo Finance",
-          "kind": "headline",
-          "ticker": "SNDK",
-          "title": "OpenAI Revenue Report Revives Artificial Intelligence Fears; AI Stocks Fall",
-          "summary": "OpenAI revenue reportedly is stalling, below the AI startup's internal targets, reviving concerns about artificial intelligence demand.",
-          "link": "https://finance.yahoo.com/m/efed5da5-0a61-3c28-b0f3-42ca1bd67437/openai-revenue-report-revives.html?.tsrc=rss",
-          "time": "2026-12-04T12:05:05+00:00",
-          "touches": [
-            "SNDK"
-          ],
-          "tags": [],
-          "new": true
-        },
-        {
-          "id": "rss:be6c9b97-f9b8-3a59-99d6-a008b27f475f",
-          "source": "Yahoo Finance",
-          "kind": "headline",
-          "ticker": "TSLA",
-          "title": "Bank of America weighs in on Tesla and SpaceX merger talks",
-          "summary": "Bank of America sizes up the Tesla and SpaceX merger talks as a deal edges closer.",
-          "link": "https://www.thestreet.com/investing/stocks/bank-of-america-weighs-in-on-tesla-and-spacex-merger-talks?.tsrc=rss",
-          "time": "2026-12-04T12:03:00+00:00",
-          "touches": [
-            "TSLA"
-          ],
-          "tags": [
-            "deal"
-          ],
-          "new": true
-        },
-        {
-          "id": "rss:6c996828-35c2-3c12-87bc-3228918237ae",
-          "source": "Yahoo Finance",
-          "kind": "headline",
-          "ticker": "TSM",
-          "title": "Here's how TSMC's expansion is going in north Phoenix",
-          "summary": "TSMC has finished one fab in north Phoenix. What's next? The Republic's Alaina Mencinger gives an update on what's coming for the tech giant.",
-          "link": "https://www.azcentral.com/videos/money/business/tech/2026/12/04/update-taiwan-semiconductor-manufacturing-company-expansion-phoenix/93060202007/?.tsrc=rss",
-          "time": "2026-12-04T12:02:29+00:00",
-          "touches": [
-            "TSM"
-          ],
-          "tags": [],
-          "new": true
-        },
-        {
-          "id": "rss:1962dfc8-0ee7-4a91-a7d8-b14a75024f80",
-          "source": "Yahoo Finance",
-          "kind": "headline",
-          "ticker": "NET",
-          "title": "Why 8 tech rivals just issued the same encryption warning",
-          "summary": "Eight tech rivals, including Anthropic and OpenAI, just backed the same call to move to post-quantum encryption, hours after the NSA urged it and as Cloudflare pulled its deadline forward to 2027. Host Ejaaz Ahamadeen breaks down what's at risk, from bank accounts to Bitcoin, what you should do, and why he's still optimistic.",
-          "link": "https://finance.yahoo.com/video/why-8-tech-rivals-just-120000800.html?.tsrc=rss",
-          "time": "2026-12-04T12:00:00+00:00",
-          "touches": [
-            "NET"
-          ],
-          "tags": [],
-          "new": true
-        },
-        {
-          "id": "rss:26431480-53be-3a15-8235-3c800663a842",
-          "source": "Yahoo Finance",
-          "kind": "headline",
-          "ticker": "MSTR",
-          "title": "Missouri S&T and NuScale Power to Collaborate in the Pursuit of Advancing Nuclear Research and Workforce Training",
-          "summary": "ROLLA, Mo. & CORVALLIS, Ore., December 04, 2026--Missouri S&T + NuScale are assessing the feasibility of a demonstration microreactor at the school to advance nuclear research and workforce training.",
-          "link": "https://finance.yahoo.com/energy/articles/missouri-t-nuscale-power-collaborate-115000370.html?.tsrc=rss",
-          "time": "2026-12-04T11:50:00+00:00",
-          "touches": [
-            "MSTR"
-          ],
-          "tags": [],
-          "new": true
-        },
-        {
-          "id": "rss:8fa9a72e-2b6f-3bc0-93a0-a423788e3a31",
-          "source": "Yahoo Finance",
-          "kind": "headline",
-          "ticker": "INTC",
-          "title": "Does Intel's Server Boom Outweigh Its PC Slump?",
-          "summary": "Intel stock is a hard call right now. Intel's server-chip sales are growing so fast that management says demand is running ahead of what it can make. Yet the stock closed at about $63 on Thursday, December 3, less than half its June high of about $141. A buyer today is betting that the server boom outweighs a PC slump, a factory business that still loses money, and heavy spending that management says probably means no positive free cash flow in 2027.",
-          "link": "https://www.trefis.com/stock/intc/articles/631348/does-intel-s-server-boom-outweigh-its-pc-slump/2026-12-04?.tsrc=rss",
-          "time": "2026-12-04T11:47:23+00:00",
-          "touches": [
-            "INTC"
-          ],
-          "tags": [],
-          "new": true
-        },
-        {
-          "id": "rss:45cdb215-1c53-3a1f-bc27-226ff90f2219",
-          "source": "Yahoo Finance",
-          "kind": "headline",
-          "ticker": "TSLA",
-          "title": "Tesla Shareholders Re-Elect Three Directors and Approve Executive Compensation at Annual Meeting",
-          "summary": "Tesla (NASDAQ:TSLA) shareholders approved three proposals at the electric vehicle manufacturer’s Annual Meeting held on December 3, 2026, including the election of three board directors, an advisory resolution on executive compensation and the appointment of the company’s independent auditor. According to a statement from Tesla, all three proposals received majority shareholder support.",
-          "link": "https://investorshub.advfn.com/market-news/article/41284/tesla-shareholders-re-elect-three-directors-and-approve-executive-compensation-at-annual-meeting?.tsrc=rss",
-          "time": "2026-12-04T11:44:16+00:00",
-          "touches": [
-            "TSLA"
-          ],
-          "tags": [
-            "people"
-          ],
-          "new": true
-        },
-        {
-          "id": "rss:9dabdc20-262a-3c0c-bcdd-46a5b7d05e35",
-          "source": "Yahoo Finance",
-          "kind": "headline",
-          "ticker": "TSLA",
-          "title": "Tesla At $425 Prices In Four Centuries Of Profit",
-          "summary": "If you own Tesla stock and wonder what it is worth before any SpaceX deal, start with what the company earns today. At Thursday's close of about $425, you were paying nearly 470 times what Tesla earned per share over the twelve months to September. On its own profit and cash, the stock is priced far above what the business makes now, so almost all of the price is a bet on what Tesla could earn later.",
-          "link": "https://www.trefis.com/stock/tsla/articles/631307/tesla-at-425-prices-in-four-centuries-of-profit/2026-12-04?.tsrc=rss",
-          "time": "2026-12-04T11:43:02+00:00",
-          "touches": [
-            "TSLA"
-          ],
-          "tags": [
-            "deal"
-          ],
-          "new": true
-        },
-        {
-          "id": "rss:0acebb12-eb56-3c73-8fee-00237aa4c8c0",
-          "source": "Yahoo Finance",
-          "kind": "headline",
-          "ticker": "AMD",
-          "title": "AI Chips Update - Enhancing AI Safety: ALICE and NVIDIA Collaborate on Datasets",
-          "summary": "ALICE has partnered with NVIDIA to release seven open evaluation datasets designed to enhance AI model safety and security. These datasets, now available on the AI platform Hugging Face, focus on addressing various risks such as deception, ideological bias, and excessive token generation, using real-world adversarial examples. Suitable for enterprises, the datasets are integrated with NVIDIA's NeMo Gym, an open-source library that facilitates AI model testing and evaluation without needing...",
-          "link": "https://finance.yahoo.com/technology/ai/articles/ai-chips-enhancing-ai-safety-114026456.html?.tsrc=rss",
-          "time": "2026-12-04T11:40:26+00:00",
-          "touches": [
-            "AMD"
-          ],
-          "tags": [],
-          "new": true
-        },
-        {
-          "id": "rss:bf5b923b-d008-3307-9d79-655449b5cbc5",
-          "source": "Yahoo Finance",
-          "kind": "headline",
-          "ticker": "NET",
-          "title": "Cathie Wood buys $36.7 million worth of crypto dip",
-          "summary": "ARK Invest CEO Cathie Wood boosts crypto stakes and trims exposure to Palantir and Cloudflare.",
-          "link": "https://www.thestreet.com/crypto/investing/cathie-wood-buys-36-7-million-worth-of-crypto-dip?.tsrc=rss",
-          "time": "2026-12-04T11:38:37+00:00",
-          "touches": [
-            "NET"
-          ],
-          "tags": [
-            "people"
-          ],
-          "new": true
-        },
-        {
-          "id": "rss:a0722230-f221-3853-8901-546a3fa44ce3",
-          "source": "Yahoo Finance",
-          "kind": "headline",
-          "ticker": "MSTR",
-          "title": "Bitcoin Nears $50K, Hits Over 2-Year Low As Quantum Fears, Metaplanet Sale Plan Trigger $3B In Liquidations",
-          "summary": "Ethereum and Zcash held up better than Bitcoin in the last 24 hours, while Ripple’s XRP slid and Solana stayed flat.",
-          "link": "https://stocktwits.com/news-articles/markets/cryptocurrency/bitcoin-price-50k-quantum-fears-metaplanet-btc-sale-liquidations/cN54H2xR9rM?.tsrc=rss",
-          "time": "2026-12-04T11:33:34+00:00",
-          "touches": [
-            "MSTR"
-          ],
-          "tags": [],
-          "new": true
-        },
-        {
-          "id": "rss:b36003d9-7d60-3b00-af2a-d4f94ca20cdf",
-          "source": "Yahoo Finance",
-          "kind": "headline",
-          "ticker": "TSLA",
-          "title": "Tesla Stock Flashes Signal That Preceded a 12% Rally(edit1)",
-          "summary": "An encouraging historical pattern has returned ahead of 2027.",
-          "link": "https://finance.yahoo.com/markets/stocks/articles/tesla-stock-flashes-signal-preceded-112925351.html?.tsrc=rss",
-          "time": "2026-12-04T11:29:25+00:00",
-          "touches": [
-            "TSLA"
-          ],
-          "tags": [],
-          "new": true
-        },
-        {
-          "id": "rss:61368f56-8916-3e60-b060-beb7c4056e0d",
-          "source": "Yahoo Finance",
-          "kind": "headline",
-          "ticker": "AMD",
-          "title": "Anthropic Stock Will Join the Nasdaq 100 Early. There’s More Good News.",
-          "summary": "Early inclusion in the tech-heavy index bodes well for the shares, even as OpenAI’s revenue woes spark a broader selloff.",
-          "link": "https://finance.yahoo.com/m/61368f56-8916-3e60-b060-beb7c4056e0d/anthropic-stock-will-join-the.html?.tsrc=rss",
-          "time": "2026-12-04T11:28:00+00:00",
-          "touches": [
-            "AMD"
-          ],
-          "tags": [],
-          "new": true
-        },
-        {
-          "id": "rss:29409249-b629-3859-9457-ecdd3e4191ad",
-          "source": "Yahoo Finance",
-          "kind": "headline",
-          "ticker": "AMD",
-          "title": "Nvidia, AMD and Micron stocks tumble as a new AI fear grips Wall Street",
-          "summary": "OpenAI's revenue slowdown fuels AI spending concerns.",
-          "link": "https://finance.yahoo.com/technology/ai/articles/nvidia-amd-micron-stocks-tumble-112516509.html?.tsrc=rss",
-          "time": "2026-12-04T11:25:16+00:00",
-          "touches": [
-            "AMD",
-            "SNDK"
-          ],
-          "tags": [],
-          "new": true
-        },
-        {
-          "id": "rss:539839c4-e37d-30f7-98d0-2a9df4d59657",
-          "source": "Yahoo Finance",
-          "kind": "headline",
-          "ticker": "TSLA",
-          "title": "Tesla's UK Car Registrations Surge 37.5% While Ford Declines 33.6% in November",
-          "summary": "UK new car registrations for Tesla (TSLA) rose 37.5% year-on-year in November to 5,188 units, liftin",
-          "link": "https://finance.yahoo.com/markets/stocks/articles/tesla-apos-uk-car-registrations-111913583.html?.tsrc=rss",
-          "time": "2026-12-04T11:19:13+00:00",
-          "touches": [
-            "TSLA"
-          ],
-          "tags": [],
-          "new": true
-        },
-        {
-          "id": "rss:691cf6fd-8455-3366-a336-8320bdf0572d",
-          "source": "Yahoo Finance",
-          "kind": "headline",
-          "ticker": "INTC",
-          "title": "Intel CFO reveals a surprising development in its chipmaking business",
-          "summary": "Potential customer investments could strengthen foundry partnerships.",
-          "link": "https://finance.yahoo.com/technology/articles/intel-cfo-reveals-surprising-development-111832693.html?.tsrc=rss",
-          "time": "2026-12-04T11:18:32+00:00",
-          "touches": [
-            "INTC"
-          ],
-          "tags": [
-            "people"
-          ],
-          "new": true
-        },
-        {
-          "id": "rss:db6fb473-7c6f-3ba5-886c-dfe786ea5c89",
-          "source": "Yahoo Finance",
-          "kind": "headline",
-          "ticker": "TSLA",
-          "title": "Tesla stock flashes a bullish signal investors haven't seen in over a year",
-          "summary": "Technical crossover signals improving stock momentum.",
-          "link": "https://finance.yahoo.com/markets/stocks/articles/tesla-stock-flashes-bullish-signal-111601129.html?.tsrc=rss",
-          "time": "2026-12-04T11:16:01+00:00",
-          "touches": [
-            "TSLA"
-          ],
-          "tags": [],
-          "new": true
-        },
-        {
-          "id": "rss:8ad2f939-1708-32a4-af02-44dadc2476da",
-          "source": "Yahoo Finance",
-          "kind": "headline",
-          "ticker": "CRWD",
-          "title": "Palo Alto Up 31% In 6 Days. Too Late?",
-          "summary": "Today's big story: What's Next With Nvidia Stock.",
-          "link": "https://www.trefis.com/stock/panw/articles/631188/palo-alto-up-31-in-6-days-too-late/2026-12-04?.tsrc=rss",
-          "time": "2026-12-04T11:15:24+00:00",
-          "touches": [
-            "CRWD",
-            "PANW"
-          ],
-          "tags": [],
-          "new": true
-        },
-        {
-          "id": "rss:713916d9-85d1-46be-b12c-b0ff124c9cdc",
-          "source": "Yahoo Finance",
-          "kind": "headline",
-          "ticker": "CRWD",
-          "title": "Cybersecurity stocks are cashing in on a Y2K-style scramble to fix Washington's quantum problem: Chart of the Day",
-          "summary": "The Y2K computer fix cost $100 billion. Cyber stocks just added more than that in a day.",
-          "link": "https://finance.yahoo.com/markets/article/cybersecurity-stocks-are-cashing-in-on-a-y2k-style-scramble-to-fix-washingtons-quantum-problem-chart-of-the-day-110000188.html?.tsrc=rss",
-          "time": "2026-12-04T11:00:00+00:00",
-          "touches": [
-            "CRWD",
-            "NET",
-            "PANW"
-          ],
-          "tags": [],
-          "new": true
-        },
-        {
-          "id": "rss:4916b1fb-e973-4954-930a-9098cf68d1cb",
-          "source": "Yahoo Finance",
-          "kind": "headline",
-          "ticker": "IBM",
-          "title": "Bitcoin is safe for now, but the ominous 'Q-day' timeline keeps moving up",
-          "summary": "A new warning about the threat of quantum computing set of a fresh panic about a new security paradigm.",
-          "link": "https://finance.yahoo.com/markets/crypto/article/bitcoin-is-safe-for-now-but-the-ominous-q-day-timeline-keeps-moving-up-110000219.html?.tsrc=rss",
-          "time": "2026-12-04T11:00:00+00:00",
-          "touches": [
-            "IBM"
-          ],
-          "tags": [],
-          "new": true
-        },
-        {
-          "id": "rss:a2ec4f5d-9ae8-369f-b60e-e2d563256759",
-          "source": "Yahoo Finance",
-          "kind": "headline",
-          "ticker": "MSTR",
-          "title": "Why Bitcoin Is Down Today as the Price Falls to $50,000 and Quantum Computing Fears Turn to Satoshi Nakamoto’s Coins",
-          "summary": "Bitcoin fell to within a dollar of $50,000 early Friday, its lowest price since August 2024, after the NSA told government system owners to speed up the move to quantum-resistant encryption. Here is why bitcoin is down today, whether a quantum computer can break it, and what happens to Satoshi Nakamoto's coins.",
-          "link": "https://247wallst.com/investing/2026/12/04/why-bitcoin-is-down-today-as-the-price-falls-to-50000-and-quantum-computing-fears-turn-to-satoshi-nakamotos-coins/?.tsrc=rss",
-          "time": "2026-12-04T10:57:00+00:00",
-          "touches": [
-            "MSTR"
-          ],
-          "tags": [],
-          "new": true
-        },
-        {
-          "id": "rss:2d83ee68-4abe-37c1-8d93-5a5ab403d5d3",
-          "source": "Yahoo Finance",
-          "kind": "headline",
-          "ticker": "AMD",
-          "title": "Why Nvidia Stock Is Down Today and Broadcom, Oracle and AMD Are Falling With It After a Report That OpenAI’s Revenue Stalled at $50 Billion",
-          "summary": "Nvidia is down 3.5% before the bell and Broadcom, Oracle and AMD are falling with it after The Wall Street Journal reported that OpenAI's annualized revenue stalled at $50 billion. Here is who sells to OpenAI, how far each stock has dropped, and what Nvidia's past declines show.",
-          "link": "https://247wallst.com/investing/2026/12/04/why-nvidia-stock-is-down-today-and-broadcom-oracle-and-amd-are-falling-with-it-after-a-report-that-openais-revenue-stalled-at-50-billion/?.tsrc=rss",
-          "time": "2026-12-04T10:53:00+00:00",
-          "touches": [
-            "AMD"
-          ],
-          "tags": [],
-          "new": true
-        },
-        {
-          "id": "rss:9bef4967-5516-375d-8b42-d12904e1d1f0",
-          "source": "Yahoo Finance",
-          "kind": "headline",
-          "ticker": "MSTR",
-          "title": "Metaplanet May Sell 15% of Its Bitcoin Holdings, Scraps 100,000 BTC Target",
-          "summary": "Metaplanet may sell around 15% of its Bitcoin holdings to improve liquidity. Proceeds could fund share buybacks, preferred stock redemptions, investments such as Strategy’s STRC…",
-          "link": "https://www.ccn.com/news/crypto/metaplanet-bitcoin-sale-100000-btc-target/?.tsrc=rss",
-          "time": "2026-12-04T10:52:16+00:00",
-          "touches": [
-            "MSTR"
-          ],
-          "tags": [],
-          "new": true
-        },
-        {
-          "id": "rss:263b0f37-b250-30f4-bd8e-8cb302cf47c2",
-          "source": "Yahoo Finance",
-          "kind": "headline",
-          "ticker": "AMD",
-          "title": "Global AI chip stocks fall on report OpenAI revenue missed internal target",
-          "summary": "Investing.com -- Global AI chip stocks fell on Friday after the Wall Street Journal reported that OpenAI’s annualised revenue has stalled at about $50 billion, nearly 20% below its internal target, deepening doubts over whether the biggest buyer of AI computing can fund its spending plans.",
-          "link": "https://finance.yahoo.com/technology/ai/articles/global-ai-chip-stocks-fall-104210466.html?.tsrc=rss",
-          "time": "2026-12-04T10:42:10+00:00",
-          "touches": [
-            "AMD",
-            "INTC"
-          ],
-          "tags": [],
-          "new": true
-        },
-        {
-          "id": "rss:6d10d1c2-1d09-3ba9-b551-9afd132aa560",
-          "source": "Yahoo Finance",
-          "kind": "headline",
-          "ticker": "TSLA",
-          "title": "This Week In Electric Vehicles - Battery Boom Fuels Global Material Demand Expansion",
-          "summary": "The electric vehicle industry is experiencing significant growth, with the global market for EV battery materials projected to expand from USD 68.5 billion in 2025 to USD 258 billion by 2035, driven by rising EV adoption and increased gigafactory capacity. This surge is boosting demand for critical materials such as lithium, nickel, cobalt, and manganese, essential for cathode, anode, electrolyte, and separator production. Major players in the industry are actively investing in capacity...",
-          "link": "https://finance.yahoo.com/energy/articles/week-electric-vehicles-battery-boom-103922120.html?.tsrc=rss",
-          "time": "2026-12-04T10:39:22+00:00",
-          "touches": [
-            "TSLA"
-          ],
-          "tags": [],
-          "new": true
-        },
-        {
-          "id": "rss:5a72c05e-d23f-4640-a9a8-d17433215f0f",
-          "source": "Yahoo Finance",
-          "kind": "headline",
-          "ticker": "TSLA",
-          "title": "Elon Musk just predicted the end of money. You may have 10 years to prepare",
-          "summary": "Musk questions the future of money.",
-          "link": "https://finance.yahoo.com/markets/article/elon-musk-just-predicted-the-end-of-money-you-may-have-10-years-to-prepare-102650383.html?.tsrc=rss",
-          "time": "2026-12-04T10:26:50+00:00",
-          "touches": [
-            "TSLA"
-          ],
-          "tags": [],
-          "new": true
-        },
-        {
-          "id": "rss:ebb47e74-9200-3f5f-9f87-5f989b5bf35b",
-          "source": "Yahoo Finance",
-          "kind": "headline",
-          "ticker": "TSLA",
-          "title": "Asked to Buy the Bitcoin Dip, Elon Musk Calls BTC ‘Extremely Good Engineered Scarcity’",
-          "summary": "The Tesla CEO guessed Bitcoin’s long-term future is good but stopped short of advising anyone to buy, as bitcoin fell roughly 10% amid quantum-computing fears.",
-          "link": "https://unchainedcrypto.com/asked-to-buy-the-bitcoin-dip-elon-musk-calls-btc-extremely-good-engineered-scarcity/?.tsrc=rss",
-          "time": "2026-12-04T10:00:50+00:00",
-          "touches": [
-            "TSLA"
-          ],
-          "tags": [
-            "people"
-          ],
-          "new": true
-        },
-        {
-          "id": "rss:e8eb3f98-2684-32ef-a8cc-2d40eff250bd",
-          "source": "Yahoo Finance",
-          "kind": "headline",
-          "ticker": "TSM",
-          "title": "Market Chatter: Taiwan Semiconductor Manufacturing to Reassess Taiwan Expansion Sites Following Longtan Park Approval",
-          "summary": "Taiwan Semiconductor Manufacturing (TSM) will continue working with authorities to evaluate potentia",
-          "link": "https://finance.yahoo.com/markets/stocks/articles/market-chatter-taiwan-semiconductor-manufacturing-093507597.html?.tsrc=rss",
-          "time": "2026-12-04T09:35:07+00:00",
-          "touches": [
-            "TSM"
+            "LLY"
           ],
           "tags": [
             "regulatory"
@@ -675,100 +174,612 @@
           "new": true
         },
         {
-          "id": "rss:9d5c84b1-530e-32fa-a5e1-e4e63688638d",
+          "id": "rss:1a9de995-9937-3c83-b46b-11c841cb13c0",
           "source": "Yahoo Finance",
           "kind": "headline",
-          "ticker": "SNDK",
-          "title": "Ken Fisher and 4 Other Big Funds Sold Suncor Energy Last Quarter, While 5 Bought. Who’s Right?",
-          "summary": "Key TakeawaysOf the 460 big funds that have filed third-quarter 13Fs, five bought Suncor Energy and five sold it. Ken Fisher’s firm was one of the sellers, and Jeremy Grantham’s GMO was one of the buyers.",
-          "link": "https://www.tikr.com/blog/ken-fisher-and-4-other-big-funds-sold-suncor-energy-last-quarter-while-5-bought-whos-right?ref=yahoofinance&tlnk=yf-261204-c64f9hj2&.tsrc=rss",
-          "time": "2026-12-04T09:06:28+00:00",
+          "ticker": "CRM",
+          "title": "What Mattered Most In Salesforce's October Quarter?",
+          "summary": "If you own Salesforce or are thinking about buying it, the quarter it reported on Wednesday evening looked strong, yet the stock fell about 5% on Thursday while the S&P 500 barely moved. The reason is in the company's own forecast. Sales grew about 13% in the October quarter, but Salesforce expects 8% to 10% growth in the quarter ending in January. The question for your money is whether that slower figure is a pause or the company's real pace once a large purchase stops adding to its growth.",
+          "link": "https://www.trefis.com/stock/crm/articles/631772/what-mattered-most-in-salesforce-s-october-quarter/2026-12-07?.tsrc=rss",
+          "time": "2026-12-07T12:09:19+00:00",
           "touches": [
-            "SNDK"
+            "CRM",
+            "MSFT"
+          ],
+          "tags": [
+            "earnings"
+          ],
+          "new": true
+        },
+        {
+          "id": "rss:088834a8-3a4c-34fd-8d7a-49e1414abab5",
+          "source": "Yahoo Finance",
+          "kind": "headline",
+          "ticker": "LLY",
+          "title": "Lilly to showcase depth and breadth of clinical stage pipeline at Innovation Day 2026",
+          "summary": "Eli Lilly and Company (NYSE: LLY) today will outline its strategy with investors, sharing insights into its next-generation pipeline across cardiometabolic health, oncology, neuroscience, immunology and areas of emerging science at its Innovation Day 2026, being held from 9 a.m. to 1 p.m. Eastern time.",
+          "link": "https://finance.yahoo.com/healthcare/articles/lilly-showcase-depth-breadth-clinical-120000365.html?.tsrc=rss",
+          "time": "2026-12-07T12:00:00+00:00",
+          "touches": [
+            "LLY"
+          ],
+          "tags": [
+            "regulatory"
+          ],
+          "new": true
+        },
+        {
+          "id": "rss:8aa6c123-7865-3906-bd54-bb377035b335",
+          "source": "Yahoo Finance",
+          "kind": "headline",
+          "ticker": "LLY",
+          "title": "Eli Lilly Is “Worth 7 Novo Nordisks.” Can the FDA’s Nod for Novo’s Higher-Dose Ozempic Pill Close the Gap?",
+          "summary": "Key TakeawaysNovo Nordisk (NVO) announced FDA approval of its 25 mg Ozempic pill for type 2 diabetes on Dec. 3, with a U.",
+          "link": "https://www.tikr.com/blog/eli-lilly-is-worth-7-novo-nordisks-can-the-fdas-nod-for-novos-higher-dose-ozempic-pill-close-the-gap?ref=yahoofinance&tlnk=yf-261207-7rf2x3f8&.tsrc=rss",
+          "time": "2026-12-07T11:57:46+00:00",
+          "touches": [
+            "LLY"
+          ],
+          "tags": [
+            "regulatory"
+          ],
+          "new": true
+        },
+        {
+          "id": "rss:9500d70e-ea1a-33e8-b892-38ebcb968998",
+          "source": "Yahoo Finance",
+          "kind": "headline",
+          "ticker": "MSTR",
+          "title": "YieldMax® ETFs Announces Distributions on MSST, NVIT, and TEST",
+          "summary": "CHICAGO and MILWAUKEE and NEW YORK, Dec. 07, 2026 (GLOBE NEWSWIRE) -- YieldMax® today announced distributions for the YieldMax® Performance & Distribution Target 25™ ETFs listed in the table below. The Fund seeks to generate income with a 25% target annual income level. Group 3 Distribution Announcement: Ex. & Record Date: December 8, 2026Payment Date: December 9, 2026 ETF Ticker1ETF NameDistribution FrequencyDistribution per ShareDistribution Rate230-DaySEC Yield3MSSTYieldMax® MSTR Performance",
+          "link": "https://finance.yahoo.com/markets/options/articles/yieldmax-etfs-announces-distributions-msst-115500544.html?.tsrc=rss",
+          "time": "2026-12-07T11:55:00+00:00",
+          "touches": [
+            "MSTR"
           ],
           "tags": [],
+          "new": true
+        },
+        {
+          "id": "rss:cd827880-3983-356e-ac8e-cbfa6b258a3b",
+          "source": "Yahoo Finance",
+          "kind": "headline",
+          "ticker": "NET",
+          "title": "Is Cloudflare Stock Increasing Your Market Risk?",
+          "summary": "For questions about this article or underlying research, email help@trefis.com.",
+          "link": "https://www.trefis.com/stock/net/articles/631776/is-cloudflare-stock-increasing-your-market-risk/2026-12-07?.tsrc=rss",
+          "time": "2026-12-07T11:48:13+00:00",
+          "touches": [
+            "NET"
+          ],
+          "tags": [],
+          "new": true
+        },
+        {
+          "id": "rss:37274085-cd0b-34f4-8eed-3d93dc4a441b",
+          "source": "Yahoo Finance",
+          "kind": "headline",
+          "ticker": "MSFT",
+          "title": "Is Oracle Borrowing Too Much To Build AI?",
+          "summary": "If you're wondering whether AI is a bubble about to burst, look less at stock prices and more at who is borrowing to build. When a building boom goes bust, the damage lands hardest where the building was paid for with debt, and in the AI build-out we think Oracle is the place to look first. Over the four quarters to the end of August, its own cash covered only about 62% of what it spent building, and borrowing filled most of the rest. With the Fed widely expected to raise rates at its meeting th",
+          "link": "https://www.trefis.com/stock/orcl/articles/631759/is-oracle-borrowing-too-much-to-build-ai/2026-12-07?.tsrc=rss",
+          "time": "2026-12-07T11:44:00+00:00",
+          "touches": [
+            "MSFT"
+          ],
+          "tags": [
+            "macro"
+          ],
+          "new": true
+        },
+        {
+          "id": "rss:ffbd2f16-7ca3-323b-85ad-b8903162a8c5",
+          "source": "Yahoo Finance",
+          "kind": "headline",
+          "ticker": "COIN",
+          "title": "Can You Wait Years For Coinbase Stock To Recover?",
+          "summary": "If you own Coinbase Global shares, last week ended badly. The stock fell about 6% on Friday, December 4, and closed at its lowest level since November 2023. If you're wondering whether it comes back, Coinbase's own history gives an honest answer. After sharp one-day falls, a quick rebound has been less common than a further slide, and its worst crash took years to undo, even though the stock did get there in the end.",
+          "link": "https://www.trefis.com/stock/coin/articles/631753/can-you-wait-years-for-coinbase-stock-to-recover/2026-12-07?.tsrc=rss",
+          "time": "2026-12-07T11:41:52+00:00",
+          "touches": [
+            "COIN"
+          ],
+          "tags": [],
+          "new": true
+        },
+        {
+          "id": "rss:a35539d0-0003-34a7-9739-230fa4b5e358",
+          "source": "Yahoo Finance",
+          "kind": "headline",
+          "ticker": "MSFT",
+          "title": "AI Chip Stocks Just Had a Brutal November -- Jefferies Says the Worst May Be Over",
+          "summary": "Jefferies Strategist Sees a Year-End Stock Rally. Why He Still Favors Chip Stocks",
+          "link": "https://finance.yahoo.com/technology/ai/articles/ai-chip-stocks-just-had-114009408.html?.tsrc=rss",
+          "time": "2026-12-07T11:40:09+00:00",
+          "touches": [
+            "MSFT"
+          ],
+          "tags": [],
+          "new": true
+        },
+        {
+          "id": "rss:e4836f40-783e-3dd9-9129-3fd1aaf41de6",
+          "source": "Yahoo Finance",
+          "kind": "headline",
+          "ticker": "COIN",
+          "title": "Bitcoin Rebounds, but Its Exposed Wallets Pose a Years-Long Overhang",
+          "summary": "The cryptocurrency hit its weakest level in nearly three years on Saturday",
+          "link": "https://finance.yahoo.com/markets/crypto/articles/bitcoin-rebounds-exposed-wallets-pose-113509470.html?.tsrc=rss",
+          "time": "2026-12-07T11:35:09+00:00",
+          "touches": [
+            "COIN",
+            "MSTR"
+          ],
+          "tags": [],
+          "new": true
+        },
+        {
+          "id": "rss:f05542b5-2d71-3859-a9da-efb6cd10f052",
+          "source": "Yahoo Finance",
+          "kind": "headline",
+          "ticker": "CRM",
+          "title": "Damos acquires TrueHorizon AI to drive the future of AI-powered commerce",
+          "summary": "Datmos, a North American leader in commerce technology, data, artificial intelligence and digital experiences, and U.S.-based TrueHorizon AI, a firm specializing in the design and deployment of applied AI solutions, today announced their merger, bringing together complementary expertise and a shared vision for the future of commerce. The combined organization aims to reach $100 million in annual revenue within five years by accelerating the development and integration of advanced AI solutions th",
+          "link": "https://finance.yahoo.com/technology/ai/articles/damos-acquires-truehorizon-ai-drive-113000386.html?.tsrc=rss",
+          "time": "2026-12-07T11:30:00+00:00",
+          "touches": [
+            "CRM"
+          ],
+          "tags": [
+            "deal"
+          ],
+          "new": true
+        },
+        {
+          "id": "rss:aa773b21-6020-3348-9f17-64eaf823a0b3",
+          "source": "Yahoo Finance",
+          "kind": "headline",
+          "ticker": "LLY",
+          "title": "Lilly's retatrutide is the first therapy to deliver superior weight loss vs. Zepbound (tirzepatide) in head-to-head Phase 3 trial",
+          "summary": "Eli Lilly and Company (NYSE: LLY), the maker of Zepbound (tirzepatide) and Foundayo (orforglipron), today announced positive topline results from TRIUMPH-5, a head-to-head Phase 3 trial comparing retatrutide, an investigational GIP, GLP-1 and glucagon triple hormone receptor agonist, with Zepbound, a dual GIP and GLP-1 receptor agonist, in adults with obesity, with or without type 2 diabetes. At 80 weeks, retatrutide met the primary and all key secondary endpoints, delivering superior weight los",
+          "link": "https://finance.yahoo.com/healthcare/articles/lillys-retatrutide-first-therapy-deliver-113000475.html?.tsrc=rss",
+          "time": "2026-12-07T11:30:00+00:00",
+          "touches": [
+            "LLY"
+          ],
+          "tags": [
+            "earnings"
+          ],
+          "new": true
+        },
+        {
+          "id": "rss:131c7adb-349b-34a6-aadc-b9a7861e6fd0",
+          "source": "Yahoo Finance",
+          "kind": "headline",
+          "ticker": "COIN",
+          "title": "UK's Smarter Web Company Sells Over a Quarter of Its Bitcoin to Repay Coinbase Loan",
+          "summary": "The London-listed firm sold 805 BTC at about a third of its average purchase price, as it seeks to remove liquidation risk.",
+          "link": "https://decrypt.co/384669/uks-smarter-web-company-sells-over-a-quarter-of-its-bitcoin-to-repay-coinbase-loan?.tsrc=rss",
+          "time": "2026-12-07T11:28:35+00:00",
+          "touches": [
+            "COIN"
+          ],
+          "tags": [],
+          "new": true
+        },
+        {
+          "id": "rss:f32ba59c-7ded-3178-b958-85617b0c5b36",
+          "source": "Yahoo Finance",
+          "kind": "headline",
+          "ticker": "LLY",
+          "title": "Novo Nordisk to Launch Oral Wegovy in Denmark and Sweden in December",
+          "summary": "Novo Nordisk (NYSE:NVO) announced on Monday that it will launch the oral version of its obesity treatment Wegovy in Denmark on 21 December, as the pharmaceutical company accelerates the international rollout of its once-daily semaglutide pill. The Danish drugmaker also plans to introduce the treatment in neighbouring Sweden on 24 December.",
+          "link": "https://investorshub.advfn.com/market-news/article/41309/novo-nordisk-to-launch-oral-wegovy-in-denmark-and-sweden-in-december?.tsrc=rss",
+          "time": "2026-12-07T11:26:51+00:00",
+          "touches": [
+            "LLY"
+          ],
+          "tags": [],
+          "new": true
+        },
+        {
+          "id": "rss:d2749f62-872a-3776-8ac1-9e4927aee475",
+          "source": "Yahoo Finance",
+          "kind": "headline",
+          "ticker": "CRM",
+          "title": "Your Salesforce Stock Thesis Has One Loose End",
+          "summary": "Salesforce has told owners to expect slower growth in business that customers have already signed up for. It is not settled whether that means softer demand or mostly an acquisition dropping out of the comparison and the timing of renewals. It matters now because the shares have lost about a quarter of their value over the past year, while the S&P 500 rose.",
+          "link": "https://www.trefis.com/stock/crm/articles/631799/your-salesforce-stock-thesis-has-one-loose-end/2026-12-07?.tsrc=rss",
+          "time": "2026-12-07T11:20:39+00:00",
+          "touches": [
+            "CRM"
+          ],
+          "tags": [
+            "deal"
+          ],
+          "new": true
+        },
+        {
+          "id": "rss:a0e1dec4-99d1-31da-9067-72fe50a9ba6d",
+          "source": "Yahoo Finance",
+          "kind": "headline",
+          "ticker": "COIN",
+          "title": "Why Did Coinbase Stock Fall On Friday?",
+          "summary": "Coinbase Global stock fell 6.2% on Friday, December 4. The S&P 500 lost 1.5% the same session. The company put out no earnings report or SEC filing around the move. Instead, it was a bad day for crypto: by late morning, fears about quantum computing were hitting bitcoin, and a crypto selloff was weighing on Robinhood Markets. If you own Coinbase, Friday's drop tells you more about crypto than about the company.",
+          "link": "https://www.trefis.com/stock/coin/articles/631859/why-did-coinbase-stock-fall-on-friday/2026-12-07?.tsrc=rss",
+          "time": "2026-12-07T11:12:16+00:00",
+          "touches": [
+            "COIN"
+          ],
+          "tags": [
+            "earnings"
+          ],
+          "new": true
+        },
+        {
+          "id": "rss:6aae49a8-aa98-3cbb-8f8d-a7d33931167a",
+          "source": "Yahoo Finance",
+          "kind": "headline",
+          "ticker": "CSCO",
+          "title": "Ciena Stock Ahead of Q4 Earnings: Should You Buy, Hold or Sell?",
+          "summary": "CIEN heads into Q4 earnings with strong AI-driven optical demand and a growing backlog, but supply constraints and a premium valuation warrant caution.",
+          "link": "https://finance.yahoo.com/markets/stocks/articles/ciena-stock-ahead-q4-earnings-110800322.html?.tsrc=rss",
+          "time": "2026-12-07T11:08:00+00:00",
+          "touches": [
+            "CSCO"
+          ],
+          "tags": [
+            "earnings"
+          ],
+          "new": true
+        },
+        {
+          "id": "rss:5e061b09-f8ae-4ebe-87b9-757b7a9fc5cb",
+          "source": "Yahoo Finance",
+          "kind": "headline",
+          "ticker": "COIN",
+          "title": "Bitcoin crash: Deutsche Bank says watch these 3 things before the sell-off ends",
+          "summary": "Bitcoin volatility is here to stay.",
+          "link": "https://finance.yahoo.com/markets/crypto/article/bitcoin-crash-deutsche-bank-says-watch-these-3-things-before-the-sell-off-ends-110546147.html?.tsrc=rss",
+          "time": "2026-12-07T11:05:46+00:00",
+          "touches": [
+            "COIN"
+          ],
+          "tags": [],
+          "new": true
+        },
+        {
+          "id": "rss:221dbd49-cde9-3f0c-9eb9-9363e98b5429",
+          "source": "Yahoo Finance",
+          "kind": "headline",
+          "ticker": "MSTR",
+          "title": "Deep Bitcoin Crashes Kept Falling 11 Of 13 Times",
+          "summary": "Today's big story: Broadcom Stock At $317 Before Its Wednesday Report.",
+          "link": "https://www.trefis.com/stock/btcusd/articles/631647/deep-bitcoin-crashes-kept-falling-11-of-13-times/2026-12-07?.tsrc=rss",
+          "time": "2026-12-07T11:04:50+00:00",
+          "touches": [
+            "MSTR"
+          ],
+          "tags": [],
+          "new": true
+        },
+        {
+          "id": "rss:98fc0d82-0eea-43a1-b4d8-802927ab9848",
+          "source": "Yahoo Finance",
+          "kind": "headline",
+          "ticker": "BRK.B",
+          "title": "Why John Morgan spends $700M a year on advertising his law firm",
+          "summary": "He's the face on every billboard, and now he spends more than $700 million a year on ads, second only to Apple in billboard buys. Morgan & Morgan founder John Morgan sits down with Yahoo Finance Executive Editor Brian Sozzi to tell the story of how a $100,000 bank loan and a brother's injury turned into 7,000 employees, 1,200 lawyers, and $40 billion in recoveries.",
+          "link": "https://finance.yahoo.com/video/why-john-morgan-spends-700m-110000112.html?.tsrc=rss",
+          "time": "2026-12-07T11:00:00+00:00",
+          "touches": [
+            "BRK.B"
+          ],
+          "tags": [],
+          "new": true
+        },
+        {
+          "id": "rss:76e47797-4ad9-36e0-9cd4-7a54f551f036",
+          "source": "Yahoo Finance",
+          "kind": "headline",
+          "ticker": "BRK.B",
+          "title": "Why Smaller Non-AI Stocks Could Be the Sleeper IPOs of 2027",
+          "summary": "The ChatGPT developer could follow Anthropic to Wall Street next year. But there are other IPOs to watch, and not all of them are tied to AI.",
+          "link": "https://finance.yahoo.com/m/76e47797-4ad9-36e0-9cd4-7a54f551f036/why-smaller-non-ai-stocks.html?.tsrc=rss",
+          "time": "2026-12-07T11:00:00+00:00",
+          "touches": [
+            "BRK.B"
+          ],
+          "tags": [],
+          "new": true
+        },
+        {
+          "id": "rss:13baed3a-3e05-45df-ba30-d989dc38659d",
+          "source": "Yahoo Finance",
+          "kind": "headline",
+          "ticker": "MSFT",
+          "title": "Microsoft stock is getting crushed. OpenAI's slowdown may be to blame",
+          "summary": "MSFT shares weaken in large because of OpenAI.",
+          "link": "https://finance.yahoo.com/markets/article/microsoft-stock-is-getting-crushed-openais-slowdown-may-be-to-blame-105251901.html?.tsrc=rss",
+          "time": "2026-12-07T10:52:51+00:00",
+          "touches": [
+            "MSFT"
+          ],
+          "tags": [],
+          "new": true
+        },
+        {
+          "id": "rss:8267b941-857d-30ef-837a-78f7386916bb",
+          "source": "Yahoo Finance",
+          "kind": "headline",
+          "ticker": "MSFT",
+          "title": "Stock Futures Mixed As Investors Brace For Fed Decision — MSFT, NVDA, ORCL, SOFI In Focus",
+          "summary": "Oil prices rose as concerns over tightening supply and tanker attacks in the Middle East supported crude prices.",
+          "link": "https://stocktwits.com/news-articles/markets/equity/stock-futures-mixed-as-investors-brace-for-fed-decision-msft-nvda-orcl-sofi-in-focus/cN5WWWKR9MP?.tsrc=rss",
+          "time": "2026-12-07T10:51:17+00:00",
+          "touches": [
+            "MSFT"
+          ],
+          "tags": [
+            "macro"
+          ],
+          "new": true
+        },
+        {
+          "id": "rss:fd24eac0-9bfb-3f7a-9690-b435cb79d92e",
+          "source": "Yahoo Finance",
+          "kind": "headline",
+          "ticker": "BRK.B",
+          "title": "8 Standout Stocks Warren Buffett Wants His Successor, Greg Abel, to Hold \"Indefinitely\"",
+          "summary": "Although Berkshire Hathaway’s longtime leader passed away on Dec. 1, his investing principles live on through Greg Abel.",
+          "link": "https://www.fool.com/investing/2026/12/07/8-standout-stocks-warren-buffett-wants-his-successor-greg-abel-to-hold-indefinitely/?.tsrc=rss",
+          "time": "2026-12-07T10:26:02+00:00",
+          "touches": [
+            "BRK.B"
+          ],
+          "tags": [],
+          "new": true
+        },
+        {
+          "id": "rss:753d86e2-f9c4-3296-91a7-a523f4341a29",
+          "source": "Yahoo Finance",
+          "kind": "headline",
+          "ticker": "CRM",
+          "title": "Satya Nadella Says the Question Is Now “How Much Intelligence the Task Is Worth.” That’s Microsoft’s Hedge on OpenAI",
+          "summary": "Key TakeawaysMicrosoft stock fell 9% last week, its worst week since March 2020, and on Sunday CEO Satya Nadella published an essay on what each task is worth. Microsoft wants to be paid for the work its AI does, as Salesforce is, while OpenAI and Anthropic compete on price for the models underneath.",
+          "link": "https://www.tikr.com/blog/satya-nadella-says-the-question-is-now-how-much-intelligence-the-task-is-worth-thats-microsofts-hedge-on-openai?ref=yahoofinance&tlnk=yf-261207-95jxx8qh&.tsrc=rss",
+          "time": "2026-12-07T09:50:22+00:00",
+          "touches": [
+            "CRM",
+            "MSFT"
+          ],
+          "tags": [
+            "people"
+          ],
+          "new": true
+        },
+        {
+          "id": "rss:1c097bc3-6dda-3e55-8bb5-87cdd39237c7",
+          "source": "Yahoo Finance",
+          "kind": "headline",
+          "ticker": "MSFT",
+          "title": "JPMorgan’s Quality ETF Has Beaten QUAL Over 5 Years, and Few Investors Know It Exists",
+          "summary": "A smaller quality fund quietly outran the $46 billion giant most investors default to, and it charges less too. Before you switch, weigh the catch hiding in its trading and the risks behind that tempting track record.",
+          "link": "https://247wallst.com/investing/etf/2026/12/07/jpmorgans-quality-etf-has-beaten-qual-over-5-years-and-few-investors-know-it-exists/?.tsrc=rss",
+          "time": "2026-12-07T09:36:44+00:00",
+          "touches": [
+            "MSFT"
+          ],
+          "tags": [
+            "risk"
+          ],
+          "new": true
+        },
+        {
+          "id": "rss:57ce2127-b5b8-33ac-97b3-b3636d89987e",
+          "source": "Yahoo Finance",
+          "kind": "headline",
+          "ticker": "BRK.B",
+          "title": "Axi reflects on Warren Buffett’s legacy and the lessons he leaves for the FX industry",
+          "summary": "SYDNEY, Dec. 07, 2026 (GLOBE NEWSWIRE) -- The global financial community is mourning the loss of Warren Buffett, the legendary investor and philanthropist who passed away on the 1st of December 2026, aged 96. Widely known as the ‘Oracle of Omaha’, Buffett leaves behind an extraordinary legacy that transformed modern investing and influenced generations of financial market participants. For six decades, Buffett led Berkshire Hathaway, transforming what was once a struggling textile manufacturer i",
+          "link": "https://finance.yahoo.com/markets/currencies/articles/axi-reflects-warren-buffett-legacy-091500470.html?.tsrc=rss",
+          "time": "2026-12-07T09:15:00+00:00",
+          "touches": [
+            "BRK.B"
+          ],
+          "tags": [],
+          "new": true
+        },
+        {
+          "id": "rss:26b9f8a7-e259-358b-bcfc-fcfc51b6eb84",
+          "source": "Yahoo Finance",
+          "kind": "headline",
+          "ticker": "PANW",
+          "title": "BE Stock Dips After Outperforming PANW, CRWD, SNDK, MU Last Week — Morningstar Sees 52% Downside But Retail Says ‘Buy’ The Dip",
+          "summary": "Bloom Energy stock jumped more than 32% for the week ending Dec. 4, racing ahead of technology names.",
+          "link": "https://stocktwits.com/news-articles/markets/equity/be-stock-dips-after-outperforming-panw-crwd-sndk-mu-last-week-morningstar-sees-52-downside-but-retail-says-buy-the-dip/cN5WBtWR9ts?.tsrc=rss",
+          "time": "2026-12-07T07:59:10+00:00",
+          "touches": [
+            "PANW"
+          ],
+          "tags": [],
+          "new": true
+        },
+        {
+          "id": "rss:f0dcf03a-1191-3920-9dbe-51545f784cb7",
+          "source": "Yahoo Finance",
+          "kind": "headline",
+          "ticker": "COIN",
+          "title": "The Zacks Analyst Blog Highlights Intercontinental Exchange, Nasdaq, Coinbase, CME Group and Robinhood",
+          "summary": "Intercontinental Exchange, Nasdaq, Coinbase, CME Group and Robinhood are included in this Analyst Blog.",
+          "link": "https://finance.yahoo.com/markets/stocks/articles/zacks-analyst-blog-highlights-intercontinental-075000335.html?.tsrc=rss",
+          "time": "2026-12-07T07:50:00+00:00",
+          "touches": [
+            "COIN"
+          ],
+          "tags": [],
+          "new": true
+        },
+        {
+          "id": "rss:b04f81aa-4aef-348f-8c75-e79cb3962e3e",
+          "source": "Yahoo Finance",
+          "kind": "headline",
+          "ticker": "CSCO",
+          "title": "Zacks.com featured highlights include Cisco, Millicom and Woodward",
+          "summary": "Cisco, Millicom and Woodward have been highlighted in this Screen of The Week article.",
+          "link": "https://finance.yahoo.com/markets/stocks/articles/zacks-com-featured-highlights-cisco-070900758.html?.tsrc=rss",
+          "time": "2026-12-07T07:09:00+00:00",
+          "touches": [
+            "CSCO"
+          ],
+          "tags": [],
+          "new": true
+        },
+        {
+          "id": "rss:b2c62e11-a3c2-3f1a-8502-40cfe8cb5050",
+          "source": "Yahoo Finance",
+          "kind": "headline",
+          "ticker": "BRK.B",
+          "title": "Five investment lessons from the master Warren Buffett",
+          "summary": "Warren Buffett’s passing, even at the ripe old age of 96, feels particularly unfortunate from the narrow perspective of investment, as current equity market conditions suggest some investors are paying little heed to the experience gained, successes enjoyed and, yes, failures suffered by the Sage of Omaha over six decades.",
+          "link": "https://uk.finance.yahoo.com/news/five-investment-lessons-master-warren-063000336.html?.tsrc=rss",
+          "time": "2026-12-07T06:30:00+00:00",
+          "touches": [
+            "BRK.B"
+          ],
+          "tags": [],
+          "new": true
+        },
+        {
+          "id": "rss:a0becd1e-8690-3848-86d4-da6a32d88b34",
+          "source": "Yahoo Finance",
+          "kind": "headline",
+          "ticker": "MSFT",
+          "title": "Microsoft Had Its Worst Week Since March 2020. Gavin Baker Expects Hyperscalers to Become “Less Dependent” on OpenAI and Anthropic",
+          "summary": "Key TakeawaysMicrosoft fell 8. 7% last week, its worst week since March 2020, with the steepest drop on Friday after a report that OpenAI’s annualized revenue stalled near $50 billion in November.",
+          "link": "https://www.tikr.com/blog/microsoft-had-its-worst-week-since-march-2020-gavin-baker-expects-hyperscalers-to-become-less-dependent-on-openai-and-anthropic?ref=yahoofinance&tlnk=yf-261207-728xqvcv&.tsrc=rss",
+          "time": "2026-12-07T05:57:10+00:00",
+          "touches": [
+            "MSFT"
+          ],
+          "tags": [],
+          "new": true
+        },
+        {
+          "id": "rss:5c637c76-aa73-3cda-9a04-90b4add3d6cc",
+          "source": "Yahoo Finance",
+          "kind": "headline",
+          "ticker": "COIN",
+          "title": "Michael Saylor Says Bitcoin Is ‘Secure’ From Quantum Threats For Now Even As Coinbase’s Brian Armstrong Says Companies That Upgrade Fastest Will Win",
+          "summary": "Strategy Founder and Chairman Michael Saylor said in a post on X that Bitcoin holders would first have to evaluate the need for quantum-safe options to protect digital assets without forcing migration unless evidence shows it is necessary.",
+          "link": "https://stocktwits.com/news-articles/markets/cryptocurrency/bitcoin-quantum-fears-persist-michael-saylor-sees-companies-upgrading-win-says-secure-for-now-brian-armstrong-/cN5W4QRR9tZ?.tsrc=rss",
+          "time": "2026-12-07T05:49:32+00:00",
+          "touches": [
+            "COIN",
+            "MSTR"
+          ],
+          "tags": [
+            "analyst"
+          ],
+          "new": true
+        },
+        {
+          "id": "rss:89b59680-1f0a-310c-86ca-5eeead80a08e",
+          "source": "Yahoo Finance",
+          "kind": "headline",
+          "ticker": "MSFT",
+          "title": "MSFT Suffers Worst Week In Over 6 Years: CEO Satya Nadella Pushes For Affordable AI",
+          "summary": "The Microsoft chief said AI companies should deploy and review AI systems based on real-world outcomes and route day-to-day tasks to lower-capacity models.",
+          "link": "https://stocktwits.com/news-articles/markets/equity/msft-suffers-worst-week-in-over-6-years-ceo-satya-nadella-pushes-for-affordable-ai/cN5W44gR9tm?.tsrc=rss",
+          "time": "2026-12-07T05:43:33+00:00",
+          "touches": [
+            "MSFT"
+          ],
+          "tags": [
+            "people"
+          ],
           "new": true
         }
       ],
       "moves": [
         {
-          "ticker": "AMD",
-          "price": 490.43,
-          "prev_close": 457.75,
-          "pct": 7.14,
-          "time": "2026-12-03T21:00:01+00:00",
+          "ticker": "BRK.B",
+          "price": 581.95,
+          "prev_close": 574.46,
+          "pct": 1.3,
+          "time": "2026-12-04T21:00:35+00:00",
+          "moving": false
+        },
+        {
+          "ticker": "COIN",
+          "price": 91.32,
+          "prev_close": 97.38,
+          "pct": -6.22,
+          "time": "2026-12-04T21:00:01+00:00",
           "moving": true
         },
         {
-          "ticker": "CRWD",
-          "price": 271.62,
-          "prev_close": 239.25,
-          "pct": 13.53,
-          "time": "2026-12-03T21:00:01+00:00",
+          "ticker": "CRM",
+          "price": 180.23,
+          "prev_close": 182.88,
+          "pct": -1.45,
+          "time": "2026-12-04T21:00:02+00:00",
+          "moving": false
+        },
+        {
+          "ticker": "CSCO",
+          "price": 109.46,
+          "prev_close": 109.06,
+          "pct": 0.37,
+          "time": "2026-12-04T21:00:01+00:00",
+          "moving": false
+        },
+        {
+          "ticker": "FTNT",
+          "price": 178.25,
+          "prev_close": 164.58,
+          "pct": 8.31,
+          "time": "2026-12-04T21:00:01+00:00",
           "moving": true
         },
         {
-          "ticker": "IBM",
-          "price": 274.67,
-          "prev_close": 252.66,
-          "pct": 8.71,
-          "time": "2026-12-03T21:00:02+00:00",
-          "moving": true
+          "ticker": "LLY",
+          "price": 1424.07,
+          "prev_close": 1390.95,
+          "pct": 2.38,
+          "time": "2026-12-04T21:02:57+00:00",
+          "moving": false
         },
         {
-          "ticker": "INTC",
-          "price": 63.06,
-          "prev_close": 60.5,
-          "pct": 4.23,
-          "time": "2026-12-03T21:00:01+00:00",
+          "ticker": "MSFT",
+          "price": 450.0,
+          "prev_close": 467.11,
+          "pct": -3.66,
+          "time": "2026-12-04T21:00:01+00:00",
           "moving": true
         },
         {
           "ticker": "MSTR",
-          "price": 70.96,
-          "prev_close": 83.97,
-          "pct": -15.49,
-          "time": "2026-12-03T21:00:01+00:00",
+          "price": 64.4,
+          "prev_close": 70.96,
+          "pct": -9.24,
+          "time": "2026-12-04T21:00:01+00:00",
           "moving": true
         },
         {
           "ticker": "NET",
-          "price": 373.65,
-          "prev_close": 329.98,
-          "pct": 13.23,
-          "time": "2026-12-03T21:03:42+00:00",
-          "moving": true
-        },
-        {
-          "ticker": "PANW",
-          "price": 461.91,
-          "prev_close": 404.58,
-          "pct": 14.17,
-          "time": "2026-12-03T21:00:00+00:00",
-          "moving": true
-        },
-        {
-          "ticker": "SNDK",
-          "price": 101.12,
-          "prev_close": 90.07,
-          "pct": 12.27,
-          "time": "2026-12-03T21:00:00+00:00",
-          "moving": true
-        },
-        {
-          "ticker": "TSLA",
-          "price": 424.76,
-          "prev_close": 424.59,
-          "pct": 0.04,
-          "time": "2026-12-03T21:00:00+00:00",
+          "price": 384.01,
+          "prev_close": 373.65,
+          "pct": 2.77,
+          "time": "2026-12-04T21:01:28+00:00",
           "moving": false
         },
         {
-          "ticker": "TSM",
-          "price": 376.05,
-          "prev_close": 370.61,
-          "pct": 1.47,
-          "time": "2026-12-03T21:00:02+00:00",
+          "ticker": "PANW",
+          "price": 466.61,
+          "prev_close": 461.91,
+          "pct": 1.02,
+          "time": "2026-12-04T21:00:00+00:00",
           "moving": false
         }
       ],
@@ -781,5 +792,5 @@
       "new": []
     }
   },
-  "run_url": "https://github.com/neidelbert/claude/actions/runs/47300555901"
+  "run_url": "https://github.com/neidelbert/claude/actions/runs/47744023232"
 }

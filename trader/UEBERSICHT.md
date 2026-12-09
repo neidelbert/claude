@@ -1,14 +1,14 @@
 # Trader-Übersicht
 
-Stand: Di 08.12. 16:22 Uhr ET (22:22 Uhr MEZ) · wird bei jedem Lauf neu gebaut.
+Stand: Mi 09.12. 07:33 Uhr ET (13:33 Uhr MEZ) · wird bei jedem Lauf neu gebaut.
 
-NYSE heute: geschlossen (Handelszeit 09:30 bis 16:00 Uhr ET).
+NYSE heute: vor der Eröffnung (Handelszeit 09:30 bis 16:00 Uhr ET).
 
 ## Systemstatus
 
 | Teil | Letzter Lauf | Ergebnis |
 |---|---|---|
-| Morgen-Scan | Di 08.12. 07:30 Uhr ET (13:30 Uhr MEZ) | OK – 230 Treffer ([Lauf](https://github.com/neidelbert/claude/actions/runs/48008179779)) |
+| Morgen-Scan | Mi 09.12. 07:30 Uhr ET (13:30 Uhr MEZ) | OK – 310 Treffer ([Lauf](https://github.com/neidelbert/claude/actions/runs/48239712754)) |
 | ORB-Scan | Di 08.12. 10:10 Uhr ET (16:10 Uhr MEZ) | OK – 68 Treffer ([Lauf](https://github.com/neidelbert/claude/actions/runs/48031850250)) |
 | Labor live | Di 08.12. 16:00 Uhr ET (22:00 Uhr MEZ) | OK – Tagesbilanz: 2.402 Trades ([Lauf](https://github.com/neidelbert/claude/actions/runs/48084392638)) |
 | Labor | Di 08.12. 16:20 Uhr ET (22:20 Uhr MEZ) | OK – 17 von 80 bestanden ([Lauf](https://github.com/neidelbert/claude/actions/runs/48084392638)) |
@@ -18,44 +18,44 @@ NYSE heute: geschlossen (Handelszeit 09:30 bis 16:00 Uhr ET).
 
 Zeitplan (Mo–Fr, an Handelstagen): Morgen-Scan ab ca. 8:00 Uhr ET, ORB-Scan ab ca. 10:15 Uhr ET, Labor live und Preisalarme alle 10 Minuten während der Handelszeit, Tagesbilanz nach Schluss, Labor-Rangliste nach Börsenschluss (ab ca. 16:20 Uhr ET).
 
-## Morgen-Scan – Schlusskurse vom Mo 07.12.2026
+## Morgen-Scan – Schlusskurse vom Di 08.12.2026
 
-5.913 Aktien in der Liste · 5.913 Charts geladen · 1.419 liquide (ab 5 $ und 1.000.000 Aktien) · 1.418 gescannt · **230 passen zu einer Regel**
+5.913 Aktien in der Liste · 5.913 Charts geladen · 1.379 liquide (ab 5 $ und 1.000.000 Aktien) · 1.378 gescannt · **310 passen zu einer Regel**
 
 | Regel | Anzahl | Meistgehandelt |
 |---|---|---|
-| `breakout_20d` | 101 | META, CSCO, MOD, MA, V, RBLX, DIS, VZ |
-| `bull_flag` | 27 | INSM, BILL, ROIV, VIK, ACM, COGT, LIND, HDB |
-| `reclaim_ma20` | 42 | GOOG, CMCSA, ABNB, ABT, HLT, ZTS, SE, U |
-| `oversold` | 56 | MSTR, NOW, CRM, CRCL, BMNR, TEAM, FIVE, WSM |
-| `oversold_bounce` | 13 | MSFT, MSTR, COIN, COF, CRCL, SYF, BIDU, SNEX |
+| `breakout_20d` | 133 | META, APP, PANW, CSCO, PLTR, IBM, V, FTNT |
+| `bull_flag` | 37 | PLTR, DIS, MRNA, TTWO, INSM, ATI, ROIV, GH |
+| `reclaim_ma20` | 81 | AAPL, AMZN, APP, SNOW, SKHY, XOM, KO, ABBV |
+| `oversold` | 55 | MSTR, COF, ROST, BMNR, HBAN, WSM, CTVA, FHN |
+| `oversold_bounce` | 34 | NOW, CRM, CRCL, TEAM, FIVE, BNS, UMBF, BKV |
 
 **Die 20 meistgehandelten Treffer** (Kurs × Umsatz):
 
 | Ticker | Kurs | RSI | Regeln |
 |---|---|---|---|
-| META | 650,60 $ | 55,4 | `breakout_20d` |
-| MSFT | 458,57 $ | 32,4 | `oversold_bounce` |
-| GOOG | 283,98 $ | 46,4 | `reclaim_ma20` |
-| MSTR | 65,07 $ | 25,7 | `oversold`, `oversold_bounce` |
-| CSCO | 110,64 $ | 63,8 | `breakout_20d` |
-| MOD | 189,06 $ | 71,0 | `breakout_20d` |
-| MA | 674,55 $ | 63,5 | `breakout_20d` |
-| V | 433,56 $ | 62,1 | `breakout_20d` |
-| RBLX | 64,50 $ | 71,9 | `breakout_20d` |
-| COIN | 98,55 $ | 34,7 | `oversold_bounce` |
-| NOW | 83,49 $ | 24,5 | `oversold` |
-| DIS | 132,94 $ | 74,7 | `breakout_20d` |
-| VZ | 48,72 $ | 65,5 | `breakout_20d` |
-| CRM | 180,21 $ | 29,2 | `oversold` |
-| INSM | 170,51 $ | 82,4 | `bull_flag` |
-| REGN | 1.035,23 $ | 71,9 | `breakout_20d` |
-| CMCSA | 25,16 $ | 54,7 | `reclaim_ma20` |
-| PG | 176,77 $ | 70,8 | `breakout_20d` |
-| S | 32,22 $ | 76,7 | `breakout_20d` |
-| COF | 177,74 $ | 30,9 | `oversold_bounce` |
+| AAPL | 354,05 $ | 55,8 | `reclaim_ma20` |
+| META | 660,62 $ | 57,5 | `breakout_20d` |
+| AMZN | 259,43 $ | 51,8 | `reclaim_ma20` |
+| APP | 433,38 $ | 64,3 | `breakout_20d`, `reclaim_ma20` |
+| PANW | 471,11 $ | 72,9 | `breakout_20d` |
+| CSCO | 117,01 $ | 69,7 | `breakout_20d` |
+| PLTR | 184,42 $ | 58,4 | `breakout_20d`, `bull_flag` |
+| IBM | 286,19 $ | 73,0 | `breakout_20d` |
+| MSTR | 64,40 $ | 25,6 | `oversold` |
+| V | 437,47 $ | 64,5 | `breakout_20d` |
+| FTNT | 184,56 $ | 70,7 | `breakout_20d` |
+| SNOW | 298,28 $ | 52,8 | `reclaim_ma20` |
+| SKHY | 127,75 $ | 47,6 | `reclaim_ma20` |
+| DIS | 133,07 $ | 74,9 | `breakout_20d`, `bull_flag` |
+| XOM | 162,74 $ | 45,7 | `reclaim_ma20` |
+| KO | 97,05 $ | 56,4 | `reclaim_ma20` |
+| ABBV | 290,91 $ | 53,5 | `reclaim_ma20` |
+| CMCSA | 27,31 $ | 69,0 | `breakout_20d` |
+| SCHW | 94,17 $ | 55,0 | `breakout_20d`, `reclaim_ma20` |
+| DDOG | 188,88 $ | 49,4 | `reclaim_ma20` |
 
-Alle 230 Treffer: [watchlist.json](watchlist.json)
+Alle 310 Treffer: [watchlist.json](watchlist.json)
 
 ## ORB-Scan – 2026-12-08 10:10 ET
 
@@ -100,33 +100,33 @@ Ein späterer Treffer liegt näher am aktuellen Kurs.
 
 ## News zu den ersten 10 Treffern (letzte 24 Stunden, nur neue)
 
-Bewegung seit gestern: **COIN +7,92 %** · CSCO +1,08 % · GOOG +0,87 % · MA +0,97 % · **META +3,98 %** · **MOD +32,59 %** · MSFT +1,90 % · MSTR +1,04 % · **RBLX +7,97 %** · V +0,60 %
+Bewegung seit gestern: AAPL +1,31 % · AMZN +1,63 % · **APP +11,40 %** · **CSCO +5,76 %** · **IBM +6,76 %** · META +1,54 % · MSTR -1,03 % · **PANW +3,51 %** · **PLTR +3,86 %** · V +0,90 %
 
-- 08.12. 07:26 Uhr ET · **GOOG** · [Why Meta stock is beating Apple, Amazon, and Google as investors rethink the AI trade](https://finance.yahoo.com/markets/article/why-meta-stock-is-beating-apple-amazon-and-google-as-investors-rethink-the-ai-trade-122608322.html?.tsrc=rss) · analyst
-- 08.12. 07:15 Uhr ET · **COIN** · [Coinbase Plummeted 55% in 2026: 180% Gains Await Those Who Buy Today According to One Pro Analyst](https://247wallst.com/investing/2026/12/08/coinbase-plummeted-55-in-2026-180-gains-await-those-who-buy-today-according-to-one-pro-analyst/?.tsrc=rss)
-- 08.12. 07:15 Uhr ET · **COIN** · [Coinbase Has $22B in USDC While Strategy Bleeds Leverage—Balance-Sheet Durability Wins the Cycle](https://247wallst.com/investing/2026/12/08/coinbase-has-22b-in-usdc-while-strategy-bleeds-leverage-balance-sheet-durability-wins-the-cycle/?.tsrc=rss) · earnings
-- 08.12. 07:12 Uhr ET · **MA** · [Mastercard (MA) Is Working To Keep A Major Credit Card Partner](https://finance.yahoo.com/markets/stocks/articles/mastercard-ma-working-keep-major-121229630.html?.tsrc=rss) · deal
-- 08.12. 07:06 Uhr ET · **META** · [15 internet stocks, $9T market cap: The 4 top picks Stifel says to buy now](https://finance.yahoo.com/markets/stocks/articles/15-internet-stocks-9t-market-120607988.html?.tsrc=rss)
-- 08.12. 07:00 Uhr ET · **GOOG** · [Is OpenAI cooked? Why ruling it out may look silly](https://finance.yahoo.com/video/openai-cooked-why-ruling-may-120000014.html?.tsrc=rss)
-- 08.12. 06:46 Uhr ET · **GOOG** · [Your Question Is AI's Product. Who Pays Nvidia's $334B?](https://www.trefis.com/stock/googl/articles/631730/your-question-is-ai-s-product-who-pays-nvidia-s-334b/2026-12-08?.tsrc=rss)
-- 08.12. 06:37 Uhr ET · **MSFT** · [Nvidia, Microsoft, OpenAI and Notion form AI agent data-sharing group](https://www.verdict.co.uk/nvidia-microsoft-openai-notion-data-sharing-group/?.tsrc=rss)
-- 08.12. 06:33 Uhr ET · **MSFT** · [OpenAI’s “Shot Clock” Is Winding Down as Its Annualized Revenue Stalls at $50 Billion. That’s a Big Problem for Microsoft](https://www.tikr.com/blog/openais-shot-clock-is-winding-down-as-its-annualized-revenue-stalls-at-50-billion-thats-a-big-problem-for-microsoft?ref=yahoofinance&tlnk=yf-261208-87322wgg&.tsrc=rss)
-- 08.12. 06:17 Uhr ET · **MSFT** · [Microsoft Has Fallen 18% in a Month, but One Analyst Says Its Customers Aren’t Going Anywhere](https://247wallst.com/investing/2026/12/08/microsoft-has-fallen-18-in-a-month-but-one-analyst-says-its-customers-arent-going-anywhere/?.tsrc=rss)
-- 08.12. 06:15 Uhr ET · **COIN** · [BlackRock, Coinbase and Seven Other Firms Back Bitcoin Developers’ Post-Quantum Signature Plan](https://unchainedcrypto.com/blackrock-coinbase-and-seven-other-firms-back-bitcoin-developers-post-quantum-signature-plan/?.tsrc=rss) · analyst
-- 08.12. 06:13 Uhr ET · **MA** · [Value Added Services Growth Could Be A Game Changer For Mastercard (MA)](https://finance.yahoo.com/markets/stocks/articles/value-added-services-growth-could-111313513.html?.tsrc=rss) · capital
-- 08.12. 06:10 Uhr ET · **GOOG** · [General-Purpose AI Makes Gains in Skin Analysis, but Specialized AI Retains Its Lead, SkinBench Finds](https://finance.yahoo.com/technology/ai/articles/general-purpose-ai-makes-gains-111000082.html?.tsrc=rss)
-- 08.12. 06:09 Uhr ET · **MSFT** · [Update: Market Chatter: Nvidia, Microsoft, OpenAI Form Consortium to Boost Data Sharing Across AI Agents](https://finance.yahoo.com/technology/ai/articles/market-chatter-nvidia-microsoft-openai-110905623.html?.tsrc=rss)
-- 08.12. 06:08 Uhr ET · **COIN** · [Update: Market Chatter: Trump Media Transfers $25 Million After Bitcoin-Backed Loan Margin Call](https://finance.yahoo.com/markets/crypto/articles/market-chatter-trump-media-transfers-110803345.html?.tsrc=rss)
-- 08.12. 06:05 Uhr ET · **META** · [New York City Tops Judicial Hellholes® List as Courts Target AI, Social Media and Groceries](https://finance.yahoo.com/economy/policy/articles/york-city-tops-judicial-hellholes-110500098.html?.tsrc=rss) · legal
-- 08.12. 06:00 Uhr ET · **MSTR** · [Strategy is more than $20 billion underwater on bitcoin: Chart of the Day](https://finance.yahoo.com/markets/crypto/article/strategy-is-more-than-20-billion-underwater-on-bitcoin-chart-of-the-day-110000013.html?.tsrc=rss)
-- 08.12. 05:35 Uhr ET · **GOOG** · [Anthropic Will Pay SpaceX “as Much as $3.1 Billion a Month.” That Makes It SpaceX’s Biggest AI Risk](https://www.tikr.com/blog/anthropic-will-pay-spacex-as-much-as-3-1-billion-a-month-that-makes-it-spacexs-biggest-ai-risk?ref=yahoofinance&tlnk=yf-261208-cvffw96r&.tsrc=rss)
-- 08.12. 05:26 Uhr ET · **META** · [Buckle Up: Wall Street's Blockbuster Stock Split of 2027 Is Right Around the Corner!](https://www.fool.com/investing/2026/12/08/buckle-up-wall-street-blockbuster-stock-split-of-2027-is-right-around-the-corner/?.tsrc=rss) · capital
-- 08.12. 05:17 Uhr ET · **GOOG** · [UiPath brings agentic AI to private enterprise deployments](https://www.verdict.co.uk/uipath-agentic-ai-enterprise-deployments/?.tsrc=rss)
-- 08.12. 05:05 Uhr ET · **META** · [2 AI Stocks to Load Up On Before the Big 5 Hyperscalers Spend $1.2 Trillion on AI Infrastructure in 2027](https://www.fool.com/investing/2026/12/08/2-ai-stocks-to-load-up-on-before-the-big-5-hyperscalers-spend-12-trillion-on-ai-infrastructure-in-2027/?.tsrc=rss)
-- 08.12. 05:00 Uhr ET · **GOOG** · [‘€1.2 trillion of economic potential’: Meet the most powerful woman in European tech](https://www.euronews.com/2026/12/07/12-trillion-of-economic-potential-meet-the-most-powerful-woman-in-european-tech?.tsrc=rss)
-- 08.12. 04:51 Uhr ET · **MSFT** · [Update: Amazon.com, Microsoft Cloud Services Placed Under European Commission 'Big Tech' Rules](https://finance.yahoo.com/technology/articles/amazon-com-microsoft-cloud-services-095111090.html?.tsrc=rss)
-- 08.12. 04:12 Uhr ET · **MSFT** · [Amazon.com, Microsoft Cloud Services Placed Under European Commission "Big Tech" Rules](https://finance.yahoo.com/technology/articles/amazon-com-microsoft-cloud-services-091233652.html?.tsrc=rss)
-- 08.12. 03:56 Uhr ET · **CSCO** · [Every Office Wi-Fi Runs on Cisco—Now Shares Are Surging](https://finance.yahoo.com/markets/stocks/articles/every-office-wi-fi-runs-085604096.html?.tsrc=rss)
+- 09.12. 07:24 Uhr ET · **PLTR** · [Dow Jones Futures Fall; Trump Makes This Demand With Fed Rate Hike Ahead](https://finance.yahoo.com/m/07fba4a0-6912-3eae-ac22-c1448333b503/dow-jones-futures-fall%3B-trump.html?.tsrc=rss) · macro
+- 09.12. 07:22 Uhr ET · **META** · [The Billionaire Behind the Avis Windfall: Karthik Sarma’s Top 5 Stocks](https://finance.yahoo.com/markets/stocks/articles/billionaire-behind-avis-windfall-karthik-122256649.html?.tsrc=rss)
+- 09.12. 07:15 Uhr ET · **AMZN** · [Synopsys Shed 10% in 2026: 50%+ Gains Lie Ahead According to This Analyst](https://247wallst.com/investing/2026/12/09/synopsys-shed-10-in-2026-50-gains-lie-ahead-according-to-this-analyst/?.tsrc=rss)
+- 09.12. 07:06 Uhr ET · **PANW** · [Is PANW Stock Paying You Enough For The Swings?](https://www.trefis.com/stock/panw/articles/632407/is-panw-stock-paying-you-enough-for-the-swings/2026-12-09?.tsrc=rss)
+- 09.12. 07:04 Uhr ET · **AAPL** · [How Much Upside Is Left In Apple Stock Now?](https://www.trefis.com/stock/aapl/articles/632402/how-much-upside-is-left-in-apple-stock-now/2026-12-09?.tsrc=rss)
+- 09.12. 07:02 Uhr ET · **AAPL** · [The SEC Wants to Let Your Stockbroker Hold Actual Bitcoin](https://thewolfden.substack.com/p/the-sec-wants-to-let-your-stockbroker?.tsrc=rss)
+- 09.12. 07:00 Uhr ET · **AAPL** · [Railtown AI Announces the Agent Continuity Kit(TM) to Enable Cross-Device and Distributed AI Agent Execution Across Apple's Ecosystem](https://finance.yahoo.com/technology/ai/articles/railtown-ai-announces-agent-continuity-120000895.html?.tsrc=rss)
+- 09.12. 07:00 Uhr ET · **AMZN** · [Jeff Bezos, in 2018, predicted Amazon will eventually 'go bankrupt' — and he gave a date](https://finance.yahoo.com/markets/stocks/articles/jeff-bezos-2018-predicted-amazon-120000126.html?.tsrc=rss) · risk
+- 09.12. 07:00 Uhr ET · **AMZN** · [AI found one answer to eight of math's hardest problems](https://finance.yahoo.com/video/ai-found-one-answer-eight-120000324.html?.tsrc=rss) · earnings
+- 09.12. 06:55 Uhr ET · **AAPL** · [YieldMax® ETFs Announces Weekly Distributions for Group 2 ETFs](https://finance.yahoo.com/news/yieldmax-etfs-announces-weekly-distributions-115500610.html?.tsrc=rss)
+- 09.12. 06:47 Uhr ET · **AAPL** · [Apple's Next Big AI Device Could Have a Robotic Arm by 2027](https://finance.yahoo.com/technology/ai/articles/apples-next-big-ai-device-114759610.html?.tsrc=rss)
+- 09.12. 06:34 Uhr ET · **AMZN** · [Meta Up 6%, Chipmakers Down 4%. AI Spending Slowing?](https://www.trefis.com/stock/meta/articles/632283/meta-up-6-chipmakers-down-4-ai-spending-slowing/2026-12-09?.tsrc=rss) · macro
+- 09.12. 06:32 Uhr ET · **IBM** · [How Far Could IBM Stock Fall Next Year?](https://www.trefis.com/stock/ibm/articles/632425/how-far-could-ibm-stock-fall-next-year/2026-12-09?.tsrc=rss) · earnings
+- 09.12. 06:20 Uhr ET · **META** · [Axios Co-Founder: “97% of the Country Right Now Doesn’t Pay a Penny for AI.” That’s Microsoft’s Real Problem](https://www.tikr.com/blog/axios-co-founder-97-of-the-country-right-now-doesnt-pay-a-penny-for-ai-thats-microsofts-real-problem?ref=yahoofinance&tlnk=yf-261209-jrmv9prc&.tsrc=rss)
+- 09.12. 06:15 Uhr ET · **AMZN** · [Is Oracle Stock Worth More Than Its Rivals?](https://www.trefis.com/stock/orcl/articles/632330/is-oracle-stock-worth-more-than-its-rivals/2026-12-09?.tsrc=rss) · earnings
+- 09.12. 06:11 Uhr ET · **APP** · [Should AppLovin Stock's Jump Change Your View?](https://www.trefis.com/stock/app/articles/632377/should-applovin-stock-s-jump-change-your-view/2026-12-09?.tsrc=rss) · earnings
+- 09.12. 06:10 Uhr ET · **AMZN** · [Why 1 Wall Street Analyst Sees Amazon as a Top Stock Pick With Over 40% Upside](https://www.fool.com/investing/2026/12/09/why-wall-street-analyst-amazon-top-stock-pick-over-40-upside/?.tsrc=rss) · analyst
+- 09.12. 06:07 Uhr ET · **AMZN** · [What Could Lift Vistra Stock Now?](https://www.trefis.com/stock/vst/articles/632183/what-could-lift-vistra-stock-now/2026-12-08?.tsrc=rss)
+- 09.12. 06:03 Uhr ET · **AMZN** · [Meet Hercules, Proteus and Robin, the robots powering Amazon's holiday rush](https://www.tennessean.com/story/money/tech/2026/12/09/amazon-middle-tennessee-robots-holiday-shopping/93036813007/?.tsrc=rss)
+- 09.12. 06:00 Uhr ET · **AMZN** · [Big Tech AI spending on track to top $1 trillion, rivaling dot-com telecom boom: Chart of the Day](https://finance.yahoo.com/markets/article/big-tech-ai-spending-on-track-to-top-1-trillion-rivaling-dot-com-telecom-boom-chart-of-the-day-110000293.html?.tsrc=rss)
+- 09.12. 05:38 Uhr ET · **AMZN** · [Synopsys Reports Strong Demand for Its AI Chip Design Tools](https://finance.yahoo.com/m/c7b02441-fb7c-33ff-9ab9-b32d885760c8/synopsys-reports-strong.html?.tsrc=rss)
+- 09.12. 05:30 Uhr ET · **META** · [Update: Meta Platforms Loses EU Court Challenge to Ban on Behavioral Advertising](https://finance.yahoo.com/media-advertising/articles/meta-platforms-loses-eu-court-103012372.html?.tsrc=rss) · legal
+- 09.12. 05:28 Uhr ET · **AMZN** · [Companies laying off staff this year include Spotify, Meta, and Amazon — see the list](https://www.businessinsider.com/recent-company-layoffs-laying-off-workers-2026?.tsrc=rss)
+- 09.12. 05:26 Uhr ET · **META** · [President Donald Trump's Investment Team Is Piling Into 2 of Wall Street's Hottest Stock-Split Stocks](https://www.fool.com/investing/2026/12/09/president-donald-trump-investment-team-is-piling-into-2-wall-street-hottest-stock-split-stocks/?.tsrc=rss)
+- 09.12. 05:15 Uhr ET · **AAPL** · [Ranking the "Magnificent Seven" for 2027: Here's My No. 1 Pick (Hint: It's Not Nvidia)](https://www.fool.com/investing/2026/12/09/ranking-magnificent-seven-2027-no-1-pick-hint-not-nvidia-alphabet/?.tsrc=rss)
 
 ## Pelosi-Tracker (pelosi)
 

@@ -1,14 +1,14 @@
 # Trader-Übersicht
 
-Stand: Mi 09.12. 16:23 Uhr ET (22:23 Uhr MEZ) · wird bei jedem Lauf neu gebaut.
+Stand: Do 10.12. 07:32 Uhr ET (13:32 Uhr MEZ) · wird bei jedem Lauf neu gebaut.
 
-NYSE heute: geschlossen (Handelszeit 09:30 bis 16:00 Uhr ET).
+NYSE heute: vor der Eröffnung (Handelszeit 09:30 bis 16:00 Uhr ET).
 
 ## Systemstatus
 
 | Teil | Letzter Lauf | Ergebnis |
 |---|---|---|
-| Morgen-Scan | Mi 09.12. 07:30 Uhr ET (13:30 Uhr MEZ) | OK – 310 Treffer ([Lauf](https://github.com/neidelbert/claude/actions/runs/48239712754)) |
+| Morgen-Scan | Do 10.12. 07:30 Uhr ET (13:30 Uhr MEZ) | OK – 376 Treffer ([Lauf](https://github.com/neidelbert/claude/actions/runs/48518123084)) |
 | ORB-Scan | Mi 09.12. 10:10 Uhr ET (16:10 Uhr MEZ) | OK – 136 Treffer ([Lauf](https://github.com/neidelbert/claude/actions/runs/48239712754)) |
 | Labor live | Mi 09.12. 16:00 Uhr ET (22:00 Uhr MEZ) | OK – Tagesbilanz: 3.287 Trades ([Lauf](https://github.com/neidelbert/claude/actions/runs/48339551790)) |
 | Labor | Mi 09.12. 16:20 Uhr ET (22:20 Uhr MEZ) | OK – 17 von 80 bestanden ([Lauf](https://github.com/neidelbert/claude/actions/runs/48339551790)) |
@@ -18,44 +18,44 @@ NYSE heute: geschlossen (Handelszeit 09:30 bis 16:00 Uhr ET).
 
 Zeitplan (Mo–Fr, an Handelstagen): Morgen-Scan ab ca. 8:00 Uhr ET, ORB-Scan ab ca. 10:15 Uhr ET, Labor live und Preisalarme alle 10 Minuten während der Handelszeit, Tagesbilanz nach Schluss, Labor-Rangliste nach Börsenschluss (ab ca. 16:20 Uhr ET).
 
-## Morgen-Scan – Schlusskurse vom Di 08.12.2026
+## Morgen-Scan – Schlusskurse vom Mi 09.12.2026
 
-5.913 Aktien in der Liste · 5.913 Charts geladen · 1.379 liquide (ab 5 $ und 1.000.000 Aktien) · 1.378 gescannt · **310 passen zu einer Regel**
+5.913 Aktien in der Liste · 5.913 Charts geladen · 1.476 liquide (ab 5 $ und 1.000.000 Aktien) · 1.475 gescannt · **376 passen zu einer Regel**
 
 | Regel | Anzahl | Meistgehandelt |
 |---|---|---|
-| `breakout_20d` | 133 | META, APP, PANW, CSCO, PLTR, IBM, V, FTNT |
-| `bull_flag` | 37 | PLTR, DIS, MRNA, TTWO, INSM, ATI, ROIV, GH |
-| `reclaim_ma20` | 81 | AAPL, AMZN, APP, SNOW, SKHY, XOM, KO, ABBV |
-| `oversold` | 55 | MSTR, COF, ROST, BMNR, HBAN, WSM, CTVA, FHN |
-| `oversold_bounce` | 34 | NOW, CRM, CRCL, TEAM, FIVE, BNS, UMBF, BKV |
+| `breakout_20d` | 114 | MOD, CSCO, PLTR, V, APP, DIS, GE, SHOP |
+| `bull_flag` | 57 | PANW, MRNA, DIS, INSM, TTWO, LSCC, RKT, TGT |
+| `reclaim_ma20` | 146 | MU, SPCX, MRVL, SNPS, LITE, HOOD, NU, HD |
+| `oversold` | 56 | BAC, CRM, NOW, COF, ROST, HBAN, PATH, WSM |
+| `oversold_bounce` | 21 | MSTR, BMNR, ROST, FHN, WSM, ASST, CTVA, RH |
 
 **Die 20 meistgehandelten Treffer** (Kurs × Umsatz):
 
 | Ticker | Kurs | RSI | Regeln |
 |---|---|---|---|
-| AAPL | 354,05 $ | 55,8 | `reclaim_ma20` |
-| META | 660,62 $ | 57,5 | `breakout_20d` |
-| AMZN | 259,43 $ | 51,8 | `reclaim_ma20` |
-| APP | 433,38 $ | 64,3 | `breakout_20d`, `reclaim_ma20` |
-| PANW | 471,11 $ | 72,9 | `breakout_20d` |
-| CSCO | 117,01 $ | 69,7 | `breakout_20d` |
-| PLTR | 184,42 $ | 58,4 | `breakout_20d`, `bull_flag` |
-| IBM | 286,19 $ | 73,0 | `breakout_20d` |
-| MSTR | 64,40 $ | 25,6 | `oversold` |
-| V | 437,47 $ | 64,5 | `breakout_20d` |
-| FTNT | 184,56 $ | 70,7 | `breakout_20d` |
-| SNOW | 298,28 $ | 52,8 | `reclaim_ma20` |
-| SKHY | 127,75 $ | 47,6 | `reclaim_ma20` |
-| DIS | 133,07 $ | 74,9 | `breakout_20d`, `bull_flag` |
-| XOM | 162,74 $ | 45,7 | `reclaim_ma20` |
-| KO | 97,05 $ | 56,4 | `reclaim_ma20` |
-| ABBV | 290,91 $ | 53,5 | `reclaim_ma20` |
-| CMCSA | 27,31 $ | 69,0 | `breakout_20d` |
-| SCHW | 94,17 $ | 55,0 | `breakout_20d`, `reclaim_ma20` |
-| DDOG | 188,88 $ | 49,4 | `reclaim_ma20` |
+| MU | 739,08 $ | 50,0 | `reclaim_ma20` |
+| SPCX | 137,98 $ | 50,6 | `reclaim_ma20` |
+| MOD | 251,00 $ | 81,6 | `breakout_20d` |
+| PANW | 455,87 $ | 67,3 | `bull_flag` |
+| CSCO | 120,57 $ | 72,6 | `breakout_20d` |
+| PLTR | 188,41 $ | 60,9 | `breakout_20d` |
+| MSTR | 70,10 $ | 32,0 | `oversold_bounce` |
+| MRVL | 153,88 $ | 46,8 | `reclaim_ma20` |
+| V | 439,72 $ | 65,8 | `breakout_20d` |
+| BAC | 46,44 $ | 29,8 | `oversold` |
+| APP | 437,00 $ | 64,9 | `breakout_20d` |
+| SNPS | 457,33 $ | 56,9 | `reclaim_ma20` |
+| LITE | 582,62 $ | 47,1 | `reclaim_ma20` |
+| HOOD | 74,35 $ | 47,5 | `reclaim_ma20` |
+| MRNA | 250,36 $ | 57,8 | `bull_flag` |
+| NU | 13,03 $ | 55,2 | `reclaim_ma20` |
+| DIS | 133,17 $ | 75,0 | `breakout_20d`, `bull_flag` |
+| HD | 350,62 $ | 55,3 | `reclaim_ma20` |
+| STX | 537,92 $ | 47,3 | `reclaim_ma20` |
+| GE | 346,12 $ | 63,1 | `breakout_20d` |
 
-Alle 310 Treffer: [watchlist.json](watchlist.json)
+Alle 376 Treffer: [watchlist.json](watchlist.json)
 
 ## ORB-Scan – 2026-12-09 10:10 ET
 
@@ -100,33 +100,33 @@ Ein späterer Treffer liegt näher am aktuellen Kurs.
 
 ## News zu den ersten 10 Treffern (letzte 24 Stunden, nur neue)
 
-Bewegung seit gestern: AAPL +1,31 % · AMZN +1,63 % · **APP +11,40 %** · **CSCO +5,76 %** · **IBM +6,76 %** · META +1,54 % · MSTR -1,03 % · **PANW +3,51 %** · **PLTR +3,86 %** · V +0,90 %
+Bewegung seit gestern: BAC -0,21 % · **CSCO +3,04 %** · **MOD +22,70 %** · **MRVL +4,83 %** · **MSTR +8,85 %** · **MU +11,13 %** · **PANW -3,23 %** · PLTR +2,16 % · SPCX +2,11 % · V +0,51 %
 
-- 09.12. 07:24 Uhr ET · **PLTR** · [Dow Jones Futures Fall; Trump Makes This Demand With Fed Rate Hike Ahead](https://finance.yahoo.com/m/07fba4a0-6912-3eae-ac22-c1448333b503/dow-jones-futures-fall%3B-trump.html?.tsrc=rss) · macro
-- 09.12. 07:22 Uhr ET · **META** · [The Billionaire Behind the Avis Windfall: Karthik Sarma’s Top 5 Stocks](https://finance.yahoo.com/markets/stocks/articles/billionaire-behind-avis-windfall-karthik-122256649.html?.tsrc=rss)
-- 09.12. 07:15 Uhr ET · **AMZN** · [Synopsys Shed 10% in 2026: 50%+ Gains Lie Ahead According to This Analyst](https://247wallst.com/investing/2026/12/09/synopsys-shed-10-in-2026-50-gains-lie-ahead-according-to-this-analyst/?.tsrc=rss)
-- 09.12. 07:06 Uhr ET · **PANW** · [Is PANW Stock Paying You Enough For The Swings?](https://www.trefis.com/stock/panw/articles/632407/is-panw-stock-paying-you-enough-for-the-swings/2026-12-09?.tsrc=rss)
-- 09.12. 07:04 Uhr ET · **AAPL** · [How Much Upside Is Left In Apple Stock Now?](https://www.trefis.com/stock/aapl/articles/632402/how-much-upside-is-left-in-apple-stock-now/2026-12-09?.tsrc=rss)
-- 09.12. 07:02 Uhr ET · **AAPL** · [The SEC Wants to Let Your Stockbroker Hold Actual Bitcoin](https://thewolfden.substack.com/p/the-sec-wants-to-let-your-stockbroker?.tsrc=rss)
-- 09.12. 07:00 Uhr ET · **AAPL** · [Railtown AI Announces the Agent Continuity Kit(TM) to Enable Cross-Device and Distributed AI Agent Execution Across Apple's Ecosystem](https://finance.yahoo.com/technology/ai/articles/railtown-ai-announces-agent-continuity-120000895.html?.tsrc=rss)
-- 09.12. 07:00 Uhr ET · **AMZN** · [Jeff Bezos, in 2018, predicted Amazon will eventually 'go bankrupt' — and he gave a date](https://finance.yahoo.com/markets/stocks/articles/jeff-bezos-2018-predicted-amazon-120000126.html?.tsrc=rss) · risk
-- 09.12. 07:00 Uhr ET · **AMZN** · [AI found one answer to eight of math's hardest problems](https://finance.yahoo.com/video/ai-found-one-answer-eight-120000324.html?.tsrc=rss) · earnings
-- 09.12. 06:55 Uhr ET · **AAPL** · [YieldMax® ETFs Announces Weekly Distributions for Group 2 ETFs](https://finance.yahoo.com/news/yieldmax-etfs-announces-weekly-distributions-115500610.html?.tsrc=rss)
-- 09.12. 06:47 Uhr ET · **AAPL** · [Apple's Next Big AI Device Could Have a Robotic Arm by 2027](https://finance.yahoo.com/technology/ai/articles/apples-next-big-ai-device-114759610.html?.tsrc=rss)
-- 09.12. 06:34 Uhr ET · **AMZN** · [Meta Up 6%, Chipmakers Down 4%. AI Spending Slowing?](https://www.trefis.com/stock/meta/articles/632283/meta-up-6-chipmakers-down-4-ai-spending-slowing/2026-12-09?.tsrc=rss) · macro
-- 09.12. 06:32 Uhr ET · **IBM** · [How Far Could IBM Stock Fall Next Year?](https://www.trefis.com/stock/ibm/articles/632425/how-far-could-ibm-stock-fall-next-year/2026-12-09?.tsrc=rss) · earnings
-- 09.12. 06:20 Uhr ET · **META** · [Axios Co-Founder: “97% of the Country Right Now Doesn’t Pay a Penny for AI.” That’s Microsoft’s Real Problem](https://www.tikr.com/blog/axios-co-founder-97-of-the-country-right-now-doesnt-pay-a-penny-for-ai-thats-microsofts-real-problem?ref=yahoofinance&tlnk=yf-261209-jrmv9prc&.tsrc=rss)
-- 09.12. 06:15 Uhr ET · **AMZN** · [Is Oracle Stock Worth More Than Its Rivals?](https://www.trefis.com/stock/orcl/articles/632330/is-oracle-stock-worth-more-than-its-rivals/2026-12-09?.tsrc=rss) · earnings
-- 09.12. 06:11 Uhr ET · **APP** · [Should AppLovin Stock's Jump Change Your View?](https://www.trefis.com/stock/app/articles/632377/should-applovin-stock-s-jump-change-your-view/2026-12-09?.tsrc=rss) · earnings
-- 09.12. 06:10 Uhr ET · **AMZN** · [Why 1 Wall Street Analyst Sees Amazon as a Top Stock Pick With Over 40% Upside](https://www.fool.com/investing/2026/12/09/why-wall-street-analyst-amazon-top-stock-pick-over-40-upside/?.tsrc=rss) · analyst
-- 09.12. 06:07 Uhr ET · **AMZN** · [What Could Lift Vistra Stock Now?](https://www.trefis.com/stock/vst/articles/632183/what-could-lift-vistra-stock-now/2026-12-08?.tsrc=rss)
-- 09.12. 06:03 Uhr ET · **AMZN** · [Meet Hercules, Proteus and Robin, the robots powering Amazon's holiday rush](https://www.tennessean.com/story/money/tech/2026/12/09/amazon-middle-tennessee-robots-holiday-shopping/93036813007/?.tsrc=rss)
-- 09.12. 06:00 Uhr ET · **AMZN** · [Big Tech AI spending on track to top $1 trillion, rivaling dot-com telecom boom: Chart of the Day](https://finance.yahoo.com/markets/article/big-tech-ai-spending-on-track-to-top-1-trillion-rivaling-dot-com-telecom-boom-chart-of-the-day-110000293.html?.tsrc=rss)
-- 09.12. 05:38 Uhr ET · **AMZN** · [Synopsys Reports Strong Demand for Its AI Chip Design Tools](https://finance.yahoo.com/m/c7b02441-fb7c-33ff-9ab9-b32d885760c8/synopsys-reports-strong.html?.tsrc=rss)
-- 09.12. 05:30 Uhr ET · **META** · [Update: Meta Platforms Loses EU Court Challenge to Ban on Behavioral Advertising](https://finance.yahoo.com/media-advertising/articles/meta-platforms-loses-eu-court-103012372.html?.tsrc=rss) · legal
-- 09.12. 05:28 Uhr ET · **AMZN** · [Companies laying off staff this year include Spotify, Meta, and Amazon — see the list](https://www.businessinsider.com/recent-company-layoffs-laying-off-workers-2026?.tsrc=rss)
-- 09.12. 05:26 Uhr ET · **META** · [President Donald Trump's Investment Team Is Piling Into 2 of Wall Street's Hottest Stock-Split Stocks](https://www.fool.com/investing/2026/12/09/president-donald-trump-investment-team-is-piling-into-2-wall-street-hottest-stock-split-stocks/?.tsrc=rss)
-- 09.12. 05:15 Uhr ET · **AAPL** · [Ranking the "Magnificent Seven" for 2027: Here's My No. 1 Pick (Hint: It's Not Nvidia)](https://www.fool.com/investing/2026/12/09/ranking-magnificent-seven-2027-no-1-pick-hint-not-nvidia-alphabet/?.tsrc=rss)
+- 10.12. 07:25 Uhr ET · **SPCX** · [Elon Musk says America's debt crisis is 'already here.' The numbers are ugly.](https://finance.yahoo.com/economy/article/elon-musk-says-americas-debt-crisis-is-already-here-the-numbers-are-ugly-122539279.html?.tsrc=rss)
+- 10.12. 07:19 Uhr ET · **MU** · [Dow Jones Futures Fall After Nvidia 10-Q Filing, Strong Broadcom Earnings; CPI Inflation Due](https://finance.yahoo.com/m/e3fd8bc8-e33d-354f-938b-0eb574867919/dow-jones-futures-fall-after.html?.tsrc=rss) · earnings, macro
+- 10.12. 07:18 Uhr ET · **SPCX** · [SpaceX’s CFO Says the Big Phone Carriers Are Ganging Up on Starlink Mobile](https://247wallst.com/investing/2026/12/10/spacexs-cfo-says-the-big-phone-carriers-are-ganging-up-on-starlink-mobile/?.tsrc=rss) · deal, people
+- 10.12. 07:15 Uhr ET · **MSTR** · [Strategy Faces a $5.9B Debt Cliff While Riot Unlocks $9.8B in AI Deals in Early 2027—One Balance Sheet Is Built to Break](https://247wallst.com/investing/2026/12/10/strategy-faces-a-5-9b-debt-cliff-while-riot-unlocks-9-8b-in-ai-deals-in-early-2027-one-balance-sheet-is-built-to-break/?.tsrc=rss) · capital
+- 10.12. 07:11 Uhr ET · **MOD** · [Modexus Solutions And 2 Other Top Growth Stocks To Watch](https://finance.yahoo.com/markets/stocks/articles/modexus-solutions-2-other-top-121120507.html?.tsrc=rss) · earnings
+- 10.12. 07:10 Uhr ET · **MU** · [Retail investors have a lot of AI exposure](https://www.axios.com/2026/12/10/ai-stocks-retail-investors#utm_source=yahoo_finance&utm_medium=partner&utm_campaign=subs-partner-yahoo-finance-AI?.tsrc=rss)
+- 10.12. 07:05 Uhr ET · **MRVL** · [Should You Be Worried About Marvell Stock?](https://www.trefis.com/stock/mrvl/articles/633521/should-you-be-worried-about-marvell-stock-2/2026-12-10?.tsrc=rss)
+- 10.12. 07:04 Uhr ET · **V** · [EU seals deal on digital euro to cut dependence on US](https://finance.yahoo.com/markets/currencies/articles/eu-strikes-deal-digital-euro-060903968.html?.tsrc=rss) · deal
+- 10.12. 06:59 Uhr ET · **PLTR** · [Palantir and Thinking Machines Lab Partner to Enable Commercial Customers to Train and Own Their AI Models](https://finance.yahoo.com/technology/ai/articles/palantir-thinking-machines-lab-partner-115900367.html?.tsrc=rss)
+- 10.12. 06:50 Uhr ET · **PLTR** · [A New Surge of Customers Deliver Sovereign AI at Palantir AIPCon 12](https://finance.yahoo.com/technology/ai/articles/surge-customers-deliver-sovereign-ai-115000757.html?.tsrc=rss)
+- 10.12. 06:43 Uhr ET · **MU** · [Social Buzz: Wallstreetbets Stocks Mostly Lower Pre-Bell Thursday; Broadcom to Advance, Adobe to Decline](https://finance.yahoo.com/markets/stocks/articles/social-buzz-wallstreetbets-stocks-mostly-114300156.html?.tsrc=rss)
+- 10.12. 06:22 Uhr ET · **SPCX** · [Good News For SpaceX Stock Investors](https://finance.yahoo.com/markets/stocks/articles/good-news-spacex-stock-investors-112243522.html?.tsrc=rss)
+- 10.12. 06:20 Uhr ET · **SPCX** · [The Dip Is Here: 2 AI Power Stocks Down More Than 45% That I'd Buy Before 2027](https://www.fool.com/investing/2026/12/10/dip-here-ai-power-stocks-down-that-id-buy-before-2027-vertiv-bloom-energy/?.tsrc=rss)
+- 10.12. 06:11 Uhr ET · **SPCX** · [Space Exploration Technologies Heads These 3 Top Founder Led Stocks](https://finance.yahoo.com/markets/stocks/articles/space-exploration-technologies-heads-3-111129302.html?.tsrc=rss) · macro
+- 10.12. 06:07 Uhr ET · **V** · [Digital Euro Moves Closer as Lagarde Welcomes EU Deal on Digital Payments and Cash](https://www.ccn.com/news/crypto/digital-euro-moves-closer-eu-deal-payments-cash/?.tsrc=rss) · deal
+- 10.12. 05:54 Uhr ET · **SPCX** · [SpaceX Receives County Approval for Planned $50 Billion Supercomputing Campus in Arizona](https://investorshub.advfn.com/market-news/article/41618/spacex-receives-county-approval-for-planned-50-billion-supercomputing-campus-in-arizona?.tsrc=rss) · regulatory
+- 10.12. 05:25 Uhr ET · **SPCX** · [Prediction: SpaceX Stock Will Be Worth This Much at the End of 2027](https://www.fool.com/investing/2026/12/10/prediction-spacex-stock-will-be-worth-this-much-end-of-2027/?.tsrc=rss)
+- 10.12. 05:07 Uhr ET · **MU** · [Forget 90x Chip Stocks: Western Digital Is Growing Sales 64% at 11x](https://finance.yahoo.com/markets/stocks/articles/forget-90x-chip-stocks-western-100725525.html?.tsrc=rss)
+- 10.12. 04:35 Uhr ET · **SPCX** · [SPCX Stock Edges Higher Premarket: SpaceX Wins Key Approval For $50B Arizona Supercomputer Campus](https://stocktwits.com/news-articles/markets/equity/spcx-stock-edges-higher-premarket-space-x-wins-key-approval-for-50-b-arizona-supercomputer-campus/cN5ZUMKR9xc?.tsrc=rss) · regulatory
+- 10.12. 04:13 Uhr ET · **MU** · [More Competition For MU, SNDK, SKHY? Chinese Giant YMTC Reportedly Plans 4 New Factories](https://stocktwits.com/news-articles/markets/equity/more-competition-for-mu-sndk-skhy-chinese-giant-ymtc-reportedly-plans-4-new-factories/cN5ZUJFR9xR?.tsrc=rss)
+- 10.12. 02:42 Uhr ET · **SPCX** · [Morgan Stanley Says SpaceX May Need $1T Lead For Tesla Merger Talks — Gary Black Sees ‘No Chance’ Musk Gives Up Shares](https://stocktwits.com/news-articles/markets/equity/morgan-stanley-spacex-lead-tesla-merger-talks-gary-black-no-chance-musk-shares/cN5ZHt1R9DU?.tsrc=rss) · deal
+- 10.12. 02:38 Uhr ET · **MRVL** · [Morningstar Sees Value In AVGO, MRVL, AMAT Stocks: ‘Communication-Services And Technology Most Undervalued’](https://stocktwits.com/news-articles/markets/equity/morningstar-sees-value-in-avgo-mrvl-amat-stocks-communication-services-and-technology-most-undervalued/cN5ZHoVR9Dx?.tsrc=rss)
+- 10.12. 02:28 Uhr ET · **SPCX** · [SpaceX Clears Key Hurdle Toward $50 Billion Arizona Data Center](https://finance.yahoo.com/technology/articles/spacex-clears-key-hurdle-toward-072823496.html?.tsrc=rss)
+- 10.12. 02:26 Uhr ET · **V** · [EU agrees on deal to create a digital version of the euro](https://www.euronews.com/2026/12/10/eu-agrees-on-deal-to-create-a-digital-version-of-the-euro?.tsrc=rss) · deal
+- 10.12. 02:19 Uhr ET · **BAC** · [BofA names top European tech stock picks for 2027](https://finance.yahoo.com/technology/articles/bofa-names-top-european-tech-071959851.html?.tsrc=rss) · earnings
 
 ## Pelosi-Tracker (pelosi)
 

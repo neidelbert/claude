@@ -1,7 +1,7 @@
-Labor – Do 10.12. 16:20 Uhr ET (22:20 Uhr MEZ)
+Labor – Fr 11.12. 16:20 Uhr ET (22:20 Uhr MEZ)
 
-$ lab.py fetch  (Exit 0, 50 s)
-{"symbols": 432, "fetched": 431, "failed": ["VYLR (no data for VYLR: 5m data not available for startTime=1790861400 and endTime=1796937643. The requested range must be within the last 60 days.)"], "n_failed": 1, "seconds": 49.4}
+$ lab.py fetch  (Exit 0, 46 s)
+{"symbols": 343, "fetched": 343, "failed": [], "n_failed": 0, "seconds": 45.7}
 
-$ lab.py run  (Exit 0, 110 s)
-{"symbols": 1543, "days": 94, "variants": 80, "trades": 802860, "passed": 15, "patterns_hold": 7, "walkforward_eur": 59.15, "luck_p": 0.833, "month_up_fee": 0.0, "best": "best-locker-3R", "seconds": 108.5}
+$ lab.py run  (Exit 0, 148 s)
+{"symbols": 1579, "days": 95, "variants": 80, "trades": 823451, "passed": 14, "patterns_hold": 7, "walkforward_eur": 62.99, "luck_p": 0.844, "month_up_fee": 0.0, "best": "best-locker-3R", "seconds": 145.7}

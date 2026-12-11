@@ -1,14 +1,14 @@
 # Trader-Übersicht
 
-Stand: Do 10.12. 16:23 Uhr ET (22:23 Uhr MEZ) · wird bei jedem Lauf neu gebaut.
+Stand: Fr 11.12. 07:32 Uhr ET (13:32 Uhr MEZ) · wird bei jedem Lauf neu gebaut.
 
-NYSE heute: geschlossen (Handelszeit 09:30 bis 16:00 Uhr ET).
+NYSE heute: vor der Eröffnung (Handelszeit 09:30 bis 16:00 Uhr ET).
 
 ## Systemstatus
 
 | Teil | Letzter Lauf | Ergebnis |
 |---|---|---|
-| Morgen-Scan | Do 10.12. 07:30 Uhr ET (13:30 Uhr MEZ) | OK – 376 Treffer ([Lauf](https://github.com/neidelbert/claude/actions/runs/48518123084)) |
+| Morgen-Scan | Fr 11.12. 07:30 Uhr ET (13:30 Uhr MEZ) | OK – 189 Treffer ([Lauf](https://github.com/neidelbert/claude/actions/runs/48728572690)) |
 | ORB-Scan | Do 10.12. 10:10 Uhr ET (16:10 Uhr MEZ) | OK – 33 Treffer ([Lauf](https://github.com/neidelbert/claude/actions/runs/48518123084)) |
 | Labor live | Do 10.12. 16:00 Uhr ET (22:00 Uhr MEZ) | OK – Tagesbilanz: 1.386 Trades ([Lauf](https://github.com/neidelbert/claude/actions/runs/48537789609)) |
 | Labor | Do 10.12. 16:20 Uhr ET (22:20 Uhr MEZ) | OK – 15 von 80 bestanden ([Lauf](https://github.com/neidelbert/claude/actions/runs/48537789609)) |
@@ -18,44 +18,44 @@ NYSE heute: geschlossen (Handelszeit 09:30 bis 16:00 Uhr ET).
 
 Zeitplan (Mo–Fr, an Handelstagen): Morgen-Scan ab ca. 8:00 Uhr ET, ORB-Scan ab ca. 10:15 Uhr ET, Labor live und Preisalarme alle 10 Minuten während der Handelszeit, Tagesbilanz nach Schluss, Labor-Rangliste nach Börsenschluss (ab ca. 16:20 Uhr ET).
 
-## Morgen-Scan – Schlusskurse vom Mi 09.12.2026
+## Morgen-Scan – Schlusskurse vom Do 10.12.2026
 
-5.913 Aktien in der Liste · 5.913 Charts geladen · 1.476 liquide (ab 5 $ und 1.000.000 Aktien) · 1.475 gescannt · **376 passen zu einer Regel**
+5.907 Aktien in der Liste · 5.906 Charts geladen · 1.464 liquide (ab 5 $ und 1.000.000 Aktien) · 1.462 gescannt · **189 passen zu einer Regel**
 
 | Regel | Anzahl | Meistgehandelt |
 |---|---|---|
-| `breakout_20d` | 114 | MOD, CSCO, PLTR, V, APP, DIS, GE, SHOP |
-| `bull_flag` | 57 | PANW, MRNA, DIS, INSM, TTWO, LSCC, RKT, TGT |
-| `reclaim_ma20` | 146 | MU, SPCX, MRVL, SNPS, LITE, HOOD, NU, HD |
-| `oversold` | 56 | BAC, CRM, NOW, COF, ROST, HBAN, PATH, WSM |
-| `oversold_bounce` | 21 | MSTR, BMNR, ROST, FHN, WSM, ASST, CTVA, RH |
+| `breakout_20d` | 32 | APP, MOD, VKTX, BAH, SPHR, MBX, LDOS, VNDA |
+| `bull_flag` | 36 | HUM, INSM, RKT, PINS, ALNY, ITT, P, LDOS |
+| `reclaim_ma20` | 19 | CPRT, PL, GKOS, LHX, TSN, NLY, SKYD, ET |
+| `oversold` | 103 | BAC, MSTR, CRM, NOW, COF, UBER, EBAY, USB |
+| `oversold_bounce` | 4 | OXM, CVI, GSBD, WB |
 
 **Die 20 meistgehandelten Treffer** (Kurs × Umsatz):
 
 | Ticker | Kurs | RSI | Regeln |
 |---|---|---|---|
-| MU | 739,08 $ | 50,0 | `reclaim_ma20` |
-| SPCX | 137,98 $ | 50,6 | `reclaim_ma20` |
-| MOD | 251,00 $ | 81,6 | `breakout_20d` |
-| PANW | 455,87 $ | 67,3 | `bull_flag` |
-| CSCO | 120,57 $ | 72,6 | `breakout_20d` |
-| PLTR | 188,41 $ | 60,9 | `breakout_20d` |
-| MSTR | 70,10 $ | 32,0 | `oversold_bounce` |
-| MRVL | 153,88 $ | 46,8 | `reclaim_ma20` |
-| V | 439,72 $ | 65,8 | `breakout_20d` |
-| BAC | 46,44 $ | 29,8 | `oversold` |
-| APP | 437,00 $ | 64,9 | `breakout_20d` |
-| SNPS | 457,33 $ | 56,9 | `reclaim_ma20` |
-| LITE | 582,62 $ | 47,1 | `reclaim_ma20` |
-| HOOD | 74,35 $ | 47,5 | `reclaim_ma20` |
-| MRNA | 250,36 $ | 57,8 | `bull_flag` |
-| NU | 13,03 $ | 55,2 | `reclaim_ma20` |
-| DIS | 133,17 $ | 75,0 | `breakout_20d`, `bull_flag` |
-| HD | 350,62 $ | 55,3 | `reclaim_ma20` |
-| STX | 537,92 $ | 47,3 | `reclaim_ma20` |
-| GE | 346,12 $ | 63,1 | `breakout_20d` |
+| APP | 438,37 $ | 65,1 | `breakout_20d` |
+| BAC | 45,32 $ | 25,3 | `oversold` |
+| MOD | 253,00 $ | 81,8 | `breakout_20d` |
+| MSTR | 64,33 $ | 29,3 | `oversold` |
+| CRM | 169,42 $ | 26,0 | `oversold` |
+| NOW | 79,95 $ | 25,3 | `oversold` |
+| COF | 170,00 $ | 23,7 | `oversold` |
+| UBER | 60,55 $ | 28,7 | `oversold` |
+| HUM | 425,25 $ | 53,0 | `bull_flag` |
+| INSM | 170,40 $ | 81,2 | `bull_flag` |
+| VKTX | 40,39 $ | 72,1 | `breakout_20d` |
+| RKT | 14,87 $ | 55,3 | `bull_flag` |
+| EBAY | 101,42 $ | 28,0 | `oversold` |
+| CPRT | 31,95 $ | 57,1 | `reclaim_ma20` |
+| USB | 53,42 $ | 27,8 | `oversold` |
+| ROST | 189,96 $ | 27,1 | `oversold` |
+| MET | 91,56 $ | 28,7 | `oversold` |
+| BIRK | 25,01 $ | 23,1 | `oversold` |
+| RF | 25,00 $ | 25,9 | `oversold` |
+| PNC | 200,75 $ | 25,6 | `oversold` |
 
-Alle 376 Treffer: [watchlist.json](watchlist.json)
+Alle 189 Treffer: [watchlist.json](watchlist.json)
 
 ## ORB-Scan – 2026-12-10 10:10 ET
 
@@ -100,33 +100,33 @@ Ein späterer Treffer liegt näher am aktuellen Kurs.
 
 ## News zu den ersten 10 Treffern (letzte 24 Stunden, nur neue)
 
-Bewegung seit gestern: BAC -0,21 % · **CSCO +3,04 %** · **MOD +22,70 %** · **MRVL +4,83 %** · **MSTR +8,85 %** · **MU +11,13 %** · **PANW -3,23 %** · PLTR +2,16 % · SPCX +2,11 % · V +0,51 %
+Bewegung seit gestern: APP +0,31 % · BAC -2,41 % · COF -2,11 % · **CRM -3,06 %** · HUM +0,29 % · INSM +0,08 % · MOD +0,80 % · **MSTR -8,23 %** · **NOW -4,80 %** · UBER -1,66 %
 
-- 10.12. 07:25 Uhr ET · **SPCX** · [Elon Musk says America's debt crisis is 'already here.' The numbers are ugly.](https://finance.yahoo.com/economy/article/elon-musk-says-americas-debt-crisis-is-already-here-the-numbers-are-ugly-122539279.html?.tsrc=rss)
-- 10.12. 07:19 Uhr ET · **MU** · [Dow Jones Futures Fall After Nvidia 10-Q Filing, Strong Broadcom Earnings; CPI Inflation Due](https://finance.yahoo.com/m/e3fd8bc8-e33d-354f-938b-0eb574867919/dow-jones-futures-fall-after.html?.tsrc=rss) · earnings, macro
-- 10.12. 07:18 Uhr ET · **SPCX** · [SpaceX’s CFO Says the Big Phone Carriers Are Ganging Up on Starlink Mobile](https://247wallst.com/investing/2026/12/10/spacexs-cfo-says-the-big-phone-carriers-are-ganging-up-on-starlink-mobile/?.tsrc=rss) · deal, people
-- 10.12. 07:15 Uhr ET · **MSTR** · [Strategy Faces a $5.9B Debt Cliff While Riot Unlocks $9.8B in AI Deals in Early 2027—One Balance Sheet Is Built to Break](https://247wallst.com/investing/2026/12/10/strategy-faces-a-5-9b-debt-cliff-while-riot-unlocks-9-8b-in-ai-deals-in-early-2027-one-balance-sheet-is-built-to-break/?.tsrc=rss) · capital
-- 10.12. 07:11 Uhr ET · **MOD** · [Modexus Solutions And 2 Other Top Growth Stocks To Watch](https://finance.yahoo.com/markets/stocks/articles/modexus-solutions-2-other-top-121120507.html?.tsrc=rss) · earnings
-- 10.12. 07:10 Uhr ET · **MU** · [Retail investors have a lot of AI exposure](https://www.axios.com/2026/12/10/ai-stocks-retail-investors#utm_source=yahoo_finance&utm_medium=partner&utm_campaign=subs-partner-yahoo-finance-AI?.tsrc=rss)
-- 10.12. 07:05 Uhr ET · **MRVL** · [Should You Be Worried About Marvell Stock?](https://www.trefis.com/stock/mrvl/articles/633521/should-you-be-worried-about-marvell-stock-2/2026-12-10?.tsrc=rss)
-- 10.12. 07:04 Uhr ET · **V** · [EU seals deal on digital euro to cut dependence on US](https://finance.yahoo.com/markets/currencies/articles/eu-strikes-deal-digital-euro-060903968.html?.tsrc=rss) · deal
-- 10.12. 06:59 Uhr ET · **PLTR** · [Palantir and Thinking Machines Lab Partner to Enable Commercial Customers to Train and Own Their AI Models](https://finance.yahoo.com/technology/ai/articles/palantir-thinking-machines-lab-partner-115900367.html?.tsrc=rss)
-- 10.12. 06:50 Uhr ET · **PLTR** · [A New Surge of Customers Deliver Sovereign AI at Palantir AIPCon 12](https://finance.yahoo.com/technology/ai/articles/surge-customers-deliver-sovereign-ai-115000757.html?.tsrc=rss)
-- 10.12. 06:43 Uhr ET · **MU** · [Social Buzz: Wallstreetbets Stocks Mostly Lower Pre-Bell Thursday; Broadcom to Advance, Adobe to Decline](https://finance.yahoo.com/markets/stocks/articles/social-buzz-wallstreetbets-stocks-mostly-114300156.html?.tsrc=rss)
-- 10.12. 06:22 Uhr ET · **SPCX** · [Good News For SpaceX Stock Investors](https://finance.yahoo.com/markets/stocks/articles/good-news-spacex-stock-investors-112243522.html?.tsrc=rss)
-- 10.12. 06:20 Uhr ET · **SPCX** · [The Dip Is Here: 2 AI Power Stocks Down More Than 45% That I'd Buy Before 2027](https://www.fool.com/investing/2026/12/10/dip-here-ai-power-stocks-down-that-id-buy-before-2027-vertiv-bloom-energy/?.tsrc=rss)
-- 10.12. 06:11 Uhr ET · **SPCX** · [Space Exploration Technologies Heads These 3 Top Founder Led Stocks](https://finance.yahoo.com/markets/stocks/articles/space-exploration-technologies-heads-3-111129302.html?.tsrc=rss) · macro
-- 10.12. 06:07 Uhr ET · **V** · [Digital Euro Moves Closer as Lagarde Welcomes EU Deal on Digital Payments and Cash](https://www.ccn.com/news/crypto/digital-euro-moves-closer-eu-deal-payments-cash/?.tsrc=rss) · deal
-- 10.12. 05:54 Uhr ET · **SPCX** · [SpaceX Receives County Approval for Planned $50 Billion Supercomputing Campus in Arizona](https://investorshub.advfn.com/market-news/article/41618/spacex-receives-county-approval-for-planned-50-billion-supercomputing-campus-in-arizona?.tsrc=rss) · regulatory
-- 10.12. 05:25 Uhr ET · **SPCX** · [Prediction: SpaceX Stock Will Be Worth This Much at the End of 2027](https://www.fool.com/investing/2026/12/10/prediction-spacex-stock-will-be-worth-this-much-end-of-2027/?.tsrc=rss)
-- 10.12. 05:07 Uhr ET · **MU** · [Forget 90x Chip Stocks: Western Digital Is Growing Sales 64% at 11x](https://finance.yahoo.com/markets/stocks/articles/forget-90x-chip-stocks-western-100725525.html?.tsrc=rss)
-- 10.12. 04:35 Uhr ET · **SPCX** · [SPCX Stock Edges Higher Premarket: SpaceX Wins Key Approval For $50B Arizona Supercomputer Campus](https://stocktwits.com/news-articles/markets/equity/spcx-stock-edges-higher-premarket-space-x-wins-key-approval-for-50-b-arizona-supercomputer-campus/cN5ZUMKR9xc?.tsrc=rss) · regulatory
-- 10.12. 04:13 Uhr ET · **MU** · [More Competition For MU, SNDK, SKHY? Chinese Giant YMTC Reportedly Plans 4 New Factories](https://stocktwits.com/news-articles/markets/equity/more-competition-for-mu-sndk-skhy-chinese-giant-ymtc-reportedly-plans-4-new-factories/cN5ZUJFR9xR?.tsrc=rss)
-- 10.12. 02:42 Uhr ET · **SPCX** · [Morgan Stanley Says SpaceX May Need $1T Lead For Tesla Merger Talks — Gary Black Sees ‘No Chance’ Musk Gives Up Shares](https://stocktwits.com/news-articles/markets/equity/morgan-stanley-spacex-lead-tesla-merger-talks-gary-black-no-chance-musk-shares/cN5ZHt1R9DU?.tsrc=rss) · deal
-- 10.12. 02:38 Uhr ET · **MRVL** · [Morningstar Sees Value In AVGO, MRVL, AMAT Stocks: ‘Communication-Services And Technology Most Undervalued’](https://stocktwits.com/news-articles/markets/equity/morningstar-sees-value-in-avgo-mrvl-amat-stocks-communication-services-and-technology-most-undervalued/cN5ZHoVR9Dx?.tsrc=rss)
-- 10.12. 02:28 Uhr ET · **SPCX** · [SpaceX Clears Key Hurdle Toward $50 Billion Arizona Data Center](https://finance.yahoo.com/technology/articles/spacex-clears-key-hurdle-toward-072823496.html?.tsrc=rss)
-- 10.12. 02:26 Uhr ET · **V** · [EU agrees on deal to create a digital version of the euro](https://www.euronews.com/2026/12/10/eu-agrees-on-deal-to-create-a-digital-version-of-the-euro?.tsrc=rss) · deal
-- 10.12. 02:19 Uhr ET · **BAC** · [BofA names top European tech stock picks for 2027](https://finance.yahoo.com/technology/articles/bofa-names-top-european-tech-071959851.html?.tsrc=rss) · earnings
+- 11.12. 07:15 Uhr ET · **BAC** · [JPMorgan and Wall Street Get Capital Relief](https://finance.yahoo.com/economy/policy/articles/jpmorgan-wall-street-capital-relief-121545298.html?.tsrc=rss)
+- 11.12. 06:47 Uhr ET · **UBER** · [UBER Stock Nears Two-Year Low As Wells Fargo Warns Of Waymo, Tesla Competition — Downgrades Lyft](https://stocktwits.com/news-articles/markets/equity/uber-stock-nears-two-year-low-as-wells-fargo-warns-of-waymo-tesla-competition-downgrades-lyft/cN58eKQR9y9?.tsrc=rss) · analyst
+- 11.12. 06:36 Uhr ET · **NOW** · [Can ServiceNow Stock Jump 50%?](https://www.trefis.com/stock/now/articles/634088/can-servicenow-stock-jump-50-2/2026-12-11?.tsrc=rss)
+- 11.12. 06:21 Uhr ET · **CRM** · [Down A Third, What Could Still Derail Salesforce Stock?](https://www.trefis.com/stock/crm/articles/634027/down-a-third-what-could-still-derail-salesforce-stock/2026-12-11?.tsrc=rss)
+- 11.12. 06:11 Uhr ET · **MSTR** · [Bitcoin Drops 4% as Fed Warning Sends Crypto Stocks Tumbling](https://finance.yahoo.com/markets/crypto/articles/bitcoin-drops-4-fed-warning-111111117.html?.tsrc=rss) · macro
+- 11.12. 05:18 Uhr ET · **UBER** · [Costco Reports Robust Membership Growth, Same-Store Sales Ahead of Holidays](https://finance.yahoo.com/m/e47d7376-36f6-3c66-b83a-df6e745321ea/costco-reports-robust.html?.tsrc=rss)
+- 11.12. 05:05 Uhr ET · **UBER** · [Buying a Car That Can’t Drive Itself Will Feel Like Buying One “Without a Steering Wheel,” Says Rivian’s CEO](https://www.tikr.com/blog/buying-a-car-that-cant-drive-itself-will-feel-like-buying-one-without-a-steering-wheel-says-rivians-ceo?ref=yahoofinance&tlnk=yf-261211-frc8x22x&.tsrc=rss) · people
+- 11.12. 03:50 Uhr ET · **UBER** · [Wall Street Wrap: Roblox And Ulta Win Analysts While Birkenstock, Adobe And Uber Face Doubts](https://stocktwits.com/news-articles/markets/equity/wall-street-wrap-roblox-and-ulta-win-analysts-while-birkenstock-adobe-and-uber-face-doubts/cN582AvR9yG?.tsrc=rss)
+- 11.12. 03:26 Uhr ET · **UBER** · [Shots Fired: Tesla’s Miami Cybercab Rides Are “Currently $5.” That’s a Problem for Uber](https://www.tikr.com/blog/shots-fired-teslas-miami-cybercab-rides-are-currently-5-thats-a-problem-for-uber?ref=yahoofinance&tlnk=yf-261211-r84244hj&.tsrc=rss)
+- 11.12. 01:20 Uhr ET · **CRM** · [What Salesforce (CRM) AI Partnerships Mean For Shareholders](https://finance.yahoo.com/markets/stocks/articles/salesforce-crm-ai-partnerships-mean-062030615.html?.tsrc=rss)
+- 10.12. 23:59 Uhr ET · **BAC** · [JPMorgan Just Dropped 11% in a Month, but Its CFO Calls It “Good Volatile.” Time to Load Up?](https://www.tikr.com/blog/jpmorgan-just-dropped-11-in-a-month-but-its-cfo-calls-it-good-volatile-time-to-load-up?ref=yahoofinance&tlnk=yf-261211-qj2j6j6h&.tsrc=rss) · people, macro
+- 10.12. 23:35 Uhr ET · **MSTR** · [Strategy Is Down 58% in 2026 and Trades Below Its Bitcoin: Dead Money, or Due for a Bounce?](https://www.tikr.com/blog/strategy-is-down-58-in-2026-and-trades-below-its-bitcoin-dead-money-or-due-for-a-bounce?ref=yahoofinance&tlnk=yf-261211-4xm34jr2&.tsrc=rss)
+- 10.12. 23:26 Uhr ET · **UBER** · [Uber (UBER) Stock Gets Fair Value Trim As Analysts Weigh Growth And AV Risks](https://finance.yahoo.com/markets/stocks/articles/uber-uber-stock-gets-fair-042656839.html?.tsrc=rss)
+- 10.12. 23:17 Uhr ET · **BAC** · [Bank of America warns Nike stock has 30% more downside](https://www.thestreet.com/investing/stocks/bank-of-america-warns-nike-stock-has-30-more-downside?.tsrc=rss)
+- 10.12. 22:49 Uhr ET · **BAC** · [SOFI Stock On Track To Post 2nd Week Of Decline – Here’s Why This Analyst Softened Its Bearish Stance](https://stocktwits.com/news-articles/markets/equity/sofi-stock-on-track-to-post-2nd-week-of-decline-here-s-why-this-analyst-softened-its-bearish-stance/cN5FwptR9Un?.tsrc=rss) · analyst
+- 10.12. 22:13 Uhr ET · **MSTR** · [Strive Inc. (ASST) Investors Head for the Exits. What’s Happening?](https://finance.yahoo.com/markets/stocks/articles/strive-inc-asst-investors-head-031351426.html?.tsrc=rss)
+- 10.12. 21:52 Uhr ET · **BAC** · [BofA names two European paper and packaging stocks to buy for 2027](https://finance.yahoo.com/markets/stocks/articles/bofa-names-two-european-paper-025221393.html?.tsrc=rss) · earnings, analyst, capital
+- 10.12. 20:37 Uhr ET · **BAC** · [Bank of America warns a 5-year S&P 500 buying wave is running out of steam](https://www.thestreet.com/investing/stocks/bank-of-america-sp-500-buying-wave-warning?.tsrc=rss)
+- 10.12. 20:19 Uhr ET · **BAC** · [Karat Packaging (KRT) Stock Gets Fair Value Boost After Analyst Target Increases](https://finance.yahoo.com/markets/stocks/articles/karat-packaging-krt-stock-gets-011958151.html?.tsrc=rss) · analyst
+- 10.12. 18:07 Uhr ET · **UBER** · [Rivian's $50 monthly bet sends a strong message to Tesla](https://www.thestreet.com/automotive/rivians-50-monthly-bet-sends-a-strong-message-to-tesla?.tsrc=rss)
+- 10.12. 16:45 Uhr ET · **UBER** · [Uber Technologies (UBER) Stock Moves -1.64%: What You Should Know](https://finance.yahoo.com/markets/stocks/articles/uber-technologies-uber-stock-moves-214504269.html?.tsrc=rss)
+- 10.12. 16:12 Uhr ET · **UBER** · [RIVN Stock Rebounds After AI Day Selloff: Citi Sees ‘Big Year’ Ahead On R2 Ramp, RAP1 Chip, D2 Robotaxi](https://stocktwits.com/news-articles/markets/equity/rivn-stock-rebounds-after-ai-day-selloff-citi-sees-big-year-ahead-on-r2-ramp-rap-1-chip-d2-robotaxi/cN5NLidR9Ue?.tsrc=rss)
+- 10.12. 16:06 Uhr ET · **UBER** · [Tesla Turned $1,000 Into $28,738 in 10 Years, Even After Falling 30% Since Last December](https://www.tikr.com/blog/tesla-turned-1000-into-33859-in-10-years-even-after-falling-16-since-last-december?ref=yahoofinance&tlnk=yf-261210-pchg3rmj&.tsrc=rss)
+- 10.12. 15:55 Uhr ET · **CRM** · [Salesforce vs ServiceNow valuation: which stock offers better value now](https://finance.yahoo.com/markets/stocks/articles/salesforce-vs-servicenow-valuation-stock-205527195.html?.tsrc=rss) · earnings
+- 10.12. 15:46 Uhr ET · **MSTR** · [Strategy Sinks 8% as Hawkish Fed Erases Bitcoin’s Quantum Rally: Gundlach Says Bitcoin Would “Go to Zero”](https://www.tikr.com/blog/strategy-sinks-8-as-hawkish-fed-erases-bitcoins-quantum-rally-gundlach-says-bitcoin-would-go-to-zero?ref=yahoofinance&tlnk=yf-261210-qr5chj4x&.tsrc=rss) · macro
 
 ## Pelosi-Tracker (pelosi)
 

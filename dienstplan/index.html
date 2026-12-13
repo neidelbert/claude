@@ -1,0 +1,426 @@
+<!DOCTYPE html>
+<html lang="de">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Dienstplan zu Kalender</title>
+<meta name="claude:search" content="Werkzeug, das ein Foto eines Dienstplans oder Zeitnachweises liest und die Dienste mit Uhrzeiten als Kalendertermine aufbereitet. Man wählt ein Foto, prüft und korrigiert die erkannten Dienste in einer Liste und überträgt sie per Kurzbefehl in den Apple-Kalender oder lädt eine .ics-Datei. Schichtplan, Arbeitszeiten, Kalender-Import.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Schibsted+Grotesk:wght@400;600;800&display=swap" rel="stylesheet">
+<style>
+:root{color-scheme:light dark;--bg:light-dark(#fff,#04140d);--ink:light-dark(#111,#eef7f2);--mut:light-dark(#555,#9fb8ab);--em:#00a86b;--emd:light-dark(#00855a,#2fd39a);--pk:light-dark(#ffd6e0,#3a1d26);--card:light-dark(#f4f7f5,#0b2219);--line:light-dark(#d8e2dc,#1d3b2e);--warn:light-dark(#b3261e,#ff8a80)}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.5 "Schibsted Grotesk",system-ui,sans-serif;overflow-x:clip}
+header{background:var(--em);color:#fff;padding:28px 16px 22px}
+header div,main{max-width:760px;margin:0 auto}
+h1{font-size:clamp(32px,8vw,46px);line-height:1.05;margin:0;font-weight:800}
+header p{margin:8px 0 0;max-width:34em}
+main{padding:0 16px 48px}
+section{padding:22px 0;border-bottom:1px solid var(--line)}
+h2{font-size:20px;margin:0 0 12px;font-weight:800;display:flex;gap:10px;align-items:center}
+h2 b{background:var(--pk);color:var(--ink);border-radius:50%;width:32px;height:32px;display:grid;place-items:center;font-size:16px;flex:none}
+.drop{display:grid;place-items:center;gap:6px;min-height:150px;border:2px dashed var(--em);border-radius:14px;background:var(--card);text-align:center;padding:16px;cursor:pointer;font-weight:600}
+.drop small{font-weight:400;color:var(--mut)}
+.drop img{max-height:220px;max-width:100%;border-radius:8px}
+input[type=file]{position:absolute;opacity:0;width:1px;height:1px}
+button,.btn{font:inherit;font-weight:700;min-height:48px;padding:10px 18px;border-radius:12px;border:0;background:var(--em);color:#fff;cursor:pointer;text-decoration:none;display:inline-flex;align-items:center;justify-content:center}
+button.alt,.btn.alt{background:var(--pk);color:var(--ink)}
+button:disabled{opacity:.45;cursor:default}
+button:focus-visible,.btn:focus-visible,input:focus-visible,summary:focus-visible,.drop:focus-within{outline:3px solid var(--emd);outline-offset:2px}
+.row{display:flex;flex-wrap:wrap;gap:10px;margin-top:14px}
+#msg{margin:12px 0 0;min-height:1.5em;color:var(--mut)}
+#msg.err{color:var(--warn)}
+.day{display:grid;grid-template-columns:62px minmax(0,1fr);gap:8px;padding:10px 0;border-top:1px solid var(--line)}
+.day:first-child{border-top:0}
+.dt{font-weight:800;line-height:1.2}.dt small{display:block;font-weight:400;color:var(--mut)}
+.ev{display:grid;grid-template-columns:28px minmax(0,1fr);gap:4px 8px;align-items:center;margin-bottom:8px}
+.ev:last-child{margin-bottom:0}
+.ev.off .f{opacity:.4}
+.ev input[type=checkbox]{width:24px;height:24px;accent-color:var(--em)}
+.f{display:flex;flex-wrap:wrap;gap:6px;align-items:center}
+.f input[type=text]{flex:1 1 140px;font:inherit;font-size:16px;padding:8px 10px;border:1px solid var(--line);border-radius:8px;background:var(--bg);color:var(--ink);font-weight:600}
+.f input[type=time]{font:inherit;font-size:16px;padding:7px 6px;border:1px solid var(--line);border-radius:8px;background:var(--bg);color:var(--ink);width:8em}
+.tag{font-size:13px;background:var(--pk);border-radius:6px;padding:2px 8px}
+.note{grid-column:2;font-size:13px;color:var(--mut);white-space:pre-line}
+.sum{margin:0 0 6px;font-weight:600}
+details{background:var(--card);border-radius:12px;padding:0 14px;margin-top:12px}
+summary{cursor:pointer;font-weight:700;min-height:48px;display:flex;align-items:center}
+details[open]{padding-bottom:14px}
+label.opt{display:flex;gap:10px;align-items:center;min-height:44px}
+label.opt input[type=checkbox]{width:22px;height:22px;accent-color:var(--em)}
+.fld{display:grid;gap:4px;margin:10px 0}
+.fld input,.fld textarea{font:inherit;font-size:16px;padding:9px 10px;border:1px solid var(--line);border-radius:8px;background:var(--bg);color:var(--ink)}
+.fld small{color:var(--mut)}
+ol{padding-left:1.3em;margin:8px 0}ol li{margin:7px 0}
+code{background:var(--pk);border-radius:4px;padding:1px 5px;font-size:15px;overflow-wrap:anywhere}
+textarea.cp{width:100%;min-height:160px;font:13px/1.4 ui-monospace,monospace;border:1px solid var(--line);border-radius:8px;background:var(--bg);color:var(--ink);padding:8px}
+textarea#out{width:100%;min-height:110px;font:13px/1.4 ui-monospace,monospace;margin-top:10px;border:1px solid var(--line);border-radius:8px;background:var(--bg);color:var(--ink);padding:8px}
+[hidden]{display:none!important}
+@media(prefers-reduced-motion:reduce){*{transition:none!important}}
+</style>
+</head>
+<body>
+<header><div>
+<h1>Dienstplan → Kalender</h1>
+<p>Foto vom Plan wählen, Claude liest die Dienste, du prüfst kurz und überträgst alles in den Apple-Kalender. Geänderte Pläne einfach neu fotografieren: Der Zeitraum wird ersetzt.</p>
+</div></header>
+<main>
+<section>
+<h2><b>1</b>Foto vom Plan</h2>
+<div class="fld"><label for="optPre"><b>Dein Name</b></label><input id="optPre" autocomplete="given-name" placeholder="z. B. Lilly"><small>Steht vor jedem Termin („Lilly Arbeit“). Nur Termine mit diesem Namen werden später ersetzt. Wird auf diesem Gerät gemerkt.</small></div>
+<label class="drop" id="drop">
+<input type="file" id="file" accept="image/*">
+<span id="dropTxt">Foto aufnehmen oder auswählen<br><small>Ganzes Blatt, gerade von oben, gut beleuchtet</small></span>
+<img id="prev" alt="Gewähltes Foto" hidden>
+</label>
+<div class="row"><button id="read" disabled>Plan lesen</button><button id="stop" class="alt" hidden>Abbrechen</button></div>
+<p id="msg" role="status"></p>
+</section>
+
+<section id="s2" hidden>
+<h2><b>2</b>Erkannte Dienste prüfen</h2>
+<p class="sum" id="sum"></p>
+<div id="list"></div>
+</section>
+
+<section id="s3" hidden>
+<h2><b>3</b>In den Kalender</h2>
+<div class="row">
+<button id="file2">Datei senden</button>
+<button id="copy" class="alt">Stattdessen kopieren</button>
+<button id="ics" class="alt">Als .ics-Datei</button>
+</div>
+<p id="msg3" role="status"></p>
+<p id="openLine" hidden>Öffnet sich nichts? Kurzbefehle-App öffnen und „Dienstplan“ antippen. <a class="btn alt" id="open" href="shortcuts://run-shortcut?name=Dienstplan">Kurzbefehl „Dienstplan“ öffnen</a></p>
+<textarea id="out" readonly hidden aria-label="Daten für den Kurzbefehl"></textarea>
+</section>
+
+<section>
+<h2><b>★</b>Ohne Kurzbefehl bauen: Scriptable</h2>
+<p>Statt Kurzbefehl: ein fertiges Skript für die kostenlose App <b>Scriptable</b> (App Store). Einmal einfügen, nichts zusammenklicken.</p>
+<ol>
+<li>Scriptable installieren und öffnen → „+“ → Skript unten kopieren und einfügen → oben Name <code>Dienstplan</code>.</li>
+<li>Kalender-Zugriff beim ersten Start erlauben. Den Kalender „Dienst“ legt das Skript selbst an, falls er fehlt.</li>
+<li>Danach immer: hier „Datei senden“ → im Teilen-Menü <b>Run Script</b> → „Dienstplan“. Oder „Stattdessen kopieren“ und das Skript in Scriptable antippen.</li>
+</ol>
+<p>Ersetzt werden nur Termine, die mit deinem Namen beginnen, und nur an Tagen, die im Plan stehen.</p>
+<textarea class="cp" id="scTxt" readonly aria-label="Skript für Scriptable">// Dienstplan → Apple-Kalender (für die App „Scriptable“)
+// Liest die Daten der Dienstplan-Seite (Datei aus dem Teilen-Menü oder Zwischenablage)
+// und ersetzt im Kalender nur Termine, die mit dem Namen beginnen, an den Tagen des Plans.
+const KALENDER = "Dienst";
+
+const D = s =&gt; {
+  const [d, t] = String(s).split(" ");
+  const [y, m, dd] = d.split("-").map(Number);
+  const [h, mi] = (t || "00:00").split(":").map(Number);
+  return new Date(y, m - 1, dd, h, mi);
+};
+
+async function melden(titel, text) {
+  const a = new Alert();
+  a.title = titel;
+  a.message = text;
+  a.addAction("OK");
+  await a.present();
+}
+
+let txt = null;
+if (args.fileURLs &amp;&amp; args.fileURLs.length) txt = FileManager.local().readString(args.fileURLs[0]);
+else if (args.plainTexts &amp;&amp; args.plainTexts.length) txt = args.plainTexts[0];
+else txt = Pasteboard.paste();
+
+let data = null;
+try { data = JSON.parse(txt); } catch (e) { data = null; }
+
+if (!data || !Array.isArray(data.tage)) {
+  await melden("Keine Dienstplan-Daten", "Auf der Dienstplan-Seite zuerst „Datei an Kurzbefehl senden“ oder „Stattdessen kopieren“ tippen.");
+} else {
+  let cal;
+  try { cal = await Calendar.forEventsByTitle(KALENDER); }
+  catch (e) { cal = await Calendar.createForEvents(KALENDER); }
+
+  const name = String(data.name || "").trim();
+  const istMeiner = t =&gt; !name || t === name || t.startsWith(name + " ");
+
+  let weg = 0, neu = 0;
+  for (const tag of data.tage) {
+    const von = D(tag.von), bis = D(tag.bis);
+    const evs = await CalendarEvent.between(von, bis, [cal]);
+    for (const e of evs) {
+      if (e.startDate &gt;= von &amp;&amp; e.startDate &lt;= bis &amp;&amp; istMeiner(e.title || "")) { await e.remove(); weg++; }
+    }
+  }
+  for (const t of data.termine || []) {
+    const e = new CalendarEvent();
+    e.calendar = cal; e.title = t.titel;
+    e.startDate = D(t.start); e.endDate = D(t.ende);
+    if (t.notiz) e.notes = t.notiz;
+    await e.save(); neu++;
+  }
+  for (const t of data.ganztags || []) {
+    const e = new CalendarEvent();
+    e.calendar = cal; e.title = t.titel; e.isAllDay = true;
+    e.startDate = D(t.start); e.endDate = D(t.start);
+    if (t.notiz) e.notes = t.notiz;
+    await e.save(); neu++;
+  }
+  await melden("Dienstplan eingetragen", `${neu} Termine eingetragen, ${weg} alte ersetzt (Kalender „${KALENDER}“).`);
+}
+Script.complete();
+</textarea>
+<div class="row"><button class="alt" data-cp="scTxt">Skript kopieren</button></div>
+<p id="cpMsg2" role="status"></p>
+</section>
+
+<section>
+<h2><b>★</b>Alles im Kurzbefehl, ohne diese Seite</h2>
+<p>Mit Apple Intelligence: Kurzbefehl antippen, Foto machen, fertig. Die KI-Aktion „Modell verwenden“ liest das Foto und gibt die Termine zurück. Unten stehen die Texte mit deinem Namen (Feld oben) zum Kopieren.</p>
+<p><b>A) Kurzbefehl erstellen lassen:</b> In der Kurzbefehle-App „+“ und den Kurzbefehl per Beschreibung erstellen lassen. Diesen Text einfügen:</p>
+<textarea class="cp" id="genTxt" readonly aria-label="Beschreibung für den Kurzbefehl-Generator"></textarea>
+<div class="row"><button class="alt" data-cp="genTxt">Beschreibung kopieren</button></div>
+<p><b>B) Anweisung für „Modell verwenden“:</b> Falls der Generator die Anweisung kürzt, diesen Text in die Aktion „Modell verwenden“ einsetzen. Modell: „Private Cloud Compute“ oder „ChatGPT“, Ausgabe: „Wörterbuch“.</p>
+<textarea class="cp" id="aiTxt" readonly aria-label="Anweisung für die KI-Aktion"></textarea>
+<div class="row"><button class="alt" data-cp="aiTxt">Anweisung kopieren</button></div>
+<p id="cpMsg" role="status"></p>
+</section>
+
+<section>
+<details id="setup">
+<summary>Kurzbefehl einmalig einrichten (ca. 5 Minuten)</summary>
+<p>Ablauf danach: „Datei an Kurzbefehl senden“ → im Teilen-Menü „Dienstplan“ antippen. Der Kurzbefehl ersetzt nur Termine, die mit dem Namen beginnen (z. B. „Lilly Arbeit“), und nur an Tagen, die im neuen Plan stehen. Alle anderen Termine bleiben unberührt.</p>
+<ol>
+<li>App <b>Kalender</b> → „Kalender“ → „Kalender hinzufügen“ → Name <code>Dienst</code> (iCloud). Oder einen vorhandenen Kalender nehmen.</li>
+<li>App <b>Kurzbefehle</b> → „+“ → Name <code>Dienstplan</code>.</li>
+<li>Unten auf ⓘ → <b>Im Share-Sheet anzeigen</b> einschalten. Oben steht dann „Empfange … von Share-Sheet“: nur <b>Dateien</b> auswählen und bei „Wenn keine Eingabe“ <b>Zwischenablage abrufen</b> wählen.</li>
+<li>Aktion <b>Wörterbuch abrufen</b> von „Kurzbefehleingabe“.</li>
+<li><b>Wörterbuchwert abrufen</b> für <code>tage</code> → <b>Wiederholen mit jedem Objekt</b>. Darin:
+ <br>a) <b>Kalenderereignisse suchen</b>: Filter „Kalender ist <code>Dienst</code>“, „Titel beginnt mit <code>deinem Namen</code>“ und „Startdatum liegt zwischen“ Wiederholungsobjekt <code>von</code> und Wiederholungsobjekt <code>bis</code>. Begrenzung aus.
+ <br>b) <b>Wenn</b> „Kalenderereignisse“ „hat einen beliebigen Wert“ → <b>Ereignisse entfernen</b>.</li>
+<li>Nach dem Wiederholen: <b>Wörterbuchwert abrufen</b> für <code>termine</code> aus dem Wörterbuch → <b>Wiederholen mit jedem Objekt</b>. Darin <b>Neues Ereignis hinzufügen</b> im Kalender <code>Dienst</code>: Titel, Start, Ende, Notizen über „Wiederholungsobjekt“ → Schlüssel <code>titel</code>, <code>start</code>, <code>ende</code>, <code>notiz</code>.</li>
+<li>Noch einmal wie Schritt 6 mit Schlüssel <code>ganztags</code>, beim Ereignis „Ganztägig“ einschalten.</li>
+<li>Am Ende <b>Mitteilung anzeigen</b>: „Dienstplan eingetragen“.</li>
+</ol>
+<p><b>TimeTree:</b> In TimeTree den iPhone-Kalender anzeigen lassen (externe Kalender, „iCloud“ → „Dienst“). Dann sieht TimeTree jede Änderung automatisch. Dafür in den iPhone-Einstellungen → TimeTree → Kalender den Zugriff erlauben.</p>
+<p>Beim ersten Lauf fragt das iPhone, ob der Kurzbefehl Kalender lesen und löschen darf: „Immer erlauben“. Unter Kurzbefehl → ⓘ → Datenschutz kannst du das Nachfragen beim Löschen abschalten.</p>
+</details>
+
+<details>
+<summary>Einstellungen</summary>
+<label class="opt"><input type="checkbox" id="optMerge" checked>Pro Tag ein Termin (Blöcke zusammenfassen)</label>
+<label class="opt"><input type="checkbox" id="optFree">Freie Tage auch eintragen</label>
+<label class="opt"><input type="checkbox" id="optAllday" checked>Urlaub, Schule, Feiertage als ganztägige Termine</label>
+<div class="fld"><label for="optName">Dein Name im Plan</label><input id="optName" autocomplete="off"><small>Nur nötig, wenn auf dem Blatt mehrere Personen stehen.</small></div>
+<div class="fld"><label for="optCodes">Kürzel mit Zeiten</label><textarea id="optCodes" rows="3" placeholder="F = 06:00-14:00&#10;S = 14:00-22:00"></textarea><small>Nur nötig, wenn im Plan Kürzel statt Uhrzeiten stehen. Eine Zeile pro Kürzel.</small></div>
+</details>
+</section>
+</main>
+
+<script>
+{
+const $=id=>document.getElementById(id);
+const WD=['So','Mo','Di','Mi','Do','Fr','Sa'];
+const TITLE={arbeit:'Arbeit',lernzeit:'Lernzeit',dienstreise:'Dienstreise',schule:'Berufsschule',urlaub:'Urlaub',frei:'Frei',krank:'Krank'};
+const ALLDAY=new Set(['schule','urlaub','feiertag','frei','krank']);
+let file=null,raw=null,evs=[],ctl=null,sample=null,planDays=[];
+
+// Einstellungen merken
+const OPTS=['optMerge','optFree','optAllday','optName','optCodes','optPre'];
+try{const s=JSON.parse(localStorage.getItem('dienstplan-opts')||'{}');for(const k of OPTS){if(k in s){const el=$(k);el.type==='checkbox'?el.checked=s[k]:el.value=s[k]}}}catch(e){}
+function saveOpts(){try{const s={};for(const k of OPTS){const el=$(k);s[k]=el.type==='checkbox'?el.checked:el.value}localStorage.setItem('dienstplan-opts',JSON.stringify(s))}catch(e){}}
+for(const k of OPTS)$(k).addEventListener('change',()=>{saveOpts();if(raw)build()});
+try{if(!localStorage.getItem('dienstplan-setup'))$('setup').open=true}catch(e){}
+
+const msg=(t,err)=>{$('msg').textContent=t;$('msg').className=err?'err':''};
+
+claude.use('sample').then(s=>{sample=s;if(!s)msg('Claude ist in dieser Ansicht nicht verfügbar. Öffne die Seite in der Claude-App.',true)}).catch(()=>{});
+
+$('file').addEventListener('change',e=>{
+  file=e.target.files[0]||null;
+  if(!file)return;
+  const img=$('prev');img.src=URL.createObjectURL(file);img.hidden=false;$('dropTxt').hidden=true;
+  $('read').disabled=false;msg('');
+});
+
+// Bild laden, zwei überlappende Ausschnitte (oben/unten) als JPEG für bessere Lesbarkeit
+async function pieces(f,max){
+  const img=new Image();img.src=URL.createObjectURL(f);await img.decode();
+  const W=img.naturalWidth,H=img.naturalHeight;
+  const cut=(y0,y1)=>new Promise(r=>{const sc=Math.min(1,2400/Math.max(W,y1-y0));const c=document.createElement('canvas');c.width=Math.round(W*sc);c.height=Math.round((y1-y0)*sc);c.getContext('2d').drawImage(img,0,y0,W,y1-y0,0,0,c.width,c.height);c.toBlob(r,'image/jpeg',.9)});
+  if(max<3||H<W*1.1)return[await cut(0,H)];
+  return[await cut(0,H),await cut(0,Math.round(H*.56)),await cut(Math.round(H*.44),H)];
+}
+
+function prompt(n){
+  const name=$('optName').value.trim(),codes=$('optCodes').value.trim();
+  return `Du bekommst ${n>1?'Fotos desselben Blatts: zuerst das ganze Blatt, dann die obere und die untere Hälfte vergrößert (sie überlappen sich, jeden Eintrag nur EINMAL nennen)':'ein Foto'} eines Dienstplans, Schichtplans oder Zeitnachweises.
+Lies jeden Tag mit seinen Diensten genau ab.
+Antworte nur mit JSON in dieser Form:
+{"zeitraum":{"von":"YYYY-MM-DD","bis":"YYYY-MM-DD"},"eintraege":[{"datum":"YYYY-MM-DD","art":"Text wie im Plan","typ":"arbeit","von":"HH:MM","bis":"HH:MM","kommentar":""}]}
+Regeln:
+- Ein Eintrag pro Zeile/Zeitblock. Hat ein Tag mehrere Blöcke, mehrere Einträge mit demselben datum. Zeilen ohne Tagesangabe gehören zum Tag darüber.
+- typ ist eines von: arbeit (Anwesenheit, Schicht, Dienst, Kürzel wie F/S/N), lernzeit, dienstreise, schule (Berufsschule, Block-/Hochschule), urlaub, feiertag (Name in art), frei (dienstfrei, frei, ausgegraut), krank, sonstiges.
+- von/bis nur, wenn Uhrzeiten dastehen, sonst null. Steht eine Legende mit Kürzel-Zeiten auf dem Blatt, nutze sie.
+- Summen- und Übersichtszeilen (Wochensumme, Monatssumme, Saldo, Urlaubskonto) weglassen.
+- Jahr und Monat aus dem Kopf des Blatts (Zeitraum, Monat). zeitraum = erster bis letzter Tag, den der Plan abdeckt.
+- kommentar: Text aus einer Kommentarspalte in dieser Zeile, sonst "".
+${name?`- Auf dem Blatt stehen evtl. mehrere Personen: nur die Dienste von „${name}“ lesen.\n`:''}${codes?`- Kürzel-Zeiten des Nutzers:\n${codes}\n`:''}Lies Ziffern sorgfältig (z. B. 20:10 nicht 20:00). Nichts erfinden.`;
+}
+
+$('read').addEventListener('click',async()=>{
+  if(!file)return;
+  if(!$('optPre').value.trim()){msg('Bitte zuerst deinen Namen eintragen.',true);$('optPre').focus();return}
+  if(!sample){msg('Claude ist in dieser Ansicht nicht verfügbar.',true);return}
+  $('read').disabled=true;$('stop').hidden=false;ctl=new AbortController();
+  msg('Claude liest den Plan … (dauert meist 20–60 Sekunden)');
+  try{
+    const lim=await sample.limits().catch(()=>null);
+    if(!lim||!lim.images)throw{code:'images_unavailable'};
+    const imgs=await pieces(file,lim.images.maxCount);
+    const res=await sample.json(prompt(imgs.length),{images:imgs,modelTier:'complex',signal:ctl.signal});
+    if(!res||!Array.isArray(res.eintraege))throw{code:'invalid_json'};
+    raw=res;build();msg(`Fertig: ${evs.length} Termine erkannt. Bitte kurz prüfen.`);
+  }catch(e){
+    const c=e&&e.code;
+    const t={cancelled:'Abgebrochen.',not_granted:'Claude wurde nicht erlaubt. Seite neu laden und erlauben.',images_unavailable:'Bilder können in dieser Ansicht nicht an Claude gehen.',image_rejected:'Das Foto ging nicht. Bitte ein anderes (JPEG/PNG) wählen.',rate_limited:'Gerade zu viele Anfragen. Bitte gleich nochmal.',invalid_json:'Antwort nicht lesbar. Bitte nochmal „Plan lesen“.',session_expired:'Bitte in Claude neu anmelden.'}[c];
+    msg(t||'Fehler beim Lesen. Bitte nochmal versuchen.',c!=='cancelled');
+  }finally{$('read').disabled=false;$('stop').hidden=true}
+});
+$('stop').addEventListener('click',()=>ctl&&ctl.abort());
+
+// Hilfen
+const hm=s=>{const m=/^(\d{1,2})[:.](\d{2})/.exec(s||'');return m?String(+m[1]).padStart(2,'0')+':'+m[2]:null};
+const mins=s=>{const[a,b]=s.split(':');return +a*60+ +b};
+const addDay=(d,n)=>{const x=new Date(d+'T12:00');x.setDate(x.getDate()+n);return x.getFullYear()+'-'+String(x.getMonth()+1).padStart(2,'0')+'-'+String(x.getDate()).padStart(2,'0')};
+const de=d=>{const x=new Date(d+'T12:00');return{wd:WD[x.getDay()],dm:x.getDate()+'.'+(x.getMonth()+1)+'.'}};
+function codeMap(){const m={};for(const l of $('optCodes').value.split('\n')){const r=/^\s*([^=:]+?)\s*[=:]\s*(\d{1,2}[:.]\d{2})\s*[-–bis ]+\s*(\d{1,2}[:.]\d{2})/.exec(l);if(r)m[r[1].toLowerCase()]=[hm(r[2]),hm(r[3])]}return m}
+
+// Rohdaten -> Termine
+function build(){
+  const merge=$('optMerge').checked,free=$('optFree').checked,allday=$('optAllday').checked,cm=codeMap();
+  const seen=new Set(),by={};
+  for(const e of raw.eintraege){
+    if(!e||!/^\d{4}-\d{2}-\d{2}$/.test(e.datum||''))continue;
+    let von=hm(e.von),bis=hm(e.bis);const art=String(e.art||'').trim();let typ=String(e.typ||'sonstiges');
+    if(!TITLE[typ]&&typ!=='feiertag'&&typ!=='sonstiges')typ='sonstiges';
+    if(!von&&cm[art.toLowerCase()])[von,bis]=cm[art.toLowerCase()];
+    const k=[e.datum,art,von,bis].join('|');if(seen.has(k))continue;seen.add(k);
+    (by[e.datum]=by[e.datum]||[]).push({art,typ,von,bis,kom:String(e.kommentar||'').trim()});
+  }
+  evs=[];planDays=Object.keys(by).sort();
+  for(const d of planDays){
+    const items=by[d];
+    const timed=items.filter(i=>i.von&&i.bis&&!(allday&&ALLDAY.has(i.typ)));
+    const whole=items.filter(i=>!timed.includes(i));
+    const pre=$('optPre').value.trim();
+    const title=i=>(pre?pre+' ':'')+(i.typ==='feiertag'||i.typ==='sonstiges'?(i.art||'Termin'):TITLE[i.typ]);
+    const line=i=>`${i.von}–${i.bis} ${i.art}${i.kom?' ('+i.kom+')':''}`;
+    const groups=merge&&timed.length?[timed]:timed.map(i=>[i]);
+    for(const g of groups){
+      g.sort((a,b)=>mins(a.von)-mins(b.von));
+      const st=g[0].von;let en=g[0].bis,em=mins(en)<=mins(st)?mins(en)+1440:mins(en);
+      for(const i of g){let m=mins(i.bis);if(m<=mins(i.von))m+=1440;m+=mins(i.von)<mins(st)?1440:0;if(m>em){em=m;en=i.bis}}
+      const ts=[...new Set(g.map(title))];evs.push({d,titel:ts[0]+ts.slice(1).map(t=>' + '+(pre&&t.startsWith(pre+' ')?t.slice(pre.length+1):t)).join(''),von:st,bis:en,ganz:false,notiz:g.length>1||g[0].kom?g.map(line).join('\n'):'',an:true});
+    }
+    for(const i of whole){
+      if(i.typ==='frei'&&!free)continue;
+      if(timed.length&&i.typ==='frei')continue;
+      evs.push({d,titel:title(i),von:'',bis:'',ganz:true,notiz:i.kom,an:true});
+    }
+  }
+  render();
+}
+
+const esc=s=>String(s).replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
+function render(){
+  const days={};evs.forEach((e,i)=>(days[e.d]=days[e.d]||[]).push(i));
+  const z=raw.zeitraum||{};
+  $('sum').textContent=z.von&&z.bis?`Zeitraum ${fmt(z.von)} bis ${fmt(z.bis)} · ${evs.length} Termine`:`${evs.length} Termine`;
+  $('list').innerHTML=Object.keys(days).map(d=>{const w=de(d);return`<div class="day"><div class="dt">${w.wd}<small>${w.dm}</small></div><div>${days[d].map(i=>{const e=evs[i];return`<div class="ev${e.an?'':' off'}" data-i="${i}"><input type="checkbox" aria-label="Termin übernehmen" ${e.an?'checked':''} data-k="an"><div class="f"><input type="text" value="${esc(e.titel)}" data-k="titel" aria-label="Titel">${e.ganz?'<span class="tag">ganztägig</span>':`<input type="time" value="${e.von}" data-k="von" aria-label="Beginn"><span>–</span><input type="time" value="${e.bis}" data-k="bis" aria-label="Ende">`}</div>${e.notiz?`<div class="note">${esc(e.notiz)}</div>`:''}</div>`}).join('')}</div></div>`}).join('')||'<p>Keine Dienste erkannt.</p>';
+  $('s2').hidden=$('s3').hidden=false;$('out').hidden=true;$('openLine').hidden=true;$('msg3').textContent='';
+}
+const fmt=d=>{const[y,m,t]=d.split('-');return`${+t}.${+m}.${y}`};
+$('list').addEventListener('input',e=>{
+  const row=e.target.closest('.ev');if(!row)return;const ev=evs[+row.dataset.i],k=e.target.dataset.k;
+  if(k==='an'){ev.an=e.target.checked;row.classList.toggle('off',!ev.an)}else ev[k]=e.target.value;
+});
+
+function period(){
+  const ds=evs.map(e=>e.d).sort(),z=(raw&&raw.zeitraum)||{};
+  const ok=s=>/^\d{4}-\d{2}-\d{2}$/.test(s||'');
+  return{von:ok(z.von)&&z.von<=ds[0]?z.von:ds[0],bis:ok(z.bis)&&z.bis>=ds[ds.length-1]?z.bis:ds[ds.length-1]};
+}
+function endDate(e){return mins(e.bis)<=mins(e.von)?addDay(e.d,1):e.d}
+function payload(){
+  const p=period(),on=evs.filter(e=>e.an&&e.titel.trim());
+  return{name:$('optPre').value.trim(),tage:planDays.map(d=>({von:d+' 00:00',bis:d+' 23:59'})),
+    termine:on.filter(e=>!e.ganz&&e.von&&e.bis).map(e=>({titel:e.titel.trim(),start:`${e.d} ${e.von}`,ende:`${endDate(e)} ${e.bis}`,notiz:e.notiz})),
+    ganztags:on.filter(e=>e.ganz).map(e=>({titel:e.titel.trim(),start:`${e.d} 00:00`,ende:`${e.d} 23:59`,notiz:e.notiz}))};
+}
+
+$('file2').addEventListener('click',async()=>{
+  if(!evs.length)return;
+  try{localStorage.setItem('dienstplan-setup','1')}catch(e){}
+  const dl=await claude.use('downloads');
+  if(!dl){$('msg3').textContent='Datei geht hier nicht. Bitte „Stattdessen kopieren“ nutzen.';return}
+  try{await dl.save({filename:'Dienstplan.json',data:JSON.stringify(payload())});$('msg3').textContent='Im Teilen-Menü „Dienstplan“ (Kurzbefehl) oder „Run Script“ (Scriptable) wählen.'}
+  catch(e){$('msg3').textContent=e&&e.code==='declined'?'Abgebrochen.':'Datei ging nicht. Bitte „Stattdessen kopieren“ nutzen.'}
+});
+$('copy').addEventListener('click',async()=>{
+  if(!evs.length)return;
+  const txt=JSON.stringify(payload());
+  try{localStorage.setItem('dienstplan-setup','1')}catch(e){}
+  $('openLine').hidden=false;
+  try{await navigator.clipboard.writeText(txt);$('msg3').textContent='Kopiert. Jetzt den Kurzbefehl „Dienstplan“ starten.';$('open').click()}
+  catch(e){const o=$('out');o.value=txt;o.hidden=false;o.select();$('msg3').textContent='Kopieren ging nicht automatisch: Text unten markieren, kopieren, dann den Kurzbefehl starten.'}
+});
+
+// .ics als Ausweichweg
+const icsEsc=s=>String(s).replace(/\\/g,'\\\\').replace(/;/g,'\\;').replace(/,/g,'\\,').replace(/\n/g,'\\n');
+const icsDT=(d,t)=>d.replace(/-/g,'')+'T'+t.replace(':','')+'00';
+function ics(){
+  const now=new Date().toISOString().replace(/[-:]/g,'').replace(/\.\d+/,'');
+  const L=['BEGIN:VCALENDAR','VERSION:2.0','PRODID:-//Dienstplan//DE','CALSCALE:GREGORIAN','METHOD:PUBLISH','X-WR-CALNAME:Dienst'];
+  evs.filter(e=>e.an&&e.titel.trim()).forEach((e,n)=>{
+    L.push('BEGIN:VEVENT',`UID:dienst-${e.d}-${n}@dienstplan`,`DTSTAMP:${now}`,`SUMMARY:${icsEsc(e.titel.trim())}`);
+    if(e.ganz)L.push(`DTSTART;VALUE=DATE:${e.d.replace(/-/g,'')}`,`DTEND;VALUE=DATE:${addDay(e.d,1).replace(/-/g,'')}`);
+    else L.push(`DTSTART:${icsDT(e.d,e.von)}`,`DTEND:${icsDT(endDate(e),e.bis)}`);
+    if(e.notiz)L.push(`DESCRIPTION:${icsEsc(e.notiz)}`);
+    L.push('END:VEVENT');
+  });
+  L.push('END:VCALENDAR');return L.join('\r\n');
+}
+$('ics').addEventListener('click',async()=>{
+  const dl=await claude.use('downloads');
+  if(!dl){$('msg3').textContent='Herunterladen ist hier nicht möglich. Bitte den Kurzbefehl nutzen.';return}
+  const p=period();
+  try{await dl.save({filename:`Dienstplan-${p.von}.ics`,data:new Blob([ics()],{type:'text/calendar'})});$('msg3').textContent='Datei gespeichert. Öffnen → „Alle hinzufügen“. Achtung: Bei Änderungen ersetzt nur der Kurzbefehl alte Termine.'}
+  catch(e){$('msg3').textContent='Nicht gespeichert.'}
+});
+
+
+// Texte für den reinen Kurzbefehl-Weg
+function aiText(n){return `Das Foto zeigt einen Dienstplan oder Zeitnachweis. Lies jeden Tag genau ab. Gib nur ein Wörterbuch zurück mit drei Listen:
+"tage": für JEDEN Tag, der im Plan vorkommt (auch dienstfrei, Urlaub, Feiertag), ein Eintrag {"von":"YYYY-MM-DD 00:00","bis":"YYYY-MM-DD 23:59"}.
+"termine": pro Tag mit Uhrzeiten EIN Eintrag {"titel","start","ende","notiz"}. start = früheste Uhrzeit des Tages, ende = späteste, Format "YYYY-MM-DD HH:MM". titel = "${n} " + Art: Anwesenheit/Schicht/Dienst = "Arbeit", Lernzeit = "Lernzeit", Dienstreise = "Dienstreise"; mehrere Arten mit " + " verbinden (z. B. "${n} Arbeit + Lernzeit"). notiz = jeder Zeitblock in einer Zeile ("10:00–12:00 Lernzeit") plus Kommentar aus der Kommentarspalte.
+"ganztags": für Urlaub, Berufsschule/Block-/Hochschule, Krank und Feiertage ein Eintrag {"titel":"${n} Urlaub" (bzw. "${n} Berufsschule", "${n} Krank", "${n} " + Feiertagsname),"start":"YYYY-MM-DD 00:00","ende":"YYYY-MM-DD 23:59","notiz":""}.
+Regeln: Zeilen ohne Tagesangabe gehören zum Tag darüber. Wochen- und Monatssummen, Saldo und Urlaubskonto weglassen. Jahr und Monat aus dem Kopf des Blatts. Dienstfreie Tage nur in "tage". Ziffern genau lesen (20:10 ist nicht 20:00). Nichts erfinden.`}
+function genText(n){return `Erstelle einen Kurzbefehl „Dienstplan“:
+1. Foto aufnehmen (Rückkamera). Alternativ: Fotos auswählen.
+2. „Modell verwenden“ (Private Cloud Compute) mit dem Foto als Eingabe, Ausgabe als Wörterbuch, mit dieser Anweisung:
+"""
+${aiText(n)}
+"""
+3. Wiederholen mit jedem Objekt in „tage“ aus dem Wörterbuch: Kalenderereignisse im Kalender „Dienst“ suchen, deren Titel mit „${n}“ beginnt und deren Startdatum zwischen „von“ und „bis“ des Objekts liegt. Wenn welche gefunden wurden: diese Ereignisse entfernen.
+4. Wiederholen mit jedem Objekt in „termine“: neues Ereignis im Kalender „Dienst“ mit Titel = titel, Start = start, Ende = ende, Notizen = notiz.
+5. Wiederholen mit jedem Objekt in „ganztags“: neues ganztägiges Ereignis im Kalender „Dienst“ mit Titel = titel, Start = start, Ende = ende.
+6. Mitteilung anzeigen: „Dienstplan eingetragen“.`}
+function fillTexts(){const n=$('optPre').value.trim()||'Name';$('aiTxt').value=aiText(n);$('genTxt').value=genText(n)}
+fillTexts();$('optPre').addEventListener('input',fillTexts);
+document.addEventListener('click',async e=>{const id=e.target.dataset&&e.target.dataset.cp;if(!id)return;const t=$(id);
+  const m=$(id==='scTxt'?'cpMsg2':'cpMsg');try{await navigator.clipboard.writeText(t.value);m.textContent='Kopiert.'}catch(x){t.focus();t.select();m.textContent='Text ist markiert: jetzt „Kopieren“ wählen.'}});
+window.__dp={setRaw(r){raw=r;build()},payload,ics,get evs(){return evs}};
+}
+</script>
+</body>
+</html>

@@ -1,28 +1,28 @@
 {
   "part": "orb",
   "ok": true,
-  "summary": "30 Treffer",
-  "ran_at": "2026-12-11T15:10:21Z",
-  "date_et": "2026-12-11",
+  "summary": "134 Treffer",
+  "ran_at": "2026-12-14T15:10:20Z",
+  "date_et": "2026-12-14",
   "steps": [
     {
       "name": "ORB-Scan",
       "ok": true,
-      "detail": "30 von 172 nutzbaren Charts über der Eröffnungsspanne"
+      "detail": "134 von 426 nutzbaren Charts über der Eröffnungsspanne"
     }
   ],
   "data": {
     "orb": {
-      "as_of": "2026-12-11 10:10 ET",
+      "as_of": "2026-12-14 10:10 ET",
       "source": "Treffer des Morgen-Scans",
-      "universe": 189,
-      "fetched": 189,
-      "scanned": 172,
-      "candidates": 43,
-      "confirmed": 43,
+      "universe": 463,
+      "fetched": 463,
+      "scanned": 426,
+      "candidates": 242,
+      "confirmed": 242,
       "unconfirmed": 0,
-      "hits": 30
+      "hits": 134
     }
   },
-  "run_url": "https://github.com/neidelbert/claude/actions/runs/48768417332"
+  "run_url": "https://github.com/neidelbert/claude/actions/runs/49221199578"
 }

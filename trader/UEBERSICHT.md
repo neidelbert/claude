@@ -1,14 +1,14 @@
 # Trader-Übersicht
 
-Stand: Fr 11.12. 16:23 Uhr ET (22:23 Uhr MEZ) · wird bei jedem Lauf neu gebaut.
+Stand: Mo 14.12. 07:32 Uhr ET (13:32 Uhr MEZ) · wird bei jedem Lauf neu gebaut.
 
-NYSE heute: geschlossen (Handelszeit 09:30 bis 16:00 Uhr ET).
+NYSE heute: vor der Eröffnung (Handelszeit 09:30 bis 16:00 Uhr ET).
 
 ## Systemstatus
 
 | Teil | Letzter Lauf | Ergebnis |
 |---|---|---|
-| Morgen-Scan | Fr 11.12. 07:30 Uhr ET (13:30 Uhr MEZ) | OK – 189 Treffer ([Lauf](https://github.com/neidelbert/claude/actions/runs/48728572690)) |
+| Morgen-Scan | Mo 14.12. 07:30 Uhr ET (13:30 Uhr MEZ) | OK – 463 Treffer ([Lauf](https://github.com/neidelbert/claude/actions/runs/49221199578)) |
 | ORB-Scan | Fr 11.12. 10:10 Uhr ET (16:10 Uhr MEZ) | OK – 30 Treffer ([Lauf](https://github.com/neidelbert/claude/actions/runs/48768417332)) |
 | Labor live | Fr 11.12. 16:00 Uhr ET (22:00 Uhr MEZ) | OK – Tagesbilanz: 4.033 Trades ([Lauf](https://github.com/neidelbert/claude/actions/runs/48784604077)) |
 | Labor | Fr 11.12. 16:20 Uhr ET (22:20 Uhr MEZ) | OK – 14 von 80 bestanden ([Lauf](https://github.com/neidelbert/claude/actions/runs/48784604077)) |
@@ -18,44 +18,44 @@ NYSE heute: geschlossen (Handelszeit 09:30 bis 16:00 Uhr ET).
 
 Zeitplan (Mo–Fr, an Handelstagen): Morgen-Scan ab ca. 8:00 Uhr ET, ORB-Scan ab ca. 10:15 Uhr ET, Labor live und Preisalarme alle 10 Minuten während der Handelszeit, Tagesbilanz nach Schluss, Labor-Rangliste nach Börsenschluss (ab ca. 16:20 Uhr ET).
 
-## Morgen-Scan – Schlusskurse vom Do 10.12.2026
+## Morgen-Scan – Schlusskurse vom Fr 11.12.2026
 
-5.907 Aktien in der Liste · 5.906 Charts geladen · 1.464 liquide (ab 5 $ und 1.000.000 Aktien) · 1.462 gescannt · **189 passen zu einer Regel**
+5.907 Aktien in der Liste · 5.907 Charts geladen · 1.741 liquide (ab 5 $ und 1.000.000 Aktien) · 1.737 gescannt · **463 passen zu einer Regel**
 
 | Regel | Anzahl | Meistgehandelt |
 |---|---|---|
-| `breakout_20d` | 32 | APP, MOD, VKTX, BAH, SPHR, MBX, LDOS, VNDA |
-| `bull_flag` | 36 | HUM, INSM, RKT, PINS, ALNY, ITT, P, LDOS |
-| `reclaim_ma20` | 19 | CPRT, PL, GKOS, LHX, TSN, NLY, SKYD, ET |
-| `oversold` | 103 | BAC, MSTR, CRM, NOW, COF, UBER, EBAY, USB |
-| `oversold_bounce` | 4 | OXM, CVI, GSBD, WB |
+| `breakout_20d` | 82 | SPCX, META, SHOP, APP, GE, PDD, UAL, RBLX |
+| `bull_flag` | 82 | AMGN, INSM, HUM, RKT, MSGR, BIIB, CELH, ITT |
+| `reclaim_ma20` | 132 | AVGO, NFLX, MRVL, SKHY, FER, WDC, AAL, UAL |
+| `oversold` | 171 | NOW, JPM, BAC, CVX, UBER, MSTR, CRM, HBAN |
+| `oversold_bounce` | 30 | BAC, LPLA, EBAY, ROST, WHR, BIRK, BFAM, LINE |
 
 **Die 20 meistgehandelten Treffer** (Kurs × Umsatz):
 
 | Ticker | Kurs | RSI | Regeln |
 |---|---|---|---|
-| APP | 438,37 $ | 65,1 | `breakout_20d` |
-| BAC | 45,32 $ | 25,3 | `oversold` |
-| MOD | 253,00 $ | 81,8 | `breakout_20d` |
-| MSTR | 64,33 $ | 29,3 | `oversold` |
-| CRM | 169,42 $ | 26,0 | `oversold` |
-| NOW | 79,95 $ | 25,3 | `oversold` |
-| COF | 170,00 $ | 23,7 | `oversold` |
-| UBER | 60,55 $ | 28,7 | `oversold` |
-| HUM | 425,25 $ | 53,0 | `bull_flag` |
-| INSM | 170,40 $ | 81,2 | `bull_flag` |
-| VKTX | 40,39 $ | 72,1 | `breakout_20d` |
-| RKT | 14,87 $ | 55,3 | `bull_flag` |
-| EBAY | 101,42 $ | 28,0 | `oversold` |
-| CPRT | 31,95 $ | 57,1 | `reclaim_ma20` |
-| USB | 53,42 $ | 27,8 | `oversold` |
-| ROST | 189,96 $ | 27,1 | `oversold` |
-| MET | 91,56 $ | 28,7 | `oversold` |
-| BIRK | 25,01 $ | 23,1 | `oversold` |
-| RF | 25,00 $ | 25,9 | `oversold` |
-| PNC | 200,75 $ | 25,6 | `oversold` |
+| SPCX | 144,76 $ | 56,2 | `breakout_20d` |
+| AVGO | 350,80 $ | 57,5 | `reclaim_ma20` |
+| META | 687,34 $ | 62,5 | `breakout_20d` |
+| SHOP | 161,28 $ | 61,1 | `breakout_20d` |
+| NFLX | 61,89 $ | 51,3 | `reclaim_ma20` |
+| NOW | 75,55 $ | 21,9 | `oversold` |
+| MRVL | 148,86 $ | 45,2 | `reclaim_ma20` |
+| JPM | 302,90 $ | 29,9 | `oversold` |
+| BAC | 45,33 $ | 25,6 | `oversold`, `oversold_bounce` |
+| SKHY | 128,85 $ | 48,8 | `reclaim_ma20` |
+| APP | 448,53 $ | 66,8 | `breakout_20d` |
+| CVX | 198,47 $ | 29,7 | `oversold` |
+| UBER | 60,37 $ | 28,2 | `oversold` |
+| FER | 60,77 $ | 54,5 | `reclaim_ma20` |
+| MSTR | 60,16 $ | 27,4 | `oversold` |
+| GE | 346,19 $ | 60,4 | `breakout_20d` |
+| CRM | 164,55 $ | 23,6 | `oversold` |
+| WDC | 303,89 $ | 47,8 | `reclaim_ma20` |
+| HBAN | 12,64 $ | 17,7 | `oversold` |
+| C | 107,68 $ | 29,3 | `oversold` |
 
-Alle 189 Treffer: [watchlist.json](watchlist.json)
+Alle 463 Treffer: [watchlist.json](watchlist.json)
 
 ## ORB-Scan – 2026-12-11 10:10 ET
 
@@ -98,33 +98,33 @@ Ein späterer Treffer liegt näher am aktuellen Kurs.
 
 ## News zu den ersten 10 Treffern (letzte 24 Stunden, nur neue)
 
-Bewegung seit gestern: APP +0,31 % · BAC -2,41 % · COF -2,11 % · **CRM -3,06 %** · HUM +0,29 % · INSM +0,08 % · MOD +0,80 % · **MSTR -8,23 %** · **NOW -4,80 %** · UBER -1,66 %
+Bewegung seit gestern: **AVGO +8,72 %** · BAC +0,02 % · JPM -0,09 % · **META +5,85 %** · MRVL +2,54 % · **NFLX +3,17 %** · **NOW -5,50 %** · **SHOP +10,31 %** · **SKHY +3,39 %** · **SPCX +3,98 %**
 
-- 11.12. 07:15 Uhr ET · **BAC** · [JPMorgan and Wall Street Get Capital Relief](https://finance.yahoo.com/economy/policy/articles/jpmorgan-wall-street-capital-relief-121545298.html?.tsrc=rss)
-- 11.12. 06:47 Uhr ET · **UBER** · [UBER Stock Nears Two-Year Low As Wells Fargo Warns Of Waymo, Tesla Competition — Downgrades Lyft](https://stocktwits.com/news-articles/markets/equity/uber-stock-nears-two-year-low-as-wells-fargo-warns-of-waymo-tesla-competition-downgrades-lyft/cN58eKQR9y9?.tsrc=rss) · analyst
-- 11.12. 06:36 Uhr ET · **NOW** · [Can ServiceNow Stock Jump 50%?](https://www.trefis.com/stock/now/articles/634088/can-servicenow-stock-jump-50-2/2026-12-11?.tsrc=rss)
-- 11.12. 06:21 Uhr ET · **CRM** · [Down A Third, What Could Still Derail Salesforce Stock?](https://www.trefis.com/stock/crm/articles/634027/down-a-third-what-could-still-derail-salesforce-stock/2026-12-11?.tsrc=rss)
-- 11.12. 06:11 Uhr ET · **MSTR** · [Bitcoin Drops 4% as Fed Warning Sends Crypto Stocks Tumbling](https://finance.yahoo.com/markets/crypto/articles/bitcoin-drops-4-fed-warning-111111117.html?.tsrc=rss) · macro
-- 11.12. 05:18 Uhr ET · **UBER** · [Costco Reports Robust Membership Growth, Same-Store Sales Ahead of Holidays](https://finance.yahoo.com/m/e47d7376-36f6-3c66-b83a-df6e745321ea/costco-reports-robust.html?.tsrc=rss)
-- 11.12. 05:05 Uhr ET · **UBER** · [Buying a Car That Can’t Drive Itself Will Feel Like Buying One “Without a Steering Wheel,” Says Rivian’s CEO](https://www.tikr.com/blog/buying-a-car-that-cant-drive-itself-will-feel-like-buying-one-without-a-steering-wheel-says-rivians-ceo?ref=yahoofinance&tlnk=yf-261211-frc8x22x&.tsrc=rss) · people
-- 11.12. 03:50 Uhr ET · **UBER** · [Wall Street Wrap: Roblox And Ulta Win Analysts While Birkenstock, Adobe And Uber Face Doubts](https://stocktwits.com/news-articles/markets/equity/wall-street-wrap-roblox-and-ulta-win-analysts-while-birkenstock-adobe-and-uber-face-doubts/cN582AvR9yG?.tsrc=rss)
-- 11.12. 03:26 Uhr ET · **UBER** · [Shots Fired: Tesla’s Miami Cybercab Rides Are “Currently $5.” That’s a Problem for Uber](https://www.tikr.com/blog/shots-fired-teslas-miami-cybercab-rides-are-currently-5-thats-a-problem-for-uber?ref=yahoofinance&tlnk=yf-261211-r84244hj&.tsrc=rss)
-- 11.12. 01:20 Uhr ET · **CRM** · [What Salesforce (CRM) AI Partnerships Mean For Shareholders](https://finance.yahoo.com/markets/stocks/articles/salesforce-crm-ai-partnerships-mean-062030615.html?.tsrc=rss)
-- 10.12. 23:59 Uhr ET · **BAC** · [JPMorgan Just Dropped 11% in a Month, but Its CFO Calls It “Good Volatile.” Time to Load Up?](https://www.tikr.com/blog/jpmorgan-just-dropped-11-in-a-month-but-its-cfo-calls-it-good-volatile-time-to-load-up?ref=yahoofinance&tlnk=yf-261211-qj2j6j6h&.tsrc=rss) · people, macro
-- 10.12. 23:35 Uhr ET · **MSTR** · [Strategy Is Down 58% in 2026 and Trades Below Its Bitcoin: Dead Money, or Due for a Bounce?](https://www.tikr.com/blog/strategy-is-down-58-in-2026-and-trades-below-its-bitcoin-dead-money-or-due-for-a-bounce?ref=yahoofinance&tlnk=yf-261211-4xm34jr2&.tsrc=rss)
-- 10.12. 23:26 Uhr ET · **UBER** · [Uber (UBER) Stock Gets Fair Value Trim As Analysts Weigh Growth And AV Risks](https://finance.yahoo.com/markets/stocks/articles/uber-uber-stock-gets-fair-042656839.html?.tsrc=rss)
-- 10.12. 23:17 Uhr ET · **BAC** · [Bank of America warns Nike stock has 30% more downside](https://www.thestreet.com/investing/stocks/bank-of-america-warns-nike-stock-has-30-more-downside?.tsrc=rss)
-- 10.12. 22:49 Uhr ET · **BAC** · [SOFI Stock On Track To Post 2nd Week Of Decline – Here’s Why This Analyst Softened Its Bearish Stance](https://stocktwits.com/news-articles/markets/equity/sofi-stock-on-track-to-post-2nd-week-of-decline-here-s-why-this-analyst-softened-its-bearish-stance/cN5FwptR9Un?.tsrc=rss) · analyst
-- 10.12. 22:13 Uhr ET · **MSTR** · [Strive Inc. (ASST) Investors Head for the Exits. What’s Happening?](https://finance.yahoo.com/markets/stocks/articles/strive-inc-asst-investors-head-031351426.html?.tsrc=rss)
-- 10.12. 21:52 Uhr ET · **BAC** · [BofA names two European paper and packaging stocks to buy for 2027](https://finance.yahoo.com/markets/stocks/articles/bofa-names-two-european-paper-025221393.html?.tsrc=rss) · earnings, analyst, capital
-- 10.12. 20:37 Uhr ET · **BAC** · [Bank of America warns a 5-year S&P 500 buying wave is running out of steam](https://www.thestreet.com/investing/stocks/bank-of-america-sp-500-buying-wave-warning?.tsrc=rss)
-- 10.12. 20:19 Uhr ET · **BAC** · [Karat Packaging (KRT) Stock Gets Fair Value Boost After Analyst Target Increases](https://finance.yahoo.com/markets/stocks/articles/karat-packaging-krt-stock-gets-011958151.html?.tsrc=rss) · analyst
-- 10.12. 18:07 Uhr ET · **UBER** · [Rivian's $50 monthly bet sends a strong message to Tesla](https://www.thestreet.com/automotive/rivians-50-monthly-bet-sends-a-strong-message-to-tesla?.tsrc=rss)
-- 10.12. 16:45 Uhr ET · **UBER** · [Uber Technologies (UBER) Stock Moves -1.64%: What You Should Know](https://finance.yahoo.com/markets/stocks/articles/uber-technologies-uber-stock-moves-214504269.html?.tsrc=rss)
-- 10.12. 16:12 Uhr ET · **UBER** · [RIVN Stock Rebounds After AI Day Selloff: Citi Sees ‘Big Year’ Ahead On R2 Ramp, RAP1 Chip, D2 Robotaxi](https://stocktwits.com/news-articles/markets/equity/rivn-stock-rebounds-after-ai-day-selloff-citi-sees-big-year-ahead-on-r2-ramp-rap-1-chip-d2-robotaxi/cN5NLidR9Ue?.tsrc=rss)
-- 10.12. 16:06 Uhr ET · **UBER** · [Tesla Turned $1,000 Into $28,738 in 10 Years, Even After Falling 30% Since Last December](https://www.tikr.com/blog/tesla-turned-1000-into-33859-in-10-years-even-after-falling-16-since-last-december?ref=yahoofinance&tlnk=yf-261210-pchg3rmj&.tsrc=rss)
-- 10.12. 15:55 Uhr ET · **CRM** · [Salesforce vs ServiceNow valuation: which stock offers better value now](https://finance.yahoo.com/markets/stocks/articles/salesforce-vs-servicenow-valuation-stock-205527195.html?.tsrc=rss) · earnings
-- 10.12. 15:46 Uhr ET · **MSTR** · [Strategy Sinks 8% as Hawkish Fed Erases Bitcoin’s Quantum Rally: Gundlach Says Bitcoin Would “Go to Zero”](https://www.tikr.com/blog/strategy-sinks-8-as-hawkish-fed-erases-bitcoins-quantum-rally-gundlach-says-bitcoin-would-go-to-zero?ref=yahoofinance&tlnk=yf-261210-qr5chj4x&.tsrc=rss) · macro
+- 14.12. 07:19 Uhr ET · **META** · [Should Instagram and WhatsApp Going Down During a Microsoft Azure Outage Worry Meta Investors](https://247wallst.com/investing/2026/12/14/should-instagram-and-whatsapp-going-down-during-a-microsoft-azure-outage-worry-meta-investors/?.tsrc=rss) · risk
+- 14.12. 07:15 Uhr ET · **META** · [Apple Hits $4.96T at 37x Earnings—Meta’s 3.64B Users Cost Half as Much](https://247wallst.com/investing/2026/12/14/apple-hits-4-96t-at-37x-earnings-metas-3-64b-users-cost-half-as-much/?.tsrc=rss) · earnings, people
+- 14.12. 07:15 Uhr ET · **AVGO** · [Marvell Drops 8% Before Raising Guidance While Broadcom Rides a $125B AI Run Rate](https://247wallst.com/investing/2026/12/14/marvell-drops-8-before-raising-guidance-while-broadcom-rides-a-125b-ai-run-rate/?.tsrc=rss) · earnings
+- 14.12. 07:15 Uhr ET · **NOW** · [ServiceNow’s 50% Six Month Drawdown: This Bank Says 145% Gains Materialize Over The Next 12 Months](https://247wallst.com/investing/2026/12/14/servicenows-50-six-month-drawdown-this-bank-says-145-gains-materialize-over-the-next-12-months/?.tsrc=rss) · earnings
+- 14.12. 07:13 Uhr ET · **NOW** · [Is It Too Early To Buy ServiceNow Stock?](https://www.trefis.com/stock/now/articles/634613/is-it-too-early-to-buy-servicenow-stock/2026-12-14?.tsrc=rss)
+- 14.12. 07:12 Uhr ET · **SKHY** · [The Kospi Is Down 44%, and South Korea’s President Is Pitching It on CNBC](https://247wallst.com/investing/2026/12/14/the-kospi-is-down-44-and-south-koreas-president-is-pitching-it-on-cnbc/?.tsrc=rss)
+- 14.12. 07:10 Uhr ET · **AVGO** · [AI Stocks Seek A Santa Rally, Bitcoin Tries To Stay In The Green, Anthropic Faces 303M Share Unlock: 3 Charts To Watch This Week](https://stocktwits.com/news-articles/markets/equity/ai-stocks-seek-a-santa-rally-bitcoin-tries-to-stay-in-the-green-anthropic-faces-303-m-share-unlock-3-charts-to-watch-this-week/cN5vukDR96b?.tsrc=rss)
+- 14.12. 07:07 Uhr ET · **SHOP** · [What Did Shopify Say Before Its Stock Took Off?](https://www.trefis.com/stock/shop/articles/634600/what-did-shopify-say-before-its-stock-took-off/2026-12-14?.tsrc=rss)
+- 14.12. 06:50 Uhr ET · **SKHY** · [Deloitte Sees Memory Taking 36% of Hyperscaler Capex, Up From About 30%. Micron Gains at Nvidia’s Expense](https://www.tikr.com/blog/deloitte-sees-memory-taking-36-of-hyperscaler-capex-up-from-about-30-micron-gains-at-nvidias-expense?ref=yahoofinance&tlnk=yf-261214-x4cxpg38&.tsrc=rss)
+- 14.12. 06:38 Uhr ET · **META** · [Oracle, Meta, Microsoft, Anthropic, BP, and More Stocks That Explain Today’s Market](https://finance.yahoo.com/m/4f18590b-0020-3c3e-aabf-26722aee419a/oracle%2C-meta%2C-microsoft%2C.html?.tsrc=rss) · earnings
+- 14.12. 06:37 Uhr ET · **AVGO** · [AI Chips Today - Revolutionizing Data Centers With Sustainable Cooling Innovations](https://finance.yahoo.com/technology/ai/articles/ai-chips-today-revolutionizing-data-113713910.html?.tsrc=rss)
+- 14.12. 06:35 Uhr ET · **META** · [Should You Worry About AI In 2027? The Top Spot Changed Hands 41 Times](https://www.trefis.com/stock/nvda/articles/634438/should-you-worry-about-ai-in-2027-the-top-spot-changed-hands-41-times/2026-12-14?.tsrc=rss)
+- 14.12. 06:32 Uhr ET · **MRVL** · [Get Paid Now To Buy Marvell Stock Much Lower](https://www.trefis.com/stock/mrvl/articles/634480/get-paid-now-to-buy-marvell-stock-much-lower/2026-12-14?.tsrc=rss)
+- 14.12. 06:20 Uhr ET · **SPCX** · [Tesla and SpaceX Couldn't Agree on a Price. Here's What That Says About Each Stock's Valuation.](https://www.fool.com/investing/2026/12/14/tesla-and-spacex-couldn-t-agree-on-a-price-here-s-what-that-says-about-each-stock-s-valuation/?.tsrc=rss) · deal
+- 14.12. 06:08 Uhr ET · **BAC** · [BofA Analyst Says He is Waiting for Rate Cuts and a Deeper Sell-Off Before Buying Stocks Again](https://www.ibtimes.com/bofa-strategist-warns-us-stocks-more-downside-3810785?.tsrc=rss) · earnings
+- 14.12. 06:05 Uhr ET · **SPCX** · [SpaceX’s Edge Is How Fast It Can “Bring Power Online.” Jefferies Sees 21% of AI Capacity Outside China in 2027](https://www.tikr.com/blog/spacexs-edge-is-how-fast-it-can-bring-power-online-jefferies-sees-21-of-ai-capacity-outside-china-in-2027?ref=yahoofinance&tlnk=yf-261214-vmp3mgp7&.tsrc=rss)
+- 14.12. 06:05 Uhr ET · **META** · [The Data Center Build-Out Is “Poised to Slow Down” Next Year, per Torsten Slok. Bad News for Nvidia](https://www.tikr.com/blog/the-data-center-build-out-is-poised-to-slow-down-next-year-per-torsten-slok-bad-news-for-nvidia?ref=yahoofinance&tlnk=yf-261214-6mgr9224&.tsrc=rss) · macro
+- 14.12. 05:54 Uhr ET · **META** · [Meta Platforms Services Recover Following Global Outage Affecting Thousands of Users](https://investorshub.advfn.com/market-news/article/41742/meta-platforms-services-recover-following-global-outage-affecting-thousands-of-users?.tsrc=rss) · risk
+- 14.12. 05:45 Uhr ET · **AVGO** · [Congressman Sold Nvidia Stock the Day Jensen Huang Resigned, May Have Lost 30%](https://finance.yahoo.com/markets/stocks/articles/congressman-sold-nvidia-stock-day-104506909.html?.tsrc=rss) · people
+- 14.12. 05:34 Uhr ET · **AVGO** · [Zacks Investment Ideas feature highlights: NVIDIA, Broadcom and Vertiv](https://finance.yahoo.com/markets/stocks/articles/zacks-investment-ideas-feature-highlights-103400011.html?.tsrc=rss)
+- 14.12. 04:50 Uhr ET · **SPCX** · [Billionaire Philippe Laffont Sells Alphabet Stock and Buys an AI Stock That Could Soar 450% in 2027, According to a Wall Street Analyst](https://www.fool.com/investing/2026/12/14/philippe-laffont-sell-alphabet-buy-ai-stock-soar-450/?.tsrc=rss)
+- 14.12. 04:35 Uhr ET · **AVGO** · [Will Broadcom Stock Rejoin the $2 Trillion Club in 2027?](https://www.fool.com/investing/2026/12/14/will-broadcom-stock-rejoin-the-usd2-trillion-club-in-2027/?.tsrc=rss)
+- 14.12. 04:28 Uhr ET · **AVGO** · [Forget Microsoft: Broadcom Has 10 Gigawatts Riding on “the WeWork of AI”](https://www.tikr.com/blog/forget-microsoft-broadcom-has-10-gigawatts-riding-on-the-wework-of-ai?ref=yahoofinance&tlnk=yf-261214-j83m75g9&.tsrc=rss)
+- 14.12. 04:13 Uhr ET · **META** · [Microsoft Fixes Azure Services After Outage – Meta Restores Instagram, WhatsApp After Glitch](https://stocktwits.com/news-articles/markets/equity/microsoft-fixes-azure-outage-that-disrupted-instagram-whats-app-and-flights-in-india/cN5vYu4R9CM?.tsrc=rss) · risk
+- 14.12. 03:34 Uhr ET · **SKHY** · [5 Cheap Tech Stocks to Buy Before the New Year](https://www.fool.com/investing/2026/12/14/5-cheap-tech-stocks-to-buy-before-the-new-year/?.tsrc=rss)
 
 ## Pelosi-Tracker (pelosi)
 

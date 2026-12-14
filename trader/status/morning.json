@@ -1,24 +1,24 @@
 {
   "part": "morning",
   "ok": true,
-  "summary": "189 Treffer",
-  "ran_at": "2026-12-11T12:30:21Z",
-  "date_et": "2026-12-11",
+  "summary": "463 Treffer",
+  "ran_at": "2026-12-14T12:30:20Z",
+  "date_et": "2026-12-14",
   "steps": [
     {
       "name": "Aktienliste",
       "ok": true,
-      "detail": "neu geladen: 5.907 Aktien"
+      "detail": "vom Fr 11.12.2026"
     },
     {
       "name": "Daily-Scan",
       "ok": true,
-      "detail": "5.906 von 5.907 Charts geladen, 1.462 gescannt, 189 Treffer"
+      "detail": "5.907 von 5.907 Charts geladen, 1.737 gescannt, 463 Treffer"
     },
     {
       "name": "News",
       "ok": true,
-      "detail": "74 neue Meldungen zu 10 Tickern"
+      "detail": "83 neue Meldungen zu 10 Tickern"
     },
     {
       "name": "Pelosi-Tracker",
@@ -29,76 +29,114 @@
   "data": {
     "universe_date": "2026-12-11",
     "daily": {
-      "as_of": "2026-12-10 close",
+      "as_of": "2026-12-11 close",
       "universe": 5907,
-      "fetched": 5906,
-      "liquid": 1464,
-      "scanned": 1462,
-      "failed": 1,
-      "hits": 189,
+      "fetched": 5907,
+      "liquid": 1741,
+      "scanned": 1737,
+      "failed": 0,
+      "hits": 463,
       "per_setup": {
-        "breakout_20d": 32,
-        "bull_flag": 36,
-        "reclaim_ma20": 19,
-        "oversold": 103,
-        "oversold_bounce": 4
+        "breakout_20d": 82,
+        "bull_flag": 82,
+        "reclaim_ma20": 132,
+        "oversold": 171,
+        "oversold_bounce": 30
       }
     },
     "news": {
       "tickers": [
-        "APP",
-        "BAC",
-        "MOD",
-        "MSTR",
-        "CRM",
+        "SPCX",
+        "AVGO",
+        "META",
+        "SHOP",
+        "NFLX",
         "NOW",
-        "COF",
-        "UBER",
-        "HUM",
-        "INSM"
+        "MRVL",
+        "JPM",
+        "BAC",
+        "SKHY"
       ],
       "items": [
         {
-          "id": "rss:3b2d3de5-6f44-36b1-9bb0-bfc70ffa7a92",
+          "id": "rss:5450906e-8571-3924-bfd1-7f84620966f7",
           "source": "Yahoo Finance",
           "kind": "headline",
-          "ticker": "BAC",
-          "title": "JPMorgan and Wall Street Get Capital Relief",
-          "summary": "The Federal Reserve eases bank capital requirements despite concerns over financial stability.",
-          "link": "https://finance.yahoo.com/economy/policy/articles/jpmorgan-wall-street-capital-relief-121545298.html?.tsrc=rss",
-          "time": "2026-12-11T12:15:45+00:00",
+          "ticker": "META",
+          "title": "Should Instagram and WhatsApp Going Down During a Microsoft Azure Outage Worry Meta Investors",
+          "summary": "An Azure storage failure and a Meta app blackout hit on the same day, and the market barely blinked. Three specific triggers could still turn a quiet Sunday glitch into a real problem for both stocks.",
+          "link": "https://247wallst.com/investing/2026/12/14/should-instagram-and-whatsapp-going-down-during-a-microsoft-azure-outage-worry-meta-investors/?.tsrc=rss",
+          "time": "2026-12-14T12:19:33+00:00",
           "touches": [
-            "BAC"
-          ],
-          "tags": [],
-          "new": true
-        },
-        {
-          "id": "rss:4cd07729-de04-3b63-bc3b-07cf9372af20",
-          "source": "Yahoo Finance",
-          "kind": "headline",
-          "ticker": "UBER",
-          "title": "UBER Stock Nears Two-Year Low As Wells Fargo Warns Of Waymo, Tesla Competition — Downgrades Lyft",
-          "summary": "Wells Fargo downgrades Lyft to Underweight and Uber to Equal Weight, according to TheFly.",
-          "link": "https://stocktwits.com/news-articles/markets/equity/uber-stock-nears-two-year-low-as-wells-fargo-warns-of-waymo-tesla-competition-downgrades-lyft/cN58eKQR9y9?.tsrc=rss",
-          "time": "2026-12-11T11:47:11+00:00",
-          "touches": [
-            "UBER"
+            "META"
           ],
           "tags": [
-            "analyst"
+            "risk"
           ],
           "new": true
         },
         {
-          "id": "rss:617f83b6-3935-3aaa-9a4f-ba0a568dadb0",
+          "id": "rss:567f9d50-a168-3a63-b16f-4c70c9749d9e",
+          "source": "Yahoo Finance",
+          "kind": "headline",
+          "ticker": "META",
+          "title": "Apple Hits $4.96T at 37x Earnings—Meta’s 3.64B Users Cost Half as Much",
+          "summary": "Apple just posted record iPhone sales on its new CEO's first call, while Meta absorbed a nearly $10 billion legal hit and still grew ads. One of these stocks asks you to pay far more, and the gap may not be justified.",
+          "link": "https://247wallst.com/investing/2026/12/14/apple-hits-4-96t-at-37x-earnings-metas-3-64b-users-cost-half-as-much/?.tsrc=rss",
+          "time": "2026-12-14T12:15:49+00:00",
+          "touches": [
+            "META"
+          ],
+          "tags": [
+            "earnings",
+            "people"
+          ],
+          "new": true
+        },
+        {
+          "id": "rss:ea20753b-c3aa-37a4-8d7e-262e126daa0d",
+          "source": "Yahoo Finance",
+          "kind": "headline",
+          "ticker": "AVGO",
+          "title": "Marvell Drops 8% Before Raising Guidance While Broadcom Rides a $125B AI Run Rate",
+          "summary": "Two chip giants just confirmed that hyperscalers can't get custom AI silicon fast enough, yet only one comes with a cash cushion and a safety net. Which stock holds up if the AI boom hits a snag?",
+          "link": "https://247wallst.com/investing/2026/12/14/marvell-drops-8-before-raising-guidance-while-broadcom-rides-a-125b-ai-run-rate/?.tsrc=rss",
+          "time": "2026-12-14T12:15:31+00:00",
+          "touches": [
+            "AVGO",
+            "MRVL"
+          ],
+          "tags": [
+            "earnings"
+          ],
+          "new": true
+        },
+        {
+          "id": "rss:820480ed-39a1-3c1b-9f19-3555996327a7",
           "source": "Yahoo Finance",
           "kind": "headline",
           "ticker": "NOW",
-          "title": "Can ServiceNow Stock Jump 50%?",
-          "summary": "Today's big story: Why Love The Yo-Yo Economy.",
-          "link": "https://www.trefis.com/stock/now/articles/634088/can-servicenow-stock-jump-50-2/2026-12-11?.tsrc=rss",
-          "time": "2026-12-11T11:36:13+00:00",
+          "title": "ServiceNow’s 50% Six Month Drawdown: This Bank Says 145% Gains Materialize Over The Next 12 Months",
+          "summary": "One earnings miss wiped out half of ServiceNow's value, yet a 20% grower now trades like a laggard while analysts keep their targets sky high. Either the market panicked or the models are stale, and one number due next quarter will settle it.",
+          "link": "https://247wallst.com/investing/2026/12/14/servicenows-50-six-month-drawdown-this-bank-says-145-gains-materialize-over-the-next-12-months/?.tsrc=rss",
+          "time": "2026-12-14T12:15:30+00:00",
+          "touches": [
+            "NOW"
+          ],
+          "tags": [
+            "earnings"
+          ],
+          "new": true
+        },
+        {
+          "id": "rss:3545aced-68a7-3cdf-b34b-615037472a9a",
+          "source": "Yahoo Finance",
+          "kind": "headline",
+          "ticker": "NOW",
+          "title": "Is It Too Early To Buy ServiceNow Stock?",
+          "summary": "If you want to own ServiceNow, the shares now sit more than half below their highest close of the past year, and Friday's close was the lowest of that year. The business behind them grew its sales about 22% over the past year, though growth slowed in the latest quarter, and we think today's price reflects doubt that the pace can last. So is buying now too early.",
+          "link": "https://www.trefis.com/stock/now/articles/634613/is-it-too-early-to-buy-servicenow-stock/2026-12-14?.tsrc=rss",
+          "time": "2026-12-14T12:13:59+00:00",
           "touches": [
             "NOW"
           ],
@@ -106,31 +144,187 @@
           "new": true
         },
         {
-          "id": "rss:23985d02-31de-362f-bfcc-7edfecb1c500",
+          "id": "rss:f73bee42-5a13-38a8-8925-14150bef19f9",
           "source": "Yahoo Finance",
           "kind": "headline",
-          "ticker": "CRM",
-          "title": "Down A Third, What Could Still Derail Salesforce Stock?",
-          "summary": "Today's big story: Why Love The Yo-Yo Economy.",
-          "link": "https://www.trefis.com/stock/crm/articles/634027/down-a-third-what-could-still-derail-salesforce-stock/2026-12-11?.tsrc=rss",
-          "time": "2026-12-11T11:21:32+00:00",
+          "ticker": "SKHY",
+          "title": "The Kospi Is Down 44%, and South Korea’s President Is Pitching It on CNBC",
+          "summary": "South Korea's president says stocks have never looked cheaper, yet the market's own valuation tells a darker story. Two chipmakers hold the key to whether his pitch makes sense for anyone buying the dip through a U.S. fund.",
+          "link": "https://247wallst.com/investing/2026/12/14/the-kospi-is-down-44-and-south-koreas-president-is-pitching-it-on-cnbc/?.tsrc=rss",
+          "time": "2026-12-14T12:12:11+00:00",
           "touches": [
-            "CRM"
+            "SKHY"
           ],
           "tags": [],
           "new": true
         },
         {
-          "id": "rss:3ff65aff-d002-3942-9adc-6d9c658f2f2d",
+          "id": "rss:794cf107-8ef0-3fb1-b9b9-096d9868f14f",
           "source": "Yahoo Finance",
           "kind": "headline",
-          "ticker": "MSTR",
-          "title": "Bitcoin Drops 4% as Fed Warning Sends Crypto Stocks Tumbling",
-          "summary": "Crypto Stocks Retreat as Bitcoin Gives Back Its Latest Rally",
-          "link": "https://finance.yahoo.com/markets/crypto/articles/bitcoin-drops-4-fed-warning-111111117.html?.tsrc=rss",
-          "time": "2026-12-11T11:11:11+00:00",
+          "ticker": "AVGO",
+          "title": "AI Stocks Seek A Santa Rally, Bitcoin Tries To Stay In The Green, Anthropic Faces 303M Share Unlock: 3 Charts To Watch This Week",
+          "summary": "AI stocks enter the final full trading week before the holidays under pressure.",
+          "link": "https://stocktwits.com/news-articles/markets/equity/ai-stocks-seek-a-santa-rally-bitcoin-tries-to-stay-in-the-green-anthropic-faces-303-m-share-unlock-3-charts-to-watch-this-week/cN5vukDR96b?.tsrc=rss",
+          "time": "2026-12-14T12:10:01+00:00",
           "touches": [
-            "MSTR"
+            "AVGO"
+          ],
+          "tags": [],
+          "new": true
+        },
+        {
+          "id": "rss:5e448428-3694-304f-a51a-ccfeb3a78516",
+          "source": "Yahoo Finance",
+          "kind": "headline",
+          "ticker": "SHOP",
+          "title": "What Did Shopify Say Before Its Stock Took Off?",
+          "summary": "Someone who owned Shopify stock from June 12 to December 11, 2026 made 49%, while the S&P 500 lost about 4% over the same dates. Over those months, the company's reports showed sales still growing by about a third and more of each sales dollar turning into operating profit. If you missed it, the question is whether that was visible before June, and whether it still is.",
+          "link": "https://www.trefis.com/stock/shop/articles/634600/what-did-shopify-say-before-its-stock-took-off/2026-12-14?.tsrc=rss",
+          "time": "2026-12-14T12:07:34+00:00",
+          "touches": [
+            "SHOP"
+          ],
+          "tags": [],
+          "new": true
+        },
+        {
+          "id": "rss:9af5a705-2eea-314c-a1c6-da8bc1e402b1",
+          "source": "Yahoo Finance",
+          "kind": "headline",
+          "ticker": "SKHY",
+          "title": "Deloitte Sees Memory Taking 36% of Hyperscaler Capex, Up From About 30%. Micron Gains at Nvidia’s Expense",
+          "summary": "Key TakeawaysDeloitte expects memory to take 36% of hyperscalers’ data center spending in 2027, up from roughly 30% in 2026. That shift sends more of the AI budget to memory makers like Micron, SK hynix and Sandisk and leaves less for the GPUs and custom chips that Nvidia and others sell.",
+          "link": "https://www.tikr.com/blog/deloitte-sees-memory-taking-36-of-hyperscaler-capex-up-from-about-30-micron-gains-at-nvidias-expense?ref=yahoofinance&tlnk=yf-261214-x4cxpg38&.tsrc=rss",
+          "time": "2026-12-14T11:50:25+00:00",
+          "touches": [
+            "SKHY"
+          ],
+          "tags": [],
+          "new": true
+        },
+        {
+          "id": "rss:4f18590b-0020-3c3e-aabf-26722aee419a",
+          "source": "Yahoo Finance",
+          "kind": "headline",
+          "ticker": "META",
+          "title": "Oracle, Meta, Microsoft, Anthropic, BP, and More Stocks That Explain Today’s Market",
+          "summary": "Oracle shares climb in the run-up to the software company’s earnings, while Anthropic drops ahead of its post-IPO lockup expiring.",
+          "link": "https://finance.yahoo.com/m/4f18590b-0020-3c3e-aabf-26722aee419a/oracle%2C-meta%2C-microsoft%2C.html?.tsrc=rss",
+          "time": "2026-12-14T11:38:00+00:00",
+          "touches": [
+            "META"
+          ],
+          "tags": [
+            "earnings"
+          ],
+          "new": true
+        },
+        {
+          "id": "rss:82a6e964-3de5-3636-a56e-481f749b99f6",
+          "source": "Yahoo Finance",
+          "kind": "headline",
+          "ticker": "AVGO",
+          "title": "AI Chips Today - Revolutionizing Data Centers With Sustainable Cooling Innovations",
+          "summary": "Karman Industries has announced a significant development in the thermal and power infrastructure sector for AI data centers with a $320 million Series B funding round. As AI computing increasingly stresses existing data center resources, Karman introduced its innovative Heat Processing Unit (HPU), which offers improved cooling solutions that drastically reduce water and energy usage, as well as the mechanical footprint of cooling systems. Their facility, Gigawerx-1, is set to manufacture...",
+          "link": "https://finance.yahoo.com/technology/ai/articles/ai-chips-today-revolutionizing-data-113713910.html?.tsrc=rss",
+          "time": "2026-12-14T11:37:13+00:00",
+          "touches": [
+            "AVGO"
+          ],
+          "tags": [],
+          "new": true
+        },
+        {
+          "id": "rss:487cdbb5-f2cb-3437-87e2-090b9bcdecc0",
+          "source": "Yahoo Finance",
+          "kind": "headline",
+          "ticker": "META",
+          "title": "Should You Worry About AI In 2027? The Top Spot Changed Hands 41 Times",
+          "summary": "For questions about this article or underlying research, email help@trefis.com.",
+          "link": "https://www.trefis.com/stock/nvda/articles/634438/should-you-worry-about-ai-in-2027-the-top-spot-changed-hands-41-times/2026-12-14?.tsrc=rss",
+          "time": "2026-12-14T11:35:14+00:00",
+          "touches": [
+            "META"
+          ],
+          "tags": [],
+          "new": true
+        },
+        {
+          "id": "rss:aa5c888c-edeb-3b87-aafc-d50bd3e82a27",
+          "source": "Yahoo Finance",
+          "kind": "headline",
+          "ticker": "MRVL",
+          "title": "Get Paid Now To Buy Marvell Stock Much Lower",
+          "summary": "Marvell Technology stock has lost nearly half its value over the past six months, even though the company's sales grew more than 50% from a year earlier in the quarter that ended in October. If you'd like to own the shares but not at today's price, you can get paid now for agreeing to buy them much lower if the stock falls that far within a year. That's called selling a put, and it only makes sense if you'd be glad to own Marvell at that price.",
+          "link": "https://www.trefis.com/stock/mrvl/articles/634480/get-paid-now-to-buy-marvell-stock-much-lower/2026-12-14?.tsrc=rss",
+          "time": "2026-12-14T11:32:56+00:00",
+          "touches": [
+            "MRVL"
+          ],
+          "tags": [],
+          "new": true
+        },
+        {
+          "id": "rss:590c0b3a-2d3d-3b4c-a37e-9286fcd259b2",
+          "source": "Yahoo Finance",
+          "kind": "headline",
+          "ticker": "SPCX",
+          "title": "Tesla and SpaceX Couldn't Agree on a Price. Here's What That Says About Each Stock's Valuation.",
+          "summary": "Elon Musk wanted his two biggest companies under one roof, and the deal still fell apart over price.",
+          "link": "https://www.fool.com/investing/2026/12/14/tesla-and-spacex-couldn-t-agree-on-a-price-here-s-what-that-says-about-each-stock-s-valuation/?.tsrc=rss",
+          "time": "2026-12-14T11:20:02+00:00",
+          "touches": [
+            "SPCX"
+          ],
+          "tags": [
+            "deal"
+          ],
+          "new": true
+        },
+        {
+          "id": "rss:fdacf06d-be7b-3b3d-af1f-54d3ca3fd8d7",
+          "source": "Yahoo Finance",
+          "kind": "headline",
+          "ticker": "BAC",
+          "title": "BofA Analyst Says He is Waiting for Rate Cuts and a Deeper Sell-Off Before Buying Stocks Again",
+          "summary": "Michael Hartnett wants rate cuts, lower earnings expectations and deeper investor outflows before turning more positive on risk assets.",
+          "link": "https://www.ibtimes.com/bofa-strategist-warns-us-stocks-more-downside-3810785?.tsrc=rss",
+          "time": "2026-12-14T11:08:01+00:00",
+          "touches": [
+            "BAC"
+          ],
+          "tags": [
+            "earnings"
+          ],
+          "new": true
+        },
+        {
+          "id": "rss:34d76c16-30ff-3f7e-a03a-1566aee4a495",
+          "source": "Yahoo Finance",
+          "kind": "headline",
+          "ticker": "SPCX",
+          "title": "SpaceX’s Edge Is How Fast It Can “Bring Power Online.” Jefferies Sees 21% of AI Capacity Outside China in 2027",
+          "summary": "Key TakeawaysJefferies expects SpaceX to account for about 21% of AI data center capacity outside China in 2027, mostly because of how fast it brings power online. Speed is SpaceX’s edge: xAI, now part of SpaceX, brought 100,000 Nvidia H100s online in 122 days.",
+          "link": "https://www.tikr.com/blog/spacexs-edge-is-how-fast-it-can-bring-power-online-jefferies-sees-21-of-ai-capacity-outside-china-in-2027?ref=yahoofinance&tlnk=yf-261214-vmp3mgp7&.tsrc=rss",
+          "time": "2026-12-14T11:05:23+00:00",
+          "touches": [
+            "SPCX"
+          ],
+          "tags": [],
+          "new": true
+        },
+        {
+          "id": "rss:787ca709-ca92-33e0-a4dd-3aa62e1433c0",
+          "source": "Yahoo Finance",
+          "kind": "headline",
+          "ticker": "META",
+          "title": "The Data Center Build-Out Is “Poised to Slow Down” Next Year, per Torsten Slok. Bad News for Nvidia",
+          "summary": "Key TakeawaysApollo chief economist Torsten Slok said the data center build-out is set to slow next year, right after the Fed raised rates on Dec. 9.",
+          "link": "https://www.tikr.com/blog/the-data-center-build-out-is-poised-to-slow-down-next-year-per-torsten-slok-bad-news-for-nvidia?ref=yahoofinance&tlnk=yf-261214-6mgr9224&.tsrc=rss",
+          "time": "2026-12-14T11:05:19+00:00",
+          "touches": [
+            "META"
           ],
           "tags": [
             "macro"
@@ -138,31 +332,33 @@
           "new": true
         },
         {
-          "id": "rss:e47d7376-36f6-3c66-b83a-df6e745321ea",
+          "id": "rss:e4334285-9354-3481-a4d7-276a8073b75b",
           "source": "Yahoo Finance",
           "kind": "headline",
-          "ticker": "UBER",
-          "title": "Costco Reports Robust Membership Growth, Same-Store Sales Ahead of Holidays",
-          "summary": "For the fiscal first quarter ended Nov. 22, the week before Thanksgiving, an increase in same-store sales of 11% beat Wall Street estimates of 7.7%.",
-          "link": "https://finance.yahoo.com/m/e47d7376-36f6-3c66-b83a-df6e745321ea/costco-reports-robust.html?.tsrc=rss",
-          "time": "2026-12-11T10:18:00+00:00",
+          "ticker": "META",
+          "title": "Meta Platforms Services Recover Following Global Outage Affecting Thousands of Users",
+          "summary": "Meta Platforms Inc. (NASDAQ:META) began restoring services across Instagram, Facebook, WhatsApp and its artificial intelligence agent Muse on Monday following a widespread outage that affected tens of thousands of users worldwide.",
+          "link": "https://investorshub.advfn.com/market-news/article/41742/meta-platforms-services-recover-following-global-outage-affecting-thousands-of-users?.tsrc=rss",
+          "time": "2026-12-14T10:54:06+00:00",
           "touches": [
-            "UBER"
+            "META"
           ],
-          "tags": [],
+          "tags": [
+            "risk"
+          ],
           "new": true
         },
         {
-          "id": "rss:4917a651-cbf3-3655-8b8a-8ed978302db4",
+          "id": "rss:e16cca98-b6e6-33a5-841e-258957e43fcd",
           "source": "Yahoo Finance",
           "kind": "headline",
-          "ticker": "UBER",
-          "title": "Buying a Car That Can’t Drive Itself Will Feel Like Buying One “Without a Steering Wheel,” Says Rivian’s CEO",
-          "summary": "Key TakeawaysRivian CEO RJ Scaringe says a car that can’t drive itself will soon feel like one without a steering wheel. Rivian is right to keep spending on self-driving, but Tesla’s lead means it’s paying to catch up while burning cash.",
-          "link": "https://www.tikr.com/blog/buying-a-car-that-cant-drive-itself-will-feel-like-buying-one-without-a-steering-wheel-says-rivians-ceo?ref=yahoofinance&tlnk=yf-261211-frc8x22x&.tsrc=rss",
-          "time": "2026-12-11T10:05:23+00:00",
+          "ticker": "AVGO",
+          "title": "Congressman Sold Nvidia Stock the Day Jensen Huang Resigned, May Have Lost 30%",
+          "summary": "Quick Read Rep. John McGuire (R-Va.) disclosed selling $1,000 to $15,000 in Nvidia stock on Nov. 12, the same day CEO Jensen Huang’s resignation was announced. He also bought shares of Micron and Broadcom that day. Based on a first-in,...",
+          "link": "https://finance.yahoo.com/markets/stocks/articles/congressman-sold-nvidia-stock-day-104506909.html?.tsrc=rss",
+          "time": "2026-12-14T10:45:06+00:00",
           "touches": [
-            "UBER"
+            "AVGO"
           ],
           "tags": [
             "people"
@@ -170,107 +366,106 @@
           "new": true
         },
         {
-          "id": "rss:2406ba74-77b4-33f0-85a4-912447ad415d",
+          "id": "rss:fbc124ac-3253-3ab6-a167-709561b95ec3",
           "source": "Yahoo Finance",
           "kind": "headline",
-          "ticker": "UBER",
-          "title": "Wall Street Wrap: Roblox And Ulta Win Analysts While Birkenstock, Adobe And Uber Face Doubts",
-          "summary": "Analysts highlighted AI opportunities, slowing growth, weak outlooks and competitive threats.",
-          "link": "https://stocktwits.com/news-articles/markets/equity/wall-street-wrap-roblox-and-ulta-win-analysts-while-birkenstock-adobe-and-uber-face-doubts/cN582AvR9yG?.tsrc=rss",
-          "time": "2026-12-11T08:50:45+00:00",
+          "ticker": "AVGO",
+          "title": "Zacks Investment Ideas feature highlights: NVIDIA, Broadcom and Vertiv",
+          "summary": "NVIDIA, Broadcom and Vertiv demonstrate strong AI-driven growth despite the recent sell-off, reinforcing confidence in the long-term AI investment story.",
+          "link": "https://finance.yahoo.com/markets/stocks/articles/zacks-investment-ideas-feature-highlights-103400011.html?.tsrc=rss",
+          "time": "2026-12-14T10:34:00+00:00",
           "touches": [
-            "UBER"
+            "AVGO"
           ],
           "tags": [],
           "new": true
         },
         {
-          "id": "rss:c75d72b4-ce4c-3d75-86d6-13471d26af0a",
+          "id": "rss:99614df8-2953-3646-a974-b1d209651ac3",
           "source": "Yahoo Finance",
           "kind": "headline",
-          "ticker": "UBER",
-          "title": "Shots Fired: Tesla’s Miami Cybercab Rides Are “Currently $5.” That’s a Problem for Uber",
-          "summary": "Key TakeawaysTesla started Cybercab rides in Miami on Dec. 10 at a flat $5 a ride, for now.",
-          "link": "https://www.tikr.com/blog/shots-fired-teslas-miami-cybercab-rides-are-currently-5-thats-a-problem-for-uber?ref=yahoofinance&tlnk=yf-261211-r84244hj&.tsrc=rss",
-          "time": "2026-12-11T08:26:34+00:00",
+          "ticker": "SPCX",
+          "title": "Billionaire Philippe Laffont Sells Alphabet Stock and Buys an AI Stock That Could Soar 450% in 2027, According to a Wall Street Analyst",
+          "summary": "SpaceX is benefiting from extraordinary demand for artificial intelligence infrastructure, but the stock trades at a remarkably expensive valuation.",
+          "link": "https://www.fool.com/investing/2026/12/14/philippe-laffont-sell-alphabet-buy-ai-stock-soar-450/?.tsrc=rss",
+          "time": "2026-12-14T09:50:01+00:00",
           "touches": [
-            "UBER"
+            "SPCX"
           ],
           "tags": [],
           "new": true
         },
         {
-          "id": "rss:700c73c2-8f03-3e7e-8d8d-a87b3249674f",
+          "id": "rss:0ed3daf4-72c6-317f-8e18-a1f71d5668c0",
           "source": "Yahoo Finance",
           "kind": "headline",
-          "ticker": "CRM",
-          "title": "What Salesforce (CRM) AI Partnerships Mean For Shareholders",
-          "summary": "In early December 2026, Google Cloud and Salesforce announced Geminiforce, and Salesforce also unveiled ChatGPTforce with OpenAI, tying Salesforce, Slack, Tableau and leading AI agents directly into enterprise workflows under existing governance and security controls. The twin integrations position Salesforce as a workflow and data hub for AI agents, giving enterprises a way to run governed, multistep automation across Google Workspace, ChatGPT, Slack and Tableau without rebuilding systems...",
-          "link": "https://finance.yahoo.com/markets/stocks/articles/salesforce-crm-ai-partnerships-mean-062030615.html?.tsrc=rss",
-          "time": "2026-12-11T06:20:30+00:00",
+          "ticker": "AVGO",
+          "title": "Will Broadcom Stock Rejoin the $2 Trillion Club in 2027?",
+          "summary": "Broadcom has lost one-third of its peak value as investors sour on artificial intelligence stocks.",
+          "link": "https://www.fool.com/investing/2026/12/14/will-broadcom-stock-rejoin-the-usd2-trillion-club-in-2027/?.tsrc=rss",
+          "time": "2026-12-14T09:35:02+00:00",
           "touches": [
-            "CRM"
+            "AVGO"
           ],
           "tags": [],
           "new": true
         },
         {
-          "id": "rss:90084b7c-72c6-3c68-b233-6300b8214827",
+          "id": "rss:eb78856d-279f-35db-bd55-6120172c91e7",
           "source": "Yahoo Finance",
           "kind": "headline",
-          "ticker": "BAC",
-          "title": "JPMorgan Just Dropped 11% in a Month, but Its CFO Calls It “Good Volatile.” Time to Load Up?",
-          "summary": "Key TakeawaysJPMorgan Chase shares fell 11% over the past month after a Fed rate hike and a broad bank selloff. Bank of America fell about as much and Goldman Sachs fell more.",
-          "link": "https://www.tikr.com/blog/jpmorgan-just-dropped-11-in-a-month-but-its-cfo-calls-it-good-volatile-time-to-load-up?ref=yahoofinance&tlnk=yf-261211-qj2j6j6h&.tsrc=rss",
-          "time": "2026-12-11T04:59:54+00:00",
+          "ticker": "AVGO",
+          "title": "Forget Microsoft: Broadcom Has 10 Gigawatts Riding on “the WeWork of AI”",
+          "summary": "Key TakeawaysMicrosoft (MSFT) faces renewed scrutiny after OpenAI reportedly missed nearly all its internal fourth-quarter revenue targets in November. Broadcom (AVGO) has a 10-gigawatt partnership with OpenAI, making the AI developer’s financial health particularly important to its fiscal 2028 growth.",
+          "link": "https://www.tikr.com/blog/forget-microsoft-broadcom-has-10-gigawatts-riding-on-the-wework-of-ai?ref=yahoofinance&tlnk=yf-261214-j83m75g9&.tsrc=rss",
+          "time": "2026-12-14T09:28:28+00:00",
           "touches": [
-            "BAC"
+            "AVGO"
+          ],
+          "tags": [],
+          "new": true
+        },
+        {
+          "id": "rss:81beb9f3-fab0-3c96-bf45-3c0e0f05179d",
+          "source": "Yahoo Finance",
+          "kind": "headline",
+          "ticker": "META",
+          "title": "Microsoft Fixes Azure Services After Outage – Meta Restores Instagram, WhatsApp After Glitch",
+          "summary": "On Sunday, Microsoft disclosed that a bug in Azure storage infrastructure affected services across regions",
+          "link": "https://stocktwits.com/news-articles/markets/equity/microsoft-fixes-azure-outage-that-disrupted-instagram-whats-app-and-flights-in-india/cN5vYu4R9CM?.tsrc=rss",
+          "time": "2026-12-14T09:13:21+00:00",
+          "touches": [
+            "META"
           ],
           "tags": [
-            "people",
-            "macro"
+            "risk"
           ],
           "new": true
         },
         {
-          "id": "rss:e5d0bb41-be7f-371c-b274-db1cd15b1a6f",
+          "id": "rss:65c0b3ba-5d56-3bdf-ae73-e286e270dc18",
           "source": "Yahoo Finance",
           "kind": "headline",
-          "ticker": "MSTR",
-          "title": "Strategy Is Down 58% in 2026 and Trades Below Its Bitcoin: Dead Money, or Due for a Bounce?",
-          "summary": "Key TakeawaysStrategy is down 58% in 2026, nearly all of it since Sept. 30, as bitcoin fell from $83,554 to about $47,400.",
-          "link": "https://www.tikr.com/blog/strategy-is-down-58-in-2026-and-trades-below-its-bitcoin-dead-money-or-due-for-a-bounce?ref=yahoofinance&tlnk=yf-261211-4xm34jr2&.tsrc=rss",
-          "time": "2026-12-11T04:35:08+00:00",
+          "ticker": "SKHY",
+          "title": "5 Cheap Tech Stocks to Buy Before the New Year",
+          "summary": "These tech stocks are on sale for the holidays, trading at forward P/Es below 11x.",
+          "link": "https://www.fool.com/investing/2026/12/14/5-cheap-tech-stocks-to-buy-before-the-new-year/?.tsrc=rss",
+          "time": "2026-12-14T08:34:02+00:00",
           "touches": [
-            "MSTR"
+            "SKHY"
           ],
           "tags": [],
           "new": true
         },
         {
-          "id": "rss:f09e9401-8af5-3818-803f-2b7ffd0cb377",
-          "source": "Yahoo Finance",
-          "kind": "headline",
-          "ticker": "UBER",
-          "title": "Uber (UBER) Stock Gets Fair Value Trim As Analysts Weigh Growth And AV Risks",
-          "summary": "Uber Technologies has seen its assessed fair value trimmed from US$99.16 to US$96.97, a small adjustment that still matters if you are tracking valuation closely. Analysts link this move to a mixed research backdrop, with enthusiasm around product expansion and embedded finance set against concerns about U.S. rideshare trends, delivery competition, and long term autonomous vehicle risks. As you read on, you will see how these cross currents shape the evolving Uber Technologies narrative and...",
-          "link": "https://finance.yahoo.com/markets/stocks/articles/uber-uber-stock-gets-fair-042656839.html?.tsrc=rss",
-          "time": "2026-12-11T04:26:56+00:00",
-          "touches": [
-            "UBER"
-          ],
-          "tags": [],
-          "new": true
-        },
-        {
-          "id": "rss:5439a614-9df1-3163-8055-bc65d2471a9f",
+          "id": "rss:03184ddf-84df-3315-aa3c-69800014d4d5",
           "source": "Yahoo Finance",
           "kind": "headline",
           "ticker": "BAC",
-          "title": "Bank of America warns Nike stock has 30% more downside",
-          "summary": "Nike’s running shoes are winning again. But Bank of America says that won’t offset China, classics, and a Street that’s still too optimistic.",
-          "link": "https://www.thestreet.com/investing/stocks/bank-of-america-warns-nike-stock-has-30-more-downside?.tsrc=rss",
-          "time": "2026-12-11T04:17:00+00:00",
+          "title": "BofA names top picks in European hearing aids sector",
+          "summary": "Investing.com -- Bank of America has ranked its top picks in the European hearing aids sector, with both stocks carrying a \"Buy\" rating.",
+          "link": "https://finance.yahoo.com/markets/stocks/articles/bofa-names-top-picks-european-070108317.html?.tsrc=rss",
+          "time": "2026-12-14T07:01:08+00:00",
           "touches": [
             "BAC"
           ],
@@ -278,336 +473,178 @@
           "new": true
         },
         {
-          "id": "rss:35d81486-af5b-362e-93fa-ace887223cc2",
+          "id": "rss:745bfcb4-eecb-38e5-88f8-991b8a71e366",
           "source": "Yahoo Finance",
           "kind": "headline",
-          "ticker": "BAC",
-          "title": "SOFI Stock On Track To Post 2nd Week Of Decline – Here’s Why This Analyst Softened Its Bearish Stance",
-          "summary": "Bank of America upgraded SoFi Technologies to ‘Neutral’ from ‘Underperform,’ citing valuation as a reason.",
-          "link": "https://stocktwits.com/news-articles/markets/equity/sofi-stock-on-track-to-post-2nd-week-of-decline-here-s-why-this-analyst-softened-its-bearish-stance/cN5FwptR9Un?.tsrc=rss",
-          "time": "2026-12-11T03:49:45+00:00",
+          "ticker": "META",
+          "title": "NYC spent the year wary of AI. Now its $7.5 billion tax windfall leans on AI and Wall Street, and Anthropic’s IPO brought in $60 million in a day",
+          "summary": "The forecast shows how much the city now depends on the AI boom, and how exposed its budget is if the boom ends.",
+          "link": "https://finance.yahoo.com/economy/policy/articles/nyc-spent-wary-ai-now-070000454.html?.tsrc=rss",
+          "time": "2026-12-14T07:00:00+00:00",
           "touches": [
-            "BAC"
+            "META"
           ],
           "tags": [
-            "analyst"
+            "earnings"
           ],
           "new": true
         },
         {
-          "id": "rss:8883727a-2a9a-3e5c-985a-658a053795b2",
+          "id": "rss:9c2b5c25-5329-3be7-85c5-7766c8c0f139",
           "source": "Yahoo Finance",
           "kind": "headline",
-          "ticker": "MSTR",
-          "title": "Strive Inc. (ASST) Investors Head for the Exits. What’s Happening?",
-          "summary": "Strive Inc. (NASDAQ:ASST) is one of the 10 Stocks Bearing the Brunt of Wall Street’s Sell-Off. Strive Inc. (NASDAQ:ASST) dropped its share price by 11.17 percent on Thursday to close at $9.35 apiece, as investors cut their exposure to the stock amid the decline in the price of Bitcoin. The cryptocurrency lost another 6 percent […]",
-          "link": "https://finance.yahoo.com/markets/stocks/articles/strive-inc-asst-investors-head-031351426.html?.tsrc=rss",
-          "time": "2026-12-11T03:13:51+00:00",
+          "ticker": "META",
+          "title": "Meta outage: Facebook, Instagram, WhatsApp and other services down for users worldwide",
+          "summary": "Meta says it is working to get things back to normal ‘as quickly as possible’",
+          "link": "https://www.independent.co.uk/tech/facebook-whatsapp-instagram-meta-down-latest-updates-b3102018.html?.tsrc=rss",
+          "time": "2026-12-14T06:24:50+00:00",
           "touches": [
-            "MSTR"
+            "META"
+          ],
+          "tags": [
+            "risk"
+          ],
+          "new": true
+        },
+        {
+          "id": "rss:050d7d92-a16c-3f1a-a061-ce1174a51e9e",
+          "source": "Yahoo Finance",
+          "kind": "headline",
+          "ticker": "SKHY",
+          "title": "SK Hynix Sinks Nearly 60% From Peak — South Korea’s President Touts ‘Cheapest Time to Buy’ Local Stocks",
+          "summary": "South Korean President Lee Jae Myung told investors that now may be the cheapest time to buy Korean stocks, as the KOSPI sits about 45% below its highs. Lee’s Pitch to Investors Lee told CNBC in an interview at the Presidential Office in Seoul on Tuesday, ahead of the G20 summit, that it is “clear that current stock prices are too low.” He urged investors to “believe in the Korean market, in the commitment of our policymakers, and in the capabilities of Korean companies,” and said, “now may be t",
+          "link": "https://finance.yahoo.com/markets/stocks/articles/sk-hynix-sinks-nearly-60-061940686.html?.tsrc=rss",
+          "time": "2026-12-14T06:19:40+00:00",
+          "touches": [
+            "SKHY"
           ],
           "tags": [],
           "new": true
         },
         {
-          "id": "rss:04c8ee59-9979-3f99-86c3-3e7bfc7e18f1",
+          "id": "rss:c9ead048-2eb7-32da-8a16-6557f4ec2385",
           "source": "Yahoo Finance",
           "kind": "headline",
-          "ticker": "BAC",
-          "title": "BofA names two European paper and packaging stocks to buy for 2027",
-          "summary": "Investing.com -- Bank of America remains selective on European paper and packaging stocks heading into 2027, warning that persistent industry oversupply could prolong the sector’s earnings downgrade cycle, while identifying two companies offering attractive value.",
-          "link": "https://finance.yahoo.com/markets/stocks/articles/bofa-names-two-european-paper-025221393.html?.tsrc=rss",
-          "time": "2026-12-11T02:52:21+00:00",
+          "ticker": "META",
+          "title": "Instagram, WhatsApp and Facebook Face Widespread Outages as Meta Flags ‘High Disruptions’ (UPDATED)",
+          "summary": "Editor’s Note: This story has been updated to reflect the latest developments in the Meta outage. Update: WhatsApp Business is now allowing some users to send messages, images and voice notes that were previously failing to deliver. Instagram and Facebook apps also appear to be functioning normally for some users. However, Meta’s status dashboard continues to flag high disruptions across Facebook Ads Manager, the Marketing API and the WhatsApp Business Platform On Sunday, Meta Platforms, Inc. (N",
+          "link": "https://finance.yahoo.com/media-advertising/articles/instagram-whatsapp-facebook-face-widespread-061256653.html?.tsrc=rss",
+          "time": "2026-12-14T06:12:56+00:00",
           "touches": [
-            "BAC"
+            "META"
           ],
           "tags": [
-            "earnings",
-            "analyst",
+            "risk"
+          ],
+          "new": true
+        },
+        {
+          "id": "rss:83cfed0f-72f3-39a7-8d04-ea6aa9710def",
+          "source": "Yahoo Finance",
+          "kind": "headline",
+          "ticker": "SPCX",
+          "title": "Apple Isn’t Taking a ‘Passive Role’ in AI, Says John Ternus, but Is Siri Really ‘Uniquely’ Capable?",
+          "summary": "Apple Inc. (NASDAQ:AAPL) CEO John Ternus has defended the company’s AI strategy amid criticism that it is falling behind rivals, including OpenAI’s ChatGPT, Space Exploration Technologies Corp.’s (NASDAQ:SPCX) Grok and Alphabet Inc.’s (NASDAQ:GOOG) (NASDAQ:GOOGL) Google Gemini, as it works to make Siri a more powerful AI assistant. John Ternus Pushes Back on Apple’s AI Criticism In an interview with OMR founder Philipp Westermeyer in Berlin, released over the weekend, Ternus rejected suggestions",
+          "link": "https://finance.yahoo.com/technology/ai/articles/apple-isn-t-taking-passive-052733055.html?.tsrc=rss",
+          "time": "2026-12-14T05:27:33+00:00",
+          "touches": [
+            "SPCX"
+          ],
+          "tags": [
+            "people"
+          ],
+          "new": true
+        },
+        {
+          "id": "rss:2d1dc8ec-e62f-3d56-b264-60fb8778a510",
+          "source": "Yahoo Finance",
+          "kind": "headline",
+          "ticker": "SPCX",
+          "title": "Is SpaceX a Millionaire-Maker Stock?",
+          "summary": "The AI pivot is real and growing fast, but a $1.9 trillion starting point could cap shareholders' upside.",
+          "link": "https://www.fool.com/investing/2026/12/14/is-spacex-a-millionaire-maker-stock/?.tsrc=rss",
+          "time": "2026-12-14T05:20:02+00:00",
+          "touches": [
+            "SPCX"
+          ],
+          "tags": [],
+          "new": true
+        },
+        {
+          "id": "rss:cbfe78bc-bb9f-34c5-88ef-9bc04d291475",
+          "source": "Yahoo Finance",
+          "kind": "headline",
+          "ticker": "JPM",
+          "title": "Top 3 Dividend Stocks To Watch In December 2026",
+          "summary": "Central banks in Europe, Japan and the UK are preparing more interest rate hikes, which keeps pressure on growth stocks and makes reliable cash payouts look more attractive. Investors hunting steady income plus potential dividend growth are paying closer attention to large, established dividend payers. This article walks through three high quality dividend growers from our large cap income screener and explains what sets their yields, dividend growth and payout ratios apart. The three stocks...",
+          "link": "https://finance.yahoo.com/markets/stocks/articles/top-3-dividend-stocks-watch-051204437.html?.tsrc=rss",
+          "time": "2026-12-14T05:12:04+00:00",
+          "touches": [
+            "JPM"
+          ],
+          "tags": [
             "capital"
           ],
           "new": true
         },
         {
-          "id": "rss:00e34554-2012-3bc3-80ee-92338b2b7ffb",
+          "id": "rss:84d33676-5abf-3791-86f1-5921293f9f4d",
           "source": "Yahoo Finance",
           "kind": "headline",
-          "ticker": "BAC",
-          "title": "Bank of America warns a 5-year S&P 500 buying wave is running out of steam",
-          "summary": "Index investors face a tougher road next year.",
-          "link": "https://www.thestreet.com/investing/stocks/bank-of-america-sp-500-buying-wave-warning?.tsrc=rss",
-          "time": "2026-12-11T01:37:00+00:00",
+          "ticker": "SKHY",
+          "title": "Alibaba, Tencent and ByteDance Are Pursuing SK Hynix Memory Deals Into 2035, per KeyBanc. China Isn’t Walking Away",
+          "summary": "Key TakeawaysAlibaba, Tencent and ByteDance are pursuing memory supply deals with Samsung and SK hynix that run into 2035, according to KeyBanc. That cuts against Bernstein’s Dec.",
+          "link": "https://www.tikr.com/blog/alibaba-tencent-and-bytedance-are-pursuing-sk-hynix-memory-deals-into-2035-per-keybanc-china-isnt-walking-away?ref=yahoofinance&tlnk=yf-261214-rg79qwmq&.tsrc=rss",
+          "time": "2026-12-14T04:16:50+00:00",
           "touches": [
-            "BAC"
+            "SKHY"
           ],
           "tags": [],
           "new": true
         },
         {
-          "id": "rss:dc06eea5-c64f-37f0-8669-89d1b0ebd6ff",
+          "id": "rss:105f93df-ac0e-3634-9ef3-b0611d068004",
           "source": "Yahoo Finance",
           "kind": "headline",
-          "ticker": "BAC",
-          "title": "Karat Packaging (KRT) Stock Gets Fair Value Boost After Analyst Target Increases",
-          "summary": "Karat Packaging is back in focus after fresh valuation work lifted fair value from US$46.50 to US$52.50, a change of about 13% in the modelled price target range. This shift links closely to recent analyst commentary, where some firms have raised targets to US$45 and US$60 on the view that revenue opportunities and execution support a higher valuation range for the stock. Read on to see what is driving these moves, how the story has evolved through 2026, and what to watch next as the...",
-          "link": "https://finance.yahoo.com/markets/stocks/articles/karat-packaging-krt-stock-gets-011958151.html?.tsrc=rss",
-          "time": "2026-12-11T01:19:58+00:00",
+          "ticker": "SKHY",
+          "title": "Asia stocks rise as chipmakers rebound; AI concerns remain",
+          "summary": "Investing.com-- Asian stocks climbed Monday after a sharp selloff in the previous session, as a rebound in U.S. technology shares lifted sentiment towards artificial intelligence-related stocks.",
+          "link": "https://finance.yahoo.com/markets/stocks/articles/asia-stocks-rise-chipmakers-rebound-040815164.html?.tsrc=rss",
+          "time": "2026-12-14T04:08:15+00:00",
           "touches": [
-            "BAC"
-          ],
-          "tags": [
-            "analyst"
-          ],
-          "new": true
-        },
-        {
-          "id": "rss:f983d58d-cd40-3753-b552-e80e14b5a5c2",
-          "source": "Yahoo Finance",
-          "kind": "headline",
-          "ticker": "UBER",
-          "title": "Rivian's $50 monthly bet sends a strong message to Tesla",
-          "summary": "The electric vehicle maker is challenging one of Elon Musk’s biggest technological ambitions.",
-          "link": "https://www.thestreet.com/automotive/rivians-50-monthly-bet-sends-a-strong-message-to-tesla?.tsrc=rss",
-          "time": "2026-12-10T23:07:00+00:00",
-          "touches": [
-            "UBER"
+            "SKHY"
           ],
           "tags": [],
           "new": true
         },
         {
-          "id": "rss:cbc22703-a5fe-372e-bd89-4d517fa4e155",
+          "id": "rss:c098a5d0-5f18-3ad3-9746-2afd63666f0d",
           "source": "Yahoo Finance",
           "kind": "headline",
-          "ticker": "UBER",
-          "title": "Uber Technologies (UBER) Stock Moves -1.64%: What You Should Know",
-          "summary": "In the latest trading session, Uber Technologies (UBER) closed at $60.56, marking a -1.64% move from the previous day.",
-          "link": "https://finance.yahoo.com/markets/stocks/articles/uber-technologies-uber-stock-moves-214504269.html?.tsrc=rss",
-          "time": "2026-12-10T21:45:04+00:00",
+          "ticker": "META",
+          "title": "Dow Jones Futures Rise In Battered Market. Oracle, Micron Earnings Ahead.",
+          "summary": "Tech stocks bounced Friday but it was an ugly market week. Anthropic and Meta lead seven strong stocks. Oracle and Micron earnings loom.",
+          "link": "https://finance.yahoo.com/m/c098a5d0-5f18-3ad3-9746-2afd63666f0d/dow-jones-futures-rise-in.html?.tsrc=rss",
+          "time": "2026-12-14T04:05:48+00:00",
           "touches": [
-            "UBER"
-          ],
-          "tags": [],
-          "new": true
-        },
-        {
-          "id": "rss:da17214d-c7ba-3c6b-aa6e-3e6c79684502",
-          "source": "Yahoo Finance",
-          "kind": "headline",
-          "ticker": "UBER",
-          "title": "RIVN Stock Rebounds After AI Day Selloff: Citi Sees ‘Big Year’ Ahead On R2 Ramp, RAP1 Chip, D2 Robotaxi",
-          "summary": "Production and deliveries of the R2, which began in May, are expected to accelerate in 2027, Citi said.",
-          "link": "https://stocktwits.com/news-articles/markets/equity/rivn-stock-rebounds-after-ai-day-selloff-citi-sees-big-year-ahead-on-r2-ramp-rap-1-chip-d2-robotaxi/cN5NLidR9Ue?.tsrc=rss",
-          "time": "2026-12-10T21:12:34+00:00",
-          "touches": [
-            "UBER"
-          ],
-          "tags": [],
-          "new": true
-        },
-        {
-          "id": "rss:a54bdb96-bba0-3fcc-94e3-06acf207505e",
-          "source": "Yahoo Finance",
-          "kind": "headline",
-          "ticker": "UBER",
-          "title": "Tesla Turned $1,000 Into $28,738 in 10 Years, Even After Falling 30% Since Last December",
-          "summary": "Key Takeaways$1,000 put into Tesla 10 years ago is worth $28,738 now, against $3,324 for the same money in the S&P 500. A 16.",
-          "link": "https://www.tikr.com/blog/tesla-turned-1000-into-33859-in-10-years-even-after-falling-16-since-last-december?ref=yahoofinance&tlnk=yf-261210-pchg3rmj&.tsrc=rss",
-          "time": "2026-12-10T21:06:48+00:00",
-          "touches": [
-            "UBER"
-          ],
-          "tags": [],
-          "new": true
-        },
-        {
-          "id": "rss:c3076db2-4091-3f31-b4ad-43447cb5fc73",
-          "source": "Yahoo Finance",
-          "kind": "headline",
-          "ticker": "CRM",
-          "title": "Salesforce vs ServiceNow valuation: which stock offers better value now",
-          "summary": "Investing.com -- On today’s numbers, Salesforce Inc (CRM) is the cheaper stock on earnings and cash flow. ServiceNow Inc (NOW) is the faster grower and has the bigger rebound upside in analyst targets. Prices are from Dec 10, 2026, 3:07 PM EST. News on what drove the selloff has not been pulled, so the reason for the drops is not addressed here.",
-          "link": "https://finance.yahoo.com/markets/stocks/articles/salesforce-vs-servicenow-valuation-stock-205527195.html?.tsrc=rss",
-          "time": "2026-12-10T20:55:27+00:00",
-          "touches": [
-            "CRM",
-            "NOW"
-          ],
-          "tags": [
-            "earnings"
-          ],
-          "new": true
-        },
-        {
-          "id": "rss:66c263aa-c37f-3581-937a-47981422313d",
-          "source": "Yahoo Finance",
-          "kind": "headline",
-          "ticker": "MSTR",
-          "title": "Strategy Sinks 8% as Hawkish Fed Erases Bitcoin’s Quantum Rally: Gundlach Says Bitcoin Would “Go to Zero”",
-          "summary": "Key TakeawaysStrategy fell 8% today as bitcoin gave back Wednesday’s quantum rally after a 3. 7% inflation reading.",
-          "link": "https://www.tikr.com/blog/strategy-sinks-8-as-hawkish-fed-erases-bitcoins-quantum-rally-gundlach-says-bitcoin-would-go-to-zero?ref=yahoofinance&tlnk=yf-261210-qr5chj4x&.tsrc=rss",
-          "time": "2026-12-10T20:46:34+00:00",
-          "touches": [
-            "MSTR"
-          ],
-          "tags": [
-            "macro"
-          ],
-          "new": true
-        },
-        {
-          "id": "rss:e7470eb3-3f63-376c-9623-4e27647706c0",
-          "source": "Yahoo Finance",
-          "kind": "headline",
-          "ticker": "MSTR",
-          "title": "Riot Platforms Falls 5%, MARA Down 7% as Bitcoin Slips Below $50,000 After Hawkish Fed",
-          "summary": "Key TakeawaysRiot Platforms fell 5% with MARA, Coinbase and Strategy as bitcoin dropped below $50,000 after a Fed rate hike. Riot’s AI leases helped it outrun the bitcoin stocks this year, but today it fell with them and CoreWeave.",
-          "link": "https://www.tikr.com/blog/riot-platforms-falls-5-mara-down-7-as-bitcoin-slips-below-50000-after-hawkish-fed?ref=yahoofinance&tlnk=yf-261210-vqhf9qj6&.tsrc=rss",
-          "time": "2026-12-10T20:46:33+00:00",
-          "touches": [
-            "MSTR"
-          ],
-          "tags": [
-            "macro"
-          ],
-          "new": true
-        },
-        {
-          "id": "rss:5b2baf10-531b-3dd2-af32-bd2faece2e92",
-          "source": "Yahoo Finance",
-          "kind": "headline",
-          "ticker": "MSTR",
-          "title": "Elon’s Warning for Neoclouds, Nebius’ PA Data Center Delay, Strategy’s STRC Blunder",
-          "summary": "Today, we open up with Elon Musk’s comments about how data center companies will continue to face credit constraints following Nscale’s delays at its Anthropic site following financing difficulties. Lygos…",
-          "link": "https://blockspace.media/podcast/elons-warning-for-neoclouds-nebius-pa-data-center-delay-strategys-strc-blunder/?.tsrc=rss",
-          "time": "2026-12-10T20:29:57+00:00",
-          "touches": [
-            "MSTR"
-          ],
-          "tags": [],
-          "new": true
-        },
-        {
-          "id": "rss:fd9ab1bc-8e9a-3b15-85e9-2703a6a071a0",
-          "source": "Yahoo Finance",
-          "kind": "headline",
-          "ticker": "BAC",
-          "title": "BofA, Citi forecast a 10% drop in investment-banking fees",
-          "summary": "The anticipated declines during the fourth quarter reflect market volatility and a slowdown in dealmaking following a strong period earlier this year.",
-          "link": "https://www.americanbanker.com/news/bofa-citi-forecast-a-10-drop-in-investment-banking-fees?.tsrc=rss",
-          "time": "2026-12-10T20:20:58+00:00",
-          "touches": [
-            "BAC"
-          ],
-          "tags": [
-            "earnings"
-          ],
-          "new": true
-        },
-        {
-          "id": "rss:7b9be876-ad04-3a46-a2c2-dc9ac9a125c3",
-          "source": "Yahoo Finance",
-          "kind": "headline",
-          "ticker": "APP",
-          "title": "Wedbush Sees Major Upside in AppLovin Stock Despite Risks",
-          "summary": "Wall Street may be underestimating another lucrative growth opportunity.",
-          "link": "https://finance.yahoo.com/media-advertising/articles/wedbush-sees-major-upside-applovin-201000547.html?.tsrc=rss",
-          "time": "2026-12-10T20:10:00+00:00",
-          "touches": [
-            "APP"
-          ],
-          "tags": [],
-          "new": true
-        },
-        {
-          "id": "rss:f4d62274-2a17-34cc-8103-4d497fcaea15",
-          "source": "Yahoo Finance",
-          "kind": "headline",
-          "ticker": "HUM",
-          "title": "Large-cap US stocks holding gains as broader market sells off",
-          "summary": "Investing.com -- While US stocks broadly decline, large caps (market capitalization above $10 billion) are holding up, with 70 stocks in positive territory on the day. Here are the 10 biggest gainers, based on screener snapshots that may lag live prices, as of Dec. 10, 2026, at approximately 2:21 p.m. EST.",
-          "link": "https://finance.yahoo.com/markets/stocks/articles/large-cap-us-stocks-holding-195622565.html?.tsrc=rss",
-          "time": "2026-12-10T19:56:22+00:00",
-          "touches": [
-            "HUM"
-          ],
-          "tags": [],
-          "new": true
-        },
-        {
-          "id": "rss:76395038-69ec-3e9b-bfbc-54e9dab5efb2",
-          "source": "Yahoo Finance",
-          "kind": "headline",
-          "ticker": "HUM",
-          "title": "Humana Stock Rises—the Medicare Advantage Turnaround Continues",
-          "summary": "The company’s critical Medicare Advantage business has room to grow.",
-          "link": "https://finance.yahoo.com/m/76395038-69ec-3e9b-bfbc-54e9dab5efb2/humana-stock-rises%E2%80%94the.html?.tsrc=rss",
-          "time": "2026-12-10T19:44:00+00:00",
-          "touches": [
-            "HUM"
-          ],
-          "tags": [],
-          "new": true
-        },
-        {
-          "id": "rss:beae95ca-d47d-3771-a20a-33e43ca5d509",
-          "source": "Yahoo Finance",
-          "kind": "headline",
-          "ticker": "UBER",
-          "title": "Rivian Takes Aim at Tesla With Self-Driving Push",
-          "summary": "Rivian is making a big bet on autonomy, unveiling new self-driving technology and plans for an Uber robotaxi. But with shares under pressure, questions remain about the EV maker's path to profitability and its ability to compete with Tesla. Rivian founder and CEO RJ Scaringe joins Ed Ludlow on \"Bloomberg Tech.\"",
-          "link": "https://finance.yahoo.com/video/rivian-takes-aim-tesla-self-192141353.html?.tsrc=rss",
-          "time": "2026-12-10T19:21:41+00:00",
-          "touches": [
-            "UBER"
-          ],
-          "tags": [
-            "people"
-          ],
-          "new": true
-        },
-        {
-          "id": "rss:5f912241-5898-33c3-b450-aba861dc842c",
-          "source": "Yahoo Finance",
-          "kind": "headline",
-          "ticker": "BAC",
-          "title": "Natural Grocers (NGVC) Stock Fair Value Falls As Analysts Cut Targets On Softer Sales",
-          "summary": "The Fair Value Estimate for Natural Grocers by Vitamin Cottage has been cut from US$41.00 to US$37.50, an 8.5% reduction that brings the modeled price target closer to the cluster of Street estimates in the mid US$30 range. This reset lines up with recent analyst commentary that combines optimism about long term growth drivers with concern about softer same store trends and earnings pressure. As you read on, you will see how this updated target fits into the broader narrative and what signals...",
-          "link": "https://finance.yahoo.com/markets/stocks/articles/natural-grocers-ngvc-stock-fair-190705412.html?.tsrc=rss",
-          "time": "2026-12-10T19:07:05+00:00",
-          "touches": [
-            "BAC"
+            "META",
+            "SHOP"
           ],
           "tags": [
             "earnings",
-            "analyst"
+            "macro"
           ],
           "new": true
         },
         {
-          "id": "rss:9492c19d-2283-3b7e-b647-3dd3dda99d5f",
-          "source": "Yahoo Finance",
-          "kind": "headline",
-          "ticker": "UBER",
-          "title": "Musk Says Tesla Plans a Driverless Model Y for Six or Seven, With No Steering Wheel. Cybercab Seats Two",
-          "summary": "Key TakeawaysElon Musk said on Nov. 18 that Tesla plans a driverless Model Y for six or seven people with no steering wheel or pedals.",
-          "link": "https://www.tikr.com/blog/musk-says-tesla-plans-a-driverless-model-y-for-six-or-seven-with-no-steering-wheel-cybercab-seats-two?ref=yahoofinance&tlnk=yf-261210-hj86pr7c&.tsrc=rss",
-          "time": "2026-12-10T18:50:05+00:00",
-          "touches": [
-            "UBER"
-          ],
-          "tags": [],
-          "new": true
-        },
-        {
-          "id": "rss:a258427e-0c88-3d8b-9cb2-38deb41403d3",
+          "id": "rss:9f554016-c7b1-3cc9-9298-3da32826512e",
           "source": "Yahoo Finance",
           "kind": "headline",
           "ticker": "BAC",
-          "title": "FedEx faces fourth-quarter cost pressure but sees margin growth in 2027, BofA says",
-          "summary": "FedEx Corp (NYSE:FDX, XETRA:FDX) faces higher costs in the fourth quarter but has room to expand operating margins in 2027, Bank of America (BofA) analysts said Thursday. The fourth quarter will absorb higher purchased transportation costs, a pilot wage increase and plane maintenance. The...",
-          "link": "https://www.proactiveinvestors.com/companies/news/1103354/fedex-faces-fourth-quarter-cost-pressure-but-sees-margin-growth-in-2027-bofa-says-1103354.html?.tsrc=rss",
-          "time": "2026-12-10T18:45:00+00:00",
+          "title": "MU, SNDK, SKHY In Focus: Memory Stocks Could Rally 40% Even As Chip Prices Cool, JPMorgan Reportedly Says – BofA Sees $2 Trillion Market",
+          "summary": "Rather than lowering memory content in upcoming hardware, BofA expects next-generation GPUs and custom chip-based processors to sport more memory.",
+          "link": "https://stocktwits.com/news-articles/markets/equity/mu-sndk-skhy-in-focus-memory-stocks-could-rally-40-even-as-chip-prices-cool-jp-morgan-reportedly-says-bof-a-sees-2-trillion-market/cN5vK9zR9C9?.tsrc=rss",
+          "time": "2026-12-14T03:54:45+00:00",
           "touches": [
             "BAC"
           ],
@@ -615,163 +652,133 @@
           "new": true
         },
         {
-          "id": "rss:b3c60eb0-697f-3a6c-984d-1a043d3bb042",
+          "id": "rss:df7e2579-3f40-3826-b8b3-054bcbc966e9",
           "source": "Yahoo Finance",
           "kind": "headline",
-          "ticker": "UBER",
-          "title": "Tesla’s Robotaxi Says Miami “Cybercab Rides Start” Dec. 10. Its First Cybercab City Outside Texas Should Worry Uber",
-          "summary": "Key TakeawaysTesla’s Robotaxi account says Cybercab rides start in Miami at 11 a. m.",
-          "link": "https://www.tikr.com/blog/teslas-robotaxi-says-miami-cybercab-rides-start-dec-10-its-first-cybercab-city-outside-texas-should-worry-uber?ref=yahoofinance&tlnk=yf-261210-7xr4c3f2&.tsrc=rss",
-          "time": "2026-12-10T18:39:25+00:00",
+          "ticker": "SHOP",
+          "title": "Is Shopify Stock a Buy After Its Biggest 1-Day Gain Since August?",
+          "summary": "Friday's jump made an expensive e-commerce stock even more expensive.",
+          "link": "https://www.fool.com/investing/2026/12/13/is-shopify-stock-a-buy-after-its-biggest-1-day-gain-since-august/?.tsrc=rss",
+          "time": "2026-12-14T03:46:02+00:00",
           "touches": [
-            "UBER"
+            "SHOP"
           ],
           "tags": [],
           "new": true
         },
         {
-          "id": "rss:217a77f7-e844-33f3-a5ee-2af521f68ea3",
+          "id": "rss:e66d6318-6cd4-35d0-a66d-7b53ff97bb69",
           "source": "Yahoo Finance",
           "kind": "headline",
           "ticker": "BAC",
-          "title": "Comcast's broadband retention improves as BofA sees value in NBCU separation",
-          "summary": "Comcast Corporation (NASDAQ:CMCSA, XETRA:CTP2) is showing early signs of stabilisation in its broadband business, Bank of America (BofA) analysts said Thursday, while a planned separation of NBCUniversal and Sky could unlock further value. With the fourth quarter nearly complete, management's...",
-          "link": "https://www.proactiveinvestors.com/companies/news/1103353/comcast-s-broadband-retention-improves-as-bofa-sees-value-in-nbcu-separation-1103353.html?.tsrc=rss",
-          "time": "2026-12-10T18:30:00+00:00",
+          "title": "BofA “Would Not Be Surprised” if Memory Spot Prices Fall 40-50%. Micron Bears Are Watching the Wrong Price",
+          "summary": "Key TakeawaysBank of America analysts “would not be surprised” to see memory spot prices fall 40% to 50% over the next three to four quarters. BofA says spot prices for two DRAM chips sit 50% to 100% above contract prices, so most of that fall would close the premium before it reached what Micron and SK hynix charge.",
+          "link": "https://www.tikr.com/blog/bofa-would-not-be-surprised-if-memory-spot-prices-fall-40-50-micron-bears-are-watching-the-wrong-price?ref=yahoofinance&tlnk=yf-261214-6w8pgw64&.tsrc=rss",
+          "time": "2026-12-14T03:45:17+00:00",
           "touches": [
-            "BAC"
+            "BAC",
+            "SKHY"
           ],
           "tags": [],
           "new": true
         },
         {
-          "id": "rss:9298f759-cd54-3838-85d6-16fe96a6fca9",
+          "id": "rss:778bae4f-65d9-3079-ad47-0a143015b527",
           "source": "Yahoo Finance",
           "kind": "headline",
-          "ticker": "CRM",
-          "title": "Salesforce Bets on Hybrid AI Pricing as It Targets $63 Billion in Revenue",
-          "summary": "Salesforce (NYSE:CRM) expects a combination of traditional software subscriptions and consumption-based artificial intelligence products to support growth, Chief Operating and Financial Officer Robin Washington said at an investor conference. Washington said customers still value the predictability",
-          "link": "https://www.marketbeat.com/instant-alerts/event-salesforce-bets-on-hybrid-ai-pricing-as-it-targets-63-billion-in-revenue-2026-12-10/?utm_source=yahoofinance&utm_medium=yahoofinance&.tsrc=rss",
-          "time": "2026-12-10T18:13:20+00:00",
+          "ticker": "META",
+          "title": "Shopify (SHOP) Gets Investors Excited For 2 Reasons",
+          "summary": "Shopify Inc. (NASDAQ:SHOP) is one of the 10 Stocks With Effortless Double-Digit Gains. Shopify climbed by 13.8 percent week-on-week after it was named one of JPMorgan’s top picks for 2027, supported by Meta’s ongoing global rollout of its AI agent Muse. JPMorgan on Friday named Shopify Inc. (NASDAQ:SHOP) as one of its three top internet […]",
+          "link": "https://finance.yahoo.com/markets/stocks/articles/shopify-shop-gets-investors-excited-030221191.html?.tsrc=rss",
+          "time": "2026-12-14T03:02:21+00:00",
           "touches": [
-            "CRM"
+            "META",
+            "SHOP"
           ],
           "tags": [],
-          "new": true
-        },
-        {
-          "id": "rss:74794e42-c83c-373b-91f2-59f17d61e787",
-          "source": "Yahoo Finance",
-          "kind": "headline",
-          "ticker": "BAC",
-          "title": "What BofA expects from Medtronic's big investor day",
-          "summary": "A veteran analyst trimmed his growth outlook, but he still sees room for the stock to climb.",
-          "link": "https://www.thestreet.com/investing/stocks/what-bofa-expects-from-medtronics-big-investor-day?.tsrc=rss",
-          "time": "2026-12-10T18:07:00+00:00",
-          "touches": [
-            "BAC"
-          ],
-          "tags": [],
-          "new": true
-        },
-        {
-          "id": "rss:ba1ece7f-c140-3eaa-af9f-7842ed167516",
-          "source": "Yahoo Finance",
-          "kind": "headline",
-          "ticker": "APP",
-          "title": "AppLovin joins Wedbush's Best Ideas list on sustained consumer growth prospects",
-          "summary": "AppLovin Corp (NASDAQ:APP) is poised to sustain growth for longer than Wall Street expects, Wedbush analysts said Thursday as they added the stock to their Best Ideas List. The firm reiterated its 'outperform' rating and $600 price target, which implies about 37% upside from $437. The shares...",
-          "link": "https://www.proactiveinvestors.com/companies/news/1103350/applovin-joins-wedbush-s-best-ideas-list-on-sustained-consumer-growth-prospects-1103350.html?.tsrc=rss",
-          "time": "2026-12-10T18:05:00+00:00",
-          "touches": [
-            "APP"
-          ],
-          "tags": [
-            "analyst"
-          ],
           "new": true
         }
       ],
       "moves": [
         {
-          "ticker": "APP",
-          "price": 438.37,
-          "prev_close": 437.0,
-          "pct": 0.31,
-          "time": "2026-12-10T21:00:01+00:00",
-          "moving": false
-        },
-        {
-          "ticker": "BAC",
-          "price": 45.32,
-          "prev_close": 46.44,
-          "pct": -2.41,
-          "time": "2026-12-10T21:00:03+00:00",
-          "moving": false
-        },
-        {
-          "ticker": "COF",
-          "price": 170.0,
-          "prev_close": 173.66,
-          "pct": -2.11,
-          "time": "2026-12-10T21:00:02+00:00",
-          "moving": false
-        },
-        {
-          "ticker": "CRM",
-          "price": 169.42,
-          "prev_close": 174.77,
-          "pct": -3.06,
-          "time": "2026-12-10T21:00:02+00:00",
+          "ticker": "AVGO",
+          "price": 350.8,
+          "prev_close": 322.66,
+          "pct": 8.72,
+          "time": "2026-12-11T21:00:01+00:00",
           "moving": true
         },
         {
-          "ticker": "HUM",
-          "price": 425.25,
-          "prev_close": 424.0,
-          "pct": 0.29,
-          "time": "2026-12-10T21:04:04+00:00",
+          "ticker": "BAC",
+          "price": 45.33,
+          "prev_close": 45.32,
+          "pct": 0.02,
+          "time": "2026-12-11T21:00:03+00:00",
           "moving": false
         },
         {
-          "ticker": "INSM",
-          "price": 170.4,
-          "prev_close": 170.26,
-          "pct": 0.08,
-          "time": "2026-12-10T21:00:01+00:00",
+          "ticker": "JPM",
+          "price": 302.9,
+          "prev_close": 303.18,
+          "pct": -0.09,
+          "time": "2026-12-11T21:00:02+00:00",
           "moving": false
         },
         {
-          "ticker": "MOD",
-          "price": 253.0,
-          "prev_close": 251.0,
-          "pct": 0.8,
-          "time": "2026-12-10T21:00:02+00:00",
+          "ticker": "META",
+          "price": 687.34,
+          "prev_close": 649.34,
+          "pct": 5.85,
+          "time": "2026-12-11T21:00:01+00:00",
+          "moving": true
+        },
+        {
+          "ticker": "MRVL",
+          "price": 148.86,
+          "prev_close": 145.17,
+          "pct": 2.54,
+          "time": "2026-12-11T21:00:01+00:00",
           "moving": false
         },
         {
-          "ticker": "MSTR",
-          "price": 64.33,
-          "prev_close": 70.1,
-          "pct": -8.23,
-          "time": "2026-12-10T21:00:01+00:00",
+          "ticker": "NFLX",
+          "price": 61.89,
+          "prev_close": 59.99,
+          "pct": 3.17,
+          "time": "2026-12-11T21:00:00+00:00",
           "moving": true
         },
         {
           "ticker": "NOW",
-          "price": 79.95,
-          "prev_close": 83.98,
-          "pct": -4.8,
-          "time": "2026-12-10T21:00:03+00:00",
+          "price": 75.55,
+          "prev_close": 79.95,
+          "pct": -5.5,
+          "time": "2026-12-11T21:00:03+00:00",
           "moving": true
         },
         {
-          "ticker": "UBER",
-          "price": 60.55,
-          "prev_close": 61.57,
-          "pct": -1.66,
-          "time": "2026-12-10T21:00:02+00:00",
-          "moving": false
+          "ticker": "SHOP",
+          "price": 161.28,
+          "prev_close": 146.2,
+          "pct": 10.31,
+          "time": "2026-12-11T21:00:00+00:00",
+          "moving": true
+        },
+        {
+          "ticker": "SKHY",
+          "price": 128.85,
+          "prev_close": 124.62,
+          "pct": 3.39,
+          "time": "2026-12-11T21:00:00+00:00",
+          "moving": true
+        },
+        {
+          "ticker": "SPCX",
+          "price": 144.76,
+          "prev_close": 139.22,
+          "pct": 3.98,
+          "time": "2026-12-11T21:00:01+00:00",
+          "moving": true
         }
       ],
       "notes": []
@@ -783,5 +790,5 @@
       "new": []
     }
   },
-  "run_url": "https://github.com/neidelbert/claude/actions/runs/48728572690"
+  "run_url": "https://github.com/neidelbert/claude/actions/runs/49221199578"
 }

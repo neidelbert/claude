@@ -1,8 +1,8 @@
 # Trader-Übersicht
 
-Stand: Di 15.12. 15:51 Uhr ET (21:51 Uhr MEZ) · wird bei jedem Lauf neu gebaut.
+Stand: Di 15.12. 16:01 Uhr ET (22:01 Uhr MEZ) · wird bei jedem Lauf neu gebaut.
 
-NYSE heute: offen (Handelszeit 09:30 bis 16:00 Uhr ET).
+NYSE heute: geschlossen (Handelszeit 09:30 bis 16:00 Uhr ET).
 
 ## Systemstatus
 
@@ -10,7 +10,7 @@ NYSE heute: offen (Handelszeit 09:30 bis 16:00 Uhr ET).
 |---|---|---|
 | Morgen-Scan | Di 15.12. 07:30 Uhr ET (13:30 Uhr MEZ) | OK – 364 Treffer ([Lauf](https://github.com/neidelbert/claude/actions/runs/49521075047)) |
 | ORB-Scan | Di 15.12. 10:10 Uhr ET (16:10 Uhr MEZ) | OK – 75 Treffer ([Lauf](https://github.com/neidelbert/claude/actions/runs/49521075047)) |
-| Labor live | Di 15.12. 15:50 Uhr ET (21:50 Uhr MEZ) | OK – 1.995 Trades, 732 offen ([Lauf](https://github.com/neidelbert/claude/actions/runs/49576437217)) |
+| Labor live | Di 15.12. 16:00 Uhr ET (22:00 Uhr MEZ) | OK – Tagesbilanz: 1.995 Trades ([Lauf](https://github.com/neidelbert/claude/actions/runs/49576437217)) |
 | Labor | Mo 14.12. 16:20 Uhr ET (22:20 Uhr MEZ) | OK – 14 von 80 bestanden ([Lauf](https://github.com/neidelbert/claude/actions/runs/49324914744)) |
 | Preisalarme | noch nie | – |
 | Ticker-Analyse | Do 22.10. 18:34 Uhr ET (00:34 Uhr MESZ) | OK – AAPL: abgelaufen ([Lauf](https://github.com/neidelbert/claude/actions/runs/39865972957)) |
@@ -148,24 +148,24 @@ Meldungen kommen Tage bis Wochen nach dem Handel und nennen nur Betragsspannen.
 - 22.10. 16:11 Uhr ET · [Resideo Announces Expected Q1 Software Update to Honeywell Home Smart Thermostats for Compatibility with Apple HomeView](https://finance.yahoo.com/technology/articles/resideo-announces-expected-q1-software-201100727.html?.tsrc=rss)
 - 22.10. 15:51 Uhr ET · [How much Apple stock does CEO John Ternus actually own?](https://www.thestreet.com/personalities/how-much-apple-stock-does-john-ternus-own?.tsrc=rss)
 
-## Labor live – Di 15.12.2026, Stand 15:50 Uhr ET
+## Labor live – Di 15.12.2026, Stand 16:00 Uhr ET
 
-431 Aktien beobachtet · 1.995 Spielgeld-Trades aller Varianten · 732 offen
+431 Aktien beobachtet · 1.995 Spielgeld-Trades aller Varianten · 0 offen
 
 | Top-Variante | Trades | offen | € bei 100 €/Trade |
 |---|---|---|---|
 | Beste Signale (locker): News-Sprung ≥ 2 %, Volumen ≥ 2×, Schwankung ≥ 2 %, Einstieg bis 10:30 Uhr ET · nur der erste Kandidat des Tages · Ziel 3R | 1 | 0 | -3,73 € |
 | Beste Signale (locker): News-Sprung ≥ 2 %, Volumen ≥ 2×, Schwankung ≥ 2 %, Einstieg bis 10:30 Uhr ET · nur der erste Kandidat des Tages · Ziel 2R | 1 | 0 | -3,73 € |
-| News-Sprung: Lücke ≥ 4 % · Volumen ≥ 3× · Ziel 2R | 2 | 1 | -0,40 € |
-| Erholung: Lücke nach unten ≥ 3 % · Stopp Tagestief · Ziel 2R | 16 | 7 | -15,54 € |
+| News-Sprung: Lücke ≥ 4 % · Volumen ≥ 3× · Ziel 2R | 2 | 0 | -0,65 € |
+| Erholung: Lücke nach unten ≥ 3 % · Stopp Tagestief · Ziel 2R | 16 | 0 | -16,42 € |
 | Ausbruch 30 Min · Volumen ≥ 1,5× · nur wenn der Gesamtmarkt (SPY) im Plus ist · Ziel 2R | 0 | 0 | 0,00 € |
 | Stocks in Play (Studie): Top 20 nach Startvolumen · Stopp 20 % ATR · Ziel 2R | 13 | 0 | -0,62 € |
-| Opening-Range-Ausbruch 30 Min · Stopp Mitte der Spanne · Ziel 2R | 64 | 19 | -3,23 € |
-| Ausbruch 30 Min · nur Top 20 nach Volumen · Stopp Tief der Spanne · Ziel 1,5R | 5 | 4 | -1,10 € |
+| Opening-Range-Ausbruch 30 Min · Stopp Mitte der Spanne · Ziel 2R | 64 | 0 | -6,93 € |
+| Ausbruch 30 Min · nur Top 20 nach Volumen · Stopp Tief der Spanne · Ziel 1,5R | 5 | 0 | -0,85 € |
 
 | Aktie | Regel | Einstieg | Stopp | Ziel | Stand | Ergebnis |
 |---|---|---|---|---|---|---|
-| NTNX | Opening-Range-Ausbruch 30 Min | 11:25 45,54 $ | 44,97 $ | 46,69 $ | offen, Kurs 46,06 $ | 1,08 € |
+| NTNX | Opening-Range-Ausbruch 30 Min | 11:25 45,54 $ | 44,97 $ | 46,69 $ | Schluss 15:55 Uhr | 1,00 € |
 | PINS | Opening-Range-Ausbruch 30 Min | 11:25 19,53 $ | 19,24 $ | 20,11 $ | Stopp 15:25 Uhr | -1,54 € |
 | RIVN | Opening-Range-Ausbruch 30 Min | 11:25 12,17 $ | 11,97 $ | 12,55 $ | Stopp 12:05 Uhr | -1,64 € |
 | RSI | Opening-Range-Ausbruch 30 Min | 11:25 12,90 $ | 12,78 $ | 13,15 $ | Ziel 12:10 Uhr | 1,91 € |
@@ -178,8 +178,8 @@ Meldungen kommen Tage bis Wochen nach dem Handel und nennen nur Betragsspannen.
 | KBR | Opening-Range-Ausbruch 30 Min | 11:40 36,52 $ | 36,09 $ | 37,37 $ | Stopp 14:05 Uhr | -1,22 € |
 | DKNG | Opening-Range-Ausbruch 30 Min | 11:55 16,25 $ | 15,96 $ | 16,83 $ | Stopp 13:45 Uhr | -1,82 € |
 | LIFE | Opening-Range-Ausbruch 30 Min | 11:55 39,82 $ | 39,11 $ | 41,24 $ | Ziel 15:35 Uhr | 3,51 € |
-| ORCL | Opening-Range-Ausbruch 30 Min | 11:55 109,81 $ | 105,50 $ | 118,44 $ | offen, Kurs 108,88 $ | -0,90 € |
-| ORCL | Ausbruch 30 Min | 11:55 109,81 $ | 101,58 $ | 122,17 $ | offen, Kurs 108,88 $ | -0,90 € |
+| ORCL | Opening-Range-Ausbruch 30 Min | 11:55 109,81 $ | 105,50 $ | 118,44 $ | Schluss 15:55 Uhr | -0,36 € |
+| ORCL | Ausbruch 30 Min | 11:55 109,81 $ | 101,58 $ | 122,17 $ | Schluss 15:55 Uhr | -0,36 € |
 | BIP | Opening-Range-Ausbruch 30 Min | 12:00 47,35 $ | 46,83 $ | 48,39 $ | Stopp 13:40 Uhr | -1,15 € |
 | ELVN | Erholung: Lücke nach unten ≥ 3 % | 12:00 50,72 $ | 50,20 $ | 51,77 $ | Stopp 12:25 Uhr | -1,08 € |
 | EOG | Erholung: Lücke nach unten ≥ 3 % | 12:45 137,20 $ | 136,00 $ | 139,60 $ | Stopp 15:10 Uhr | -0,92 € |

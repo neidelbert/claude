@@ -1,7 +1,7 @@
-Labor – Mo 14.12. 16:20 Uhr ET (22:20 Uhr MEZ)
+Labor – Di 15.12. 16:20 Uhr ET (22:20 Uhr MEZ)
 
-$ lab.py fetch  (Exit 0, 60 s)
-{"symbols": 425, "fetched": 424, "failed": ["ACCV (no data for ACCV: 5m data not available for startTime=1791293400 and endTime=1797283250. The requested range must be within the last 60 days.)"], "n_failed": 1, "seconds": 59.6}
+$ lab.py fetch  (Exit 0, 40 s)
+{"symbols": 431, "fetched": 431, "failed": [], "n_failed": 0, "seconds": 40.2}
 
-$ lab.py run  (Exit 0, 174 s)
-{"symbols": 1607, "days": 96, "variants": 80, "trades": 840544, "passed": 14, "patterns_hold": 7, "walkforward_eur": 60.73, "luck_p": 0.872, "month_up_fee": 0.0, "best": "best-locker-3R", "seconds": 171.9}
+$ lab.py run  (Exit 0, 101 s)
+{"symbols": 1631, "days": 97, "variants": 80, "trades": 855322, "passed": 9, "patterns_hold": 5, "walkforward_eur": 57.79, "luck_p": 0.94, "month_up_fee": 0.0, "best": "best-locker-3R", "seconds": 99.2}

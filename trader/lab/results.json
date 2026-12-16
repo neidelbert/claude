@@ -1,17 +1,17 @@
 {
- "created_at": "2026-12-15T21:22:40Z",
- "symbols": 1631,
- "days": 97,
+ "created_at": "2026-12-16T21:22:34Z",
+ "symbols": 1637,
+ "days": 98,
  "train": [
   "2026-07-30",
   "2026-10-29"
  ],
  "test": [
   "2026-10-30",
-  "2026-12-15"
+  "2026-12-16"
  ],
  "n_train_days": 65,
- "n_test_days": 32,
+ "n_test_days": 33,
  "settings": {
   "slip_pct": 0.05,
   "stake_eur": 100.0,
@@ -32,8 +32,8 @@
   "gap": "gap-4-v3-2R",
   "bounce": "bounce-gapdown3-daylow-2R-ffrueh",
   "sip": "sip-top20-atr0.2-2R",
-  "orbmkt": "orbmkt-30-low-2R-v1.5",
   "orb": "orb-30-mid-2R-v0",
+  "orbmkt": "orbmkt-30-low-2R-v1.5",
   "orbrank": "orbrank-top20-1.5R"
  },
  "variants": [
@@ -58,35 +58,35 @@
     "targets": 2
    },
    "test": {
-    "n": 31,
-    "t": 0.67,
-    "be_fee": 0.452,
-    "win_rate": 54.8,
-    "avg_r": 0.043,
-    "avg_pct": 0.905,
-    "eur": 28.05,
-    "eur_after_fees": -33.95,
-    "profit_factor": 1.49,
+    "n": 32,
+    "t": 0.55,
+    "be_fee": 0.364,
+    "win_rate": 53.1,
+    "avg_r": -0.007,
+    "avg_pct": 0.727,
+    "eur": 23.27,
+    "eur_after_fees": -40.73,
+    "profit_factor": 1.39,
     "max_dd_eur": -20.35,
-    "stops": 4,
+    "stops": 5,
     "targets": 0
    },
    "all": {
-    "n": 75,
-    "t": 1.14,
-    "be_fee": 0.487,
-    "win_rate": 45.3,
-    "avg_r": 0.022,
-    "avg_pct": 0.974,
-    "eur": 73.03,
-    "eur_after_fees": -76.97,
-    "profit_factor": 1.55,
+    "n": 76,
+    "t": 1.06,
+    "be_fee": 0.449,
+    "win_rate": 44.7,
+    "avg_r": 0.002,
+    "avg_pct": 0.898,
+    "eur": 68.25,
+    "eur_after_fees": -83.75,
+    "profit_factor": 1.51,
     "max_dd_eur": -39.88,
-    "stops": 16,
+    "stops": 17,
     "targets": 2
    },
    "passed": true,
-   "score": 0.905,
+   "score": 0.727,
    "weeks": {
     "up": 10,
     "n": 18
@@ -113,35 +113,35 @@
     "targets": 5
    },
    "test": {
-    "n": 31,
-    "t": 0.54,
-    "be_fee": 0.325,
-    "win_rate": 54.8,
-    "avg_r": 0.016,
-    "avg_pct": 0.65,
-    "eur": 20.14,
-    "eur_after_fees": -41.86,
-    "profit_factor": 1.35,
+    "n": 32,
+    "t": 0.41,
+    "be_fee": 0.24,
+    "win_rate": 53.1,
+    "avg_r": -0.032,
+    "avg_pct": 0.48,
+    "eur": 15.36,
+    "eur_after_fees": -48.64,
+    "profit_factor": 1.26,
     "max_dd_eur": -20.35,
-    "stops": 4,
+    "stops": 5,
     "targets": 1
    },
    "all": {
-    "n": 75,
-    "t": 0.95,
-    "be_fee": 0.357,
-    "win_rate": 45.3,
-    "avg_r": -0.005,
-    "avg_pct": 0.713,
-    "eur": 53.49,
-    "eur_after_fees": -96.51,
-    "profit_factor": 1.4,
+    "n": 76,
+    "t": 0.87,
+    "be_fee": 0.32,
+    "win_rate": 44.7,
+    "avg_r": -0.025,
+    "avg_pct": 0.641,
+    "eur": 48.71,
+    "eur_after_fees": -103.29,
+    "profit_factor": 1.36,
     "max_dd_eur": -39.88,
-    "stops": 16,
+    "stops": 17,
     "targets": 6
    },
    "passed": true,
-   "score": 0.65,
+   "score": 0.48,
    "weeks": {
     "up": 10,
     "n": 18
@@ -155,49 +155,49 @@
    "id": "gap-4-v3-2R",
    "label": "News-Sprung: Lücke ≥ 4 % · Volumen ≥ 3× · Ziel 2R",
    "train": {
-    "n": 128,
-    "t": 1.76,
-    "be_fee": 0.358,
-    "win_rate": 53.9,
-    "avg_r": 0.087,
-    "avg_pct": 0.716,
-    "eur": 91.69,
-    "eur_after_fees": -164.31,
-    "profit_factor": 1.59,
+    "n": 129,
+    "t": 1.81,
+    "be_fee": 0.367,
+    "win_rate": 54.3,
+    "avg_r": 0.092,
+    "avg_pct": 0.734,
+    "eur": 94.7,
+    "eur_after_fees": -163.3,
+    "profit_factor": 1.61,
     "max_dd_eur": -33.7,
     "stops": 25,
     "targets": 9
    },
    "test": {
-    "n": 159,
-    "t": 0.39,
-    "be_fee": 0.083,
-    "win_rate": 49.1,
-    "avg_r": 0.064,
-    "avg_pct": 0.165,
-    "eur": 26.29,
-    "eur_after_fees": -291.71,
-    "profit_factor": 1.09,
+    "n": 160,
+    "t": 0.43,
+    "be_fee": 0.091,
+    "win_rate": 49.4,
+    "avg_r": 0.069,
+    "avg_pct": 0.181,
+    "eur": 28.98,
+    "eur_after_fees": -291.02,
+    "profit_factor": 1.1,
     "max_dd_eur": -55.7,
     "stops": 30,
     "targets": 9
    },
    "all": {
-    "n": 287,
-    "t": 1.39,
-    "be_fee": 0.206,
-    "win_rate": 51.2,
-    "avg_r": 0.074,
-    "avg_pct": 0.411,
-    "eur": 117.98,
-    "eur_after_fees": -456.02,
-    "profit_factor": 1.26,
+    "n": 289,
+    "t": 1.46,
+    "be_fee": 0.214,
+    "win_rate": 51.6,
+    "avg_r": 0.079,
+    "avg_pct": 0.428,
+    "eur": 123.68,
+    "eur_after_fees": -454.32,
+    "profit_factor": 1.27,
     "max_dd_eur": -57.85,
     "stops": 55,
     "targets": 18
    },
    "passed": true,
-   "score": 0.165,
+   "score": 0.181,
    "weeks": {
     "up": 14,
     "n": 20
@@ -211,49 +211,49 @@
    "id": "gap-4-v3-1.5R",
    "label": "News-Sprung: Lücke ≥ 4 % · Volumen ≥ 3× · Ziel 1,5R",
    "train": {
-    "n": 128,
-    "t": 1.85,
-    "be_fee": 0.33,
-    "win_rate": 54.7,
-    "avg_r": 0.087,
-    "avg_pct": 0.659,
-    "eur": 84.36,
-    "eur_after_fees": -171.64,
-    "profit_factor": 1.56,
+    "n": 129,
+    "t": 1.91,
+    "be_fee": 0.339,
+    "win_rate": 55.0,
+    "avg_r": 0.092,
+    "avg_pct": 0.677,
+    "eur": 87.37,
+    "eur_after_fees": -170.63,
+    "profit_factor": 1.58,
     "max_dd_eur": -34.32,
     "stops": 24,
     "targets": 18
    },
    "test": {
-    "n": 159,
-    "t": 0.4,
-    "be_fee": 0.08,
-    "win_rate": 49.1,
-    "avg_r": 0.078,
-    "avg_pct": 0.16,
-    "eur": 25.38,
-    "eur_after_fees": -292.62,
-    "profit_factor": 1.08,
+    "n": 160,
+    "t": 0.44,
+    "be_fee": 0.088,
+    "win_rate": 49.4,
+    "avg_r": 0.083,
+    "avg_pct": 0.175,
+    "eur": 28.07,
+    "eur_after_fees": -291.93,
+    "profit_factor": 1.09,
     "max_dd_eur": -56.7,
     "stops": 30,
     "targets": 24
    },
    "all": {
-    "n": 287,
-    "t": 1.39,
-    "be_fee": 0.191,
-    "win_rate": 51.6,
-    "avg_r": 0.082,
-    "avg_pct": 0.382,
-    "eur": 109.74,
-    "eur_after_fees": -464.26,
-    "profit_factor": 1.24,
+    "n": 289,
+    "t": 1.46,
+    "be_fee": 0.2,
+    "win_rate": 51.9,
+    "avg_r": 0.087,
+    "avg_pct": 0.399,
+    "eur": 115.44,
+    "eur_after_fees": -462.56,
+    "profit_factor": 1.26,
     "max_dd_eur": -57.3,
     "stops": 54,
     "targets": 42
    },
    "passed": true,
-   "score": 0.16,
+   "score": 0.175,
    "weeks": {
     "up": 14,
     "n": 20
@@ -267,49 +267,49 @@
    "id": "gap-4-v3-3R",
    "label": "News-Sprung: Lücke ≥ 4 % · Volumen ≥ 3× · Ziel 3R",
    "train": {
-    "n": 128,
-    "t": 1.74,
-    "be_fee": 0.39,
-    "win_rate": 53.9,
-    "avg_r": 0.089,
-    "avg_pct": 0.78,
-    "eur": 99.82,
-    "eur_after_fees": -156.18,
-    "profit_factor": 1.64,
+    "n": 129,
+    "t": 1.8,
+    "be_fee": 0.399,
+    "win_rate": 54.3,
+    "avg_r": 0.094,
+    "avg_pct": 0.797,
+    "eur": 102.83,
+    "eur_after_fees": -155.17,
+    "profit_factor": 1.66,
     "max_dd_eur": -33.72,
     "stops": 25,
     "targets": 2
    },
    "test": {
-    "n": 159,
-    "t": 0.32,
-    "be_fee": 0.071,
-    "win_rate": 48.4,
-    "avg_r": 0.046,
-    "avg_pct": 0.143,
-    "eur": 22.71,
-    "eur_after_fees": -295.29,
+    "n": 160,
+    "t": 0.36,
+    "be_fee": 0.079,
+    "win_rate": 48.8,
+    "avg_r": 0.052,
+    "avg_pct": 0.159,
+    "eur": 25.4,
+    "eur_after_fees": -294.6,
     "profit_factor": 1.08,
     "max_dd_eur": -61.3,
     "stops": 30,
     "targets": 2
    },
    "all": {
-    "n": 287,
-    "t": 1.35,
-    "be_fee": 0.213,
-    "win_rate": 50.9,
-    "avg_r": 0.066,
-    "avg_pct": 0.427,
-    "eur": 122.53,
-    "eur_after_fees": -451.47,
-    "profit_factor": 1.27,
+    "n": 289,
+    "t": 1.41,
+    "be_fee": 0.222,
+    "win_rate": 51.2,
+    "avg_r": 0.071,
+    "avg_pct": 0.444,
+    "eur": 128.23,
+    "eur_after_fees": -449.77,
+    "profit_factor": 1.28,
     "max_dd_eur": -63.45,
     "stops": 55,
     "targets": 4
    },
    "passed": true,
-   "score": 0.143,
+   "score": 0.159,
    "weeks": {
     "up": 14,
     "n": 20
@@ -323,49 +323,49 @@
    "id": "gap-2-v3-1.5R",
    "label": "News-Sprung: Lücke ≥ 2 % · Volumen ≥ 3× · Ziel 1,5R",
    "train": {
-    "n": 219,
-    "t": 0.73,
-    "be_fee": 0.09,
-    "win_rate": 47.0,
-    "avg_r": -0.026,
-    "avg_pct": 0.18,
-    "eur": 39.49,
-    "eur_after_fees": -398.5,
-    "profit_factor": 1.14,
+    "n": 220,
+    "t": 0.79,
+    "be_fee": 0.097,
+    "win_rate": 47.3,
+    "avg_r": -0.023,
+    "avg_pct": 0.193,
+    "eur": 42.51,
+    "eur_after_fees": -397.49,
+    "profit_factor": 1.16,
     "max_dd_eur": -40.4,
     "stops": 52,
     "targets": 26
    },
    "test": {
-    "n": 256,
-    "t": 0.24,
-    "be_fee": 0.033,
+    "n": 258,
+    "t": 0.25,
+    "be_fee": 0.034,
     "win_rate": 46.5,
-    "avg_r": 0.011,
-    "avg_pct": 0.065,
-    "eur": 16.66,
-    "eur_after_fees": -495.34,
+    "avg_r": 0.01,
+    "avg_pct": 0.068,
+    "eur": 17.5,
+    "eur_after_fees": -498.5,
     "profit_factor": 1.04,
-    "max_dd_eur": -77.09,
-    "stops": 57,
+    "max_dd_eur": -78.94,
+    "stops": 58,
     "targets": 34
    },
    "all": {
-    "n": 475,
-    "t": 0.64,
-    "be_fee": 0.059,
-    "win_rate": 46.7,
-    "avg_r": -0.006,
-    "avg_pct": 0.118,
-    "eur": 56.15,
-    "eur_after_fees": -893.85,
-    "profit_factor": 1.08,
-    "max_dd_eur": -91.07,
-    "stops": 109,
+    "n": 478,
+    "t": 0.68,
+    "be_fee": 0.063,
+    "win_rate": 46.9,
+    "avg_r": -0.005,
+    "avg_pct": 0.126,
+    "eur": 60.0,
+    "eur_after_fees": -896.0,
+    "profit_factor": 1.09,
+    "max_dd_eur": -92.92,
+    "stops": 110,
     "targets": 60
    },
    "passed": true,
-   "score": 0.065,
+   "score": 0.068,
    "weeks": {
     "up": 14,
     "n": 20
@@ -379,49 +379,49 @@
    "id": "gap-2-v3-2R",
    "label": "News-Sprung: Lücke ≥ 2 % · Volumen ≥ 3× · Ziel 2R",
    "train": {
-    "n": 219,
-    "t": 0.81,
-    "be_fee": 0.11,
-    "win_rate": 46.6,
-    "avg_r": -0.022,
-    "avg_pct": 0.219,
-    "eur": 48.04,
-    "eur_after_fees": -389.96,
-    "profit_factor": 1.17,
+    "n": 220,
+    "t": 0.86,
+    "be_fee": 0.116,
+    "win_rate": 46.8,
+    "avg_r": -0.019,
+    "avg_pct": 0.232,
+    "eur": 51.06,
+    "eur_after_fees": -388.94,
+    "profit_factor": 1.18,
     "max_dd_eur": -36.45,
     "stops": 53,
     "targets": 13
    },
    "test": {
-    "n": 256,
-    "t": 0.18,
-    "be_fee": 0.025,
+    "n": 258,
+    "t": 0.19,
+    "be_fee": 0.026,
     "win_rate": 46.5,
     "avg_r": -0.001,
-    "avg_pct": 0.05,
-    "eur": 12.72,
-    "eur_after_fees": -499.28,
+    "avg_pct": 0.053,
+    "eur": 13.56,
+    "eur_after_fees": -502.44,
     "profit_factor": 1.03,
-    "max_dd_eur": -75.51,
-    "stops": 57,
+    "max_dd_eur": -77.36,
+    "stops": 58,
     "targets": 14
    },
    "all": {
-    "n": 475,
-    "t": 0.65,
-    "be_fee": 0.064,
-    "win_rate": 46.5,
-    "avg_r": -0.01,
-    "avg_pct": 0.128,
-    "eur": 60.77,
-    "eur_after_fees": -889.23,
+    "n": 478,
+    "t": 0.69,
+    "be_fee": 0.068,
+    "win_rate": 46.7,
+    "avg_r": -0.009,
+    "avg_pct": 0.135,
+    "eur": 64.62,
+    "eur_after_fees": -891.38,
     "profit_factor": 1.09,
-    "max_dd_eur": -90.35,
-    "stops": 110,
+    "max_dd_eur": -92.2,
+    "stops": 111,
     "targets": 27
    },
    "passed": true,
-   "score": 0.05,
+   "score": 0.053,
    "weeks": {
     "up": 14,
     "n": 20
@@ -435,49 +435,49 @@
    "id": "gap-2-v3-3R",
    "label": "News-Sprung: Lücke ≥ 2 % · Volumen ≥ 3× · Ziel 3R",
    "train": {
-    "n": 219,
-    "t": 0.86,
-    "be_fee": 0.126,
-    "win_rate": 46.6,
-    "avg_r": -0.023,
-    "avg_pct": 0.252,
-    "eur": 55.21,
-    "eur_after_fees": -382.79,
-    "profit_factor": 1.2,
+    "n": 220,
+    "t": 0.91,
+    "be_fee": 0.132,
+    "win_rate": 46.8,
+    "avg_r": -0.02,
+    "avg_pct": 0.265,
+    "eur": 58.22,
+    "eur_after_fees": -381.78,
+    "profit_factor": 1.21,
     "max_dd_eur": -39.09,
     "stops": 53,
     "targets": 2
    },
    "test": {
-    "n": 256,
-    "t": 0.12,
-    "be_fee": 0.018,
+    "n": 258,
+    "t": 0.13,
+    "be_fee": 0.019,
     "win_rate": 46.1,
-    "avg_r": -0.009,
-    "avg_pct": 0.036,
-    "eur": 9.16,
-    "eur_after_fees": -502.84,
+    "avg_r": -0.01,
+    "avg_pct": 0.039,
+    "eur": 9.99,
+    "eur_after_fees": -506.0,
     "profit_factor": 1.02,
-    "max_dd_eur": -79.99,
-    "stops": 57,
+    "max_dd_eur": -81.83,
+    "stops": 58,
     "targets": 3
    },
    "all": {
-    "n": 475,
-    "t": 0.65,
-    "be_fee": 0.068,
-    "win_rate": 46.3,
-    "avg_r": -0.015,
-    "avg_pct": 0.136,
-    "eur": 64.37,
-    "eur_after_fees": -885.63,
-    "profit_factor": 1.09,
-    "max_dd_eur": -92.26,
-    "stops": 110,
+    "n": 478,
+    "t": 0.69,
+    "be_fee": 0.071,
+    "win_rate": 46.4,
+    "avg_r": -0.014,
+    "avg_pct": 0.143,
+    "eur": 68.22,
+    "eur_after_fees": -887.78,
+    "profit_factor": 1.1,
+    "max_dd_eur": -94.11,
+    "stops": 111,
     "targets": 5
    },
    "passed": true,
-   "score": 0.036,
+   "score": 0.039,
    "weeks": {
     "up": 14,
     "n": 20
@@ -492,51 +492,51 @@
    "id": "bounce-gapdown3-daylow-2R-ffrueh",
    "label": "Erholung: Lücke nach unten ≥ 3 % · Stopp Tagestief · Ziel 2R · nur bis 12 Uhr ET und Stopp mindestens 0,5 % entfernt",
    "train": {
-    "n": 1309,
-    "t": 0.02,
-    "be_fee": 0.001,
-    "win_rate": 41.9,
-    "avg_r": -0.035,
-    "avg_pct": 0.002,
-    "eur": 2.12,
-    "eur_after_fees": -2615.88,
-    "profit_factor": 1.0,
+    "n": 1315,
+    "t": 0.35,
+    "be_fee": 0.014,
+    "win_rate": 42.1,
+    "avg_r": -0.031,
+    "avg_pct": 0.027,
+    "eur": 36.12,
+    "eur_after_fees": -2593.88,
+    "profit_factor": 1.03,
     "max_dd_eur": -77.16,
-    "stops": 457,
-    "targets": 161
+    "stops": 458,
+    "targets": 164
    },
    "test": {
-    "n": 1512,
-    "t": 0.09,
-    "be_fee": 0.004,
-    "win_rate": 43.5,
-    "avg_r": 0.041,
-    "avg_pct": 0.008,
-    "eur": 12.73,
-    "eur_after_fees": -3011.27,
-    "profit_factor": 1.01,
-    "max_dd_eur": -189.71,
-    "stops": 527,
-    "targets": 266
+    "n": 1530,
+    "t": 0.25,
+    "be_fee": 0.011,
+    "win_rate": 43.4,
+    "avg_r": 0.04,
+    "avg_pct": 0.023,
+    "eur": 34.91,
+    "eur_after_fees": -3025.09,
+    "profit_factor": 1.02,
+    "max_dd_eur": -168.54,
+    "stops": 532,
+    "targets": 268
    },
    "all": {
-    "n": 2821,
-    "t": 0.09,
-    "be_fee": 0.003,
+    "n": 2845,
+    "t": 0.41,
+    "be_fee": 0.012,
     "win_rate": 42.8,
-    "avg_r": 0.005,
-    "avg_pct": 0.005,
-    "eur": 14.85,
-    "eur_after_fees": -5627.15,
-    "profit_factor": 1.0,
-    "max_dd_eur": -192.98,
-    "stops": 984,
-    "targets": 427
+    "avg_r": 0.007,
+    "avg_pct": 0.025,
+    "eur": 71.03,
+    "eur_after_fees": -5618.97,
+    "profit_factor": 1.02,
+    "max_dd_eur": -137.8,
+    "stops": 990,
+    "targets": 432
    },
    "passed": true,
-   "score": 0.008,
+   "score": 0.023,
    "weeks": {
-    "up": 5,
+    "up": 4,
     "n": 21
    }
   },
@@ -548,51 +548,51 @@
    "id": "bounce-gapdown3-daylow-2R",
    "label": "Erholung: Lücke nach unten ≥ 3 % · Stopp Tagestief · Ziel 2R",
    "train": {
-    "n": 1470,
-    "t": -1.06,
-    "be_fee": -0.037,
-    "win_rate": 40.7,
-    "avg_r": -0.054,
-    "avg_pct": -0.074,
-    "eur": -108.35,
-    "eur_after_fees": -3048.35,
-    "profit_factor": 0.93,
-    "max_dd_eur": -140.46,
-    "stops": 490,
-    "targets": 166
+    "n": 1478,
+    "t": -0.7,
+    "be_fee": -0.025,
+    "win_rate": 40.8,
+    "avg_r": -0.05,
+    "avg_pct": -0.05,
+    "eur": -73.66,
+    "eur_after_fees": -3029.66,
+    "profit_factor": 0.95,
+    "max_dd_eur": -115.83,
+    "stops": 491,
+    "targets": 169
    },
    "test": {
-    "n": 1668,
-    "t": 0.27,
-    "be_fee": 0.012,
-    "win_rate": 43.9,
-    "avg_r": 0.048,
-    "avg_pct": 0.023,
-    "eur": 38.49,
-    "eur_after_fees": -3297.51,
-    "profit_factor": 1.02,
-    "max_dd_eur": -200.2,
-    "stops": 544,
-    "targets": 277
+    "n": 1689,
+    "t": 0.41,
+    "be_fee": 0.018,
+    "win_rate": 43.8,
+    "avg_r": 0.047,
+    "avg_pct": 0.036,
+    "eur": 60.03,
+    "eur_after_fees": -3317.97,
+    "profit_factor": 1.03,
+    "max_dd_eur": -176.26,
+    "stops": 549,
+    "targets": 279
    },
    "all": {
-    "n": 3138,
-    "t": -0.4,
-    "be_fee": -0.011,
+    "n": 3167,
+    "t": -0.08,
+    "be_fee": -0.002,
     "win_rate": 42.4,
-    "avg_r": 0.0,
-    "avg_pct": -0.022,
-    "eur": -69.86,
-    "eur_after_fees": -6345.86,
-    "profit_factor": 0.98,
-    "max_dd_eur": -253.91,
-    "stops": 1034,
-    "targets": 443
+    "avg_r": 0.002,
+    "avg_pct": -0.004,
+    "eur": -13.63,
+    "eur_after_fees": -6347.63,
+    "profit_factor": 1.0,
+    "max_dd_eur": -195.28,
+    "stops": 1040,
+    "targets": 448
    },
    "passed": false,
-   "score": 0.023,
+   "score": 0.036,
    "weeks": {
-    "up": 6,
+    "up": 7,
     "n": 21
    }
   },
@@ -604,108 +604,52 @@
    "id": "gap-2-v2-3R",
    "label": "News-Sprung: Lücke ≥ 2 % · Volumen ≥ 2× · Ziel 3R",
    "train": {
-    "n": 419,
-    "t": 1.18,
-    "be_fee": 0.109,
-    "win_rate": 48.0,
-    "avg_r": 0.02,
-    "avg_pct": 0.218,
-    "eur": 91.55,
-    "eur_after_fees": -746.45,
+    "n": 420,
+    "t": 1.21,
+    "be_fee": 0.113,
+    "win_rate": 48.1,
+    "avg_r": 0.021,
+    "avg_pct": 0.225,
+    "eur": 94.56,
+    "eur_after_fees": -745.44,
     "profit_factor": 1.19,
     "max_dd_eur": -53.86,
     "stops": 114,
     "targets": 7
    },
    "test": {
-    "n": 498,
-    "t": -0.07,
-    "be_fee": -0.006,
-    "win_rate": 44.6,
+    "n": 501,
+    "t": -0.06,
+    "be_fee": -0.005,
+    "win_rate": 44.7,
     "avg_r": -0.008,
-    "avg_pct": -0.013,
-    "eur": -6.25,
-    "eur_after_fees": -1002.25,
+    "avg_pct": -0.011,
+    "eur": -5.26,
+    "eur_after_fees": -1007.26,
     "profit_factor": 0.99,
-    "max_dd_eur": -128.07,
-    "stops": 132,
+    "max_dd_eur": -129.92,
+    "stops": 133,
     "targets": 13
    },
    "all": {
-    "n": 917,
-    "t": 0.7,
-    "be_fee": 0.047,
-    "win_rate": 46.1,
+    "n": 921,
+    "t": 0.73,
+    "be_fee": 0.048,
+    "win_rate": 46.3,
     "avg_r": 0.005,
-    "avg_pct": 0.093,
-    "eur": 85.3,
-    "eur_after_fees": -1748.7,
+    "avg_pct": 0.097,
+    "eur": 89.3,
+    "eur_after_fees": -1752.7,
     "profit_factor": 1.07,
-    "max_dd_eur": -141.75,
-    "stops": 246,
+    "max_dd_eur": -143.6,
+    "stops": 247,
     "targets": 20
    },
    "passed": false,
-   "score": -0.013,
+   "score": -0.011,
    "weeks": {
     "up": 10,
     "n": 20
-   }
-  },
-  {
-   "strategy": "bounce",
-   "trigger": "gapdown3",
-   "stop": "pct1.5",
-   "target_r": 2.0,
-   "id": "bounce-gapdown3-pct1.5-2R",
-   "label": "Erholung: Lücke nach unten ≥ 3 % · Stopp 1,5 % darunter · Ziel 2R",
-   "train": {
-    "n": 1470,
-    "t": -1.69,
-    "be_fee": -0.04,
-    "win_rate": 39.5,
-    "avg_r": -0.052,
-    "avg_pct": -0.08,
-    "eur": -117.38,
-    "eur_after_fees": -3057.38,
-    "profit_factor": 0.9,
-    "max_dd_eur": -163.76,
-    "stops": 643,
-    "targets": 257
-   },
-   "test": {
-    "n": 1668,
-    "t": -0.28,
-    "be_fee": -0.007,
-    "win_rate": 38.6,
-    "avg_r": -0.009,
-    "avg_pct": -0.014,
-    "eur": -23.83,
-    "eur_after_fees": -3359.83,
-    "profit_factor": 0.98,
-    "max_dd_eur": -113.02,
-    "stops": 850,
-    "targets": 411
-   },
-   "all": {
-    "n": 3138,
-    "t": -1.29,
-    "be_fee": -0.023,
-    "win_rate": 39.0,
-    "avg_r": -0.029,
-    "avg_pct": -0.045,
-    "eur": -141.22,
-    "eur_after_fees": -6417.22,
-    "profit_factor": 0.95,
-    "max_dd_eur": -260.59,
-    "stops": 1493,
-    "targets": 668
-   },
-   "passed": false,
-   "score": -0.014,
-   "weeks": {
-    "up": 7,
-    "n": 21
    }
   },
   {
@@ -716,49 +660,49 @@
    "id": "gap-2-v2-1.5R",
    "label": "News-Sprung: Lücke ≥ 2 % · Volumen ≥ 2× · Ziel 1,5R",
    "train": {
-    "n": 419,
-    "t": 1.04,
-    "be_fee": 0.084,
-    "win_rate": 48.7,
-    "avg_r": 0.013,
-    "avg_pct": 0.169,
-    "eur": 70.79,
-    "eur_after_fees": -767.21,
+    "n": 420,
+    "t": 1.08,
+    "be_fee": 0.088,
+    "win_rate": 48.8,
+    "avg_r": 0.015,
+    "avg_pct": 0.176,
+    "eur": 73.8,
+    "eur_after_fees": -766.2,
     "profit_factor": 1.15,
     "max_dd_eur": -45.31,
     "stops": 112,
     "targets": 62
    },
    "test": {
-    "n": 498,
-    "t": -0.16,
-    "be_fee": -0.014,
-    "win_rate": 45.4,
+    "n": 501,
+    "t": -0.15,
+    "be_fee": -0.013,
+    "win_rate": 45.5,
     "avg_r": -0.004,
-    "avg_pct": -0.028,
-    "eur": -14.04,
-    "eur_after_fees": -1010.04,
+    "avg_pct": -0.026,
+    "eur": -13.05,
+    "eur_after_fees": -1015.05,
     "profit_factor": 0.98,
-    "max_dd_eur": -127.31,
-    "stops": 130,
+    "max_dd_eur": -129.15,
+    "stops": 131,
     "targets": 74
    },
    "all": {
-    "n": 917,
-    "t": 0.52,
-    "be_fee": 0.031,
-    "win_rate": 46.9,
-    "avg_r": 0.004,
-    "avg_pct": 0.062,
-    "eur": 56.75,
-    "eur_after_fees": -1777.25,
+    "n": 921,
+    "t": 0.55,
+    "be_fee": 0.033,
+    "win_rate": 47.0,
+    "avg_r": 0.005,
+    "avg_pct": 0.066,
+    "eur": 60.75,
+    "eur_after_fees": -1781.25,
     "profit_factor": 1.05,
-    "max_dd_eur": -136.75,
-    "stops": 242,
+    "max_dd_eur": -138.59,
+    "stops": 243,
     "targets": 136
    },
    "passed": false,
-   "score": -0.028,
+   "score": -0.026,
    "weeks": {
     "up": 10,
     "n": 20
@@ -773,52 +717,108 @@
    "id": "gap-2-v2-2R-fv2",
    "label": "News-Sprung: Lücke ≥ 2 % · Volumen ≥ 2× · Ziel 2R · nur bei Volumen über 2× normal",
    "train": {
-    "n": 395,
-    "t": 1.22,
-    "be_fee": 0.112,
-    "win_rate": 48.4,
-    "avg_r": 0.027,
-    "avg_pct": 0.224,
-    "eur": 88.53,
-    "eur_after_fees": -701.47,
-    "profit_factor": 1.19,
+    "n": 396,
+    "t": 1.26,
+    "be_fee": 0.116,
+    "win_rate": 48.5,
+    "avg_r": 0.029,
+    "avg_pct": 0.231,
+    "eur": 91.54,
+    "eur_after_fees": -700.46,
+    "profit_factor": 1.2,
     "max_dd_eur": -42.15,
     "stops": 104,
     "targets": 31
    },
    "test": {
-    "n": 463,
-    "t": -0.16,
-    "be_fee": -0.015,
-    "win_rate": 44.9,
+    "n": 466,
+    "t": -0.15,
+    "be_fee": -0.014,
+    "win_rate": 45.1,
     "avg_r": -0.017,
-    "avg_pct": -0.03,
-    "eur": -13.91,
-    "eur_after_fees": -939.91,
+    "avg_pct": -0.028,
+    "eur": -12.92,
+    "eur_after_fees": -944.92,
     "profit_factor": 0.98,
-    "max_dd_eur": -121.16,
-    "stops": 125,
+    "max_dd_eur": -123.01,
+    "stops": 126,
     "targets": 34
    },
    "all": {
-    "n": 858,
-    "t": 0.66,
-    "be_fee": 0.043,
-    "win_rate": 46.5,
-    "avg_r": 0.003,
-    "avg_pct": 0.087,
-    "eur": 74.62,
-    "eur_after_fees": -1641.38,
+    "n": 862,
+    "t": 0.69,
+    "be_fee": 0.046,
+    "win_rate": 46.6,
+    "avg_r": 0.004,
+    "avg_pct": 0.091,
+    "eur": 78.62,
+    "eur_after_fees": -1645.38,
     "profit_factor": 1.07,
-    "max_dd_eur": -131.32,
-    "stops": 229,
+    "max_dd_eur": -133.16,
+    "stops": 230,
     "targets": 65
    },
    "passed": false,
-   "score": -0.03,
+   "score": -0.028,
    "weeks": {
     "up": 9,
     "n": 20
+   }
+  },
+  {
+   "strategy": "bounce",
+   "trigger": "gapdown3",
+   "stop": "pct1.5",
+   "target_r": 2.0,
+   "id": "bounce-gapdown3-pct1.5-2R",
+   "label": "Erholung: Lücke nach unten ≥ 3 % · Stopp 1,5 % darunter · Ziel 2R",
+   "train": {
+    "n": 1478,
+    "t": -1.75,
+    "be_fee": -0.041,
+    "win_rate": 39.4,
+    "avg_r": -0.053,
+    "avg_pct": -0.082,
+    "eur": -121.66,
+    "eur_after_fees": -3077.66,
+    "profit_factor": 0.9,
+    "max_dd_eur": -168.03,
+    "stops": 649,
+    "targets": 259
+   },
+   "test": {
+    "n": 1689,
+    "t": -0.58,
+    "be_fee": -0.015,
+    "win_rate": 38.4,
+    "avg_r": -0.019,
+    "avg_pct": -0.029,
+    "eur": -49.26,
+    "eur_after_fees": -3427.26,
+    "profit_factor": 0.97,
+    "max_dd_eur": -139.46,
+    "stops": 864,
+    "targets": 413
+   },
+   "all": {
+    "n": 3167,
+    "t": -1.56,
+    "be_fee": -0.027,
+    "win_rate": 38.9,
+    "avg_r": -0.035,
+    "avg_pct": -0.054,
+    "eur": -170.92,
+    "eur_after_fees": -6504.92,
+    "profit_factor": 0.94,
+    "max_dd_eur": -291.3,
+    "stops": 1513,
+    "targets": 672
+   },
+   "passed": false,
+   "score": -0.029,
+   "weeks": {
+    "up": 7,
+    "n": 21
    }
   },
   {
@@ -830,49 +830,49 @@
    "id": "gap-2-v2-2R-ffrueh",
    "label": "News-Sprung: Lücke ≥ 2 % · Volumen ≥ 2× · Ziel 2R · nur bis 12 Uhr ET und Stopp mindestens 0,5 % entfernt",
    "train": {
-    "n": 418,
-    "t": 1.16,
-    "be_fee": 0.102,
-    "win_rate": 48.6,
-    "avg_r": 0.026,
-    "avg_pct": 0.204,
-    "eur": 85.08,
-    "eur_after_fees": -750.92,
-    "profit_factor": 1.17,
+    "n": 419,
+    "t": 1.2,
+    "be_fee": 0.105,
+    "win_rate": 48.7,
+    "avg_r": 0.028,
+    "avg_pct": 0.21,
+    "eur": 88.09,
+    "eur_after_fees": -749.91,
+    "profit_factor": 1.18,
     "max_dd_eur": -51.32,
     "stops": 112,
     "targets": 31
    },
    "test": {
-    "n": 498,
-    "t": -0.25,
-    "be_fee": -0.022,
-    "win_rate": 44.8,
+    "n": 501,
+    "t": -0.24,
+    "be_fee": -0.021,
+    "win_rate": 44.9,
     "avg_r": -0.015,
-    "avg_pct": -0.044,
-    "eur": -22.15,
-    "eur_after_fees": -1018.15,
+    "avg_pct": -0.042,
+    "eur": -21.17,
+    "eur_after_fees": -1023.17,
     "profit_factor": 0.97,
-    "max_dd_eur": -124.61,
-    "stops": 132,
+    "max_dd_eur": -126.46,
+    "stops": 133,
     "targets": 37
    },
    "all": {
-    "n": 916,
-    "t": 0.55,
-    "be_fee": 0.034,
-    "win_rate": 46.5,
-    "avg_r": 0.004,
-    "avg_pct": 0.069,
-    "eur": 62.92,
-    "eur_after_fees": -1769.08,
-    "profit_factor": 1.05,
-    "max_dd_eur": -137.34,
-    "stops": 244,
+    "n": 920,
+    "t": 0.58,
+    "be_fee": 0.036,
+    "win_rate": 46.6,
+    "avg_r": 0.005,
+    "avg_pct": 0.073,
+    "eur": 66.92,
+    "eur_after_fees": -1773.08,
+    "profit_factor": 1.06,
+    "max_dd_eur": -139.19,
+    "stops": 245,
     "targets": 68
    },
    "passed": false,
-   "score": -0.044,
+   "score": -0.042,
    "weeks": {
     "up": 9,
     "n": 20
@@ -886,49 +886,49 @@
    "id": "gap-2-v2-2R",
    "label": "News-Sprung: Lücke ≥ 2 % · Volumen ≥ 2× · Ziel 2R",
    "train": {
-    "n": 419,
-    "t": 1.16,
-    "be_fee": 0.101,
-    "win_rate": 48.4,
-    "avg_r": 0.023,
-    "avg_pct": 0.203,
-    "eur": 84.9,
-    "eur_after_fees": -753.1,
-    "profit_factor": 1.17,
+    "n": 420,
+    "t": 1.2,
+    "be_fee": 0.105,
+    "win_rate": 48.6,
+    "avg_r": 0.025,
+    "avg_pct": 0.209,
+    "eur": 87.91,
+    "eur_after_fees": -752.09,
+    "profit_factor": 1.18,
     "max_dd_eur": -51.5,
     "stops": 113,
     "targets": 31
    },
    "test": {
-    "n": 498,
-    "t": -0.25,
-    "be_fee": -0.022,
-    "win_rate": 44.8,
+    "n": 501,
+    "t": -0.24,
+    "be_fee": -0.021,
+    "win_rate": 44.9,
     "avg_r": -0.015,
-    "avg_pct": -0.044,
-    "eur": -22.15,
-    "eur_after_fees": -1018.15,
+    "avg_pct": -0.042,
+    "eur": -21.17,
+    "eur_after_fees": -1023.17,
     "profit_factor": 0.97,
-    "max_dd_eur": -124.61,
-    "stops": 132,
+    "max_dd_eur": -126.46,
+    "stops": 133,
     "targets": 37
    },
    "all": {
-    "n": 917,
-    "t": 0.55,
-    "be_fee": 0.034,
-    "win_rate": 46.5,
+    "n": 921,
+    "t": 0.58,
+    "be_fee": 0.036,
+    "win_rate": 46.6,
     "avg_r": 0.003,
-    "avg_pct": 0.068,
-    "eur": 62.75,
-    "eur_after_fees": -1771.25,
-    "profit_factor": 1.05,
-    "max_dd_eur": -137.34,
-    "stops": 245,
+    "avg_pct": 0.072,
+    "eur": 66.75,
+    "eur_after_fees": -1775.25,
+    "profit_factor": 1.06,
+    "max_dd_eur": -139.19,
+    "stops": 246,
     "targets": 68
    },
    "passed": false,
-   "score": -0.044,
+   "score": -0.042,
    "weeks": {
     "up": 9,
     "n": 20
@@ -942,49 +942,49 @@
    "id": "bounce-gapdown3-daylow-1R",
    "label": "Erholung: Lücke nach unten ≥ 3 % · Stopp Tagestief · Ziel 1R",
    "train": {
-    "n": 1470,
-    "t": -3.15,
-    "be_fee": -0.092,
-    "win_rate": 44.3,
-    "avg_r": -0.101,
-    "avg_pct": -0.183,
-    "eur": -269.62,
-    "eur_after_fees": -3209.62,
-    "profit_factor": 0.81,
-    "max_dd_eur": -283.85,
-    "stops": 466,
-    "targets": 412
+    "n": 1478,
+    "t": -2.58,
+    "be_fee": -0.077,
+    "win_rate": 44.5,
+    "avg_r": -0.097,
+    "avg_pct": -0.154,
+    "eur": -227.17,
+    "eur_after_fees": -3183.17,
+    "profit_factor": 0.84,
+    "max_dd_eur": -241.4,
+    "stops": 467,
+    "targets": 418
    },
    "test": {
-    "n": 1668,
-    "t": -0.78,
-    "be_fee": -0.03,
-    "win_rate": 49.6,
-    "avg_r": 0.002,
-    "avg_pct": -0.059,
-    "eur": -98.7,
-    "eur_after_fees": -3434.7,
+    "n": 1689,
+    "t": -0.76,
+    "be_fee": -0.029,
+    "win_rate": 49.5,
+    "avg_r": 0.001,
+    "avg_pct": -0.058,
+    "eur": -97.23,
+    "eur_after_fees": -3475.23,
     "profit_factor": 0.95,
-    "max_dd_eur": -223.13,
-    "stops": 505,
-    "targets": 584
+    "max_dd_eur": -219.07,
+    "stops": 510,
+    "targets": 589
    },
    "all": {
-    "n": 3138,
-    "t": -2.42,
-    "be_fee": -0.059,
-    "win_rate": 47.1,
-    "avg_r": -0.046,
-    "avg_pct": -0.117,
-    "eur": -368.33,
-    "eur_after_fees": -6644.33,
-    "profit_factor": 0.89,
-    "max_dd_eur": -414.86,
-    "stops": 971,
-    "targets": 996
+    "n": 3167,
+    "t": -2.08,
+    "be_fee": -0.051,
+    "win_rate": 47.2,
+    "avg_r": -0.045,
+    "avg_pct": -0.102,
+    "eur": -324.4,
+    "eur_after_fees": -6658.4,
+    "profit_factor": 0.9,
+    "max_dd_eur": -370.94,
+    "stops": 977,
+    "targets": 1007
    },
    "passed": false,
-   "score": -0.059,
+   "score": -0.058,
    "weeks": {
     "up": 7,
     "n": 21
@@ -999,49 +999,49 @@
    "id": "gap-2-v2-2R-fv4",
    "label": "News-Sprung: Lücke ≥ 2 % · Volumen ≥ 2× · Ziel 2R · nur bei Volumen über 4× normal",
    "train": {
-    "n": 199,
-    "t": 0.7,
-    "be_fee": 0.106,
-    "win_rate": 48.2,
-    "avg_r": -0.013,
-    "avg_pct": 0.211,
-    "eur": 42.0,
-    "eur_after_fees": -356.0,
-    "profit_factor": 1.16,
+    "n": 200,
+    "t": 0.75,
+    "be_fee": 0.113,
+    "win_rate": 48.5,
+    "avg_r": -0.01,
+    "avg_pct": 0.225,
+    "eur": 45.01,
+    "eur_after_fees": -354.99,
+    "profit_factor": 1.17,
     "max_dd_eur": -57.95,
     "stops": 50,
     "targets": 11
    },
    "test": {
-    "n": 225,
-    "t": -0.24,
-    "be_fee": -0.037,
-    "win_rate": 45.3,
+    "n": 227,
+    "t": -0.23,
+    "be_fee": -0.035,
+    "win_rate": 45.4,
     "avg_r": -0.021,
-    "avg_pct": -0.074,
-    "eur": -16.74,
-    "eur_after_fees": -466.75,
+    "avg_pct": -0.07,
+    "eur": -15.91,
+    "eur_after_fees": -469.91,
     "profit_factor": 0.96,
-    "max_dd_eur": -71.41,
-    "stops": 52,
+    "max_dd_eur": -73.26,
+    "stops": 53,
     "targets": 12
    },
    "all": {
-    "n": 424,
-    "t": 0.27,
-    "be_fee": 0.03,
-    "win_rate": 46.7,
-    "avg_r": -0.017,
-    "avg_pct": 0.06,
-    "eur": 25.25,
-    "eur_after_fees": -822.75,
+    "n": 427,
+    "t": 0.32,
+    "be_fee": 0.034,
+    "win_rate": 46.8,
+    "avg_r": -0.016,
+    "avg_pct": 0.068,
+    "eur": 29.1,
+    "eur_after_fees": -824.9,
     "profit_factor": 1.04,
-    "max_dd_eur": -89.07,
-    "stops": 102,
+    "max_dd_eur": -90.92,
+    "stops": 103,
     "targets": 23
    },
    "passed": false,
-   "score": -0.074,
+   "score": -0.07,
    "weeks": {
     "up": 12,
     "n": 20
@@ -1055,49 +1055,49 @@
    "id": "gap-4-v2-1.5R",
    "label": "News-Sprung: Lücke ≥ 4 % · Volumen ≥ 2× · Ziel 1,5R",
    "train": {
-    "n": 181,
-    "t": 1.78,
-    "be_fee": 0.268,
-    "win_rate": 53.6,
-    "avg_r": 0.106,
-    "avg_pct": 0.536,
-    "eur": 97.09,
-    "eur_after_fees": -264.9,
-    "profit_factor": 1.43,
+    "n": 182,
+    "t": 1.83,
+    "be_fee": 0.275,
+    "win_rate": 53.8,
+    "avg_r": 0.11,
+    "avg_pct": 0.55,
+    "eur": 100.11,
+    "eur_after_fees": -263.89,
+    "profit_factor": 1.44,
     "max_dd_eur": -48.7,
     "stops": 42,
     "targets": 32
    },
    "test": {
-    "n": 265,
-    "t": -0.38,
-    "be_fee": -0.053,
-    "win_rate": 44.5,
-    "avg_r": 0.024,
-    "avg_pct": -0.107,
-    "eur": -28.23,
-    "eur_after_fees": -558.23,
-    "profit_factor": 0.94,
+    "n": 267,
+    "t": -0.34,
+    "be_fee": -0.048,
+    "win_rate": 44.9,
+    "avg_r": 0.027,
+    "avg_pct": -0.095,
+    "eur": -25.4,
+    "eur_after_fees": -559.4,
+    "profit_factor": 0.95,
     "max_dd_eur": -106.71,
     "stops": 63,
     "targets": 40
    },
    "all": {
-    "n": 446,
-    "t": 0.74,
-    "be_fee": 0.077,
-    "win_rate": 48.2,
-    "avg_r": 0.058,
-    "avg_pct": 0.154,
-    "eur": 68.86,
-    "eur_after_fees": -823.14,
-    "profit_factor": 1.1,
+    "n": 449,
+    "t": 0.81,
+    "be_fee": 0.083,
+    "win_rate": 48.6,
+    "avg_r": 0.061,
+    "avg_pct": 0.166,
+    "eur": 74.71,
+    "eur_after_fees": -823.29,
+    "profit_factor": 1.11,
     "max_dd_eur": -102.07,
     "stops": 105,
     "targets": 72
    },
    "passed": false,
-   "score": -0.107,
+   "score": -0.095,
    "weeks": {
     "up": 12,
     "n": 20
@@ -1112,48 +1112,48 @@
    "label": "Stocks in Play (Studie): Top 20 nach Startvolumen · Stopp 20 % ATR · Ziel 2R",
    "train": {
     "n": 747,
-    "t": -1.87,
+    "t": -1.9,
     "be_fee": -0.044,
     "win_rate": 32.5,
     "avg_r": -0.176,
-    "avg_pct": -0.087,
-    "eur": -64.99,
-    "eur_after_fees": -1558.99,
+    "avg_pct": -0.088,
+    "eur": -65.91,
+    "eur_after_fees": -1559.91,
     "profit_factor": 0.84,
-    "max_dd_eur": -81.01,
+    "max_dd_eur": -81.93,
     "stops": 497,
     "targets": 230
    },
    "test": {
-    "n": 460,
-    "t": -1.39,
-    "be_fee": -0.057,
+    "n": 471,
+    "t": -1.5,
+    "be_fee": -0.06,
     "win_rate": 34.8,
-    "avg_r": -0.14,
-    "avg_pct": -0.113,
-    "eur": -52.1,
-    "eur_after_fees": -972.1,
-    "profit_factor": 0.85,
-    "max_dd_eur": -70.8,
-    "stops": 292,
-    "targets": 148
+    "avg_r": -0.153,
+    "avg_pct": -0.121,
+    "eur": -56.86,
+    "eur_after_fees": -998.86,
+    "profit_factor": 0.84,
+    "max_dd_eur": -69.12,
+    "stops": 299,
+    "targets": 151
    },
    "all": {
-    "n": 1207,
-    "t": -2.29,
-    "be_fee": -0.049,
+    "n": 1218,
+    "t": -2.39,
+    "be_fee": -0.05,
     "win_rate": 33.4,
-    "avg_r": -0.163,
-    "avg_pct": -0.097,
-    "eur": -117.1,
-    "eur_after_fees": -2531.1,
-    "profit_factor": 0.85,
-    "max_dd_eur": -142.64,
-    "stops": 789,
-    "targets": 378
+    "avg_r": -0.167,
+    "avg_pct": -0.101,
+    "eur": -122.77,
+    "eur_after_fees": -2558.77,
+    "profit_factor": 0.84,
+    "max_dd_eur": -144.46,
+    "stops": 796,
+    "targets": 381
    },
    "passed": false,
-   "score": -0.113,
+   "score": -0.121,
    "weeks": {
     "up": 4,
     "n": 18
@@ -1167,108 +1167,224 @@
    "id": "bounce-gapdown3-pct1.5-1R",
    "label": "Erholung: Lücke nach unten ≥ 3 % · Stopp 1,5 % darunter · Ziel 1R",
    "train": {
-    "n": 1470,
-    "t": -3.63,
-    "be_fee": -0.068,
-    "win_rate": 46.7,
-    "avg_r": -0.087,
-    "avg_pct": -0.135,
-    "eur": -198.76,
-    "eur_after_fees": -3138.76,
-    "profit_factor": 0.82,
-    "max_dd_eur": -208.21,
-    "stops": 581,
-    "targets": 540
+    "n": 1478,
+    "t": -3.75,
+    "be_fee": -0.07,
+    "win_rate": 46.6,
+    "avg_r": -0.09,
+    "avg_pct": -0.139,
+    "eur": -206.14,
+    "eur_after_fees": -3162.14,
+    "profit_factor": 0.81,
+    "max_dd_eur": -215.58,
+    "stops": 587,
+    "targets": 542
    },
    "test": {
-    "n": 1668,
-    "t": -2.87,
-    "be_fee": -0.057,
-    "win_rate": 47.5,
-    "avg_r": -0.074,
-    "avg_pct": -0.114,
-    "eur": -189.66,
-    "eur_after_fees": -3525.66,
-    "profit_factor": 0.86,
-    "max_dd_eur": -220.68,
-    "stops": 758,
-    "targets": 709
+    "n": 1689,
+    "t": -3.07,
+    "be_fee": -0.061,
+    "win_rate": 47.4,
+    "avg_r": -0.079,
+    "avg_pct": -0.122,
+    "eur": -205.45,
+    "eur_after_fees": -3583.45,
+    "profit_factor": 0.85,
+    "max_dd_eur": -238.16,
+    "stops": 769,
+    "targets": 716
    },
    "all": {
-    "n": 3138,
-    "t": -4.52,
-    "be_fee": -0.062,
-    "win_rate": 47.2,
-    "avg_r": -0.08,
-    "avg_pct": -0.124,
-    "eur": -388.42,
-    "eur_after_fees": -6664.42,
-    "profit_factor": 0.84,
-    "max_dd_eur": -412.03,
-    "stops": 1339,
-    "targets": 1249
+    "n": 3167,
+    "t": -4.75,
+    "be_fee": -0.065,
+    "win_rate": 47.0,
+    "avg_r": -0.084,
+    "avg_pct": -0.13,
+    "eur": -411.59,
+    "eur_after_fees": -6745.59,
+    "profit_factor": 0.83,
+    "max_dd_eur": -436.89,
+    "stops": 1356,
+    "targets": 1258
    },
    "passed": false,
-   "score": -0.114,
+   "score": -0.122,
    "weeks": {
     "up": 7,
     "n": 21
    }
   },
   {
-   "strategy": "sip",
-   "top": 20,
-   "atr_stop": 0.1,
+   "strategy": "orb",
+   "or_min": 30,
+   "stop": "mid",
    "target_r": 2.0,
-   "id": "sip-top20-atr0.1-2R",
-   "label": "Stocks in Play (Studie): Top 20 nach Startvolumen · Stopp 10 % ATR · Ziel 2R",
+   "rvol": 0.0,
+   "id": "orb-30-mid-2R-v0",
+   "label": "Opening-Range-Ausbruch 30 Min · Stopp Mitte der Spanne · Ziel 2R",
    "train": {
-    "n": 745,
-    "t": -3.5,
-    "be_fee": -0.055,
-    "win_rate": 33.6,
-    "avg_r": -0.328,
-    "avg_pct": -0.11,
-    "eur": -81.63,
-    "eur_after_fees": -1571.63,
-    "profit_factor": 0.72,
-    "max_dd_eur": -94.27,
-    "stops": 495,
-    "targets": 250
+    "n": 28447,
+    "t": -13.32,
+    "be_fee": -0.057,
+    "win_rate": 38.1,
+    "avg_r": -0.15,
+    "avg_pct": -0.115,
+    "eur": -3270.21,
+    "eur_after_fees": -60164.21,
+    "profit_factor": 0.81,
+    "max_dd_eur": -3310.66,
+    "stops": 12498,
+    "targets": 3177
    },
    "test": {
-    "n": 460,
-    "t": -1.85,
-    "be_fee": -0.06,
-    "win_rate": 33.5,
-    "avg_r": -0.386,
-    "avg_pct": -0.121,
-    "eur": -55.6,
-    "eur_after_fees": -975.6,
-    "profit_factor": 0.78,
-    "max_dd_eur": -64.03,
-    "stops": 306,
-    "targets": 153
+    "n": 15287,
+    "t": -7.37,
+    "be_fee": -0.062,
+    "win_rate": 38.3,
+    "avg_r": -0.133,
+    "avg_pct": -0.124,
+    "eur": -1900.05,
+    "eur_after_fees": -32474.05,
+    "profit_factor": 0.83,
+    "max_dd_eur": -1916.05,
+    "stops": 6436,
+    "targets": 1671
    },
    "all": {
-    "n": 1205,
-    "t": -3.61,
-    "be_fee": -0.057,
-    "win_rate": 33.5,
-    "avg_r": -0.351,
-    "avg_pct": -0.114,
-    "eur": -137.23,
-    "eur_after_fees": -2547.23,
-    "profit_factor": 0.75,
-    "max_dd_eur": -154.95,
-    "stops": 801,
-    "targets": 403
+    "n": 43734,
+    "t": -14.53,
+    "be_fee": -0.059,
+    "win_rate": 38.2,
+    "avg_r": -0.144,
+    "avg_pct": -0.118,
+    "eur": -5170.26,
+    "eur_after_fees": -92638.26,
+    "profit_factor": 0.82,
+    "max_dd_eur": -5210.35,
+    "stops": 18934,
+    "targets": 4848
    },
    "passed": false,
-   "score": -0.121,
+   "score": -0.124,
    "weeks": {
-    "up": 3,
-    "n": 18
+    "up": 7,
+    "n": 21
+   }
+  },
+  {
+   "strategy": "orb",
+   "or_min": 30,
+   "stop": "low",
+   "target_r": 2.0,
+   "rvol": 0.0,
+   "filt": "frueh",
+   "id": "orb-30-low-2R-v0-ffrueh",
+   "label": "Opening-Range-Ausbruch 30 Min · Stopp Tief der Spanne · Ziel 2R · nur bis 12 Uhr ET und Stopp mindestens 0,5 % entfernt",
+   "train": {
+    "n": 28178,
+    "t": -12.59,
+    "be_fee": -0.064,
+    "win_rate": 42.4,
+    "avg_r": -0.095,
+    "avg_pct": -0.128,
+    "eur": -3613.06,
+    "eur_after_fees": -59969.06,
+    "profit_factor": 0.81,
+    "max_dd_eur": -3722.41,
+    "stops": 5312,
+    "targets": 652
+   },
+   "test": {
+    "n": 15151,
+    "t": -5.97,
+    "be_fee": -0.065,
+    "win_rate": 42.7,
+    "avg_r": -0.081,
+    "avg_pct": -0.13,
+    "eur": -1970.47,
+    "eur_after_fees": -32272.47,
+    "profit_factor": 0.84,
+    "max_dd_eur": -2014.19,
+    "stops": 2798,
+    "targets": 382
+   },
+   "all": {
+    "n": 43329,
+    "t": -12.77,
+    "be_fee": -0.064,
+    "win_rate": 42.5,
+    "avg_r": -0.09,
+    "avg_pct": -0.129,
+    "eur": -5583.52,
+    "eur_after_fees": -92241.52,
+    "profit_factor": 0.82,
+    "max_dd_eur": -5704.48,
+    "stops": 8110,
+    "targets": 1034
+   },
+   "passed": false,
+   "score": -0.13,
+   "weeks": {
+    "up": 6,
+    "n": 21
+   }
+  },
+  {
+   "strategy": "orb",
+   "or_min": 30,
+   "stop": "low",
+   "target_r": 2.0,
+   "rvol": 0.0,
+   "id": "orb-30-low-2R-v0",
+   "label": "Opening-Range-Ausbruch 30 Min · Stopp Tief der Spanne · Ziel 2R",
+   "train": {
+    "n": 28468,
+    "t": -12.74,
+    "be_fee": -0.064,
+    "win_rate": 42.2,
+    "avg_r": -0.1,
+    "avg_pct": -0.129,
+    "eur": -3658.61,
+    "eur_after_fees": -60594.61,
+    "profit_factor": 0.8,
+    "max_dd_eur": -3765.08,
+    "stops": 5433,
+    "targets": 661
+   },
+   "test": {
+    "n": 15297,
+    "t": -6.01,
+    "be_fee": -0.065,
+    "win_rate": 42.5,
+    "avg_r": -0.084,
+    "avg_pct": -0.13,
+    "eur": -1983.62,
+    "eur_after_fees": -32577.62,
+    "profit_factor": 0.84,
+    "max_dd_eur": -2027.33,
+    "stops": 2840,
+    "targets": 389
+   },
+   "all": {
+    "n": 43765,
+    "t": -12.9,
+    "be_fee": -0.064,
+    "win_rate": 42.3,
+    "avg_r": -0.095,
+    "avg_pct": -0.129,
+    "eur": -5642.22,
+    "eur_after_fees": -93172.22,
+    "profit_factor": 0.82,
+    "max_dd_eur": -5762.67,
+    "stops": 8273,
+    "targets": 1050
+   },
+   "passed": false,
+   "score": -0.13,
+   "weeks": {
+    "up": 6,
+    "n": 21
    }
   },
   {
@@ -1280,42 +1396,42 @@
    "id": "orbmkt-30-low-2R-v1.5",
    "label": "Ausbruch 30 Min · Volumen ≥ 1,5× · nur wenn der Gesamtmarkt (SPY) im Plus ist · Ziel 2R",
    "train": {
-    "n": 1877,
-    "t": 2.31,
+    "n": 1878,
+    "t": 2.32,
     "be_fee": 0.058,
-    "win_rate": 46.7,
+    "win_rate": 46.8,
     "avg_r": -0.011,
-    "avg_pct": 0.116,
-    "eur": 217.53,
-    "eur_after_fees": -3536.47,
+    "avg_pct": 0.117,
+    "eur": 219.06,
+    "eur_after_fees": -3536.94,
     "profit_factor": 1.17,
     "max_dd_eur": -71.27,
     "stops": 253,
     "targets": 43
    },
    "test": {
-    "n": 1735,
-    "t": -1.67,
+    "n": 1740,
+    "t": -1.68,
     "be_fee": -0.066,
-    "win_rate": 41.6,
+    "win_rate": 41.7,
     "avg_r": -0.084,
     "avg_pct": -0.132,
-    "eur": -228.99,
-    "eur_after_fees": -3698.99,
+    "eur": -229.39,
+    "eur_after_fees": -3709.39,
     "profit_factor": 0.86,
-    "max_dd_eur": -314.83,
+    "max_dd_eur": -315.37,
     "stops": 255,
     "targets": 31
    },
    "all": {
-    "n": 3612,
-    "t": -0.07,
-    "be_fee": -0.002,
+    "n": 3618,
+    "t": -0.06,
+    "be_fee": -0.001,
     "win_rate": 44.3,
     "avg_r": -0.046,
     "avg_pct": -0.003,
-    "eur": -11.46,
-    "eur_after_fees": -7235.46,
+    "eur": -10.33,
+    "eur_after_fees": -7246.33,
     "profit_factor": 1.0,
     "max_dd_eur": -133.14,
     "stops": 508,
@@ -1332,229 +1448,113 @@
    "strategy": "orb",
    "or_min": 30,
    "stop": "mid",
-   "target_r": 2.0,
-   "rvol": 0.0,
-   "id": "orb-30-mid-2R-v0",
-   "label": "Opening-Range-Ausbruch 30 Min · Stopp Mitte der Spanne · Ziel 2R",
-   "train": {
-    "n": 28406,
-    "t": -13.36,
-    "be_fee": -0.057,
-    "win_rate": 38.1,
-    "avg_r": -0.15,
-    "avg_pct": -0.115,
-    "eur": -3258.17,
-    "eur_after_fees": -60070.17,
-    "profit_factor": 0.81,
-    "max_dd_eur": -3298.62,
-    "stops": 12477,
-    "targets": 3172
-   },
-   "test": {
-    "n": 15035,
-    "t": -7.86,
-    "be_fee": -0.066,
-    "win_rate": 38.2,
-    "avg_r": -0.137,
-    "avg_pct": -0.133,
-    "eur": -1992.39,
-    "eur_after_fees": -32062.39,
-    "profit_factor": 0.82,
-    "max_dd_eur": -2008.39,
-    "stops": 6344,
-    "targets": 1623
-   },
-   "all": {
-    "n": 43441,
-    "t": -14.93,
-    "be_fee": -0.06,
-    "win_rate": 38.1,
-    "avg_r": -0.145,
-    "avg_pct": -0.121,
-    "eur": -5250.56,
-    "eur_after_fees": -92132.56,
-    "profit_factor": 0.81,
-    "max_dd_eur": -5290.65,
-    "stops": 18821,
-    "targets": 4795
-   },
-   "passed": false,
-   "score": -0.133,
-   "weeks": {
-    "up": 6,
-    "n": 21
-   }
-  },
-  {
-   "strategy": "orb",
-   "or_min": 30,
-   "stop": "mid",
    "target_r": 1.5,
    "rvol": 0.0,
    "id": "orb-30-mid-1.5R-v0",
    "label": "Opening-Range-Ausbruch 30 Min · Stopp Mitte der Spanne · Ziel 1,5R",
    "train": {
-    "n": 28406,
+    "n": 28447,
     "t": -12.62,
     "be_fee": -0.052,
     "win_rate": 39.8,
     "avg_r": -0.142,
-    "avg_pct": -0.104,
-    "eur": -2966.29,
-    "eur_after_fees": -59778.29,
+    "avg_pct": -0.105,
+    "eur": -2983.38,
+    "eur_after_fees": -59877.38,
     "profit_factor": 0.82,
-    "max_dd_eur": -3011.32,
-    "stops": 12224,
-    "targets": 5589
+    "max_dd_eur": -3028.41,
+    "stops": 12245,
+    "targets": 5599
    },
    "test": {
-    "n": 15035,
-    "t": -9.12,
-    "be_fee": -0.069,
-    "win_rate": 39.4,
-    "avg_r": -0.136,
-    "avg_pct": -0.139,
-    "eur": -2087.52,
-    "eur_after_fees": -32157.52,
+    "n": 15287,
+    "t": -8.69,
+    "be_fee": -0.066,
+    "win_rate": 39.5,
+    "avg_r": -0.132,
+    "avg_pct": -0.132,
+    "eur": -2016.0,
+    "eur_after_fees": -32590.0,
     "profit_factor": 0.81,
-    "max_dd_eur": -2098.37,
-    "stops": 6248,
-    "targets": 2843
+    "max_dd_eur": -2026.85,
+    "stops": 6340,
+    "targets": 2917
    },
    "all": {
-    "n": 43441,
-    "t": -15.41,
-    "be_fee": -0.058,
+    "n": 43734,
+    "t": -15.09,
+    "be_fee": -0.057,
     "win_rate": 39.7,
-    "avg_r": -0.14,
-    "avg_pct": -0.116,
-    "eur": -5053.81,
-    "eur_after_fees": -91935.81,
+    "avg_r": -0.139,
+    "avg_pct": -0.114,
+    "eur": -4999.37,
+    "eur_after_fees": -92467.37,
     "profit_factor": 0.82,
-    "max_dd_eur": -5083.99,
-    "stops": 18472,
-    "targets": 8432
+    "max_dd_eur": -5029.56,
+    "stops": 18585,
+    "targets": 8516
    },
    "passed": false,
-   "score": -0.139,
+   "score": -0.132,
    "weeks": {
     "up": 7,
     "n": 21
    }
   },
   {
-   "strategy": "orb",
-   "or_min": 30,
-   "stop": "low",
+   "strategy": "sip",
+   "top": 20,
+   "atr_stop": 0.1,
    "target_r": 2.0,
-   "rvol": 0.0,
-   "filt": "frueh",
-   "id": "orb-30-low-2R-v0-ffrueh",
-   "label": "Opening-Range-Ausbruch 30 Min · Stopp Tief der Spanne · Ziel 2R · nur bis 12 Uhr ET und Stopp mindestens 0,5 % entfernt",
+   "id": "sip-top20-atr0.1-2R",
+   "label": "Stocks in Play (Studie): Top 20 nach Startvolumen · Stopp 10 % ATR · Ziel 2R",
    "train": {
-    "n": 28139,
-    "t": -12.7,
-    "be_fee": -0.064,
-    "win_rate": 42.4,
-    "avg_r": -0.095,
-    "avg_pct": -0.129,
-    "eur": -3616.12,
-    "eur_after_fees": -59894.12,
-    "profit_factor": 0.81,
-    "max_dd_eur": -3725.47,
-    "stops": 5307,
-    "targets": 648
+    "n": 745,
+    "t": -3.42,
+    "be_fee": -0.054,
+    "win_rate": 33.7,
+    "avg_r": -0.324,
+    "avg_pct": -0.107,
+    "eur": -79.88,
+    "eur_after_fees": -1569.88,
+    "profit_factor": 0.72,
+    "max_dd_eur": -92.53,
+    "stops": 494,
+    "targets": 251
    },
    "test": {
-    "n": 14902,
-    "t": -6.61,
-    "be_fee": -0.071,
-    "win_rate": 42.5,
-    "avg_r": -0.085,
-    "avg_pct": -0.142,
-    "eur": -2122.37,
-    "eur_after_fees": -31926.37,
-    "profit_factor": 0.83,
-    "max_dd_eur": -2167.4,
-    "stops": 2769,
-    "targets": 372
+    "n": 471,
+    "t": -2.13,
+    "be_fee": -0.069,
+    "win_rate": 32.7,
+    "avg_r": -0.438,
+    "avg_pct": -0.137,
+    "eur": -64.72,
+    "eur_after_fees": -1006.72,
+    "profit_factor": 0.75,
+    "max_dd_eur": -71.28,
+    "stops": 317,
+    "targets": 153
    },
    "all": {
-    "n": 43041,
-    "t": -13.37,
-    "be_fee": -0.067,
-    "win_rate": 42.4,
-    "avg_r": -0.092,
-    "avg_pct": -0.133,
-    "eur": -5738.49,
-    "eur_after_fees": -91820.49,
-    "profit_factor": 0.81,
-    "max_dd_eur": -5861.31,
-    "stops": 8076,
-    "targets": 1020
+    "n": 1216,
+    "t": -3.78,
+    "be_fee": -0.059,
+    "win_rate": 33.3,
+    "avg_r": -0.368,
+    "avg_pct": -0.119,
+    "eur": -144.6,
+    "eur_after_fees": -2576.6,
+    "profit_factor": 0.74,
+    "max_dd_eur": -160.49,
+    "stops": 811,
+    "targets": 404
    },
    "passed": false,
-   "score": -0.142,
+   "score": -0.137,
    "weeks": {
-    "up": 6,
-    "n": 21
-   }
-  },
-  {
-   "strategy": "orb",
-   "or_min": 30,
-   "stop": "low",
-   "target_r": 2.0,
-   "rvol": 0.0,
-   "id": "orb-30-low-2R-v0",
-   "label": "Opening-Range-Ausbruch 30 Min · Stopp Tief der Spanne · Ziel 2R",
-   "train": {
-    "n": 28427,
-    "t": -12.85,
-    "be_fee": -0.064,
-    "win_rate": 42.2,
-    "avg_r": -0.1,
-    "avg_pct": -0.129,
-    "eur": -3660.88,
-    "eur_after_fees": -60514.88,
-    "profit_factor": 0.8,
-    "max_dd_eur": -3767.36,
-    "stops": 5426,
-    "targets": 657
-   },
-   "test": {
-    "n": 15045,
-    "t": -6.65,
-    "be_fee": -0.071,
-    "win_rate": 42.3,
-    "avg_r": -0.088,
-    "avg_pct": -0.142,
-    "eur": -2135.12,
-    "eur_after_fees": -32225.12,
-    "profit_factor": 0.83,
-    "max_dd_eur": -2180.15,
-    "stops": 2810,
-    "targets": 379
-   },
-   "all": {
-    "n": 43472,
-    "t": -13.51,
-    "be_fee": -0.067,
-    "win_rate": 42.2,
-    "avg_r": -0.096,
-    "avg_pct": -0.133,
-    "eur": -5796.0,
-    "eur_after_fees": -92740.0,
-    "profit_factor": 0.81,
-    "max_dd_eur": -5918.32,
-    "stops": 8236,
-    "targets": 1036
-   },
-   "passed": false,
-   "score": -0.142,
-   "weeks": {
-    "up": 6,
-    "n": 21
+    "up": 3,
+    "n": 18
    }
   },
   {
@@ -1566,52 +1566,108 @@
    "id": "orb-30-mid-1R-v0",
    "label": "Opening-Range-Ausbruch 30 Min · Stopp Mitte der Spanne · Ziel 1R",
    "train": {
-    "n": 28406,
+    "n": 28447,
     "t": -14.74,
     "be_fee": -0.055,
     "win_rate": 44.3,
     "avg_r": -0.141,
     "avg_pct": -0.11,
-    "eur": -3116.88,
-    "eur_after_fees": -59928.88,
+    "eur": -3133.82,
+    "eur_after_fees": -60027.82,
     "profit_factor": 0.8,
-    "max_dd_eur": -3131.08,
-    "stops": 11581,
-    "targets": 9488
+    "max_dd_eur": -3148.02,
+    "stops": 11601,
+    "targets": 9506
    },
    "test": {
-    "n": 15035,
-    "t": -10.89,
-    "be_fee": -0.073,
-    "win_rate": 43.6,
-    "avg_r": -0.136,
-    "avg_pct": -0.145,
-    "eur": -2183.06,
-    "eur_after_fees": -32253.06,
+    "n": 15287,
+    "t": -10.49,
+    "be_fee": -0.07,
+    "win_rate": 43.7,
+    "avg_r": -0.133,
+    "avg_pct": -0.139,
+    "eur": -2125.92,
+    "eur_after_fees": -32699.92,
     "profit_factor": 0.79,
-    "max_dd_eur": -2201.98,
-    "stops": 5944,
-    "targets": 4869
+    "max_dd_eur": -2144.84,
+    "stops": 6031,
+    "targets": 4988
    },
    "all": {
-    "n": 43441,
-    "t": -18.19,
-    "be_fee": -0.061,
-    "win_rate": 44.0,
-    "avg_r": -0.14,
-    "avg_pct": -0.122,
-    "eur": -5299.94,
-    "eur_after_fees": -92181.94,
+    "n": 43734,
+    "t": -17.91,
+    "be_fee": -0.06,
+    "win_rate": 44.1,
+    "avg_r": -0.138,
+    "avg_pct": -0.12,
+    "eur": -5259.74,
+    "eur_after_fees": -92727.74,
     "profit_factor": 0.8,
-    "max_dd_eur": -5325.02,
-    "stops": 17525,
-    "targets": 14357
+    "max_dd_eur": -5284.82,
+    "stops": 17632,
+    "targets": 14494
    },
    "passed": false,
-   "score": -0.145,
+   "score": -0.139,
    "weeks": {
     "up": 7,
     "n": 21
+   }
+  },
+  {
+   "strategy": "gap",
+   "gap": 4.0,
+   "rvol": 2.0,
+   "target_r": 3.0,
+   "id": "gap-4-v2-3R",
+   "label": "News-Sprung: Lücke ≥ 4 % · Volumen ≥ 2× · Ziel 3R",
+   "train": {
+    "n": 182,
+    "t": 1.84,
+    "be_fee": 0.329,
+    "win_rate": 53.3,
+    "avg_r": 0.128,
+    "avg_pct": 0.657,
+    "eur": 119.64,
+    "eur_after_fees": -244.36,
+    "profit_factor": 1.52,
+    "max_dd_eur": -49.94,
+    "stops": 43,
+    "targets": 5
+   },
+   "test": {
+    "n": 267,
+    "t": -0.47,
+    "be_fee": -0.071,
+    "win_rate": 43.8,
+    "avg_r": -0.01,
+    "avg_pct": -0.142,
+    "eur": -37.91,
+    "eur_after_fees": -571.91,
+    "profit_factor": 0.92,
+    "max_dd_eur": -108.37,
+    "stops": 65,
+    "targets": 6
+   },
+   "all": {
+    "n": 449,
+    "t": 0.78,
+    "be_fee": 0.091,
+    "win_rate": 47.7,
+    "avg_r": 0.046,
+    "avg_pct": 0.182,
+    "eur": 81.73,
+    "eur_after_fees": -816.27,
+    "profit_factor": 1.12,
+    "max_dd_eur": -105.84,
+    "stops": 108,
+    "targets": 11
+   },
+   "passed": false,
+   "score": -0.142,
+   "weeks": {
+    "up": 12,
+    "n": 20
    }
   },
   {
@@ -1623,107 +1679,51 @@
    "id": "orbmkt-30-low-1.5R-v1.5",
    "label": "Ausbruch 30 Min · Volumen ≥ 1,5× · nur wenn der Gesamtmarkt (SPY) im Plus ist · Ziel 1,5R",
    "train": {
-    "n": 1877,
-    "t": 2.08,
+    "n": 1878,
+    "t": 2.09,
     "be_fee": 0.05,
     "win_rate": 46.8,
-    "avg_r": -0.013,
-    "avg_pct": 0.1,
-    "eur": 188.05,
-    "eur_after_fees": -3565.95,
-    "profit_factor": 1.14,
+    "avg_r": -0.012,
+    "avg_pct": 0.101,
+    "eur": 189.58,
+    "eur_after_fees": -3566.42,
+    "profit_factor": 1.15,
     "max_dd_eur": -71.73,
     "stops": 252,
     "targets": 108
    },
    "test": {
-    "n": 1735,
-    "t": -2.05,
-    "be_fee": -0.073,
-    "win_rate": 41.7,
-    "avg_r": -0.085,
-    "avg_pct": -0.146,
-    "eur": -252.48,
-    "eur_after_fees": -3722.48,
+    "n": 1740,
+    "t": -2.02,
+    "be_fee": -0.072,
+    "win_rate": 41.8,
+    "avg_r": -0.083,
+    "avg_pct": -0.143,
+    "eur": -248.89,
+    "eur_after_fees": -3728.89,
     "profit_factor": 0.85,
-    "max_dd_eur": -319.93,
-    "stops": 254,
-    "targets": 79
+    "max_dd_eur": -316.48,
+    "stops": 253,
+    "targets": 80
    },
    "all": {
-    "n": 3612,
-    "t": -0.42,
-    "be_fee": -0.009,
-    "win_rate": 44.3,
-    "avg_r": -0.048,
-    "avg_pct": -0.018,
-    "eur": -64.43,
-    "eur_after_fees": -7288.43,
+    "n": 3618,
+    "t": -0.39,
+    "be_fee": -0.008,
+    "win_rate": 44.4,
+    "avg_r": -0.047,
+    "avg_pct": -0.016,
+    "eur": -59.31,
+    "eur_after_fees": -7295.31,
     "profit_factor": 0.98,
-    "max_dd_eur": -153.44,
-    "stops": 506,
-    "targets": 187
+    "max_dd_eur": -150.61,
+    "stops": 505,
+    "targets": 188
    },
    "passed": false,
-   "score": -0.146,
+   "score": -0.143,
    "weeks": {
     "up": 9,
-    "n": 20
-   }
-  },
-  {
-   "strategy": "gap",
-   "gap": 4.0,
-   "rvol": 2.0,
-   "target_r": 3.0,
-   "id": "gap-4-v2-3R",
-   "label": "News-Sprung: Lücke ≥ 4 % · Volumen ≥ 2× · Ziel 3R",
-   "train": {
-    "n": 181,
-    "t": 1.79,
-    "be_fee": 0.322,
-    "win_rate": 53.0,
-    "avg_r": 0.125,
-    "avg_pct": 0.644,
-    "eur": 116.62,
-    "eur_after_fees": -245.38,
-    "profit_factor": 1.5,
-    "max_dd_eur": -49.94,
-    "stops": 43,
-    "targets": 5
-   },
-   "test": {
-    "n": 265,
-    "t": -0.5,
-    "be_fee": -0.077,
-    "win_rate": 43.4,
-    "avg_r": -0.013,
-    "avg_pct": -0.154,
-    "eur": -40.75,
-    "eur_after_fees": -570.75,
-    "profit_factor": 0.91,
-    "max_dd_eur": -108.37,
-    "stops": 65,
-    "targets": 6
-   },
-   "all": {
-    "n": 446,
-    "t": 0.73,
-    "be_fee": 0.085,
-    "win_rate": 47.3,
-    "avg_r": 0.043,
-    "avg_pct": 0.17,
-    "eur": 75.88,
-    "eur_after_fees": -816.12,
-    "profit_factor": 1.11,
-    "max_dd_eur": -105.84,
-    "stops": 108,
-    "targets": 11
-   },
-   "passed": false,
-   "score": -0.154,
-   "weeks": {
-    "up": 12,
     "n": 20
    }
   },
@@ -1736,52 +1736,108 @@
    "id": "orb-30-low-1.5R-v0",
    "label": "Opening-Range-Ausbruch 30 Min · Stopp Tief der Spanne · Ziel 1,5R",
    "train": {
-    "n": 28427,
-    "t": -12.62,
+    "n": 28468,
+    "t": -12.5,
     "be_fee": -0.062,
     "win_rate": 42.4,
     "avg_r": -0.097,
     "avg_pct": -0.124,
-    "eur": -3533.44,
-    "eur_after_fees": -60387.44,
+    "eur": -3528.14,
+    "eur_after_fees": -60464.14,
     "profit_factor": 0.81,
-    "max_dd_eur": -3624.4,
-    "stops": 5403,
-    "targets": 1665
+    "max_dd_eur": -3619.09,
+    "stops": 5410,
+    "targets": 1671
    },
    "test": {
-    "n": 15045,
-    "t": -7.89,
-    "be_fee": -0.077,
-    "win_rate": 42.5,
-    "avg_r": -0.09,
-    "avg_pct": -0.154,
-    "eur": -2320.0,
-    "eur_after_fees": -32410.0,
-    "profit_factor": 0.81,
-    "max_dd_eur": -2345.1,
-    "stops": 2805,
-    "targets": 898
+    "n": 15297,
+    "t": -7.28,
+    "be_fee": -0.071,
+    "win_rate": 42.7,
+    "avg_r": -0.086,
+    "avg_pct": -0.143,
+    "eur": -2184.44,
+    "eur_after_fees": -32778.44,
+    "profit_factor": 0.82,
+    "max_dd_eur": -2208.24,
+    "stops": 2834,
+    "targets": 922
    },
    "all": {
-    "n": 43472,
-    "t": -14.42,
-    "be_fee": -0.067,
-    "win_rate": 42.4,
-    "avg_r": -0.095,
-    "avg_pct": -0.135,
-    "eur": -5853.44,
-    "eur_after_fees": -92797.44,
-    "profit_factor": 0.81,
-    "max_dd_eur": -5939.73,
-    "stops": 8208,
-    "targets": 2563
+    "n": 43765,
+    "t": -13.87,
+    "be_fee": -0.065,
+    "win_rate": 42.5,
+    "avg_r": -0.093,
+    "avg_pct": -0.131,
+    "eur": -5712.58,
+    "eur_after_fees": -93242.58,
+    "profit_factor": 0.82,
+    "max_dd_eur": -5797.01,
+    "stops": 8244,
+    "targets": 2593
    },
    "passed": false,
-   "score": -0.154,
+   "score": -0.143,
    "weeks": {
     "up": 6,
     "n": 21
+   }
+  },
+  {
+   "strategy": "gap",
+   "gap": 4.0,
+   "rvol": 2.0,
+   "target_r": 2.0,
+   "id": "gap-4-v2-2R",
+   "label": "News-Sprung: Lücke ≥ 4 % · Volumen ≥ 2× · Ziel 2R",
+   "train": {
+    "n": 182,
+    "t": 1.77,
+    "be_fee": 0.291,
+    "win_rate": 53.3,
+    "avg_r": 0.115,
+    "avg_pct": 0.582,
+    "eur": 106.01,
+    "eur_after_fees": -257.99,
+    "profit_factor": 1.46,
+    "max_dd_eur": -47.13,
+    "stops": 43,
+    "targets": 15
+   },
+   "test": {
+    "n": 267,
+    "t": -0.53,
+    "be_fee": -0.076,
+    "win_rate": 44.2,
+    "avg_r": -0.003,
+    "avg_pct": -0.152,
+    "eur": -40.67,
+    "eur_after_fees": -574.67,
+    "profit_factor": 0.91,
+    "max_dd_eur": -104.73,
+    "stops": 65,
+    "targets": 18
+   },
+   "all": {
+    "n": 449,
+    "t": 0.67,
+    "be_fee": 0.073,
+    "win_rate": 47.9,
+    "avg_r": 0.045,
+    "avg_pct": 0.146,
+    "eur": 65.34,
+    "eur_after_fees": -832.66,
+    "profit_factor": 1.09,
+    "max_dd_eur": -102.2,
+    "stops": 108,
+    "targets": 33
+   },
+   "passed": false,
+   "score": -0.152,
+   "weeks": {
+    "up": 12,
+    "n": 20
    }
   },
   {
@@ -1793,220 +1849,52 @@
    "id": "orb-30-mid-2R-v1.5",
    "label": "Opening-Range-Ausbruch 30 Min · Stopp Mitte der Spanne · Ziel 2R · Volumen ≥ 1,5×",
    "train": {
-    "n": 3612,
-    "t": -0.47,
+    "n": 3617,
+    "t": -0.5,
     "be_fee": -0.007,
     "win_rate": 41.7,
-    "avg_r": -0.079,
-    "avg_pct": -0.014,
-    "eur": -50.01,
-    "eur_after_fees": -7274.01,
+    "avg_r": -0.08,
+    "avg_pct": -0.015,
+    "eur": -53.17,
+    "eur_after_fees": -7287.17,
     "profit_factor": 0.98,
-    "max_dd_eur": -141.04,
-    "stops": 1377,
+    "max_dd_eur": -143.36,
+    "stops": 1381,
     "targets": 374
    },
    "test": {
-    "n": 2526,
-    "t": -3.45,
-    "be_fee": -0.082,
-    "win_rate": 38.4,
-    "avg_r": -0.126,
-    "avg_pct": -0.163,
-    "eur": -412.1,
-    "eur_after_fees": -5464.1,
-    "profit_factor": 0.81,
-    "max_dd_eur": -424.3,
-    "stops": 966,
-    "targets": 231
+    "n": 2567,
+    "t": -3.28,
+    "be_fee": -0.076,
+    "win_rate": 38.8,
+    "avg_r": -0.118,
+    "avg_pct": -0.153,
+    "eur": -392.33,
+    "eur_after_fees": -5526.34,
+    "profit_factor": 0.82,
+    "max_dd_eur": -404.53,
+    "stops": 974,
+    "targets": 237
    },
    "all": {
-    "n": 6138,
-    "t": -2.89,
-    "be_fee": -0.038,
-    "win_rate": 40.3,
-    "avg_r": -0.098,
-    "avg_pct": -0.075,
-    "eur": -462.11,
-    "eur_after_fees": -12738.11,
+    "n": 6184,
+    "t": -2.78,
+    "be_fee": -0.036,
+    "win_rate": 40.5,
+    "avg_r": -0.096,
+    "avg_pct": -0.072,
+    "eur": -445.5,
+    "eur_after_fees": -12813.5,
     "profit_factor": 0.9,
-    "max_dd_eur": -475.25,
-    "stops": 2343,
-    "targets": 605
+    "max_dd_eur": -458.64,
+    "stops": 2355,
+    "targets": 611
    },
    "passed": false,
-   "score": -0.163,
+   "score": -0.153,
    "weeks": {
     "up": 10,
     "n": 20
-   }
-  },
-  {
-   "strategy": "gap",
-   "gap": 4.0,
-   "rvol": 2.0,
-   "target_r": 2.0,
-   "id": "gap-4-v2-2R",
-   "label": "News-Sprung: Lücke ≥ 4 % · Volumen ≥ 2× · Ziel 2R",
-   "train": {
-    "n": 181,
-    "t": 1.72,
-    "be_fee": 0.285,
-    "win_rate": 53.0,
-    "avg_r": 0.111,
-    "avg_pct": 0.569,
-    "eur": 103.0,
-    "eur_after_fees": -259.0,
-    "profit_factor": 1.44,
-    "max_dd_eur": -47.13,
-    "stops": 43,
-    "targets": 15
-   },
-   "test": {
-    "n": 265,
-    "t": -0.56,
-    "be_fee": -0.082,
-    "win_rate": 43.8,
-    "avg_r": -0.006,
-    "avg_pct": -0.164,
-    "eur": -43.5,
-    "eur_after_fees": -573.5,
-    "profit_factor": 0.91,
-    "max_dd_eur": -104.73,
-    "stops": 65,
-    "targets": 18
-   },
-   "all": {
-    "n": 446,
-    "t": 0.61,
-    "be_fee": 0.067,
-    "win_rate": 47.5,
-    "avg_r": 0.042,
-    "avg_pct": 0.133,
-    "eur": 59.49,
-    "eur_after_fees": -832.51,
-    "profit_factor": 1.09,
-    "max_dd_eur": -102.2,
-    "stops": 108,
-    "targets": 33
-   },
-   "passed": false,
-   "score": -0.164,
-   "weeks": {
-    "up": 12,
-    "n": 20
-   }
-  },
-  {
-   "strategy": "sip",
-   "top": 10,
-   "atr_stop": 0.2,
-   "target_r": 2.0,
-   "id": "sip-top10-atr0.2-2R",
-   "label": "Stocks in Play (Studie): Top 10 nach Startvolumen · Stopp 20 % ATR · Ziel 2R",
-   "train": {
-    "n": 362,
-    "t": -0.16,
-    "be_fee": -0.006,
-    "win_rate": 35.4,
-    "avg_r": -0.09,
-    "avg_pct": -0.011,
-    "eur": -4.14,
-    "eur_after_fees": -728.13,
-    "profit_factor": 0.98,
-    "max_dd_eur": -19.11,
-    "stops": 228,
-    "targets": 121
-   },
-   "test": {
-    "n": 238,
-    "t": -1.43,
-    "be_fee": -0.083,
-    "win_rate": 35.7,
-    "avg_r": -0.181,
-    "avg_pct": -0.166,
-    "eur": -39.44,
-    "eur_after_fees": -515.44,
-    "profit_factor": 0.8,
-    "max_dd_eur": -49.06,
-    "stops": 150,
-    "targets": 80
-   },
-   "all": {
-    "n": 600,
-    "t": -1.14,
-    "be_fee": -0.036,
-    "win_rate": 35.5,
-    "avg_r": -0.126,
-    "avg_pct": -0.073,
-    "eur": -43.57,
-    "eur_after_fees": -1243.57,
-    "profit_factor": 0.89,
-    "max_dd_eur": -63.22,
-    "stops": 378,
-    "targets": 201
-   },
-   "passed": false,
-   "score": -0.166,
-   "weeks": {
-    "up": 8,
-    "n": 18
-   }
-  },
-  {
-   "strategy": "sip",
-   "top": 10,
-   "atr_stop": 0.1,
-   "target_r": 2.0,
-   "id": "sip-top10-atr0.1-2R",
-   "label": "Stocks in Play (Studie): Top 10 nach Startvolumen · Stopp 10 % ATR · Ziel 2R",
-   "train": {
-    "n": 362,
-    "t": -1.59,
-    "be_fee": -0.04,
-    "win_rate": 37.3,
-    "avg_r": -0.203,
-    "avg_pct": -0.079,
-    "eur": -28.62,
-    "eur_after_fees": -752.62,
-    "profit_factor": 0.8,
-    "max_dd_eur": -38.11,
-    "stops": 227,
-    "targets": 135
-   },
-   "test": {
-    "n": 238,
-    "t": -1.74,
-    "be_fee": -0.084,
-    "win_rate": 33.6,
-    "avg_r": -0.551,
-    "avg_pct": -0.167,
-    "eur": -39.86,
-    "eur_after_fees": -515.86,
-    "profit_factor": 0.72,
-    "max_dd_eur": -49.31,
-    "stops": 158,
-    "targets": 79
-   },
-   "all": {
-    "n": 600,
-    "t": -2.35,
-    "be_fee": -0.057,
-    "win_rate": 35.8,
-    "avg_r": -0.341,
-    "avg_pct": -0.114,
-    "eur": -68.48,
-    "eur_after_fees": -1268.48,
-    "profit_factor": 0.76,
-    "max_dd_eur": -83.68,
-    "stops": 385,
-    "targets": 214
-   },
-   "passed": false,
-   "score": -0.167,
-   "weeks": {
-    "up": 6,
-    "n": 18
    }
   },
   {
@@ -2018,51 +1906,51 @@
    "id": "orb-30-low-1R-v0",
    "label": "Opening-Range-Ausbruch 30 Min · Stopp Tief der Spanne · Ziel 1R",
    "train": {
-    "n": 28427,
-    "t": -12.46,
+    "n": 28468,
+    "t": -12.41,
     "be_fee": -0.059,
     "win_rate": 43.5,
     "avg_r": -0.093,
     "avg_pct": -0.118,
-    "eur": -3352.25,
-    "eur_after_fees": -60206.25,
+    "eur": -3359.76,
+    "eur_after_fees": -60295.76,
     "profit_factor": 0.82,
-    "max_dd_eur": -3414.97,
-    "stops": 5323,
-    "targets": 4467
+    "max_dd_eur": -3422.48,
+    "stops": 5330,
+    "targets": 4476
    },
    "test": {
-    "n": 15045,
-    "t": -9.65,
-    "be_fee": -0.084,
-    "win_rate": 43.3,
-    "avg_r": -0.092,
-    "avg_pct": -0.169,
-    "eur": -2538.51,
-    "eur_after_fees": -32628.51,
-    "profit_factor": 0.79,
-    "max_dd_eur": -2551.05,
-    "stops": 2775,
-    "targets": 2259
+    "n": 15297,
+    "t": -9.13,
+    "be_fee": -0.08,
+    "win_rate": 43.5,
+    "avg_r": -0.089,
+    "avg_pct": -0.159,
+    "eur": -2437.06,
+    "eur_after_fees": -33031.06,
+    "profit_factor": 0.8,
+    "max_dd_eur": -2449.6,
+    "stops": 2804,
+    "targets": 2320
    },
    "all": {
-    "n": 43472,
-    "t": -15.65,
-    "be_fee": -0.068,
-    "win_rate": 43.4,
-    "avg_r": -0.093,
-    "avg_pct": -0.136,
-    "eur": -5890.76,
-    "eur_after_fees": -92834.76,
+    "n": 43765,
+    "t": -15.25,
+    "be_fee": -0.066,
+    "win_rate": 43.5,
+    "avg_r": -0.092,
+    "avg_pct": -0.132,
+    "eur": -5796.82,
+    "eur_after_fees": -93326.82,
     "profit_factor": 0.81,
-    "max_dd_eur": -5938.31,
-    "stops": 8098,
-    "targets": 6726
+    "max_dd_eur": -5844.38,
+    "stops": 8134,
+    "targets": 6796
    },
    "passed": false,
-   "score": -0.169,
+   "score": -0.159,
    "weeks": {
-    "up": 6,
+    "up": 7,
     "n": 21
    }
   },
@@ -2075,108 +1963,51 @@
    "id": "orb-30-mid-1.5R-v1.5",
    "label": "Opening-Range-Ausbruch 30 Min · Stopp Mitte der Spanne · Ziel 1,5R · Volumen ≥ 1,5×",
    "train": {
-    "n": 3612,
-    "t": -0.7,
+    "n": 3617,
+    "t": -0.74,
     "be_fee": -0.01,
     "win_rate": 42.9,
     "avg_r": -0.084,
-    "avg_pct": -0.02,
-    "eur": -72.11,
-    "eur_after_fees": -7296.11,
+    "avg_pct": -0.021,
+    "eur": -75.53,
+    "eur_after_fees": -7309.53,
     "profit_factor": 0.97,
-    "max_dd_eur": -150.13,
-    "stops": 1356,
-    "targets": 660
+    "max_dd_eur": -152.71,
+    "stops": 1360,
+    "targets": 661
    },
    "test": {
-    "n": 2526,
-    "t": -3.95,
-    "be_fee": -0.087,
-    "win_rate": 39.1,
-    "avg_r": -0.129,
-    "avg_pct": -0.174,
-    "eur": -438.82,
-    "eur_after_fees": -5490.82,
-    "profit_factor": 0.8,
-    "max_dd_eur": -449.89,
-    "stops": 955,
-    "targets": 418
+    "n": 2567,
+    "t": -3.73,
+    "be_fee": -0.081,
+    "win_rate": 39.5,
+    "avg_r": -0.121,
+    "avg_pct": -0.162,
+    "eur": -416.37,
+    "eur_after_fees": -5550.37,
+    "profit_factor": 0.81,
+    "max_dd_eur": -427.44,
+    "stops": 963,
+    "targets": 432
    },
    "all": {
-    "n": 6138,
-    "t": -3.38,
-    "be_fee": -0.042,
-    "win_rate": 41.4,
-    "avg_r": -0.102,
-    "avg_pct": -0.083,
-    "eur": -510.93,
-    "eur_after_fees": -12786.93,
+    "n": 6184,
+    "t": -3.24,
+    "be_fee": -0.04,
+    "win_rate": 41.5,
+    "avg_r": -0.099,
+    "avg_pct": -0.08,
+    "eur": -491.9,
+    "eur_after_fees": -12859.9,
     "profit_factor": 0.89,
-    "max_dd_eur": -520.71,
-    "stops": 2311,
-    "targets": 1078
+    "max_dd_eur": -501.68,
+    "stops": 2323,
+    "targets": 1093
    },
    "passed": false,
-   "score": -0.174,
+   "score": -0.162,
    "weeks": {
     "up": 9,
-    "n": 20
-   }
-  },
-  {
-   "strategy": "orb",
-   "or_min": 15,
-   "stop": "mid",
-   "target_r": 1.0,
-   "rvol": 1.5,
-   "id": "orb-15-mid-1R-v1.5",
-   "label": "Opening-Range-Ausbruch 15 Min · Stopp Mitte der Spanne · Ziel 1R · Volumen ≥ 1,5×",
-   "train": {
-    "n": 4578,
-    "t": -3.71,
-    "be_fee": -0.039,
-    "win_rate": 45.7,
-    "avg_r": -0.127,
-    "avg_pct": -0.078,
-    "eur": -357.63,
-    "eur_after_fees": -9513.63,
-    "profit_factor": 0.87,
-    "max_dd_eur": -363.85,
-    "stops": 1918,
-    "targets": 1596
-   },
-   "test": {
-    "n": 3233,
-    "t": -5.5,
-    "be_fee": -0.088,
-    "win_rate": 43.7,
-    "avg_r": -0.144,
-    "avg_pct": -0.176,
-    "eur": -569.8,
-    "eur_after_fees": -7035.8,
-    "profit_factor": 0.78,
-    "max_dd_eur": -601.9,
-    "stops": 1386,
-    "targets": 1110
-   },
-   "all": {
-    "n": 7811,
-    "t": -6.55,
-    "be_fee": -0.059,
-    "win_rate": 44.9,
-    "avg_r": -0.134,
-    "avg_pct": -0.119,
-    "eur": -927.42,
-    "eur_after_fees": -16549.42,
-    "profit_factor": 0.83,
-    "max_dd_eur": -959.95,
-    "stops": 3304,
-    "targets": 2706
-   },
-   "passed": false,
-   "score": -0.176,
-   "weeks": {
-    "up": 5,
     "n": 20
    }
   },
@@ -2189,51 +2020,108 @@
    "id": "orb-30-mid-1R-v1.5",
    "label": "Opening-Range-Ausbruch 30 Min · Stopp Mitte der Spanne · Ziel 1R · Volumen ≥ 1,5×",
    "train": {
-    "n": 3612,
-    "t": -1.88,
-    "be_fee": -0.024,
+    "n": 3617,
+    "t": -1.92,
+    "be_fee": -0.025,
     "win_rate": 46.0,
-    "avg_r": -0.103,
-    "avg_pct": -0.048,
-    "eur": -173.69,
-    "eur_after_fees": -7397.69,
+    "avg_r": -0.104,
+    "avg_pct": -0.049,
+    "eur": -177.55,
+    "eur_after_fees": -7411.55,
     "profit_factor": 0.92,
-    "max_dd_eur": -198.48,
-    "stops": 1304,
-    "targets": 1131
+    "max_dd_eur": -201.49,
+    "stops": 1308,
+    "targets": 1132
    },
    "test": {
-    "n": 2526,
-    "t": -4.52,
-    "be_fee": -0.089,
-    "win_rate": 42.8,
-    "avg_r": -0.129,
-    "avg_pct": -0.177,
-    "eur": -447.46,
-    "eur_after_fees": -5499.46,
-    "profit_factor": 0.79,
-    "max_dd_eur": -459.78,
-    "stops": 913,
-    "targets": 749
+    "n": 2567,
+    "t": -4.27,
+    "be_fee": -0.083,
+    "win_rate": 43.2,
+    "avg_r": -0.12,
+    "avg_pct": -0.165,
+    "eur": -424.6,
+    "eur_after_fees": -5558.6,
+    "profit_factor": 0.8,
+    "max_dd_eur": -436.93,
+    "stops": 919,
+    "targets": 776
    },
    "all": {
-    "n": 6138,
-    "t": -4.59,
-    "be_fee": -0.051,
-    "win_rate": 44.7,
-    "avg_r": -0.114,
-    "avg_pct": -0.101,
-    "eur": -621.15,
-    "eur_after_fees": -12897.15,
+    "n": 6184,
+    "t": -4.44,
+    "be_fee": -0.049,
+    "win_rate": 44.8,
+    "avg_r": -0.111,
+    "avg_pct": -0.097,
+    "eur": -602.15,
+    "eur_after_fees": -12970.16,
     "profit_factor": 0.86,
-    "max_dd_eur": -633.39,
-    "stops": 2217,
-    "targets": 1880
+    "max_dd_eur": -614.39,
+    "stops": 2227,
+    "targets": 1908
    },
    "passed": false,
-   "score": -0.177,
+   "score": -0.165,
    "weeks": {
     "up": 8,
+    "n": 20
+   }
+  },
+  {
+   "strategy": "orb",
+   "or_min": 15,
+   "stop": "mid",
+   "target_r": 1.0,
+   "rvol": 1.5,
+   "id": "orb-15-mid-1R-v1.5",
+   "label": "Opening-Range-Ausbruch 15 Min · Stopp Mitte der Spanne · Ziel 1R · Volumen ≥ 1,5×",
+   "train": {
+    "n": 4586,
+    "t": -3.61,
+    "be_fee": -0.038,
+    "win_rate": 45.7,
+    "avg_r": -0.127,
+    "avg_pct": -0.076,
+    "eur": -349.56,
+    "eur_after_fees": -9521.56,
+    "profit_factor": 0.88,
+    "max_dd_eur": -355.78,
+    "stops": 1922,
+    "targets": 1599
+   },
+   "test": {
+    "n": 3275,
+    "t": -5.41,
+    "be_fee": -0.086,
+    "win_rate": 43.8,
+    "avg_r": -0.142,
+    "avg_pct": -0.172,
+    "eur": -562.57,
+    "eur_after_fees": -7112.57,
+    "profit_factor": 0.79,
+    "max_dd_eur": -593.93,
+    "stops": 1402,
+    "targets": 1131
+   },
+   "all": {
+    "n": 7861,
+    "t": -6.41,
+    "be_fee": -0.058,
+    "win_rate": 44.9,
+    "avg_r": -0.133,
+    "avg_pct": -0.116,
+    "eur": -912.13,
+    "eur_after_fees": -16634.13,
+    "profit_factor": 0.83,
+    "max_dd_eur": -943.91,
+    "stops": 3324,
+    "targets": 2730
+   },
+   "passed": false,
+   "score": -0.172,
+   "weeks": {
+    "up": 5,
     "n": 20
    }
   },
@@ -2246,109 +2134,108 @@
    "id": "orb-30-low-2R-v1.5",
    "label": "Opening-Range-Ausbruch 30 Min · Stopp Tief der Spanne · Ziel 2R · Volumen ≥ 1,5×",
    "train": {
-    "n": 3615,
-    "t": 0.22,
+    "n": 3620,
+    "t": 0.23,
     "be_fee": 0.004,
     "win_rate": 45.0,
     "avg_r": -0.045,
-    "avg_pct": 0.007,
-    "eur": 26.99,
-    "eur_after_fees": -7203.01,
+    "avg_pct": 0.008,
+    "eur": 28.42,
+    "eur_after_fees": -7211.58,
     "profit_factor": 1.01,
-    "max_dd_eur": -116.25,
-    "stops": 525,
-    "targets": 73
+    "max_dd_eur": -114.62,
+    "stops": 526,
+    "targets": 74
    },
    "test": {
-    "n": 2528,
-    "t": -3.08,
-    "be_fee": -0.093,
-    "win_rate": 41.5,
-    "avg_r": -0.087,
-    "avg_pct": -0.186,
-    "eur": -469.21,
-    "eur_after_fees": -5525.21,
-    "profit_factor": 0.81,
-    "max_dd_eur": -481.78,
-    "stops": 404,
-    "targets": 52
+    "n": 2569,
+    "t": -2.92,
+    "be_fee": -0.087,
+    "win_rate": 41.8,
+    "avg_r": -0.081,
+    "avg_pct": -0.174,
+    "eur": -446.06,
+    "eur_after_fees": -5584.06,
+    "profit_factor": 0.82,
+    "max_dd_eur": -474.21,
+    "stops": 405,
+    "targets": 53
    },
    "all": {
-    "n": 6143,
-    "t": -2.26,
-    "be_fee": -0.036,
-    "win_rate": 43.5,
-    "avg_r": -0.062,
-    "avg_pct": -0.072,
-    "eur": -442.22,
-    "eur_after_fees": -12728.22,
-    "profit_factor": 0.91,
-    "max_dd_eur": -470.48,
-    "stops": 929,
-    "targets": 125
+    "n": 6189,
+    "t": -2.13,
+    "be_fee": -0.034,
+    "win_rate": 43.7,
+    "avg_r": -0.06,
+    "avg_pct": -0.067,
+    "eur": -417.64,
+    "eur_after_fees": -12795.64,
+    "profit_factor": 0.92,
+    "max_dd_eur": -453.92,
+    "stops": 931,
+    "targets": 127
    },
    "passed": false,
-   "score": -0.186,
+   "score": -0.174,
    "weeks": {
     "up": 7,
     "n": 20
    }
   },
   {
-   "strategy": "orb",
-   "or_min": 15,
-   "stop": "mid",
-   "target_r": 1.0,
-   "rvol": 0.0,
-   "id": "orb-15-mid-1R-v0",
-   "label": "Opening-Range-Ausbruch 15 Min · Stopp Mitte der Spanne · Ziel 1R",
+   "strategy": "sip",
+   "top": 10,
+   "atr_stop": 0.2,
+   "target_r": 2.0,
+   "id": "sip-top10-atr0.2-2R",
+   "label": "Stocks in Play (Studie): Top 10 nach Startvolumen · Stopp 20 % ATR · Ziel 2R",
    "train": {
-    "n": 35340,
-    "t": -21.27,
-    "be_fee": -0.067,
-    "win_rate": 43.5,
-    "avg_r": -0.174,
-    "avg_pct": -0.134,
-    "eur": -4727.76,
-    "eur_after_fees": -75407.76,
-    "profit_factor": 0.76,
-    "max_dd_eur": -4735.5,
-    "stops": 16448,
-    "targets": 12779
+    "n": 364,
+    "t": -0.19,
+    "be_fee": -0.007,
+    "win_rate": 35.4,
+    "avg_r": -0.091,
+    "avg_pct": -0.014,
+    "eur": -5.04,
+    "eur_after_fees": -733.04,
+    "profit_factor": 0.97,
+    "max_dd_eur": -19.34,
+    "stops": 229,
+    "targets": 121
    },
    "test": {
-    "n": 19705,
-    "t": -16.64,
-    "be_fee": -0.094,
-    "win_rate": 42.5,
-    "avg_r": -0.184,
-    "avg_pct": -0.188,
-    "eur": -3711.02,
-    "eur_after_fees": -43121.02,
-    "profit_factor": 0.73,
-    "max_dd_eur": -3712.08,
-    "stops": 9295,
-    "targets": 6945
+    "n": 244,
+    "t": -1.53,
+    "be_fee": -0.087,
+    "win_rate": 35.7,
+    "avg_r": -0.207,
+    "avg_pct": -0.175,
+    "eur": -42.6,
+    "eur_after_fees": -530.6,
+    "profit_factor": 0.79,
+    "max_dd_eur": -51.42,
+    "stops": 154,
+    "targets": 81
    },
    "all": {
-    "n": 55045,
-    "t": -26.8,
-    "be_fee": -0.077,
-    "win_rate": 43.1,
-    "avg_r": -0.177,
-    "avg_pct": -0.153,
-    "eur": -8438.78,
-    "eur_after_fees": -118528.78,
-    "profit_factor": 0.75,
-    "max_dd_eur": -8442.08,
-    "stops": 25743,
-    "targets": 19724
+    "n": 608,
+    "t": -1.24,
+    "be_fee": -0.039,
+    "win_rate": 35.5,
+    "avg_r": -0.138,
+    "avg_pct": -0.078,
+    "eur": -47.64,
+    "eur_after_fees": -1263.64,
+    "profit_factor": 0.88,
+    "max_dd_eur": -64.85,
+    "stops": 383,
+    "targets": 202
    },
    "passed": false,
-   "score": -0.188,
+   "score": -0.175,
    "weeks": {
-    "up": 5,
-    "n": 21
+    "up": 8,
+    "n": 18
    }
   },
   {
@@ -2361,106 +2248,162 @@
    "id": "orb-30-low-2R-v0-fv2",
    "label": "Opening-Range-Ausbruch 30 Min · Stopp Tief der Spanne · Ziel 2R · nur bei Volumen über 2× normal",
    "train": {
-    "n": 1763,
+    "n": 1764,
     "t": 1.1,
     "be_fee": 0.029,
-    "win_rate": 47.1,
+    "win_rate": 47.2,
     "avg_r": -0.027,
     "avg_pct": 0.058,
-    "eur": 101.99,
-    "eur_after_fees": -3424.01,
+    "eur": 102.06,
+    "eur_after_fees": -3425.94,
     "profit_factor": 1.08,
     "max_dd_eur": -69.48,
     "stops": 229,
     "targets": 34
    },
    "test": {
-    "n": 1336,
-    "t": -1.93,
-    "be_fee": -0.095,
-    "win_rate": 42.3,
-    "avg_r": -0.071,
-    "avg_pct": -0.19,
-    "eur": -254.37,
-    "eur_after_fees": -2926.37,
-    "profit_factor": 0.82,
-    "max_dd_eur": -266.57,
+    "n": 1358,
+    "t": -1.83,
+    "be_fee": -0.089,
+    "win_rate": 42.7,
+    "avg_r": -0.066,
+    "avg_pct": -0.178,
+    "eur": -241.92,
+    "eur_after_fees": -2957.92,
+    "profit_factor": 0.83,
+    "max_dd_eur": -254.12,
     "stops": 187,
-    "targets": 24
+    "targets": 25
    },
    "all": {
-    "n": 3099,
-    "t": -0.94,
-    "be_fee": -0.025,
-    "win_rate": 45.0,
-    "avg_r": -0.046,
-    "avg_pct": -0.049,
-    "eur": -152.39,
-    "eur_after_fees": -6350.39,
-    "profit_factor": 0.94,
-    "max_dd_eur": -170.68,
+    "n": 3122,
+    "t": -0.87,
+    "be_fee": -0.022,
+    "win_rate": 45.2,
+    "avg_r": -0.044,
+    "avg_pct": -0.045,
+    "eur": -139.86,
+    "eur_after_fees": -6383.86,
+    "profit_factor": 0.95,
+    "max_dd_eur": -158.15,
     "stops": 416,
-    "targets": 58
+    "targets": 59
    },
    "passed": false,
-   "score": -0.19,
+   "score": -0.178,
    "weeks": {
-    "up": 7,
+    "up": 8,
     "n": 20
+   }
+  },
+  {
+   "strategy": "sip",
+   "top": 10,
+   "atr_stop": 0.1,
+   "target_r": 2.0,
+   "id": "sip-top10-atr0.1-2R",
+   "label": "Stocks in Play (Studie): Top 10 nach Startvolumen · Stopp 10 % ATR · Ziel 2R",
+   "train": {
+    "n": 364,
+    "t": -1.52,
+    "be_fee": -0.038,
+    "win_rate": 37.4,
+    "avg_r": -0.201,
+    "avg_pct": -0.075,
+    "eur": -27.39,
+    "eur_after_fees": -755.38,
+    "profit_factor": 0.81,
+    "max_dd_eur": -36.88,
+    "stops": 228,
+    "targets": 136
+   },
+   "test": {
+    "n": 244,
+    "t": -1.94,
+    "be_fee": -0.092,
+    "win_rate": 32.8,
+    "avg_r": -0.606,
+    "avg_pct": -0.184,
+    "eur": -44.91,
+    "eur_after_fees": -532.91,
+    "profit_factor": 0.7,
+    "max_dd_eur": -52.32,
+    "stops": 164,
+    "targets": 79
+   },
+   "all": {
+    "n": 608,
+    "t": -2.46,
+    "be_fee": -0.059,
+    "win_rate": 35.5,
+    "avg_r": -0.363,
+    "avg_pct": -0.119,
+    "eur": -72.3,
+    "eur_after_fees": -1288.3,
+    "profit_factor": 0.75,
+    "max_dd_eur": -85.24,
+    "stops": 392,
+    "targets": 215
+   },
+   "passed": false,
+   "score": -0.184,
+   "weeks": {
+    "up": 6,
+    "n": 18
    }
   },
   {
    "strategy": "orb",
    "or_min": 15,
    "stop": "mid",
-   "target_r": 1.5,
+   "target_r": 1.0,
    "rvol": 0.0,
-   "id": "orb-15-mid-1.5R-v0",
-   "label": "Opening-Range-Ausbruch 15 Min · Stopp Mitte der Spanne · Ziel 1,5R",
+   "id": "orb-15-mid-1R-v0",
+   "label": "Opening-Range-Ausbruch 15 Min · Stopp Mitte der Spanne · Ziel 1R",
    "train": {
-    "n": 35340,
-    "t": -18.29,
-    "be_fee": -0.065,
-    "win_rate": 38.1,
-    "avg_r": -0.172,
-    "avg_pct": -0.13,
-    "eur": -4582.14,
-    "eur_after_fees": -75262.14,
-    "profit_factor": 0.78,
-    "max_dd_eur": -4599.97,
-    "stops": 17600,
-    "targets": 8197
+    "n": 35397,
+    "t": -21.19,
+    "be_fee": -0.067,
+    "win_rate": 43.5,
+    "avg_r": -0.174,
+    "avg_pct": -0.134,
+    "eur": -4735.1,
+    "eur_after_fees": -75529.1,
+    "profit_factor": 0.76,
+    "max_dd_eur": -4742.84,
+    "stops": 16475,
+    "targets": 12803
    },
    "test": {
-    "n": 19705,
-    "t": -15.33,
-    "be_fee": -0.099,
-    "win_rate": 36.7,
-    "avg_r": -0.197,
-    "avg_pct": -0.198,
-    "eur": -3893.69,
-    "eur_after_fees": -43303.69,
+    "n": 19992,
+    "t": -16.32,
+    "be_fee": -0.092,
+    "win_rate": 42.6,
+    "avg_r": -0.182,
+    "avg_pct": -0.184,
+    "eur": -3672.72,
+    "eur_after_fees": -43656.72,
     "profit_factor": 0.74,
-    "max_dd_eur": -3897.25,
-    "stops": 10014,
-    "targets": 4354
+    "max_dd_eur": -3673.78,
+    "stops": 9411,
+    "targets": 7082
    },
    "all": {
-    "n": 55045,
-    "t": -23.75,
-    "be_fee": -0.077,
-    "win_rate": 37.6,
-    "avg_r": -0.181,
-    "avg_pct": -0.154,
-    "eur": -8475.83,
-    "eur_after_fees": -118565.83,
-    "profit_factor": 0.76,
-    "max_dd_eur": -8485.24,
-    "stops": 27614,
-    "targets": 12551
+    "n": 55389,
+    "t": -26.51,
+    "be_fee": -0.076,
+    "win_rate": 43.2,
+    "avg_r": -0.177,
+    "avg_pct": -0.152,
+    "eur": -8407.82,
+    "eur_after_fees": -119185.82,
+    "profit_factor": 0.75,
+    "max_dd_eur": -8411.13,
+    "stops": 25886,
+    "targets": 19885
    },
    "passed": false,
-   "score": -0.198,
+   "score": -0.184,
    "weeks": {
     "up": 5,
     "n": 21
@@ -2475,49 +2418,49 @@
    "id": "orb-30-low-1.5R-v1.5",
    "label": "Opening-Range-Ausbruch 30 Min · Stopp Tief der Spanne · Ziel 1,5R · Volumen ≥ 1,5×",
    "train": {
-    "n": 3615,
-    "t": 0.08,
+    "n": 3620,
+    "t": 0.09,
     "be_fee": 0.001,
     "win_rate": 45.1,
     "avg_r": -0.045,
     "avg_pct": 0.003,
-    "eur": 10.14,
-    "eur_after_fees": -7219.86,
+    "eur": 10.7,
+    "eur_after_fees": -7229.3,
     "profit_factor": 1.0,
-    "max_dd_eur": -124.94,
-    "stops": 523,
-    "targets": 195
+    "max_dd_eur": -124.17,
+    "stops": 524,
+    "targets": 196
    },
    "test": {
-    "n": 2528,
-    "t": -3.6,
-    "be_fee": -0.1,
-    "win_rate": 41.5,
-    "avg_r": -0.089,
-    "avg_pct": -0.199,
-    "eur": -503.44,
-    "eur_after_fees": -5559.44,
-    "profit_factor": 0.8,
-    "max_dd_eur": -516.01,
+    "n": 2569,
+    "t": -3.41,
+    "be_fee": -0.093,
+    "win_rate": 41.9,
+    "avg_r": -0.083,
+    "avg_pct": -0.186,
+    "eur": -477.91,
+    "eur_after_fees": -5615.91,
+    "profit_factor": 0.81,
+    "max_dd_eur": -490.48,
     "stops": 403,
-    "targets": 123
+    "targets": 127
    },
    "all": {
-    "n": 6143,
-    "t": -2.68,
-    "be_fee": -0.04,
-    "win_rate": 43.6,
-    "avg_r": -0.063,
-    "avg_pct": -0.08,
-    "eur": -493.31,
-    "eur_after_fees": -12779.31,
-    "profit_factor": 0.9,
-    "max_dd_eur": -512.12,
-    "stops": 926,
-    "targets": 318
+    "n": 6189,
+    "t": -2.54,
+    "be_fee": -0.038,
+    "win_rate": 43.7,
+    "avg_r": -0.061,
+    "avg_pct": -0.075,
+    "eur": -467.21,
+    "eur_after_fees": -12845.21,
+    "profit_factor": 0.91,
+    "max_dd_eur": -491.65,
+    "stops": 927,
+    "targets": 323
    },
    "passed": false,
-   "score": -0.199,
+   "score": -0.186,
    "weeks": {
     "up": 8,
     "n": 20
@@ -2528,56 +2471,56 @@
    "or_min": 15,
    "stop": "mid",
    "target_r": 1.5,
-   "rvol": 1.5,
-   "id": "orb-15-mid-1.5R-v1.5",
-   "label": "Opening-Range-Ausbruch 15 Min · Stopp Mitte der Spanne · Ziel 1,5R · Volumen ≥ 1,5×",
+   "rvol": 0.0,
+   "id": "orb-15-mid-1.5R-v0",
+   "label": "Opening-Range-Ausbruch 15 Min · Stopp Mitte der Spanne · Ziel 1,5R",
    "train": {
-    "n": 4578,
-    "t": -2.85,
-    "be_fee": -0.034,
-    "win_rate": 41.0,
-    "avg_r": -0.121,
-    "avg_pct": -0.067,
-    "eur": -308.91,
-    "eur_after_fees": -9464.91,
-    "profit_factor": 0.9,
-    "max_dd_eur": -324.5,
-    "stops": 2042,
-    "targets": 992
+    "n": 35397,
+    "t": -18.23,
+    "be_fee": -0.065,
+    "win_rate": 38.1,
+    "avg_r": -0.172,
+    "avg_pct": -0.13,
+    "eur": -4590.22,
+    "eur_after_fees": -75384.21,
+    "profit_factor": 0.78,
+    "max_dd_eur": -4608.05,
+    "stops": 17629,
+    "targets": 8212
    },
    "test": {
-    "n": 3233,
-    "t": -5.69,
-    "be_fee": -0.1,
-    "win_rate": 38.0,
-    "avg_r": -0.157,
-    "avg_pct": -0.2,
-    "eur": -647.94,
-    "eur_after_fees": -7113.94,
-    "profit_factor": 0.77,
-    "max_dd_eur": -668.78,
-    "stops": 1475,
-    "targets": 670
+    "n": 19992,
+    "t": -14.93,
+    "be_fee": -0.096,
+    "win_rate": 36.8,
+    "avg_r": -0.194,
+    "avg_pct": -0.192,
+    "eur": -3836.67,
+    "eur_after_fees": -43820.67,
+    "profit_factor": 0.74,
+    "max_dd_eur": -3840.24,
+    "stops": 10139,
+    "targets": 4448
    },
    "all": {
-    "n": 7811,
-    "t": -6.08,
-    "be_fee": -0.061,
-    "win_rate": 39.7,
-    "avg_r": -0.136,
-    "avg_pct": -0.122,
-    "eur": -956.84,
-    "eur_after_fees": -16578.84,
-    "profit_factor": 0.83,
-    "max_dd_eur": -977.94,
-    "stops": 3517,
-    "targets": 1662
+    "n": 55389,
+    "t": -23.42,
+    "be_fee": -0.076,
+    "win_rate": 37.6,
+    "avg_r": -0.18,
+    "avg_pct": -0.152,
+    "eur": -8426.89,
+    "eur_after_fees": -119204.88,
+    "profit_factor": 0.77,
+    "max_dd_eur": -8436.29,
+    "stops": 27768,
+    "targets": 12660
    },
    "passed": false,
-   "score": -0.2,
+   "score": -0.192,
    "weeks": {
     "up": 5,
-    "n": 20
+    "n": 21
    }
   },
   {
@@ -2589,51 +2532,165 @@
    "id": "orb-15-mid-2R-v0",
    "label": "Opening-Range-Ausbruch 15 Min · Stopp Mitte der Spanne · Ziel 2R",
    "train": {
-    "n": 35340,
-    "t": -17.7,
+    "n": 35397,
+    "t": -17.63,
     "be_fee": -0.067,
     "win_rate": 35.8,
     "avg_r": -0.18,
     "avg_pct": -0.134,
-    "eur": -4724.1,
-    "eur_after_fees": -75404.1,
+    "eur": -4730.22,
+    "eur_after_fees": -75524.22,
     "profit_factor": 0.78,
-    "max_dd_eur": -4746.87,
-    "stops": 18114,
-    "targets": 5131
+    "max_dd_eur": -4752.99,
+    "stops": 18144,
+    "targets": 5139
    },
    "test": {
-    "n": 19705,
-    "t": -14.29,
-    "be_fee": -0.1,
-    "win_rate": 34.8,
-    "avg_r": -0.201,
-    "avg_pct": -0.2,
-    "eur": -3933.23,
-    "eur_after_fees": -43343.23,
-    "profit_factor": 0.74,
-    "max_dd_eur": -3937.46,
-    "stops": 10267,
-    "targets": 2704
+    "n": 19992,
+    "t": -13.74,
+    "be_fee": -0.096,
+    "win_rate": 34.9,
+    "avg_r": -0.198,
+    "avg_pct": -0.192,
+    "eur": -3842.26,
+    "eur_after_fees": -43826.26,
+    "profit_factor": 0.75,
+    "max_dd_eur": -3846.49,
+    "stops": 10395,
+    "targets": 2773
    },
    "all": {
-    "n": 55045,
-    "t": -22.58,
-    "be_fee": -0.079,
+    "n": 55389,
+    "t": -22.11,
+    "be_fee": -0.077,
     "win_rate": 35.4,
-    "avg_r": -0.187,
-    "avg_pct": -0.157,
-    "eur": -8657.33,
-    "eur_after_fees": -118747.33,
-    "profit_factor": 0.76,
-    "max_dd_eur": -8676.65,
-    "stops": 28381,
-    "targets": 7835
+    "avg_r": -0.186,
+    "avg_pct": -0.155,
+    "eur": -8572.48,
+    "eur_after_fees": -119350.48,
+    "profit_factor": 0.77,
+    "max_dd_eur": -8591.8,
+    "stops": 28539,
+    "targets": 7912
    },
    "passed": false,
-   "score": -0.2,
+   "score": -0.192,
    "weeks": {
     "up": 5,
+    "n": 21
+   }
+  },
+  {
+   "strategy": "orb",
+   "or_min": 15,
+   "stop": "mid",
+   "target_r": 1.5,
+   "rvol": 1.5,
+   "id": "orb-15-mid-1.5R-v1.5",
+   "label": "Opening-Range-Ausbruch 15 Min · Stopp Mitte der Spanne · Ziel 1,5R · Volumen ≥ 1,5×",
+   "train": {
+    "n": 4586,
+    "t": -2.84,
+    "be_fee": -0.034,
+    "win_rate": 40.9,
+    "avg_r": -0.122,
+    "avg_pct": -0.067,
+    "eur": -308.54,
+    "eur_after_fees": -9480.54,
+    "profit_factor": 0.9,
+    "max_dd_eur": -324.13,
+    "stops": 2046,
+    "targets": 993
+   },
+   "test": {
+    "n": 3275,
+    "t": -5.54,
+    "be_fee": -0.097,
+    "win_rate": 38.0,
+    "avg_r": -0.154,
+    "avg_pct": -0.194,
+    "eur": -635.09,
+    "eur_after_fees": -7185.09,
+    "profit_factor": 0.77,
+    "max_dd_eur": -655.93,
+    "stops": 1494,
+    "targets": 686
+   },
+   "all": {
+    "n": 7861,
+    "t": -5.98,
+    "be_fee": -0.06,
+    "win_rate": 39.7,
+    "avg_r": -0.135,
+    "avg_pct": -0.12,
+    "eur": -943.63,
+    "eur_after_fees": -16665.63,
+    "profit_factor": 0.84,
+    "max_dd_eur": -964.73,
+    "stops": 3540,
+    "targets": 1679
+   },
+   "passed": false,
+   "score": -0.194,
+   "weeks": {
+    "up": 5,
+    "n": 20
+   }
+  },
+  {
+   "strategy": "orb",
+   "or_min": 15,
+   "stop": "low",
+   "target_r": 2.0,
+   "rvol": 0.0,
+   "id": "orb-15-low-2R-v0",
+   "label": "Opening-Range-Ausbruch 15 Min · Stopp Tief der Spanne · Ziel 2R",
+   "train": {
+    "n": 35423,
+    "t": -14.68,
+    "be_fee": -0.068,
+    "win_rate": 41.1,
+    "avg_r": -0.115,
+    "avg_pct": -0.136,
+    "eur": -4823.89,
+    "eur_after_fees": -75669.89,
+    "profit_factor": 0.8,
+    "max_dd_eur": -4880.18,
+    "stops": 9609,
+    "targets": 1646
+   },
+   "test": {
+    "n": 20005,
+    "t": -10.39,
+    "be_fee": -0.097,
+    "win_rate": 40.4,
+    "avg_r": -0.133,
+    "avg_pct": -0.195,
+    "eur": -3898.98,
+    "eur_after_fees": -43908.98,
+    "profit_factor": 0.78,
+    "max_dd_eur": -3900.97,
+    "stops": 5902,
+    "targets": 919
+   },
+   "all": {
+    "n": 55428,
+    "t": -17.48,
+    "be_fee": -0.079,
+    "win_rate": 40.8,
+    "avg_r": -0.121,
+    "avg_pct": -0.157,
+    "eur": -8722.87,
+    "eur_after_fees": -119578.87,
+    "profit_factor": 0.79,
+    "max_dd_eur": -8759.28,
+    "stops": 15511,
+    "targets": 2565
+   },
+   "passed": false,
+   "score": -0.195,
+   "weeks": {
+    "up": 6,
     "n": 21
    }
   },
@@ -2647,106 +2704,49 @@
    "id": "orb-15-low-2R-v0-ffrueh",
    "label": "Opening-Range-Ausbruch 15 Min · Stopp Tief der Spanne · Ziel 2R · nur bis 12 Uhr ET und Stopp mindestens 0,5 % entfernt",
    "train": {
-    "n": 34792,
-    "t": -14.48,
+    "n": 34845,
+    "t": -14.39,
     "be_fee": -0.068,
     "win_rate": 41.4,
     "avg_r": -0.108,
     "avg_pct": -0.136,
-    "eur": -4725.67,
-    "eur_after_fees": -74309.67,
+    "eur": -4729.21,
+    "eur_after_fees": -74419.21,
     "profit_factor": 0.81,
-    "max_dd_eur": -4783.88,
-    "stops": 9293,
-    "targets": 1597
+    "max_dd_eur": -4787.42,
+    "stops": 9305,
+    "targets": 1603
    },
    "test": {
-    "n": 19461,
-    "t": -10.88,
-    "be_fee": -0.103,
-    "win_rate": 40.5,
-    "avg_r": -0.131,
-    "avg_pct": -0.205,
-    "eur": -3997.08,
-    "eur_after_fees": -42919.08,
-    "profit_factor": 0.77,
-    "max_dd_eur": -3999.06,
-    "stops": 5729,
-    "targets": 882
+    "n": 19739,
+    "t": -10.29,
+    "be_fee": -0.098,
+    "win_rate": 40.7,
+    "avg_r": -0.127,
+    "avg_pct": -0.196,
+    "eur": -3862.26,
+    "eur_after_fees": -43340.26,
+    "profit_factor": 0.78,
+    "max_dd_eur": -3864.24,
+    "stops": 5787,
+    "targets": 901
    },
    "all": {
-    "n": 54253,
-    "t": -17.75,
-    "be_fee": -0.08,
-    "win_rate": 41.1,
-    "avg_r": -0.116,
-    "avg_pct": -0.161,
-    "eur": -8722.75,
-    "eur_after_fees": -117228.75,
-    "profit_factor": 0.79,
-    "max_dd_eur": -8759.59,
-    "stops": 15022,
-    "targets": 2479
-   },
-   "passed": false,
-   "score": -0.205,
-   "weeks": {
-    "up": 6,
-    "n": 21
-   }
-  },
-  {
-   "strategy": "orb",
-   "or_min": 15,
-   "stop": "low",
-   "target_r": 2.0,
-   "rvol": 0.0,
-   "id": "orb-15-low-2R-v0",
-   "label": "Opening-Range-Ausbruch 15 Min · Stopp Tief der Spanne · Ziel 2R",
-   "train": {
-    "n": 35366,
-    "t": -14.76,
-    "be_fee": -0.068,
+    "n": 54584,
+    "t": -17.22,
+    "be_fee": -0.079,
     "win_rate": 41.1,
     "avg_r": -0.115,
-    "avg_pct": -0.136,
-    "eur": -4819.12,
-    "eur_after_fees": -75551.12,
+    "avg_pct": -0.157,
+    "eur": -8591.46,
+    "eur_after_fees": -117759.46,
     "profit_factor": 0.8,
-    "max_dd_eur": -4875.42,
-    "stops": 9593,
-    "targets": 1640
-   },
-   "test": {
-    "n": 19718,
-    "t": -10.98,
-    "be_fee": -0.102,
-    "win_rate": 40.2,
-    "avg_r": -0.136,
-    "avg_pct": -0.205,
-    "eur": -4033.46,
-    "eur_after_fees": -43469.46,
-    "profit_factor": 0.77,
-    "max_dd_eur": -4035.44,
-    "stops": 5840,
-    "targets": 898
-   },
-   "all": {
-    "n": 55084,
-    "t": -18.01,
-    "be_fee": -0.08,
-    "win_rate": 40.8,
-    "avg_r": -0.122,
-    "avg_pct": -0.161,
-    "eur": -8852.58,
-    "eur_after_fees": -119020.58,
-    "profit_factor": 0.79,
-    "max_dd_eur": -8888.99,
-    "stops": 15433,
-    "targets": 2538
+    "max_dd_eur": -8628.3,
+    "stops": 15092,
+    "targets": 2504
    },
    "passed": false,
-   "score": -0.205,
+   "score": -0.196,
    "weeks": {
     "up": 6,
     "n": 21
@@ -2761,51 +2761,108 @@
    "id": "orb-15-mid-2R-v1.5",
    "label": "Opening-Range-Ausbruch 15 Min · Stopp Mitte der Spanne · Ziel 2R · Volumen ≥ 1,5×",
    "train": {
-    "n": 4578,
-    "t": -2.1,
+    "n": 4586,
+    "t": -2.09,
     "be_fee": -0.026,
-    "win_rate": 39.4,
+    "win_rate": 39.3,
     "avg_r": -0.11,
     "avg_pct": -0.053,
-    "eur": -242.3,
-    "eur_after_fees": -9398.3,
+    "eur": -241.92,
+    "eur_after_fees": -9413.92,
     "profit_factor": 0.92,
-    "max_dd_eur": -259.22,
-    "stops": 2085,
+    "max_dd_eur": -258.85,
+    "stops": 2089,
     "targets": 635
    },
    "test": {
-    "n": 3233,
-    "t": -5.71,
-    "be_fee": -0.105,
-    "win_rate": 36.4,
-    "avg_r": -0.164,
-    "avg_pct": -0.211,
-    "eur": -680.84,
-    "eur_after_fees": -7146.84,
-    "profit_factor": 0.76,
-    "max_dd_eur": -704.7,
-    "stops": 1512,
-    "targets": 400
+    "n": 3275,
+    "t": -5.55,
+    "be_fee": -0.102,
+    "win_rate": 36.5,
+    "avg_r": -0.161,
+    "avg_pct": -0.203,
+    "eur": -665.93,
+    "eur_after_fees": -7215.93,
+    "profit_factor": 0.77,
+    "max_dd_eur": -689.78,
+    "stops": 1531,
+    "targets": 408
    },
    "all": {
-    "n": 7811,
-    "t": -5.56,
-    "be_fee": -0.059,
+    "n": 7861,
+    "t": -5.44,
+    "be_fee": -0.058,
     "win_rate": 38.1,
     "avg_r": -0.132,
-    "avg_pct": -0.118,
-    "eur": -923.14,
-    "eur_after_fees": -16545.14,
-    "profit_factor": 0.84,
-    "max_dd_eur": -948.8,
-    "stops": 3597,
-    "targets": 1035
+    "avg_pct": -0.115,
+    "eur": -907.85,
+    "eur_after_fees": -16629.85,
+    "profit_factor": 0.85,
+    "max_dd_eur": -933.51,
+    "stops": 3620,
+    "targets": 1043
    },
    "passed": false,
-   "score": -0.211,
+   "score": -0.203,
    "weeks": {
     "up": 5,
+    "n": 20
+   }
+  },
+  {
+   "strategy": "orb",
+   "or_min": 30,
+   "stop": "low",
+   "target_r": 1.0,
+   "rvol": 1.5,
+   "id": "orb-30-low-1R-v1.5",
+   "label": "Opening-Range-Ausbruch 30 Min · Stopp Tief der Spanne · Ziel 1R · Volumen ≥ 1,5×",
+   "train": {
+    "n": 3620,
+    "t": -0.16,
+    "be_fee": -0.003,
+    "win_rate": 45.9,
+    "avg_r": -0.047,
+    "avg_pct": -0.005,
+    "eur": -18.11,
+    "eur_after_fees": -7258.11,
+    "profit_factor": 0.99,
+    "max_dd_eur": -146.39,
+    "stops": 520,
+    "targets": 508
+   },
+   "test": {
+    "n": 2569,
+    "t": -4.31,
+    "be_fee": -0.107,
+    "win_rate": 42.2,
+    "avg_r": -0.093,
+    "avg_pct": -0.214,
+    "eur": -550.29,
+    "eur_after_fees": -5688.29,
+    "profit_factor": 0.78,
+    "max_dd_eur": -562.66,
+    "stops": 401,
+    "targets": 310
+   },
+   "all": {
+    "n": 6189,
+    "t": -3.32,
+    "be_fee": -0.046,
+    "win_rate": 44.4,
+    "avg_r": -0.066,
+    "avg_pct": -0.092,
+    "eur": -568.41,
+    "eur_after_fees": -12946.41,
+    "profit_factor": 0.88,
+    "max_dd_eur": -583.64,
+    "stops": 921,
+    "targets": 818
+   },
+   "passed": false,
+   "score": -0.214,
+   "weeks": {
+    "up": 10,
     "n": 20
    }
   },
@@ -2818,109 +2875,52 @@
    "id": "orb-15-low-1.5R-v0",
    "label": "Opening-Range-Ausbruch 15 Min · Stopp Tief der Spanne · Ziel 1,5R",
    "train": {
-    "n": 35366,
-    "t": -14.9,
+    "n": 35423,
+    "t": -14.82,
     "be_fee": -0.067,
     "win_rate": 41.5,
     "avg_r": -0.113,
     "avg_pct": -0.134,
-    "eur": -4730.43,
-    "eur_after_fees": -75462.43,
-    "profit_factor": 0.8,
-    "max_dd_eur": -4799.86,
-    "stops": 9527,
-    "targets": 3457
+    "eur": -4733.27,
+    "eur_after_fees": -75579.27,
+    "profit_factor": 0.81,
+    "max_dd_eur": -4802.7,
+    "stops": 9543,
+    "targets": 3465
    },
    "test": {
-    "n": 19718,
-    "t": -13.31,
-    "be_fee": -0.112,
-    "win_rate": 40.6,
-    "avg_r": -0.139,
-    "avg_pct": -0.224,
-    "eur": -4426.35,
-    "eur_after_fees": -43862.35,
-    "profit_factor": 0.75,
-    "max_dd_eur": -4428.12,
-    "stops": 5817,
-    "targets": 1854
+    "n": 20005,
+    "t": -12.71,
+    "be_fee": -0.107,
+    "win_rate": 40.7,
+    "avg_r": -0.136,
+    "avg_pct": -0.215,
+    "eur": -4300.82,
+    "eur_after_fees": -44310.82,
+    "profit_factor": 0.76,
+    "max_dd_eur": -4302.59,
+    "stops": 5878,
+    "targets": 1899
    },
    "all": {
-    "n": 55084,
-    "t": -19.91,
-    "be_fee": -0.083,
-    "win_rate": 41.2,
-    "avg_r": -0.122,
-    "avg_pct": -0.166,
-    "eur": -9156.78,
-    "eur_after_fees": -119324.78,
-    "profit_factor": 0.78,
-    "max_dd_eur": -9198.15,
-    "stops": 15344,
-    "targets": 5311
+    "n": 55428,
+    "t": -19.41,
+    "be_fee": -0.081,
+    "win_rate": 41.3,
+    "avg_r": -0.121,
+    "avg_pct": -0.163,
+    "eur": -9034.09,
+    "eur_after_fees": -119890.09,
+    "profit_factor": 0.79,
+    "max_dd_eur": -9075.45,
+    "stops": 15421,
+    "targets": 5364
    },
    "passed": false,
-   "score": -0.224,
+   "score": -0.215,
    "weeks": {
     "up": 6,
     "n": 21
-   }
-  },
-  {
-   "strategy": "orb",
-   "or_min": 30,
-   "stop": "low",
-   "target_r": 1.0,
-   "rvol": 1.5,
-   "id": "orb-30-low-1R-v1.5",
-   "label": "Opening-Range-Ausbruch 30 Min · Stopp Tief der Spanne · Ziel 1R · Volumen ≥ 1,5×",
-   "train": {
-    "n": 3615,
-    "t": -0.16,
-    "be_fee": -0.002,
-    "win_rate": 45.9,
-    "avg_r": -0.047,
-    "avg_pct": -0.005,
-    "eur": -17.74,
-    "eur_after_fees": -7247.74,
-    "profit_factor": 0.99,
-    "max_dd_eur": -147.4,
-    "stops": 519,
-    "targets": 506
-   },
-   "test": {
-    "n": 2528,
-    "t": -4.5,
-    "be_fee": -0.113,
-    "win_rate": 41.9,
-    "avg_r": -0.099,
-    "avg_pct": -0.227,
-    "eur": -573.25,
-    "eur_after_fees": -5629.25,
-    "profit_factor": 0.77,
-    "max_dd_eur": -585.62,
-    "stops": 401,
-    "targets": 302
-   },
-   "all": {
-    "n": 6143,
-    "t": -3.46,
-    "be_fee": -0.048,
-    "win_rate": 44.2,
-    "avg_r": -0.069,
-    "avg_pct": -0.096,
-    "eur": -590.99,
-    "eur_after_fees": -12876.99,
-    "profit_factor": 0.88,
-    "max_dd_eur": -606.23,
-    "stops": 920,
-    "targets": 808
-   },
-   "passed": false,
-   "score": -0.227,
-   "weeks": {
-    "up": 9,
-    "n": 20
    }
   },
   {
@@ -2932,49 +2932,49 @@
    "id": "orb-15-low-1R-v0",
    "label": "Opening-Range-Ausbruch 15 Min · Stopp Tief der Spanne · Ziel 1R",
    "train": {
-    "n": 35366,
-    "t": -15.96,
+    "n": 35423,
+    "t": -15.9,
     "be_fee": -0.067,
     "win_rate": 43.5,
     "avg_r": -0.11,
     "avg_pct": -0.134,
-    "eur": -4733.98,
-    "eur_after_fees": -75465.98,
+    "eur": -4743.08,
+    "eur_after_fees": -75589.08,
     "profit_factor": 0.8,
-    "max_dd_eur": -4791.29,
-    "stops": 9283,
-    "targets": 7548
+    "max_dd_eur": -4800.4,
+    "stops": 9299,
+    "targets": 7563
    },
    "test": {
-    "n": 19718,
-    "t": -15.41,
-    "be_fee": -0.117,
-    "win_rate": 42.4,
-    "avg_r": -0.137,
-    "avg_pct": -0.234,
-    "eur": -4615.64,
-    "eur_after_fees": -44051.64,
-    "profit_factor": 0.73,
-    "max_dd_eur": -4618.0,
-    "stops": 5688,
-    "targets": 4075
+    "n": 20005,
+    "t": -14.87,
+    "be_fee": -0.113,
+    "win_rate": 42.6,
+    "avg_r": -0.134,
+    "avg_pct": -0.226,
+    "eur": -4511.82,
+    "eur_after_fees": -44521.82,
+    "profit_factor": 0.74,
+    "max_dd_eur": -4514.17,
+    "stops": 5746,
+    "targets": 4167
    },
    "all": {
-    "n": 55084,
-    "t": -22.17,
-    "be_fee": -0.085,
-    "win_rate": 43.1,
-    "avg_r": -0.12,
-    "avg_pct": -0.17,
-    "eur": -9349.62,
-    "eur_after_fees": -119517.62,
+    "n": 55428,
+    "t": -21.75,
+    "be_fee": -0.083,
+    "win_rate": 43.2,
+    "avg_r": -0.119,
+    "avg_pct": -0.167,
+    "eur": -9254.9,
+    "eur_after_fees": -120110.9,
     "profit_factor": 0.77,
-    "max_dd_eur": -9379.65,
-    "stops": 14971,
-    "targets": 11623
+    "max_dd_eur": -9284.93,
+    "stops": 15045,
+    "targets": 11730
    },
    "passed": false,
-   "score": -0.234,
+   "score": -0.226,
    "weeks": {
     "up": 5,
     "n": 21
@@ -2990,49 +2990,276 @@
    "id": "orb-15-low-2R-v0-fv2",
    "label": "Opening-Range-Ausbruch 15 Min · Stopp Tief der Spanne · Ziel 2R · nur bei Volumen über 2× normal",
    "train": {
-    "n": 2494,
-    "t": 0.04,
+    "n": 2496,
+    "t": 0.03,
     "be_fee": 0.001,
     "win_rate": 45.5,
     "avg_r": -0.055,
-    "avg_pct": 0.002,
-    "eur": 5.03,
-    "eur_after_fees": -4982.97,
+    "avg_pct": 0.001,
+    "eur": 3.51,
+    "eur_after_fees": -4988.49,
     "profit_factor": 1.0,
-    "max_dd_eur": -89.1,
+    "max_dd_eur": -90.7,
     "stops": 515,
     "targets": 91
    },
    "test": {
-    "n": 1810,
-    "t": -4.21,
-    "be_fee": -0.138,
-    "win_rate": 40.9,
-    "avg_r": -0.113,
-    "avg_pct": -0.276,
-    "eur": -498.94,
-    "eur_after_fees": -4118.94,
-    "profit_factor": 0.75,
-    "max_dd_eur": -526.2,
-    "stops": 425,
-    "targets": 58
+    "n": 1834,
+    "t": -4.02,
+    "be_fee": -0.13,
+    "win_rate": 41.3,
+    "avg_r": -0.108,
+    "avg_pct": -0.261,
+    "eur": -478.51,
+    "eur_after_fees": -4146.51,
+    "profit_factor": 0.77,
+    "max_dd_eur": -501.09,
+    "stops": 426,
+    "targets": 59
    },
    "all": {
-    "n": 4304,
-    "t": -3.02,
-    "be_fee": -0.057,
-    "win_rate": 43.6,
-    "avg_r": -0.079,
-    "avg_pct": -0.115,
-    "eur": -493.91,
-    "eur_after_fees": -9101.91,
-    "profit_factor": 0.87,
-    "max_dd_eur": -519.48,
-    "stops": 940,
-    "targets": 149
+    "n": 4330,
+    "t": -2.9,
+    "be_fee": -0.055,
+    "win_rate": 43.7,
+    "avg_r": -0.077,
+    "avg_pct": -0.11,
+    "eur": -475.0,
+    "eur_after_fees": -9135.0,
+    "profit_factor": 0.88,
+    "max_dd_eur": -495.98,
+    "stops": 941,
+    "targets": 150
    },
    "passed": false,
-   "score": -0.276,
+   "score": -0.261,
+   "weeks": {
+    "up": 6,
+    "n": 20
+   }
+  },
+  {
+   "strategy": "bounce",
+   "trigger": "rsi30",
+   "stop": "daylow",
+   "target_r": 2.0,
+   "id": "bounce-rsi30-daylow-2R",
+   "label": "Erholung: RSI unter 30 · Stopp Tagestief · Ziel 2R",
+   "train": {
+    "n": 5277,
+    "t": -4.36,
+    "be_fee": -0.047,
+    "win_rate": 39.4,
+    "avg_r": -0.098,
+    "avg_pct": -0.093,
+    "eur": -490.89,
+    "eur_after_fees": -11044.89,
+    "profit_factor": 0.84,
+    "max_dd_eur": -520.15,
+    "stops": 2126,
+    "targets": 647
+   },
+   "test": {
+    "n": 2200,
+    "t": -4.41,
+    "be_fee": -0.137,
+    "win_rate": 34.7,
+    "avg_r": -0.209,
+    "avg_pct": -0.275,
+    "eur": -604.26,
+    "eur_after_fees": -5004.26,
+    "profit_factor": 0.72,
+    "max_dd_eur": -635.33,
+    "stops": 948,
+    "targets": 201
+   },
+   "all": {
+    "n": 7477,
+    "t": -6.17,
+    "be_fee": -0.073,
+    "win_rate": 38.0,
+    "avg_r": -0.131,
+    "avg_pct": -0.146,
+    "eur": -1095.14,
+    "eur_after_fees": -16049.15,
+    "profit_factor": 0.79,
+    "max_dd_eur": -1131.44,
+    "stops": 3074,
+    "targets": 848
+   },
+   "passed": false,
+   "score": -0.275,
+   "weeks": {
+    "up": 5,
+    "n": 18
+   }
+  },
+  {
+   "strategy": "orb",
+   "or_min": 15,
+   "stop": "low",
+   "target_r": 1.5,
+   "rvol": 1.5,
+   "id": "orb-15-low-1.5R-v1.5",
+   "label": "Opening-Range-Ausbruch 15 Min · Stopp Tief der Spanne · Ziel 1,5R · Volumen ≥ 1,5×",
+   "train": {
+    "n": 4588,
+    "t": -1.65,
+    "be_fee": -0.024,
+    "win_rate": 44.5,
+    "avg_r": -0.069,
+    "avg_pct": -0.048,
+    "eur": -222.22,
+    "eur_after_fees": -9398.22,
+    "profit_factor": 0.93,
+    "max_dd_eur": -244.51,
+    "stops": 1009,
+    "targets": 377
+   },
+   "test": {
+    "n": 3276,
+    "t": -6.52,
+    "be_fee": -0.14,
+    "win_rate": 40.4,
+    "avg_r": -0.133,
+    "avg_pct": -0.281,
+    "eur": -919.27,
+    "eur_after_fees": -7471.27,
+    "profit_factor": 0.73,
+    "max_dd_eur": -948.38,
+    "stops": 832,
+    "targets": 242
+   },
+   "all": {
+    "n": 7864,
+    "t": -5.85,
+    "be_fee": -0.073,
+    "win_rate": 42.8,
+    "avg_r": -0.096,
+    "avg_pct": -0.145,
+    "eur": -1141.49,
+    "eur_after_fees": -16869.49,
+    "profit_factor": 0.83,
+    "max_dd_eur": -1172.29,
+    "stops": 1841,
+    "targets": 619
+   },
+   "passed": false,
+   "score": -0.281,
+   "weeks": {
+    "up": 6,
+    "n": 20
+   }
+  },
+  {
+   "strategy": "orb",
+   "or_min": 15,
+   "stop": "low",
+   "target_r": 2.0,
+   "rvol": 1.5,
+   "id": "orb-15-low-2R-v1.5",
+   "label": "Opening-Range-Ausbruch 15 Min · Stopp Tief der Spanne · Ziel 2R · Volumen ≥ 1,5×",
+   "train": {
+    "n": 4588,
+    "t": -1.47,
+    "be_fee": -0.022,
+    "win_rate": 44.3,
+    "avg_r": -0.07,
+    "avg_pct": -0.044,
+    "eur": -203.27,
+    "eur_after_fees": -9379.27,
+    "profit_factor": 0.94,
+    "max_dd_eur": -216.82,
+    "stops": 1016,
+    "targets": 163
+   },
+   "test": {
+    "n": 3276,
+    "t": -6.58,
+    "be_fee": -0.144,
+    "win_rate": 40.0,
+    "avg_r": -0.138,
+    "avg_pct": -0.288,
+    "eur": -942.86,
+    "eur_after_fees": -7494.86,
+    "profit_factor": 0.72,
+    "max_dd_eur": -962.11,
+    "stops": 838,
+    "targets": 99
+   },
+   "all": {
+    "n": 7864,
+    "t": -5.74,
+    "be_fee": -0.073,
+    "win_rate": 42.5,
+    "avg_r": -0.099,
+    "avg_pct": -0.146,
+    "eur": -1146.13,
+    "eur_after_fees": -16874.13,
+    "profit_factor": 0.83,
+    "max_dd_eur": -1167.52,
+    "stops": 1854,
+    "targets": 262
+   },
+   "passed": false,
+   "score": -0.288,
+   "weeks": {
+    "up": 6,
+    "n": 20
+   }
+  },
+  {
+   "strategy": "orb",
+   "or_min": 15,
+   "stop": "low",
+   "target_r": 1.0,
+   "rvol": 1.5,
+   "id": "orb-15-low-1R-v1.5",
+   "label": "Opening-Range-Ausbruch 15 Min · Stopp Tief der Spanne · Ziel 1R · Volumen ≥ 1,5×",
+   "train": {
+    "n": 4588,
+    "t": -2.38,
+    "be_fee": -0.033,
+    "win_rate": 45.9,
+    "avg_r": -0.074,
+    "avg_pct": -0.065,
+    "eur": -299.21,
+    "eur_after_fees": -9475.21,
+    "profit_factor": 0.91,
+    "max_dd_eur": -310.8,
+    "stops": 992,
+    "targets": 867
+   },
+   "test": {
+    "n": 3276,
+    "t": -7.01,
+    "be_fee": -0.144,
+    "win_rate": 41.7,
+    "avg_r": -0.132,
+    "avg_pct": -0.288,
+    "eur": -942.17,
+    "eur_after_fees": -7494.17,
+    "profit_factor": 0.72,
+    "max_dd_eur": -968.44,
+    "stops": 813,
+    "targets": 565
+   },
+   "all": {
+    "n": 7864,
+    "t": -6.74,
+    "be_fee": -0.079,
+    "win_rate": 44.2,
+    "avg_r": -0.099,
+    "avg_pct": -0.158,
+    "eur": -1241.38,
+    "eur_after_fees": -16969.38,
+    "profit_factor": 0.81,
+    "max_dd_eur": -1268.53,
+    "stops": 1805,
+    "targets": 1432
+   },
+   "passed": false,
+   "score": -0.288,
    "weeks": {
     "up": 6,
     "n": 20
@@ -3061,265 +3288,38 @@
     "targets": 12
    },
    "test": {
-    "n": 148,
-    "t": -0.99,
-    "be_fee": -0.143,
-    "win_rate": 43.2,
+    "n": 152,
+    "t": -1.09,
+    "be_fee": -0.153,
+    "win_rate": 43.4,
     "avg_r": -0.09,
-    "avg_pct": -0.287,
-    "eur": -42.41,
-    "eur_after_fees": -338.41,
-    "profit_factor": 0.81,
-    "max_dd_eur": -85.54,
+    "avg_pct": -0.306,
+    "eur": -46.52,
+    "eur_after_fees": -350.52,
+    "profit_factor": 0.8,
+    "max_dd_eur": -87.0,
     "stops": 48,
     "targets": 9
    },
    "all": {
-    "n": 293,
-    "t": -0.61,
-    "be_fee": -0.055,
-    "win_rate": 46.4,
-    "avg_r": -0.017,
-    "avg_pct": -0.11,
-    "eur": -32.28,
-    "eur_after_fees": -618.28,
-    "profit_factor": 0.91,
-    "max_dd_eur": -102.64,
+    "n": 297,
+    "t": -0.69,
+    "be_fee": -0.061,
+    "win_rate": 46.5,
+    "avg_r": -0.018,
+    "avg_pct": -0.123,
+    "eur": -36.38,
+    "eur_after_fees": -630.38,
+    "profit_factor": 0.9,
+    "max_dd_eur": -107.5,
     "stops": 84,
     "targets": 21
    },
    "passed": false,
-   "score": -0.287,
+   "score": -0.306,
    "weeks": {
     "up": 10,
     "n": 20
-   }
-  },
-  {
-   "strategy": "orb",
-   "or_min": 15,
-   "stop": "low",
-   "target_r": 1.5,
-   "rvol": 1.5,
-   "id": "orb-15-low-1.5R-v1.5",
-   "label": "Opening-Range-Ausbruch 15 Min · Stopp Tief der Spanne · Ziel 1,5R · Volumen ≥ 1,5×",
-   "train": {
-    "n": 4580,
-    "t": -1.7,
-    "be_fee": -0.025,
-    "win_rate": 44.5,
-    "avg_r": -0.07,
-    "avg_pct": -0.05,
-    "eur": -228.66,
-    "eur_after_fees": -9388.66,
-    "profit_factor": 0.93,
-    "max_dd_eur": -251.66,
-    "stops": 1008,
-    "targets": 375
-   },
-   "test": {
-    "n": 3234,
-    "t": -6.71,
-    "be_fee": -0.146,
-    "win_rate": 40.2,
-    "avg_r": -0.137,
-    "avg_pct": -0.291,
-    "eur": -942.61,
-    "eur_after_fees": -7410.61,
-    "profit_factor": 0.72,
-    "max_dd_eur": -971.72,
-    "stops": 829,
-    "targets": 236
-   },
-   "all": {
-    "n": 7814,
-    "t": -6.02,
-    "be_fee": -0.075,
-    "win_rate": 42.7,
-    "avg_r": -0.098,
-    "avg_pct": -0.15,
-    "eur": -1171.27,
-    "eur_after_fees": -16799.27,
-    "profit_factor": 0.82,
-    "max_dd_eur": -1202.07,
-    "stops": 1837,
-    "targets": 611
-   },
-   "passed": false,
-   "score": -0.291,
-   "weeks": {
-    "up": 6,
-    "n": 20
-   }
-  },
-  {
-   "strategy": "orb",
-   "or_min": 15,
-   "stop": "low",
-   "target_r": 2.0,
-   "rvol": 1.5,
-   "id": "orb-15-low-2R-v1.5",
-   "label": "Opening-Range-Ausbruch 15 Min · Stopp Tief der Spanne · Ziel 2R · Volumen ≥ 1,5×",
-   "train": {
-    "n": 4580,
-    "t": -1.52,
-    "be_fee": -0.023,
-    "win_rate": 44.3,
-    "avg_r": -0.071,
-    "avg_pct": -0.046,
-    "eur": -210.5,
-    "eur_after_fees": -9370.5,
-    "profit_factor": 0.94,
-    "max_dd_eur": -224.76,
-    "stops": 1015,
-    "targets": 162
-   },
-   "test": {
-    "n": 3234,
-    "t": -6.74,
-    "be_fee": -0.149,
-    "win_rate": 39.9,
-    "avg_r": -0.142,
-    "avg_pct": -0.298,
-    "eur": -962.53,
-    "eur_after_fees": -7430.53,
-    "profit_factor": 0.71,
-    "max_dd_eur": -981.78,
-    "stops": 834,
-    "targets": 97
-   },
-   "all": {
-    "n": 7814,
-    "t": -5.89,
-    "be_fee": -0.075,
-    "win_rate": 42.4,
-    "avg_r": -0.1,
-    "avg_pct": -0.15,
-    "eur": -1173.03,
-    "eur_after_fees": -16801.03,
-    "profit_factor": 0.83,
-    "max_dd_eur": -1194.42,
-    "stops": 1849,
-    "targets": 259
-   },
-   "passed": false,
-   "score": -0.298,
-   "weeks": {
-    "up": 6,
-    "n": 20
-   }
-  },
-  {
-   "strategy": "orb",
-   "or_min": 15,
-   "stop": "low",
-   "target_r": 1.0,
-   "rvol": 1.5,
-   "id": "orb-15-low-1R-v1.5",
-   "label": "Opening-Range-Ausbruch 15 Min · Stopp Tief der Spanne · Ziel 1R · Volumen ≥ 1,5×",
-   "train": {
-    "n": 4580,
-    "t": -2.42,
-    "be_fee": -0.033,
-    "win_rate": 45.9,
-    "avg_r": -0.075,
-    "avg_pct": -0.066,
-    "eur": -304.13,
-    "eur_after_fees": -9464.14,
-    "profit_factor": 0.91,
-    "max_dd_eur": -315.72,
-    "stops": 991,
-    "targets": 864
-   },
-   "test": {
-    "n": 3234,
-    "t": -7.23,
-    "be_fee": -0.15,
-    "win_rate": 41.5,
-    "avg_r": -0.137,
-    "avg_pct": -0.299,
-    "eur": -967.51,
-    "eur_after_fees": -7435.51,
-    "profit_factor": 0.71,
-    "max_dd_eur": -994.16,
-    "stops": 810,
-    "targets": 552
-   },
-   "all": {
-    "n": 7814,
-    "t": -6.92,
-    "be_fee": -0.081,
-    "win_rate": 44.1,
-    "avg_r": -0.1,
-    "avg_pct": -0.163,
-    "eur": -1271.64,
-    "eur_after_fees": -16899.64,
-    "profit_factor": 0.81,
-    "max_dd_eur": -1298.79,
-    "stops": 1801,
-    "targets": 1416
-   },
-   "passed": false,
-   "score": -0.299,
-   "weeks": {
-    "up": 6,
-    "n": 20
-   }
-  },
-  {
-   "strategy": "bounce",
-   "trigger": "rsi30",
-   "stop": "daylow",
-   "target_r": 2.0,
-   "id": "bounce-rsi30-daylow-2R",
-   "label": "Erholung: RSI unter 30 · Stopp Tagestief · Ziel 2R",
-   "train": {
-    "n": 5268,
-    "t": -4.99,
-    "be_fee": -0.052,
-    "win_rate": 39.4,
-    "avg_r": -0.1,
-    "avg_pct": -0.103,
-    "eur": -543.66,
-    "eur_after_fees": -11079.66,
-    "profit_factor": 0.83,
-    "max_dd_eur": -572.92,
-    "stops": 2126,
-    "targets": 643
-   },
-   "test": {
-    "n": 2043,
-    "t": -5.57,
-    "be_fee": -0.173,
-    "win_rate": 32.6,
-    "avg_r": -0.263,
-    "avg_pct": -0.346,
-    "eur": -706.43,
-    "eur_after_fees": -4792.43,
-    "profit_factor": 0.66,
-    "max_dd_eur": -735.76,
-    "stops": 907,
-    "targets": 155
-   },
-   "all": {
-    "n": 7311,
-    "t": -7.47,
-    "be_fee": -0.085,
-    "win_rate": 37.5,
-    "avg_r": -0.145,
-    "avg_pct": -0.171,
-    "eur": -1250.08,
-    "eur_after_fees": -15872.08,
-    "profit_factor": 0.76,
-    "max_dd_eur": -1284.63,
-    "stops": 3033,
-    "targets": 798
-   },
-   "passed": false,
-   "score": -0.346,
-   "weeks": {
-    "up": 5,
-    "n": 18
    }
   },
   {
@@ -3330,49 +3330,49 @@
    "id": "bounce-rsi30-daylow-1R",
    "label": "Erholung: RSI unter 30 · Stopp Tagestief · Ziel 1R",
    "train": {
-    "n": 5268,
-    "t": -6.65,
-    "be_fee": -0.059,
-    "win_rate": 45.1,
-    "avg_r": -0.11,
-    "avg_pct": -0.118,
-    "eur": -620.39,
-    "eur_after_fees": -11156.39,
-    "profit_factor": 0.79,
-    "max_dd_eur": -638.71,
+    "n": 5277,
+    "t": -6.01,
+    "be_fee": -0.054,
+    "win_rate": 45.2,
+    "avg_r": -0.108,
+    "avg_pct": -0.109,
+    "eur": -573.02,
+    "eur_after_fees": -11127.02,
+    "profit_factor": 0.81,
+    "max_dd_eur": -591.35,
     "stops": 1969,
-    "targets": 1784
+    "targets": 1791
    },
    "test": {
-    "n": 2043,
-    "t": -6.97,
-    "be_fee": -0.176,
-    "win_rate": 37.6,
-    "avg_r": -0.235,
-    "avg_pct": -0.351,
-    "eur": -717.15,
-    "eur_after_fees": -4803.15,
-    "profit_factor": 0.64,
-    "max_dd_eur": -721.12,
-    "stops": 854,
-    "targets": 509
+    "n": 2200,
+    "t": -6.27,
+    "be_fee": -0.154,
+    "win_rate": 39.5,
+    "avg_r": -0.201,
+    "avg_pct": -0.307,
+    "eur": -675.93,
+    "eur_after_fees": -5075.93,
+    "profit_factor": 0.67,
+    "max_dd_eur": -679.94,
+    "stops": 896,
+    "targets": 595
    },
    "all": {
-    "n": 7311,
-    "t": -9.61,
-    "be_fee": -0.091,
-    "win_rate": 43.0,
-    "avg_r": -0.145,
-    "avg_pct": -0.183,
-    "eur": -1337.53,
-    "eur_after_fees": -15959.53,
-    "profit_factor": 0.73,
-    "max_dd_eur": -1354.42,
-    "stops": 2823,
-    "targets": 2293
+    "n": 7477,
+    "t": -8.66,
+    "be_fee": -0.084,
+    "win_rate": 43.5,
+    "avg_r": -0.136,
+    "avg_pct": -0.167,
+    "eur": -1248.96,
+    "eur_after_fees": -16202.96,
+    "profit_factor": 0.75,
+    "max_dd_eur": -1265.88,
+    "stops": 2865,
+    "targets": 2386
    },
    "passed": false,
-   "score": -0.351,
+   "score": -0.307,
    "weeks": {
     "up": 5,
     "n": 18
@@ -3386,218 +3386,49 @@
    "id": "bounce-rsi30-pct1.5-1R",
    "label": "Erholung: RSI unter 30 · Stopp 1,5 % darunter · Ziel 1R",
    "train": {
-    "n": 5268,
-    "t": -6.67,
-    "be_fee": -0.054,
+    "n": 5277,
+    "t": -6.71,
+    "be_fee": -0.055,
     "win_rate": 45.8,
-    "avg_r": -0.07,
-    "avg_pct": -0.109,
-    "eur": -572.68,
-    "eur_after_fees": -11108.68,
-    "profit_factor": 0.81,
-    "max_dd_eur": -590.78,
-    "stops": 1263,
-    "targets": 1170
-   },
-   "test": {
-    "n": 2043,
-    "t": -12.11,
-    "be_fee": -0.183,
-    "win_rate": 38.1,
-    "avg_r": -0.237,
-    "avg_pct": -0.366,
-    "eur": -748.62,
-    "eur_after_fees": -4834.62,
-    "profit_factor": 0.56,
-    "max_dd_eur": -750.97,
-    "stops": 888,
-    "targets": 546
-   },
-   "all": {
-    "n": 7311,
-    "t": -12.44,
-    "be_fee": -0.09,
-    "win_rate": 43.7,
-    "avg_r": -0.117,
-    "avg_pct": -0.181,
-    "eur": -1321.3,
-    "eur_after_fees": -15943.3,
-    "profit_factor": 0.72,
-    "max_dd_eur": -1336.8,
-    "stops": 2151,
-    "targets": 1716
-   },
-   "passed": false,
-   "score": -0.366,
-   "weeks": {
-    "up": 5,
-    "n": 18
-   }
-  },
-  {
-   "strategy": "sip",
-   "top": 20,
-   "atr_stop": 0.1,
-   "target_r": 0.0,
-   "id": "sip-top20-atr0.1-eod",
-   "label": "Stocks in Play (Studie): Top 20 nach Startvolumen · Stopp 10 % ATR · bis Schluss",
-   "train": {
-    "n": 745,
-    "t": 0.08,
-    "be_fee": 0.003,
-    "win_rate": 12.8,
-    "avg_r": -0.094,
-    "avg_pct": 0.006,
-    "eur": 4.74,
-    "eur_after_fees": -1485.26,
-    "profit_factor": 1.01,
-    "max_dd_eur": -50.76,
-    "stops": 650,
-    "targets": 0
-   },
-   "test": {
-    "n": 460,
-    "t": -5.19,
-    "be_fee": -0.183,
-    "win_rate": 12.0,
-    "avg_r": -0.888,
-    "avg_pct": -0.367,
-    "eur": -168.66,
-    "eur_after_fees": -1088.66,
-    "profit_factor": 0.45,
-    "max_dd_eur": -169.13,
-    "stops": 403,
-    "targets": 0
-   },
-   "all": {
-    "n": 1205,
-    "t": -2.33,
-    "be_fee": -0.068,
-    "win_rate": 12.4,
-    "avg_r": -0.397,
-    "avg_pct": -0.136,
-    "eur": -163.93,
-    "eur_after_fees": -2573.93,
-    "profit_factor": 0.75,
-    "max_dd_eur": -164.39,
-    "stops": 1053,
-    "targets": 0
-   },
-   "passed": false,
-   "score": -0.367,
-   "weeks": {
-    "up": 5,
-    "n": 18
-   }
-  },
-  {
-   "strategy": "sip",
-   "top": 20,
-   "atr_stop": 0.2,
-   "target_r": 0.0,
-   "id": "sip-top20-atr0.2-eod",
-   "label": "Stocks in Play (Studie): Top 20 nach Startvolumen · Stopp 20 % ATR · bis Schluss",
-   "train": {
-    "n": 747,
-    "t": 0.2,
-    "be_fee": 0.01,
-    "win_rate": 20.6,
     "avg_r": -0.071,
-    "avg_pct": 0.019,
-    "eur": 14.26,
-    "eur_after_fees": -1479.74,
-    "profit_factor": 1.03,
-    "max_dd_eur": -46.48,
-    "stops": 579,
-    "targets": 0
+    "avg_pct": -0.109,
+    "eur": -576.84,
+    "eur_after_fees": -11130.84,
+    "profit_factor": 0.81,
+    "max_dd_eur": -594.94,
+    "stops": 1268,
+    "targets": 1172
    },
    "test": {
-    "n": 460,
-    "t": -4.1,
-    "be_fee": -0.184,
-    "win_rate": 20.7,
-    "avg_r": -0.425,
-    "avg_pct": -0.368,
-    "eur": -169.4,
-    "eur_after_fees": -1089.4,
-    "profit_factor": 0.59,
-    "max_dd_eur": -176.48,
-    "stops": 354,
-    "targets": 0
+    "n": 2200,
+    "t": -11.09,
+    "be_fee": -0.162,
+    "win_rate": 40.2,
+    "avg_r": -0.21,
+    "avg_pct": -0.325,
+    "eur": -714.66,
+    "eur_after_fees": -5114.66,
+    "profit_factor": 0.6,
+    "max_dd_eur": -718.16,
+    "stops": 918,
+    "targets": 592
    },
    "all": {
-    "n": 1207,
-    "t": -1.86,
-    "be_fee": -0.064,
-    "win_rate": 20.6,
-    "avg_r": -0.206,
-    "avg_pct": -0.129,
-    "eur": -155.14,
-    "eur_after_fees": -2569.14,
-    "profit_factor": 0.82,
-    "max_dd_eur": -161.13,
-    "stops": 933,
-    "targets": 0
+    "n": 7477,
+    "t": -11.99,
+    "be_fee": -0.086,
+    "win_rate": 44.2,
+    "avg_r": -0.112,
+    "avg_pct": -0.173,
+    "eur": -1291.5,
+    "eur_after_fees": -16245.5,
+    "profit_factor": 0.73,
+    "max_dd_eur": -1307.42,
+    "stops": 2186,
+    "targets": 1764
    },
    "passed": false,
-   "score": -0.368,
-   "weeks": {
-    "up": 6,
-    "n": 18
-   }
-  },
-  {
-   "strategy": "sip",
-   "top": 20,
-   "atr_stop": 0.1,
-   "target_r": 0.0,
-   "filt": "v2",
-   "id": "sip-top20-atr0.1-eod-fv2",
-   "label": "Stocks in Play (Studie): Top 20 nach Startvolumen · Stopp 10 % ATR · bis Schluss · nur bei Volumen über 2× normal",
-   "train": {
-    "n": 691,
-    "t": 0.07,
-    "be_fee": 0.003,
-    "win_rate": 12.9,
-    "avg_r": -0.059,
-    "avg_pct": 0.006,
-    "eur": 4.48,
-    "eur_after_fees": -1377.52,
-    "profit_factor": 1.01,
-    "max_dd_eur": -58.63,
-    "stops": 602,
-    "targets": 0
-   },
-   "test": {
-    "n": 428,
-    "t": -4.93,
-    "be_fee": -0.186,
-    "win_rate": 11.9,
-    "avg_r": -0.901,
-    "avg_pct": -0.373,
-    "eur": -159.43,
-    "eur_after_fees": -1015.43,
-    "profit_factor": 0.46,
-    "max_dd_eur": -159.9,
-    "stops": 375,
-    "targets": 0
-   },
-   "all": {
-    "n": 1119,
-    "t": -2.26,
-    "be_fee": -0.069,
-    "win_rate": 12.5,
-    "avg_r": -0.381,
-    "avg_pct": -0.138,
-    "eur": -154.95,
-    "eur_after_fees": -2392.95,
-    "profit_factor": 0.75,
-    "max_dd_eur": -155.42,
-    "stops": 977,
-    "targets": 0
-   },
-   "passed": false,
-   "score": -0.373,
+   "score": -0.325,
    "weeks": {
     "up": 5,
     "n": 18
@@ -3613,51 +3444,276 @@
    "label": "Ausbruch 30 Min · nur Top 20 nach Volumen · Stopp Tief der Spanne · Ziel 1,5R",
    "train": {
     "n": 356,
-    "t": -1.27,
-    "be_fee": -0.093,
-    "win_rate": 44.4,
-    "avg_r": -0.096,
-    "avg_pct": -0.186,
-    "eur": -66.26,
-    "eur_after_fees": -778.26,
-    "profit_factor": 0.81,
-    "max_dd_eur": -79.53,
-    "stops": 46,
+    "t": -1.22,
+    "be_fee": -0.089,
+    "win_rate": 44.7,
+    "avg_r": -0.092,
+    "avg_pct": -0.179,
+    "eur": -63.68,
+    "eur_after_fees": -775.68,
+    "profit_factor": 0.82,
+    "max_dd_eur": -78.39,
+    "stops": 45,
     "targets": 11
    },
    "test": {
-    "n": 208,
-    "t": -1.61,
-    "be_fee": -0.205,
-    "win_rate": 40.4,
-    "avg_r": -0.059,
-    "avg_pct": -0.41,
-    "eur": -85.32,
-    "eur_after_fees": -501.32,
-    "profit_factor": 0.71,
-    "max_dd_eur": -112.89,
-    "stops": 18,
-    "targets": 6
+    "n": 214,
+    "t": -1.38,
+    "be_fee": -0.171,
+    "win_rate": 41.6,
+    "avg_r": -0.038,
+    "avg_pct": -0.342,
+    "eur": -73.23,
+    "eur_after_fees": -501.23,
+    "profit_factor": 0.75,
+    "max_dd_eur": -105.4,
+    "stops": 17,
+    "targets": 8
    },
    "all": {
-    "n": 564,
-    "t": -2.04,
-    "be_fee": -0.134,
-    "win_rate": 42.9,
-    "avg_r": -0.082,
-    "avg_pct": -0.269,
-    "eur": -151.58,
-    "eur_after_fees": -1279.58,
-    "profit_factor": 0.77,
-    "max_dd_eur": -168.11,
-    "stops": 64,
-    "targets": 17
+    "n": 570,
+    "t": -1.84,
+    "be_fee": -0.12,
+    "win_rate": 43.5,
+    "avg_r": -0.072,
+    "avg_pct": -0.24,
+    "eur": -136.91,
+    "eur_after_fees": -1276.91,
+    "profit_factor": 0.79,
+    "max_dd_eur": -153.16,
+    "stops": 62,
+    "targets": 19
    },
    "passed": false,
-   "score": -0.41,
+   "score": -0.342,
+   "weeks": {
+    "up": 7,
+    "n": 20
+   }
+  },
+  {
+   "strategy": "sip",
+   "top": 20,
+   "atr_stop": 0.2,
+   "target_r": 0.0,
+   "id": "sip-top20-atr0.2-eod",
+   "label": "Stocks in Play (Studie): Top 20 nach Startvolumen · Stopp 20 % ATR · bis Schluss",
+   "train": {
+    "n": 747,
+    "t": 0.19,
+    "be_fee": 0.009,
+    "win_rate": 20.6,
+    "avg_r": -0.071,
+    "avg_pct": 0.018,
+    "eur": 13.34,
+    "eur_after_fees": -1480.66,
+    "profit_factor": 1.03,
+    "max_dd_eur": -48.0,
+    "stops": 579,
+    "targets": 0
+   },
+   "test": {
+    "n": 471,
+    "t": -3.85,
+    "be_fee": -0.176,
+    "win_rate": 21.0,
+    "avg_r": -0.421,
+    "avg_pct": -0.353,
+    "eur": -166.17,
+    "eur_after_fees": -1108.17,
+    "profit_factor": 0.6,
+    "max_dd_eur": -173.25,
+    "stops": 361,
+    "targets": 0
+   },
+   "all": {
+    "n": 1218,
+    "t": -1.81,
+    "be_fee": -0.063,
+    "win_rate": 20.8,
+    "avg_r": -0.207,
+    "avg_pct": -0.125,
+    "eur": -152.83,
+    "eur_after_fees": -2588.83,
+    "profit_factor": 0.83,
+    "max_dd_eur": -156.89,
+    "stops": 940,
+    "targets": 0
+   },
+   "passed": false,
+   "score": -0.353,
    "weeks": {
     "up": 6,
-    "n": 20
+    "n": 18
+   }
+  },
+  {
+   "strategy": "sip",
+   "top": 20,
+   "atr_stop": 0.1,
+   "target_r": 0.0,
+   "id": "sip-top20-atr0.1-eod",
+   "label": "Stocks in Play (Studie): Top 20 nach Startvolumen · Stopp 10 % ATR · bis Schluss",
+   "train": {
+    "n": 745,
+    "t": 0.07,
+    "be_fee": 0.003,
+    "win_rate": 12.8,
+    "avg_r": -0.093,
+    "avg_pct": 0.006,
+    "eur": 4.28,
+    "eur_after_fees": -1485.72,
+    "profit_factor": 1.01,
+    "max_dd_eur": -51.55,
+    "stops": 650,
+    "targets": 0
+   },
+   "test": {
+    "n": 471,
+    "t": -4.86,
+    "be_fee": -0.178,
+    "win_rate": 11.9,
+    "avg_r": -0.893,
+    "avg_pct": -0.357,
+    "eur": -167.97,
+    "eur_after_fees": -1109.97,
+    "profit_factor": 0.47,
+    "max_dd_eur": -168.43,
+    "stops": 413,
+    "targets": 0
+   },
+   "all": {
+    "n": 1216,
+    "t": -2.3,
+    "be_fee": -0.067,
+    "win_rate": 12.4,
+    "avg_r": -0.403,
+    "avg_pct": -0.135,
+    "eur": -163.69,
+    "eur_after_fees": -2595.69,
+    "profit_factor": 0.75,
+    "max_dd_eur": -164.15,
+    "stops": 1063,
+    "targets": 0
+   },
+   "passed": false,
+   "score": -0.357,
+   "weeks": {
+    "up": 5,
+    "n": 18
+   }
+  },
+  {
+   "strategy": "sip",
+   "top": 20,
+   "atr_stop": 0.1,
+   "target_r": 0.0,
+   "filt": "v2",
+   "id": "sip-top20-atr0.1-eod-fv2",
+   "label": "Stocks in Play (Studie): Top 20 nach Startvolumen · Stopp 10 % ATR · bis Schluss · nur bei Volumen über 2× normal",
+   "train": {
+    "n": 693,
+    "t": 0.06,
+    "be_fee": 0.002,
+    "win_rate": 12.8,
+    "avg_r": -0.063,
+    "avg_pct": 0.005,
+    "eur": 3.37,
+    "eur_after_fees": -1382.63,
+    "profit_factor": 1.01,
+    "max_dd_eur": -59.74,
+    "stops": 604,
+    "targets": 0
+   },
+   "test": {
+    "n": 438,
+    "t": -4.6,
+    "be_fee": -0.181,
+    "win_rate": 11.9,
+    "avg_r": -0.904,
+    "avg_pct": -0.361,
+    "eur": -158.28,
+    "eur_after_fees": -1034.28,
+    "profit_factor": 0.48,
+    "max_dd_eur": -158.75,
+    "stops": 384,
+    "targets": 0
+   },
+   "all": {
+    "n": 1131,
+    "t": -2.22,
+    "be_fee": -0.068,
+    "win_rate": 12.5,
+    "avg_r": -0.389,
+    "avg_pct": -0.137,
+    "eur": -154.91,
+    "eur_after_fees": -2416.91,
+    "profit_factor": 0.75,
+    "max_dd_eur": -155.37,
+    "stops": 988,
+    "targets": 0
+   },
+   "passed": false,
+   "score": -0.361,
+   "weeks": {
+    "up": 5,
+    "n": 18
+   }
+  },
+  {
+   "strategy": "bounce",
+   "trigger": "rsi30",
+   "stop": "pct1.5",
+   "target_r": 2.0,
+   "id": "bounce-rsi30-pct1.5-2R",
+   "label": "Erholung: RSI unter 30 · Stopp 1,5 % darunter · Ziel 2R",
+   "train": {
+    "n": 5277,
+    "t": -5.19,
+    "be_fee": -0.048,
+    "win_rate": 42.7,
+    "avg_r": -0.063,
+    "avg_pct": -0.097,
+    "eur": -511.79,
+    "eur_after_fees": -11065.79,
+    "profit_factor": 0.84,
+    "max_dd_eur": -541.61,
+    "stops": 1326,
+    "targets": 354
+   },
+   "test": {
+    "n": 2200,
+    "t": -11.48,
+    "be_fee": -0.19,
+    "win_rate": 34.4,
+    "avg_r": -0.245,
+    "avg_pct": -0.38,
+    "eur": -835.82,
+    "eur_after_fees": -5235.82,
+    "profit_factor": 0.57,
+    "max_dd_eur": -837.49,
+    "stops": 999,
+    "targets": 188
+   },
+   "all": {
+    "n": 7477,
+    "t": -10.95,
+    "be_fee": -0.09,
+    "win_rate": 40.3,
+    "avg_r": -0.116,
+    "avg_pct": -0.18,
+    "eur": -1347.61,
+    "eur_after_fees": -16301.61,
+    "profit_factor": 0.73,
+    "max_dd_eur": -1363.9,
+    "stops": 2325,
+    "targets": 542
+   },
+   "passed": false,
+   "score": -0.38,
+   "weeks": {
+    "up": 4,
+    "n": 18
    }
   },
   {
@@ -3670,107 +3726,108 @@
    "id": "orb-30-low-2R-v0-fv4",
    "label": "Opening-Range-Ausbruch 30 Min · Stopp Tief der Spanne · Ziel 2R · nur bei Volumen über 4× normal",
    "train": {
-    "n": 345,
-    "t": 0.07,
-    "be_fee": 0.005,
-    "win_rate": 48.4,
-    "avg_r": -0.056,
-    "avg_pct": 0.01,
-    "eur": 3.58,
-    "eur_after_fees": -686.42,
-    "profit_factor": 1.01,
+    "n": 344,
+    "t": 0.09,
+    "be_fee": 0.007,
+    "win_rate": 48.5,
+    "avg_r": -0.053,
+    "avg_pct": 0.015,
+    "eur": 5.03,
+    "eur_after_fees": -682.97,
+    "profit_factor": 1.02,
     "max_dd_eur": -42.54,
-    "stops": 42,
+    "stops": 41,
     "targets": 4
    },
    "test": {
-    "n": 282,
-    "t": -1.93,
-    "be_fee": -0.21,
-    "win_rate": 41.1,
-    "avg_r": -0.084,
-    "avg_pct": -0.421,
-    "eur": -118.67,
-    "eur_after_fees": -682.67,
-    "profit_factor": 0.71,
-    "max_dd_eur": -154.78,
-    "stops": 29,
-    "targets": 2
+    "n": 289,
+    "t": -1.78,
+    "be_fee": -0.191,
+    "win_rate": 42.2,
+    "avg_r": -0.075,
+    "avg_pct": -0.382,
+    "eur": -110.26,
+    "eur_after_fees": -688.26,
+    "profit_factor": 0.74,
+    "max_dd_eur": -146.36,
+    "stops": 30,
+    "targets": 3
    },
    "all": {
-    "n": 627,
-    "t": -1.41,
-    "be_fee": -0.092,
-    "win_rate": 45.1,
-    "avg_r": -0.069,
-    "avg_pct": -0.184,
-    "eur": -115.09,
-    "eur_after_fees": -1369.09,
-    "profit_factor": 0.84,
-    "max_dd_eur": -171.38,
+    "n": 633,
+    "t": -1.29,
+    "be_fee": -0.083,
+    "win_rate": 45.7,
+    "avg_r": -0.063,
+    "avg_pct": -0.166,
+    "eur": -105.23,
+    "eur_after_fees": -1371.23,
+    "profit_factor": 0.85,
+    "max_dd_eur": -161.51,
     "stops": 71,
-    "targets": 6
+    "targets": 7
    },
    "passed": false,
-   "score": -0.421,
+   "score": -0.382,
    "weeks": {
-    "up": 8,
+    "up": 9,
     "n": 20
    }
   },
   {
-   "strategy": "bounce",
-   "trigger": "rsi30",
-   "stop": "pct1.5",
-   "target_r": 2.0,
-   "id": "bounce-rsi30-pct1.5-2R",
-   "label": "Erholung: RSI unter 30 · Stopp 1,5 % darunter · Ziel 2R",
+   "strategy": "sip",
+   "top": 20,
+   "atr_stop": 0.1,
+   "target_r": 0.0,
+   "filt": "frueh",
+   "id": "sip-top20-atr0.1-eod-ffrueh",
+   "label": "Stocks in Play (Studie): Top 20 nach Startvolumen · Stopp 10 % ATR · bis Schluss · nur bis 12 Uhr ET und Stopp mindestens 0,5 % entfernt",
    "train": {
-    "n": 5268,
-    "t": -5.19,
-    "be_fee": -0.048,
-    "win_rate": 42.7,
-    "avg_r": -0.063,
-    "avg_pct": -0.097,
-    "eur": -510.7,
-    "eur_after_fees": -11046.7,
-    "profit_factor": 0.84,
-    "max_dd_eur": -540.52,
-    "stops": 1321,
-    "targets": 352
+    "n": 117,
+    "t": 0.4,
+    "be_fee": 0.05,
+    "win_rate": 17.1,
+    "avg_r": 0.026,
+    "avg_pct": 0.101,
+    "eur": 11.77,
+    "eur_after_fees": -222.24,
+    "profit_factor": 1.12,
+    "max_dd_eur": -27.9,
+    "stops": 97,
+    "targets": 0
    },
    "test": {
-    "n": 2043,
-    "t": -12.45,
-    "be_fee": -0.212,
-    "win_rate": 32.0,
-    "avg_r": -0.274,
-    "avg_pct": -0.425,
-    "eur": -867.67,
-    "eur_after_fees": -4953.67,
-    "profit_factor": 0.53,
-    "max_dd_eur": -868.18,
-    "stops": 964,
-    "targets": 176
+    "n": 145,
+    "t": -1.95,
+    "be_fee": -0.194,
+    "win_rate": 12.4,
+    "avg_r": -0.504,
+    "avg_pct": -0.388,
+    "eur": -56.29,
+    "eur_after_fees": -346.29,
+    "profit_factor": 0.6,
+    "max_dd_eur": -56.29,
+    "stops": 127,
+    "targets": 0
    },
    "all": {
-    "n": 7311,
-    "t": -11.37,
-    "be_fee": -0.094,
-    "win_rate": 39.7,
-    "avg_r": -0.122,
-    "avg_pct": -0.189,
-    "eur": -1378.37,
-    "eur_after_fees": -16000.37,
-    "profit_factor": 0.72,
-    "max_dd_eur": -1394.23,
-    "stops": 2285,
-    "targets": 528
+    "n": 262,
+    "t": -1.07,
+    "be_fee": -0.085,
+    "win_rate": 14.5,
+    "avg_r": -0.267,
+    "avg_pct": -0.17,
+    "eur": -44.53,
+    "eur_after_fees": -568.53,
+    "profit_factor": 0.81,
+    "max_dd_eur": -52.53,
+    "stops": 224,
+    "targets": 0
    },
    "passed": false,
-   "score": -0.425,
+   "score": -0.388,
    "weeks": {
-    "up": 4,
+    "up": 7,
     "n": 18
    }
   },
@@ -3785,50 +3842,50 @@
    "label": "Ausbruch 30 Min · nur Top 20 nach Volumen · Stopp Tief der Spanne · Ziel 2R · nur bei Volumen über 2× normal",
    "train": {
     "n": 353,
-    "t": -1.07,
-    "be_fee": -0.082,
-    "win_rate": 44.2,
-    "avg_r": -0.093,
-    "avg_pct": -0.165,
-    "eur": -58.09,
-    "eur_after_fees": -764.09,
-    "profit_factor": 0.83,
-    "max_dd_eur": -76.93,
-    "stops": 46,
+    "t": -1.02,
+    "be_fee": -0.079,
+    "win_rate": 44.5,
+    "avg_r": -0.089,
+    "avg_pct": -0.157,
+    "eur": -55.51,
+    "eur_after_fees": -761.51,
+    "profit_factor": 0.84,
+    "max_dd_eur": -75.8,
+    "stops": 45,
     "targets": 6
    },
    "test": {
-    "n": 208,
-    "t": -1.79,
-    "be_fee": -0.223,
-    "win_rate": 40.4,
-    "avg_r": -0.072,
-    "avg_pct": -0.447,
-    "eur": -92.9,
-    "eur_after_fees": -508.9,
-    "profit_factor": 0.69,
-    "max_dd_eur": -116.63,
+    "n": 214,
+    "t": -1.6,
+    "be_fee": -0.196,
+    "win_rate": 41.1,
+    "avg_r": -0.061,
+    "avg_pct": -0.393,
+    "eur": -84.05,
+    "eur_after_fees": -512.05,
+    "profit_factor": 0.72,
+    "max_dd_eur": -112.37,
     "stops": 18,
-    "targets": 1
+    "targets": 2
    },
    "all": {
-    "n": 561,
-    "t": -2.01,
-    "be_fee": -0.135,
-    "win_rate": 42.8,
-    "avg_r": -0.085,
-    "avg_pct": -0.269,
-    "eur": -150.99,
-    "eur_after_fees": -1272.99,
-    "profit_factor": 0.77,
-    "max_dd_eur": -163.34,
-    "stops": 64,
-    "targets": 7
+    "n": 567,
+    "t": -1.85,
+    "be_fee": -0.123,
+    "win_rate": 43.2,
+    "avg_r": -0.078,
+    "avg_pct": -0.246,
+    "eur": -139.55,
+    "eur_after_fees": -1273.55,
+    "profit_factor": 0.78,
+    "max_dd_eur": -151.62,
+    "stops": 63,
+    "targets": 8
    },
    "passed": false,
-   "score": -0.447,
+   "score": -0.393,
    "weeks": {
-    "up": 6,
+    "up": 7,
     "n": 20
    }
   },
@@ -3842,50 +3899,50 @@
    "label": "Ausbruch 30 Min · nur Top 20 nach Volumen · Stopp Tief der Spanne · Ziel 2R",
    "train": {
     "n": 356,
-    "t": -1.11,
-    "be_fee": -0.084,
-    "win_rate": 44.4,
-    "avg_r": -0.092,
-    "avg_pct": -0.169,
-    "eur": -60.04,
-    "eur_after_fees": -772.04,
+    "t": -1.06,
+    "be_fee": -0.081,
+    "win_rate": 44.7,
+    "avg_r": -0.088,
+    "avg_pct": -0.161,
+    "eur": -57.46,
+    "eur_after_fees": -769.46,
     "profit_factor": 0.83,
-    "max_dd_eur": -78.88,
-    "stops": 46,
+    "max_dd_eur": -77.74,
+    "stops": 45,
     "targets": 6
    },
    "test": {
-    "n": 208,
-    "t": -1.79,
-    "be_fee": -0.223,
-    "win_rate": 40.4,
-    "avg_r": -0.072,
-    "avg_pct": -0.447,
-    "eur": -92.9,
-    "eur_after_fees": -508.9,
-    "profit_factor": 0.69,
-    "max_dd_eur": -116.63,
+    "n": 214,
+    "t": -1.6,
+    "be_fee": -0.196,
+    "win_rate": 41.1,
+    "avg_r": -0.061,
+    "avg_pct": -0.393,
+    "eur": -84.05,
+    "eur_after_fees": -512.05,
+    "profit_factor": 0.72,
+    "max_dd_eur": -112.37,
     "stops": 18,
-    "targets": 1
+    "targets": 2
    },
    "all": {
-    "n": 564,
-    "t": -2.03,
-    "be_fee": -0.136,
-    "win_rate": 42.9,
-    "avg_r": -0.085,
-    "avg_pct": -0.271,
-    "eur": -152.94,
-    "eur_after_fees": -1280.94,
-    "profit_factor": 0.76,
-    "max_dd_eur": -165.28,
-    "stops": 64,
-    "targets": 7
+    "n": 570,
+    "t": -1.88,
+    "be_fee": -0.124,
+    "win_rate": 43.3,
+    "avg_r": -0.078,
+    "avg_pct": -0.248,
+    "eur": -141.5,
+    "eur_after_fees": -1281.5,
+    "profit_factor": 0.78,
+    "max_dd_eur": -153.56,
+    "stops": 63,
+    "targets": 8
    },
    "passed": false,
-   "score": -0.447,
+   "score": -0.393,
    "weeks": {
-    "up": 6,
+    "up": 7,
     "n": 20
    }
   },
@@ -3900,108 +3957,51 @@
    "label": "Ausbruch 30 Min · nur Top 20 nach Volumen · Stopp Tief der Spanne · Ziel 2R · nur bis 12 Uhr ET und Stopp mindestens 0,5 % entfernt",
    "train": {
     "n": 351,
-    "t": -1.08,
-    "be_fee": -0.084,
-    "win_rate": 45.0,
-    "avg_r": -0.081,
-    "avg_pct": -0.167,
-    "eur": -58.7,
-    "eur_after_fees": -760.7,
-    "profit_factor": 0.83,
-    "max_dd_eur": -78.08,
-    "stops": 43,
+    "t": -1.03,
+    "be_fee": -0.08,
+    "win_rate": 45.3,
+    "avg_r": -0.077,
+    "avg_pct": -0.16,
+    "eur": -56.12,
+    "eur_after_fees": -758.12,
+    "profit_factor": 0.84,
+    "max_dd_eur": -76.94,
+    "stops": 42,
     "targets": 6
    },
    "test": {
-    "n": 207,
-    "t": -1.78,
-    "be_fee": -0.224,
-    "win_rate": 40.6,
-    "avg_r": -0.066,
-    "avg_pct": -0.448,
-    "eur": -92.69,
-    "eur_after_fees": -506.69,
-    "profit_factor": 0.69,
-    "max_dd_eur": -116.42,
+    "n": 213,
+    "t": -1.6,
+    "be_fee": -0.197,
+    "win_rate": 41.3,
+    "avg_r": -0.055,
+    "avg_pct": -0.394,
+    "eur": -83.84,
+    "eur_after_fees": -509.84,
+    "profit_factor": 0.72,
+    "max_dd_eur": -112.16,
     "stops": 17,
-    "targets": 1
+    "targets": 2
    },
    "all": {
-    "n": 558,
-    "t": -2.01,
-    "be_fee": -0.136,
-    "win_rate": 43.4,
-    "avg_r": -0.075,
-    "avg_pct": -0.271,
-    "eur": -151.39,
-    "eur_after_fees": -1267.39,
-    "profit_factor": 0.77,
-    "max_dd_eur": -163.92,
-    "stops": 60,
-    "targets": 7
-   },
-   "passed": false,
-   "score": -0.448,
-   "weeks": {
-    "up": 6,
-    "n": 20
-   }
-  },
-  {
-   "strategy": "sip",
-   "top": 20,
-   "atr_stop": 0.1,
-   "target_r": 0.0,
-   "filt": "frueh",
-   "id": "sip-top20-atr0.1-eod-ffrueh",
-   "label": "Stocks in Play (Studie): Top 20 nach Startvolumen · Stopp 10 % ATR · bis Schluss · nur bis 12 Uhr ET und Stopp mindestens 0,5 % entfernt",
-   "train": {
-    "n": 116,
-    "t": 0.42,
-    "be_fee": 0.054,
-    "win_rate": 17.2,
-    "avg_r": 0.036,
-    "avg_pct": 0.108,
-    "eur": 12.55,
-    "eur_after_fees": -219.45,
-    "profit_factor": 1.13,
-    "max_dd_eur": -27.12,
-    "stops": 96,
-    "targets": 0
-   },
-   "test": {
-    "n": 138,
-    "t": -2.37,
-    "be_fee": -0.226,
-    "win_rate": 12.3,
-    "avg_r": -0.6,
-    "avg_pct": -0.452,
-    "eur": -62.41,
-    "eur_after_fees": -338.41,
-    "profit_factor": 0.54,
-    "max_dd_eur": -62.41,
-    "stops": 121,
-    "targets": 0
-   },
-   "all": {
-    "n": 254,
-    "t": -1.25,
-    "be_fee": -0.098,
-    "win_rate": 14.6,
-    "avg_r": -0.31,
-    "avg_pct": -0.196,
-    "eur": -49.86,
-    "eur_after_fees": -557.86,
+    "n": 564,
+    "t": -1.86,
+    "be_fee": -0.124,
+    "win_rate": 43.8,
+    "avg_r": -0.068,
+    "avg_pct": -0.248,
+    "eur": -139.95,
+    "eur_after_fees": -1267.95,
     "profit_factor": 0.78,
-    "max_dd_eur": -56.29,
-    "stops": 217,
-    "targets": 0
+    "max_dd_eur": -152.2,
+    "stops": 59,
+    "targets": 8
    },
    "passed": false,
-   "score": -0.452,
+   "score": -0.394,
    "weeks": {
     "up": 7,
-    "n": 18
+    "n": 20
    }
   },
   {
@@ -4013,334 +4013,49 @@
    "id": "sip-top20-atr0.1-eod-fv4",
    "label": "Stocks in Play (Studie): Top 20 nach Startvolumen · Stopp 10 % ATR · bis Schluss · nur bei Volumen über 4× normal",
    "train": {
-    "n": 436,
-    "t": 0.42,
-    "be_fee": 0.027,
+    "n": 437,
+    "t": 0.4,
+    "be_fee": 0.026,
     "win_rate": 12.6,
-    "avg_r": 0.054,
-    "avg_pct": 0.054,
-    "eur": 23.6,
-    "eur_after_fees": -848.4,
-    "profit_factor": 1.11,
-    "max_dd_eur": -46.05,
-    "stops": 381,
+    "avg_r": 0.051,
+    "avg_pct": 0.052,
+    "eur": 22.81,
+    "eur_after_fees": -851.19,
+    "profit_factor": 1.1,
+    "max_dd_eur": -46.83,
+    "stops": 382,
     "targets": 0
    },
    "test": {
-    "n": 318,
-    "t": -5.32,
-    "be_fee": -0.227,
+    "n": 327,
+    "t": -4.77,
+    "be_fee": -0.216,
     "win_rate": 11.3,
-    "avg_r": -1.068,
-    "avg_pct": -0.453,
-    "eur": -144.19,
-    "eur_after_fees": -780.19,
-    "profit_factor": 0.4,
-    "max_dd_eur": -144.66,
-    "stops": 280,
-    "targets": 0
-   },
-   "all": {
-    "n": 754,
-    "t": -1.91,
-    "be_fee": -0.08,
-    "win_rate": 12.1,
-    "avg_r": -0.419,
-    "avg_pct": -0.16,
-    "eur": -120.6,
-    "eur_after_fees": -1628.6,
-    "profit_factor": 0.74,
-    "max_dd_eur": -126.86,
-    "stops": 661,
-    "targets": 0
-   },
-   "passed": false,
-   "score": -0.453,
-   "weeks": {
-    "up": 6,
-    "n": 18
-   }
-  },
-  {
-   "strategy": "bounce",
-   "trigger": "gapdown3",
-   "stop": "daylow",
-   "target_r": 2.0,
-   "filt": "v2",
-   "id": "bounce-gapdown3-daylow-2R-fv2",
-   "label": "Erholung: Lücke nach unten ≥ 3 % · Stopp Tagestief · Ziel 2R · nur bei Volumen über 2× normal",
-   "train": {
-    "n": 357,
-    "t": 3.05,
-    "be_fee": 0.212,
-    "win_rate": 51.3,
-    "avg_r": 0.159,
-    "avg_pct": 0.424,
-    "eur": 151.41,
-    "eur_after_fees": -562.6,
-    "profit_factor": 1.5,
-    "max_dd_eur": -18.52,
-    "stops": 90,
-    "targets": 43
-   },
-   "test": {
-    "n": 360,
-    "t": -2.88,
-    "be_fee": -0.233,
-    "win_rate": 39.4,
-    "avg_r": -0.143,
-    "avg_pct": -0.466,
-    "eur": -167.67,
-    "eur_after_fees": -887.67,
-    "profit_factor": 0.67,
-    "max_dd_eur": -204.71,
-    "stops": 115,
-    "targets": 25
-   },
-   "all": {
-    "n": 717,
-    "t": -0.21,
-    "be_fee": -0.011,
-    "win_rate": 45.3,
-    "avg_r": 0.007,
-    "avg_pct": -0.023,
-    "eur": -16.27,
-    "eur_after_fees": -1450.27,
-    "profit_factor": 0.98,
-    "max_dd_eur": -103.46,
-    "stops": 205,
-    "targets": 68
-   },
-   "passed": false,
-   "score": -0.466,
-   "weeks": {
-    "up": 6,
-    "n": 20
-   }
-  },
-  {
-   "strategy": "sip",
-   "top": 10,
-   "atr_stop": 0.1,
-   "target_r": 0.0,
-   "id": "sip-top10-atr0.1-eod",
-   "label": "Stocks in Play (Studie): Top 10 nach Startvolumen · Stopp 10 % ATR · bis Schluss",
-   "train": {
-    "n": 362,
-    "t": 0.86,
-    "be_fee": 0.066,
-    "win_rate": 13.5,
-    "avg_r": 0.278,
-    "avg_pct": 0.133,
-    "eur": 48.12,
-    "eur_after_fees": -675.88,
-    "profit_factor": 1.27,
-    "max_dd_eur": -20.99,
-    "stops": 313,
-    "targets": 0
-   },
-   "test": {
-    "n": 238,
-    "t": -5.06,
-    "be_fee": -0.238,
-    "win_rate": 10.5,
-    "avg_r": -1.164,
-    "avg_pct": -0.476,
-    "eur": -113.39,
-    "eur_after_fees": -589.39,
-    "profit_factor": 0.35,
-    "max_dd_eur": -114.33,
-    "stops": 211,
-    "targets": 0
-   },
-   "all": {
-    "n": 600,
-    "t": -1.07,
-    "be_fee": -0.054,
-    "win_rate": 12.3,
-    "avg_r": -0.294,
-    "avg_pct": -0.109,
-    "eur": -65.26,
-    "eur_after_fees": -1265.26,
-    "profit_factor": 0.81,
-    "max_dd_eur": -67.68,
-    "stops": 524,
-    "targets": 0
-   },
-   "passed": false,
-   "score": -0.476,
-   "weeks": {
-    "up": 6,
-    "n": 18
-   }
-  },
-  {
-   "strategy": "orb",
-   "or_min": 15,
-   "stop": "low",
-   "target_r": 2.0,
-   "rvol": 0.0,
-   "filt": "v4",
-   "id": "orb-15-low-2R-v0-fv4",
-   "label": "Opening-Range-Ausbruch 15 Min · Stopp Tief der Spanne · Ziel 2R · nur bei Volumen über 4× normal",
-   "train": {
-    "n": 504,
-    "t": 0.63,
-    "be_fee": 0.041,
-    "win_rate": 48.6,
-    "avg_r": -0.044,
-    "avg_pct": 0.082,
-    "eur": 41.42,
-    "eur_after_fees": -966.58,
-    "profit_factor": 1.09,
-    "max_dd_eur": -32.73,
-    "stops": 83,
-    "targets": 13
-   },
-   "test": {
-    "n": 395,
-    "t": -2.76,
-    "be_fee": -0.254,
-    "win_rate": 39.2,
-    "avg_r": -0.133,
-    "avg_pct": -0.508,
-    "eur": -200.59,
-    "eur_after_fees": -990.6,
-    "profit_factor": 0.67,
-    "max_dd_eur": -250.65,
-    "stops": 71,
-    "targets": 7
-   },
-   "all": {
-    "n": 899,
-    "t": -1.62,
-    "be_fee": -0.089,
-    "win_rate": 44.5,
-    "avg_r": -0.083,
-    "avg_pct": -0.177,
-    "eur": -159.17,
-    "eur_after_fees": -1957.17,
-    "profit_factor": 0.85,
-    "max_dd_eur": -241.24,
-    "stops": 154,
-    "targets": 20
-   },
-   "passed": false,
-   "score": -0.508,
-   "weeks": {
-    "up": 8,
-    "n": 20
-   }
-  },
-  {
-   "strategy": "orbrank",
-   "or_min": 30,
-   "stop": "low",
-   "target_r": 2.0,
-   "top": 20,
-   "filt": "v4",
-   "id": "orbrank-top20-2R-fv4",
-   "label": "Ausbruch 30 Min · nur Top 20 nach Volumen · Stopp Tief der Spanne · Ziel 2R · nur bei Volumen über 4× normal",
-   "train": {
-    "n": 237,
-    "t": -0.31,
-    "be_fee": -0.031,
-    "win_rate": 46.0,
-    "avg_r": -0.072,
-    "avg_pct": -0.063,
-    "eur": -14.93,
-    "eur_after_fees": -488.93,
-    "profit_factor": 0.94,
-    "max_dd_eur": -48.37,
-    "stops": 29,
-    "targets": 4
-   },
-   "test": {
-    "n": 178,
-    "t": -1.86,
-    "be_fee": -0.265,
-    "win_rate": 38.8,
-    "avg_r": -0.093,
-    "avg_pct": -0.53,
-    "eur": -94.27,
-    "eur_after_fees": -450.27,
-    "profit_factor": 0.66,
-    "max_dd_eur": -120.35,
-    "stops": 16,
-    "targets": 1
-   },
-   "all": {
-    "n": 415,
-    "t": -1.56,
-    "be_fee": -0.132,
-    "win_rate": 42.9,
-    "avg_r": -0.081,
-    "avg_pct": -0.263,
-    "eur": -109.2,
-    "eur_after_fees": -939.2,
-    "profit_factor": 0.79,
-    "max_dd_eur": -127.29,
-    "stops": 45,
-    "targets": 5
-   },
-   "passed": false,
-   "score": -0.53,
-   "weeks": {
-    "up": 8,
-    "n": 20
-   }
-  },
-  {
-   "strategy": "sip",
-   "top": 10,
-   "atr_stop": 0.2,
-   "target_r": 0.0,
-   "id": "sip-top10-atr0.2-eod",
-   "label": "Stocks in Play (Studie): Top 10 nach Startvolumen · Stopp 20 % ATR · bis Schluss",
-   "train": {
-    "n": 362,
-    "t": 1.25,
-    "be_fee": 0.112,
-    "win_rate": 21.3,
-    "avg_r": 0.174,
-    "avg_pct": 0.224,
-    "eur": 81.21,
-    "eur_after_fees": -642.79,
-    "profit_factor": 1.35,
-    "max_dd_eur": -22.86,
-    "stops": 275,
-    "targets": 0
-   },
-   "test": {
-    "n": 238,
-    "t": -4.86,
-    "be_fee": -0.276,
-    "win_rate": 18.5,
-    "avg_r": -0.611,
-    "avg_pct": -0.552,
-    "eur": -131.41,
-    "eur_after_fees": -607.41,
+    "avg_r": -1.054,
+    "avg_pct": -0.433,
+    "eur": -141.55,
+    "eur_after_fees": -795.55,
     "profit_factor": 0.43,
-    "max_dd_eur": -132.36,
-    "stops": 189,
+    "max_dd_eur": -142.01,
+    "stops": 288,
     "targets": 0
    },
    "all": {
-    "n": 600,
-    "t": -0.71,
-    "be_fee": -0.042,
-    "win_rate": 20.2,
-    "avg_r": -0.137,
-    "avg_pct": -0.084,
-    "eur": -50.2,
-    "eur_after_fees": -1250.2,
-    "profit_factor": 0.89,
-    "max_dd_eur": -67.1,
-    "stops": 464,
+    "n": 764,
+    "t": -1.84,
+    "be_fee": -0.078,
+    "win_rate": 12.0,
+    "avg_r": -0.422,
+    "avg_pct": -0.155,
+    "eur": -118.74,
+    "eur_after_fees": -1646.74,
+    "profit_factor": 0.75,
+    "max_dd_eur": -132.5,
+    "stops": 670,
     "targets": 0
    },
    "passed": false,
-   "score": -0.552,
+   "score": -0.433,
    "weeks": {
     "up": 7,
     "n": 18
@@ -4369,35 +4084,264 @@
     "targets": 7
    },
    "test": {
-    "n": 99,
-    "t": -1.48,
-    "be_fee": -0.309,
-    "win_rate": 36.4,
-    "avg_r": -0.101,
-    "avg_pct": -0.619,
-    "eur": -61.23,
-    "eur_after_fees": -259.23,
-    "profit_factor": 0.63,
-    "max_dd_eur": -86.12,
+    "n": 105,
+    "t": -1.12,
+    "be_fee": -0.224,
+    "win_rate": 41.0,
+    "avg_r": -0.047,
+    "avg_pct": -0.448,
+    "eur": -47.03,
+    "eur_after_fees": -257.03,
+    "profit_factor": 0.71,
+    "max_dd_eur": -79.79,
     "stops": 11,
-    "targets": 3
+    "targets": 5
    },
    "all": {
-    "n": 278,
-    "t": -1.14,
-    "be_fee": -0.123,
-    "win_rate": 42.4,
-    "avg_r": -0.084,
-    "avg_pct": -0.246,
-    "eur": -68.35,
-    "eur_after_fees": -624.35,
-    "profit_factor": 0.81,
-    "max_dd_eur": -81.68,
+    "n": 284,
+    "t": -0.9,
+    "be_fee": -0.095,
+    "win_rate": 44.0,
+    "avg_r": -0.064,
+    "avg_pct": -0.191,
+    "eur": -54.15,
+    "eur_after_fees": -622.15,
+    "profit_factor": 0.85,
+    "max_dd_eur": -69.72,
     "stops": 34,
-    "targets": 10
+    "targets": 12
    },
    "passed": false,
-   "score": -0.619,
+   "score": -0.448,
+   "weeks": {
+    "up": 10,
+    "n": 20
+   }
+  },
+  {
+   "strategy": "sip",
+   "top": 10,
+   "atr_stop": 0.1,
+   "target_r": 0.0,
+   "id": "sip-top10-atr0.1-eod",
+   "label": "Stocks in Play (Studie): Top 10 nach Startvolumen · Stopp 10 % ATR · bis Schluss",
+   "train": {
+    "n": 364,
+    "t": 0.84,
+    "be_fee": 0.065,
+    "win_rate": 13.5,
+    "avg_r": 0.269,
+    "avg_pct": 0.13,
+    "eur": 47.16,
+    "eur_after_fees": -680.85,
+    "profit_factor": 1.27,
+    "max_dd_eur": -21.36,
+    "stops": 315,
+    "targets": 0
+   },
+   "test": {
+    "n": 244,
+    "t": -4.31,
+    "be_fee": -0.224,
+    "win_rate": 10.2,
+    "avg_r": -1.147,
+    "avg_pct": -0.448,
+    "eur": -109.31,
+    "eur_after_fees": -597.31,
+    "profit_factor": 0.39,
+    "max_dd_eur": -110.26,
+    "stops": 217,
+    "targets": 0
+   },
+   "all": {
+    "n": 608,
+    "t": -1.0,
+    "be_fee": -0.051,
+    "win_rate": 12.2,
+    "avg_r": -0.299,
+    "avg_pct": -0.102,
+    "eur": -62.16,
+    "eur_after_fees": -1278.16,
+    "profit_factor": 0.83,
+    "max_dd_eur": -72.56,
+    "stops": 532,
+    "targets": 0
+   },
+   "passed": false,
+   "score": -0.448,
+   "weeks": {
+    "up": 7,
+    "n": 18
+   }
+  },
+  {
+   "strategy": "bounce",
+   "trigger": "gapdown3",
+   "stop": "daylow",
+   "target_r": 2.0,
+   "filt": "v2",
+   "id": "bounce-gapdown3-daylow-2R-fv2",
+   "label": "Erholung: Lücke nach unten ≥ 3 % · Stopp Tagestief · Ziel 2R · nur bei Volumen über 2× normal",
+   "train": {
+    "n": 357,
+    "t": 3.05,
+    "be_fee": 0.212,
+    "win_rate": 51.3,
+    "avg_r": 0.159,
+    "avg_pct": 0.424,
+    "eur": 151.41,
+    "eur_after_fees": -562.6,
+    "profit_factor": 1.5,
+    "max_dd_eur": -18.52,
+    "stops": 90,
+    "targets": 43
+   },
+   "test": {
+    "n": 366,
+    "t": -2.87,
+    "be_fee": -0.23,
+    "win_rate": 39.6,
+    "avg_r": -0.141,
+    "avg_pct": -0.46,
+    "eur": -168.41,
+    "eur_after_fees": -900.41,
+    "profit_factor": 0.68,
+    "max_dd_eur": -202.04,
+    "stops": 115,
+    "targets": 25
+   },
+   "all": {
+    "n": 723,
+    "t": -0.22,
+    "be_fee": -0.012,
+    "win_rate": 45.4,
+    "avg_r": 0.007,
+    "avg_pct": -0.024,
+    "eur": -17.0,
+    "eur_after_fees": -1463.0,
+    "profit_factor": 0.98,
+    "max_dd_eur": -101.71,
+    "stops": 205,
+    "targets": 68
+   },
+   "passed": false,
+   "score": -0.46,
+   "weeks": {
+    "up": 6,
+    "n": 20
+   }
+  },
+  {
+   "strategy": "orb",
+   "or_min": 15,
+   "stop": "low",
+   "target_r": 2.0,
+   "rvol": 0.0,
+   "filt": "v4",
+   "id": "orb-15-low-2R-v0-fv4",
+   "label": "Opening-Range-Ausbruch 15 Min · Stopp Tief der Spanne · Ziel 2R · nur bei Volumen über 4× normal",
+   "train": {
+    "n": 504,
+    "t": 0.63,
+    "be_fee": 0.041,
+    "win_rate": 48.6,
+    "avg_r": -0.042,
+    "avg_pct": 0.082,
+    "eur": 41.09,
+    "eur_after_fees": -966.91,
+    "profit_factor": 1.09,
+    "max_dd_eur": -34.33,
+    "stops": 82,
+    "targets": 13
+   },
+   "test": {
+    "n": 402,
+    "t": -2.55,
+    "be_fee": -0.232,
+    "win_rate": 40.0,
+    "avg_r": -0.121,
+    "avg_pct": -0.465,
+    "eur": -186.87,
+    "eur_after_fees": -990.87,
+    "profit_factor": 0.69,
+    "max_dd_eur": -236.92,
+    "stops": 72,
+    "targets": 8
+   },
+   "all": {
+    "n": 906,
+    "t": -1.48,
+    "be_fee": -0.08,
+    "win_rate": 44.8,
+    "avg_r": -0.077,
+    "avg_pct": -0.161,
+    "eur": -145.78,
+    "eur_after_fees": -1957.78,
+    "profit_factor": 0.86,
+    "max_dd_eur": -227.85,
+    "stops": 154,
+    "targets": 21
+   },
+   "passed": false,
+   "score": -0.465,
+   "weeks": {
+    "up": 9,
+    "n": 20
+   }
+  },
+  {
+   "strategy": "orbrank",
+   "or_min": 30,
+   "stop": "low",
+   "target_r": 2.0,
+   "top": 20,
+   "filt": "v4",
+   "id": "orbrank-top20-2R-fv4",
+   "label": "Ausbruch 30 Min · nur Top 20 nach Volumen · Stopp Tief der Spanne · Ziel 2R · nur bei Volumen über 4× normal",
+   "train": {
+    "n": 236,
+    "t": -0.28,
+    "be_fee": -0.029,
+    "win_rate": 46.2,
+    "avg_r": -0.068,
+    "avg_pct": -0.057,
+    "eur": -13.48,
+    "eur_after_fees": -485.48,
+    "profit_factor": 0.94,
+    "max_dd_eur": -48.37,
+    "stops": 28,
+    "targets": 4
+   },
+   "test": {
+    "n": 183,
+    "t": -1.69,
+    "be_fee": -0.236,
+    "win_rate": 39.9,
+    "avg_r": -0.079,
+    "avg_pct": -0.471,
+    "eur": -86.21,
+    "eur_after_fees": -452.21,
+    "profit_factor": 0.69,
+    "max_dd_eur": -117.65,
+    "stops": 17,
+    "targets": 2
+   },
+   "all": {
+    "n": 419,
+    "t": -1.42,
+    "be_fee": -0.119,
+    "win_rate": 43.4,
+    "avg_r": -0.073,
+    "avg_pct": -0.238,
+    "eur": -99.69,
+    "eur_after_fees": -937.69,
+    "profit_factor": 0.81,
+    "max_dd_eur": -117.5,
+    "stops": 45,
+    "targets": 6
+   },
+   "passed": false,
+   "score": -0.471,
    "weeks": {
     "up": 9,
     "n": 20
@@ -4426,38 +4370,94 @@
     "targets": 3
    },
    "test": {
-    "n": 99,
-    "t": -1.5,
-    "be_fee": -0.313,
-    "win_rate": 36.4,
-    "avg_r": -0.106,
-    "avg_pct": -0.626,
-    "eur": -62.0,
-    "eur_after_fees": -260.0,
-    "profit_factor": 0.63,
-    "max_dd_eur": -88.01,
-    "stops": 11,
-    "targets": 1
+    "n": 105,
+    "t": -1.22,
+    "be_fee": -0.243,
+    "win_rate": 40.0,
+    "avg_r": -0.071,
+    "avg_pct": -0.486,
+    "eur": -51.03,
+    "eur_after_fees": -261.03,
+    "profit_factor": 0.69,
+    "max_dd_eur": -84.92,
+    "stops": 12,
+    "targets": 2
    },
    "all": {
-    "n": 278,
-    "t": -1.06,
-    "be_fee": -0.118,
-    "win_rate": 42.4,
-    "avg_r": -0.086,
-    "avg_pct": -0.235,
-    "eur": -65.44,
-    "eur_after_fees": -621.44,
-    "profit_factor": 0.82,
-    "max_dd_eur": -77.3,
-    "stops": 34,
-    "targets": 4
+    "n": 284,
+    "t": -0.88,
+    "be_fee": -0.096,
+    "win_rate": 43.7,
+    "avg_r": -0.074,
+    "avg_pct": -0.192,
+    "eur": -54.47,
+    "eur_after_fees": -622.47,
+    "profit_factor": 0.85,
+    "max_dd_eur": -68.57,
+    "stops": 35,
+    "targets": 5
    },
    "passed": false,
-   "score": -0.626,
+   "score": -0.486,
    "weeks": {
     "up": 9,
     "n": 20
+   }
+  },
+  {
+   "strategy": "sip",
+   "top": 10,
+   "atr_stop": 0.2,
+   "target_r": 0.0,
+   "id": "sip-top10-atr0.2-eod",
+   "label": "Stocks in Play (Studie): Top 10 nach Startvolumen · Stopp 20 % ATR · bis Schluss",
+   "train": {
+    "n": 364,
+    "t": 1.24,
+    "be_fee": 0.11,
+    "win_rate": 21.4,
+    "avg_r": 0.172,
+    "avg_pct": 0.221,
+    "eur": 80.3,
+    "eur_after_fees": -647.7,
+    "profit_factor": 1.34,
+    "max_dd_eur": -22.39,
+    "stops": 276,
+    "targets": 0
+   },
+   "test": {
+    "n": 244,
+    "t": -4.19,
+    "be_fee": -0.256,
+    "win_rate": 18.9,
+    "avg_r": -0.593,
+    "avg_pct": -0.512,
+    "eur": -124.91,
+    "eur_after_fees": -612.91,
+    "profit_factor": 0.47,
+    "max_dd_eur": -125.86,
+    "stops": 193,
+    "targets": 0
+   },
+   "all": {
+    "n": 608,
+    "t": -0.62,
+    "be_fee": -0.037,
+    "win_rate": 20.4,
+    "avg_r": -0.135,
+    "avg_pct": -0.073,
+    "eur": -44.61,
+    "eur_after_fees": -1260.61,
+    "profit_factor": 0.91,
+    "max_dd_eur": -69.04,
+    "stops": 469,
+    "targets": 0
+   },
+   "passed": false,
+   "score": -0.512,
+   "weeks": {
+    "up": 8,
+    "n": 18
    }
   },
   {
@@ -4468,15 +4468,15 @@
    "label": "Beste Signale (streng): News-Sprung ≥ 2 %, Volumen ≥ 4×, Schwankung ≥ 4 %, Einstieg bis 10:30 Uhr ET · nur der erste Kandidat des Tages · Ziel 3R",
    "train": {
     "n": 27,
-    "t": -0.23,
-    "be_fee": -0.095,
-    "win_rate": 37.0,
-    "avg_r": -0.032,
-    "avg_pct": -0.19,
-    "eur": -5.14,
-    "eur_after_fees": -59.14,
-    "profit_factor": 0.89,
-    "max_dd_eur": -25.02,
+    "t": -0.07,
+    "be_fee": -0.031,
+    "win_rate": 40.7,
+    "avg_r": 0.0,
+    "avg_pct": -0.062,
+    "eur": -1.68,
+    "eur_after_fees": -55.68,
+    "profit_factor": 0.96,
+    "max_dd_eur": -24.57,
     "stops": 7,
     "targets": 1
    },
@@ -4496,15 +4496,15 @@
    },
    "all": {
     "n": 56,
-    "t": -0.23,
-    "be_fee": -0.095,
-    "win_rate": 41.1,
-    "avg_r": -0.037,
-    "avg_pct": -0.189,
-    "eur": -10.59,
-    "eur_after_fees": -122.59,
-    "profit_factor": 0.91,
-    "max_dd_eur": -33.47,
+    "t": -0.15,
+    "be_fee": -0.064,
+    "win_rate": 42.9,
+    "avg_r": -0.022,
+    "avg_pct": -0.127,
+    "eur": -7.13,
+    "eur_after_fees": -119.13,
+    "profit_factor": 0.94,
+    "max_dd_eur": -30.52,
     "stops": 12,
     "targets": 1
    },
@@ -4523,15 +4523,15 @@
    "label": "Beste Signale (streng): News-Sprung ≥ 2 %, Volumen ≥ 4×, Schwankung ≥ 4 %, Einstieg bis 10:30 Uhr ET · nur der erste Kandidat des Tages · Ziel 2R",
    "train": {
     "n": 27,
-    "t": -0.23,
-    "be_fee": -0.094,
-    "win_rate": 37.0,
-    "avg_r": -0.034,
-    "avg_pct": -0.188,
-    "eur": -5.06,
-    "eur_after_fees": -59.06,
-    "profit_factor": 0.89,
-    "max_dd_eur": -29.27,
+    "t": -0.07,
+    "be_fee": -0.03,
+    "win_rate": 40.7,
+    "avg_r": -0.002,
+    "avg_pct": -0.059,
+    "eur": -1.6,
+    "eur_after_fees": -55.6,
+    "profit_factor": 0.97,
+    "max_dd_eur": -28.82,
     "stops": 7,
     "targets": 3
    },
@@ -4551,15 +4551,15 @@
    },
    "all": {
     "n": 56,
-    "t": -0.44,
-    "be_fee": -0.164,
-    "win_rate": 41.1,
-    "avg_r": -0.053,
-    "avg_pct": -0.329,
-    "eur": -18.42,
-    "eur_after_fees": -130.42,
-    "profit_factor": 0.85,
-    "max_dd_eur": -41.12,
+    "t": -0.36,
+    "be_fee": -0.134,
+    "win_rate": 42.9,
+    "avg_r": -0.037,
+    "avg_pct": -0.267,
+    "eur": -14.96,
+    "eur_after_fees": -126.96,
+    "profit_factor": 0.88,
+    "max_dd_eur": -37.66,
     "stops": 12,
     "targets": 4
    },
@@ -4959,7 +4959,11 @@
    ],
    [
     "2026-12-15",
-    73.03
+    70.1
+   ],
+   [
+    "2026-12-16",
+    68.25
    ]
   ],
   "best-locker-2R": [
@@ -5349,7 +5353,11 @@
    ],
    [
     "2026-12-15",
-    53.49
+    50.55
+   ],
+   [
+    "2026-12-16",
+    48.71
    ]
   ],
   "gap-4-v3-2R": [
@@ -5579,167 +5587,171 @@
    ],
    [
     "2026-10-19",
-    42.95
+    45.97
    ],
    [
     "2026-10-20",
-    49.39
+    52.4
    ],
    [
     "2026-10-21",
-    46.53
+    49.54
    ],
    [
     "2026-10-22",
-    45.3
+    48.31
    ],
    [
     "2026-10-23",
-    46.49
+    49.5
    ],
    [
     "2026-10-26",
-    46.78
+    49.79
    ],
    [
     "2026-10-27",
-    57.48
+    60.49
    ],
    [
     "2026-10-28",
-    68.79
+    71.8
    ],
    [
     "2026-10-29",
-    91.69
+    94.7
    ],
    [
     "2026-10-30",
-    98.41
+    101.43
    ],
    [
     "2026-11-02",
-    98.93
+    104.63
    ],
    [
     "2026-11-03",
-    101.69
+    107.39
    ],
    [
     "2026-11-04",
-    104.77
+    110.46
    ],
    [
     "2026-11-05",
-    59.08
+    64.77
    ],
    [
     "2026-11-06",
-    80.71
+    86.41
    ],
    [
     "2026-11-09",
-    92.45
+    98.15
    ],
    [
     "2026-11-10",
-    100.56
+    106.26
    ],
    [
     "2026-11-11",
-    105.71
+    111.41
    ],
    [
     "2026-11-12",
-    104.75
+    110.45
    ],
    [
     "2026-11-13",
-    102.74
+    108.44
    ],
    [
     "2026-11-16",
-    87.63
+    93.33
    ],
    [
     "2026-11-17",
-    78.19
+    83.88
    ],
    [
     "2026-11-18",
-    78.71
+    84.41
    ],
    [
     "2026-11-19",
-    63.66
+    69.35
    ],
    [
     "2026-11-20",
-    61.68
+    67.38
    ],
    [
     "2026-11-23",
-    65.58
+    71.27
    ],
    [
     "2026-11-24",
-    73.46
+    79.16
    ],
    [
     "2026-11-25",
-    73.46
+    79.16
    ],
    [
     "2026-11-27",
-    71.58
+    77.27
    ],
    [
     "2026-11-30",
-    81.07
+    86.77
    ],
    [
     "2026-12-01",
-    74.51
+    80.2
    ],
    [
     "2026-12-02",
-    77.9
+    83.59
    ],
    [
     "2026-12-03",
-    99.3
+    105.0
    ],
    [
     "2026-12-04",
-    93.27
+    98.97
    ],
    [
     "2026-12-07",
-    93.27
+    98.97
    ],
    [
     "2026-12-08",
-    96.17
+    101.87
    ],
    [
     "2026-12-09",
-    120.46
+    126.15
    ],
    [
     "2026-12-10",
-    113.14
+    118.83
    ],
    [
     "2026-12-11",
-    115.43
+    121.13
    ],
    [
     "2026-12-14",
-    114.9
+    120.59
    ],
    [
     "2026-12-15",
-    117.98
+    123.68
+   ],
+   [
+    "2026-12-16",
+    123.68
    ]
   ],
   "gap-4-v3-1.5R": [
@@ -5969,167 +5981,171 @@
    ],
    [
     "2026-10-19",
-    41.14
+    44.15
    ],
    [
     "2026-10-20",
-    47.57
+    50.59
    ],
    [
     "2026-10-21",
-    44.71
+    47.73
    ],
    [
     "2026-10-22",
-    43.07
+    46.08
    ],
    [
     "2026-10-23",
-    44.26
+    47.27
    ],
    [
     "2026-10-26",
-    44.55
+    47.56
    ],
    [
     "2026-10-27",
-    53.03
+    56.05
    ],
    [
     "2026-10-28",
-    63.63
+    66.65
    ],
    [
     "2026-10-29",
-    84.36
+    87.37
    ],
    [
     "2026-10-30",
-    88.5
+    91.51
    ],
    [
     "2026-11-02",
-    94.7
+    100.39
    ],
    [
     "2026-11-03",
-    96.31
+    102.0
    ],
    [
     "2026-11-04",
-    97.61
+    103.31
    ],
    [
     "2026-11-05",
-    51.92
+    57.62
    ],
    [
     "2026-11-06",
-    67.03
+    72.72
    ],
    [
     "2026-11-09",
-    79.61
+    85.3
    ],
    [
     "2026-11-10",
-    82.92
+    88.62
    ],
    [
     "2026-11-11",
-    88.07
+    93.77
    ],
    [
     "2026-11-12",
-    87.11
+    92.81
    ],
    [
     "2026-11-13",
-    85.1
+    90.8
    ],
    [
     "2026-11-16",
-    69.99
+    75.69
    ],
    [
     "2026-11-17",
-    60.54
+    66.24
    ],
    [
     "2026-11-18",
-    61.07
+    66.77
    ],
    [
     "2026-11-19",
-    45.56
+    51.25
    ],
    [
     "2026-11-20",
-    43.58
+    49.28
    ],
    [
     "2026-11-23",
-    43.72
+    49.42
    ],
    [
     "2026-11-24",
-    51.61
+    57.3
    ],
    [
     "2026-11-25",
-    51.61
+    57.3
    ],
    [
     "2026-11-27",
-    49.72
+    55.42
    ],
    [
     "2026-11-30",
-    59.08
+    64.78
    ],
    [
     "2026-12-01",
-    55.27
+    60.96
    ],
    [
     "2026-12-02",
-    64.49
+    70.19
    ],
    [
     "2026-12-03",
-    87.51
+    93.21
    ],
    [
     "2026-12-04",
-    81.48
+    87.18
    ],
    [
     "2026-12-07",
-    81.48
+    87.18
    ],
    [
     "2026-12-08",
-    84.37
+    90.07
    ],
    [
     "2026-12-09",
-    111.24
+    116.94
    ],
    [
     "2026-12-10",
-    103.92
+    109.62
    ],
    [
     "2026-12-11",
-    107.19
+    112.89
    ],
    [
     "2026-12-14",
-    106.66
+    112.35
    ],
    [
     "2026-12-15",
-    109.74
+    115.44
+   ],
+   [
+    "2026-12-16",
+    115.44
    ]
   ],
   "gap-4-v3-3R": [
@@ -6359,167 +6375,171 @@
    ],
    [
     "2026-10-19",
-    56.53
+    59.54
    ],
    [
     "2026-10-20",
-    62.96
+    65.98
    ],
    [
     "2026-10-21",
-    60.1
+    63.12
    ],
    [
     "2026-10-22",
-    58.85
+    61.87
    ],
    [
     "2026-10-23",
-    60.05
+    63.06
    ],
    [
     "2026-10-26",
-    60.34
+    63.35
    ],
    [
     "2026-10-27",
-    71.1
+    74.11
    ],
    [
     "2026-10-28",
-    77.91
+    80.92
    ],
    [
     "2026-10-29",
-    99.82
+    102.83
    ],
    [
     "2026-10-30",
-    106.54
+    109.56
    ],
    [
     "2026-11-02",
-    107.06
+    112.76
    ],
    [
     "2026-11-03",
-    109.88
+    115.58
    ],
    [
     "2026-11-04",
-    104.67
+    110.37
    ],
    [
     "2026-11-05",
-    58.98
+    64.68
    ],
    [
     "2026-11-06",
-    91.24
+    96.94
    ],
    [
     "2026-11-09",
-    104.26
+    109.96
    ],
    [
     "2026-11-10",
-    120.28
+    125.97
    ],
    [
     "2026-11-11",
-    125.43
+    131.12
    ],
    [
     "2026-11-12",
-    124.47
+    130.16
    ],
    [
     "2026-11-13",
-    122.46
+    128.15
    ],
    [
     "2026-11-16",
-    107.35
+    113.04
    ],
    [
     "2026-11-17",
-    97.9
+    103.6
    ],
    [
     "2026-11-18",
-    98.43
+    104.12
    ],
    [
     "2026-11-19",
-    83.37
+    89.07
    ],
    [
     "2026-11-20",
-    81.4
+    87.09
    ],
    [
     "2026-11-23",
-    75.73
+    81.42
    ],
    [
     "2026-11-24",
-    83.61
+    89.31
    ],
    [
     "2026-11-25",
-    83.61
+    89.31
    ],
    [
     "2026-11-27",
-    81.73
+    87.42
    ],
    [
     "2026-11-30",
-    91.22
+    96.92
    ],
    [
     "2026-12-01",
-    84.66
+    90.35
    ],
    [
     "2026-12-02",
-    88.05
+    93.74
    ],
    [
     "2026-12-03",
-    103.86
+    109.55
    ],
    [
     "2026-12-04",
-    97.83
+    103.52
    ],
    [
     "2026-12-07",
-    97.83
+    103.52
    ],
    [
     "2026-12-08",
-    100.72
+    106.42
    ],
    [
     "2026-12-09",
-    125.01
+    130.71
    ],
    [
     "2026-12-10",
-    117.69
+    123.39
    ],
    [
     "2026-12-11",
-    119.98
+    125.68
    ],
    [
     "2026-12-14",
-    119.45
+    125.15
    ],
    [
     "2026-12-15",
-    122.53
+    128.23
+   ],
+   [
+    "2026-12-16",
+    128.23
    ]
   ],
   "gap-2-v3-1.5R": [
@@ -6749,167 +6769,171 @@
    ],
    [
     "2026-10-19",
-    1.68
+    4.69
    ],
    [
     "2026-10-20",
-    9.44
+    12.46
    ],
    [
     "2026-10-21",
-    5.29
+    8.31
    ],
    [
     "2026-10-22",
-    5.4
+    8.42
    ],
    [
     "2026-10-23",
-    6.6
+    9.61
    ],
    [
     "2026-10-26",
-    4.75
-   ],
-   [
-    "2026-10-27",
-    7.27
-   ],
-   [
-    "2026-10-28",
-    15.59
-   ],
-   [
-    "2026-10-29",
-    39.5
-   ],
-   [
-    "2026-10-30",
-    38.0
-   ],
-   [
-    "2026-11-02",
-    52.53
-   ],
-   [
-    "2026-11-03",
-    58.66
-   ],
-   [
-    "2026-11-04",
-    80.03
-   ],
-   [
-    "2026-11-05",
     7.76
    ],
    [
+    "2026-10-27",
+    10.29
+   ],
+   [
+    "2026-10-28",
+    18.6
+   ],
+   [
+    "2026-10-29",
+    42.51
+   ],
+   [
+    "2026-10-30",
+    41.01
+   ],
+   [
+    "2026-11-02",
+    58.23
+   ],
+   [
+    "2026-11-03",
+    64.35
+   ],
+   [
+    "2026-11-04",
+    85.72
+   ],
+   [
+    "2026-11-05",
+    13.46
+   ],
+   [
     "2026-11-06",
-    21.06
+    26.75
    ],
    [
     "2026-11-09",
-    42.25
+    47.95
    ],
    [
     "2026-11-10",
-    40.04
+    45.73
    ],
    [
     "2026-11-11",
-    52.02
+    57.71
    ],
    [
     "2026-11-12",
-    51.06
+    56.76
    ],
    [
     "2026-11-13",
-    49.05
+    54.74
    ],
    [
     "2026-11-16",
-    32.33
+    38.02
    ],
    [
     "2026-11-17",
-    20.12
+    25.82
    ],
    [
     "2026-11-18",
-    19.39
+    25.09
    ],
    [
     "2026-11-19",
-    -3.13
+    2.57
    ],
    [
     "2026-11-20",
-    -7.79
+    -2.1
    ],
    [
     "2026-11-23",
-    -5.76
+    -0.06
    ],
    [
     "2026-11-24",
-    4.05
+    9.74
    ],
    [
     "2026-11-25",
-    4.05
+    9.74
    ],
    [
     "2026-11-27",
-    2.16
+    7.86
    ],
    [
     "2026-11-30",
-    10.32
+    16.02
    ],
    [
     "2026-12-01",
-    6.32
+    12.02
    ],
    [
     "2026-12-02",
-    16.38
+    22.08
    ],
    [
     "2026-12-03",
-    38.34
+    44.04
    ],
    [
     "2026-12-04",
-    30.35
+    36.05
    ],
    [
     "2026-12-07",
-    23.61
+    29.31
    ],
    [
     "2026-12-08",
-    36.7
+    42.4
    ],
    [
     "2026-12-09",
-    59.94
+    65.64
    ],
    [
     "2026-12-10",
-    47.87
+    53.57
    ],
    [
     "2026-12-11",
-    48.31
+    54.01
    ],
    [
     "2026-12-14",
-    53.07
+    58.77
    ],
    [
     "2026-12-15",
-    56.15
+    61.85
+   ],
+   [
+    "2026-12-16",
+    60.0
    ]
   ],
   "gap-2-v3-2R": [
@@ -7139,167 +7163,171 @@
    ],
    [
     "2026-10-19",
-    4.71
+    7.73
    ],
    [
     "2026-10-20",
-    12.48
+    15.49
    ],
    [
     "2026-10-21",
-    8.33
+    11.34
    ],
    [
     "2026-10-22",
-    8.85
+    11.86
    ],
    [
     "2026-10-23",
-    10.04
+    13.06
    ],
    [
     "2026-10-26",
-    8.2
+    11.21
    ],
    [
     "2026-10-27",
-    12.93
+    15.95
    ],
    [
     "2026-10-28",
-    21.96
+    24.97
    ],
    [
     "2026-10-29",
-    48.04
+    51.06
    ],
    [
     "2026-10-30",
-    49.13
+    52.15
    ],
    [
     "2026-11-02",
-    60.51
+    66.21
    ],
    [
     "2026-11-03",
-    66.91
+    72.6
    ],
    [
     "2026-11-04",
-    89.73
+    95.43
    ],
    [
     "2026-11-05",
-    17.46
+    23.16
    ],
    [
     "2026-11-06",
-    37.29
+    42.99
    ],
    [
     "2026-11-09",
-    56.12
+    61.81
    ],
    [
     "2026-11-10",
-    58.69
+    64.39
    ],
    [
     "2026-11-11",
-    72.76
+    78.46
    ],
    [
     "2026-11-12",
-    71.8
+    77.5
    ],
    [
     "2026-11-13",
-    69.79
+    75.49
    ],
    [
     "2026-11-16",
-    53.07
+    58.77
    ],
    [
     "2026-11-17",
-    40.86
+    46.56
    ],
    [
     "2026-11-18",
-    40.13
-   ],
-   [
-    "2026-11-19",
-    18.07
-   ],
-   [
-    "2026-11-20",
-    13.41
-   ],
-   [
-    "2026-11-23",
-    19.77
-   ],
-   [
-    "2026-11-24",
-    29.58
-   ],
-   [
-    "2026-11-25",
-    29.58
-   ],
-   [
-    "2026-11-27",
-    27.69
-   ],
-   [
-    "2026-11-30",
-    35.99
-   ],
-   [
-    "2026-12-01",
-    29.24
-   ],
-   [
-    "2026-12-02",
-    33.47
-   ],
-   [
-    "2026-12-03",
-    53.82
-   ],
-   [
-    "2026-12-04",
     45.83
    ],
    [
+    "2026-11-19",
+    23.77
+   ],
+   [
+    "2026-11-20",
+    19.11
+   ],
+   [
+    "2026-11-23",
+    25.47
+   ],
+   [
+    "2026-11-24",
+    35.28
+   ],
+   [
+    "2026-11-25",
+    35.28
+   ],
+   [
+    "2026-11-27",
+    33.39
+   ],
+   [
+    "2026-11-30",
+    41.69
+   ],
+   [
+    "2026-12-01",
+    34.94
+   ],
+   [
+    "2026-12-02",
+    39.16
+   ],
+   [
+    "2026-12-03",
+    59.51
+   ],
+   [
+    "2026-12-04",
+    51.52
+   ],
+   [
     "2026-12-07",
-    39.08
+    44.78
    ],
    [
     "2026-12-08",
-    44.87
+    50.57
    ],
    [
     "2026-12-09",
-    65.53
+    71.23
    ],
    [
     "2026-12-10",
-    53.46
+    59.16
    ],
    [
     "2026-12-11",
-    52.93
+    58.63
    ],
    [
     "2026-12-14",
-    57.68
+    63.38
    ],
    [
     "2026-12-15",
-    60.77
+    66.47
+   ],
+   [
+    "2026-12-16",
+    64.62
    ]
   ],
   "gap-2-v3-3R": [
@@ -7529,199 +7557,176 @@
    ],
    [
     "2026-10-19",
-    17.32
+    20.34
    ],
    [
     "2026-10-20",
-    25.09
+    28.1
    ],
    [
     "2026-10-21",
-    20.93
+    23.95
    ],
    [
     "2026-10-22",
-    21.44
+    24.46
    ],
    [
     "2026-10-23",
-    22.64
+    25.65
    ],
    [
     "2026-10-26",
-    20.79
+    23.8
    ],
    [
     "2026-10-27",
-    25.59
+    28.6
    ],
    [
     "2026-10-28",
-    30.12
+    33.13
    ],
    [
     "2026-10-29",
-    55.21
+    58.22
    ],
    [
     "2026-10-30",
-    56.3
+    59.31
    ],
    [
     "2026-11-02",
-    64.34
+    70.04
    ],
    [
     "2026-11-03",
-    70.8
+    76.49
    ],
    [
     "2026-11-04",
-    84.05
+    89.75
    ],
    [
     "2026-11-05",
-    11.78
+    17.48
    ],
    [
     "2026-11-06",
-    42.23
+    47.93
    ],
    [
     "2026-11-09",
-    62.34
+    68.03
    ],
    [
     "2026-11-10",
-    72.82
+    78.52
    ],
    [
     "2026-11-11",
-    90.4
+    96.1
    ],
    [
     "2026-11-12",
-    89.44
+    95.14
    ],
    [
     "2026-11-13",
-    87.43
+    93.13
    ],
    [
     "2026-11-16",
-    70.71
+    76.41
    ],
    [
     "2026-11-17",
-    58.5
+    64.2
    ],
    [
     "2026-11-18",
-    57.77
+    63.47
    ],
    [
     "2026-11-19",
-    35.71
+    41.41
    ],
    [
     "2026-11-20",
-    31.04
+    36.74
    ],
    [
     "2026-11-23",
-    28.97
+    34.67
    ],
    [
     "2026-11-24",
-    38.78
+    44.47
    ],
    [
     "2026-11-25",
-    38.78
+    44.47
    ],
    [
     "2026-11-27",
-    36.89
+    42.59
    ],
    [
     "2026-11-30",
-    45.19
+    50.89
    ],
    [
     "2026-12-01",
-    38.44
+    44.13
    ],
    [
     "2026-12-02",
-    42.66
+    48.36
    ],
    [
     "2026-12-03",
-    57.42
+    63.11
    ],
    [
     "2026-12-04",
-    49.43
+    55.12
    ],
    [
     "2026-12-07",
-    42.68
+    48.38
    ],
    [
     "2026-12-08",
-    48.47
+    54.17
    ],
    [
     "2026-12-09",
-    69.13
+    74.83
    ],
    [
     "2026-12-10",
-    57.06
+    62.76
    ],
    [
     "2026-12-11",
-    56.53
+    62.22
    ],
    [
     "2026-12-14",
-    61.28
+    66.98
    ],
    [
     "2026-12-15",
-    64.37
+    70.06
+   ],
+   [
+    "2026-12-16",
+    68.22
    ]
   ]
  },
  "samples": {
   "best-locker-3R": [
-   {
-    "entry": 19.6048,
-    "stop": 19.58,
-    "target": 19.6792,
-    "exit": 19.5702,
-    "why": "Stopp",
-    "r": -1.395,
-    "pct": -0.176,
-    "in_k": 1,
-    "out_k": 3,
-    "open": false,
-    "symbol": "SLN",
-    "date": "2026-10-19",
-    "test": false,
-    "f": {
-     "k": 1,
-     "gap": 125.84,
-     "rv": 694.19,
-     "mkt": false,
-     "atrp": 3.25,
-     "risk": 0.13,
-     "price": 19.6,
-     "dow": 0
-    },
-    "in_at": "9:40",
-    "out_at": "9:50"
-   },
    {
     "entry": 107.2836,
     "stop": 101.5,
@@ -8749,61 +8754,61 @@
     "out_at": "15:55"
    },
    {
-    "entry": 332.6862,
-    "stop": 313.37,
-    "target": 390.635,
-    "exit": 342.9434,
+    "entry": 146.2281,
+    "stop": 135.29,
+    "target": 179.0423,
+    "exit": 146.4467,
     "why": "Schluss",
-    "r": 0.531,
-    "pct": 3.083,
-    "in_k": 9,
+    "r": 0.02,
+    "pct": 0.15,
+    "in_k": 1,
     "out_k": 76,
     "open": false,
-    "symbol": "NET",
+    "symbol": "MANE",
     "date": "2026-12-15",
     "test": true,
     "f": {
-     "k": 9,
-     "gap": 6.02,
-     "rv": 3.05,
+     "k": 1,
+     "gap": 5.21,
+     "rv": 3.69,
      "mkt": false,
-     "atrp": 7.96,
-     "risk": 5.81,
-     "price": 332.69,
+     "atrp": 4.6,
+     "risk": 7.48,
+     "price": 146.23,
      "dow": 1
     },
-    "in_at": "10:20",
+    "in_at": "9:40",
     "out_at": "15:55"
-   }
-  ],
-  "best-locker-2R": [
+   },
    {
-    "entry": 19.6048,
-    "stop": 19.58,
-    "target": 19.6544,
-    "exit": 19.5702,
+    "entry": 553.9298,
+    "stop": 543.97,
+    "target": 583.8095,
+    "exit": 543.698,
     "why": "Stopp",
-    "r": -1.395,
-    "pct": -0.176,
+    "r": -1.027,
+    "pct": -1.847,
     "in_k": 1,
     "out_k": 3,
     "open": false,
-    "symbol": "SLN",
-    "date": "2026-10-19",
-    "test": false,
+    "symbol": "CAT",
+    "date": "2026-12-16",
+    "test": true,
     "f": {
      "k": 1,
-     "gap": 125.84,
-     "rv": 694.19,
-     "mkt": false,
-     "atrp": 3.25,
-     "risk": 0.13,
-     "price": 19.6,
-     "dow": 0
+     "gap": 3.44,
+     "rv": 5.52,
+     "mkt": true,
+     "atrp": 3.78,
+     "risk": 1.8,
+     "price": 553.93,
+     "dow": 2
     },
     "in_at": "9:40",
     "out_at": "9:50"
-   },
+   }
+  ],
+  "best-locker-2R": [
    {
     "entry": 107.2836,
     "stop": 101.5,
@@ -9831,31 +9836,58 @@
     "out_at": "15:55"
    },
    {
-    "entry": 332.6862,
-    "stop": 313.37,
-    "target": 371.3188,
-    "exit": 342.9434,
+    "entry": 146.2281,
+    "stop": 135.29,
+    "target": 168.1042,
+    "exit": 146.4467,
     "why": "Schluss",
-    "r": 0.531,
-    "pct": 3.083,
-    "in_k": 9,
+    "r": 0.02,
+    "pct": 0.15,
+    "in_k": 1,
     "out_k": 76,
     "open": false,
-    "symbol": "NET",
+    "symbol": "MANE",
     "date": "2026-12-15",
     "test": true,
     "f": {
-     "k": 9,
-     "gap": 6.02,
-     "rv": 3.05,
+     "k": 1,
+     "gap": 5.21,
+     "rv": 3.69,
      "mkt": false,
-     "atrp": 7.96,
-     "risk": 5.81,
-     "price": 332.69,
+     "atrp": 4.6,
+     "risk": 7.48,
+     "price": 146.23,
      "dow": 1
     },
-    "in_at": "10:20",
+    "in_at": "9:40",
     "out_at": "15:55"
+   },
+   {
+    "entry": 553.9298,
+    "stop": 543.97,
+    "target": 573.8496,
+    "exit": 543.698,
+    "why": "Stopp",
+    "r": -1.027,
+    "pct": -1.847,
+    "in_k": 1,
+    "out_k": 3,
+    "open": false,
+    "symbol": "CAT",
+    "date": "2026-12-16",
+    "test": true,
+    "f": {
+     "k": 1,
+     "gap": 3.44,
+     "rv": 5.52,
+     "mkt": true,
+     "atrp": 3.78,
+     "risk": 1.8,
+     "price": 553.93,
+     "dow": 2
+    },
+    "in_at": "9:40",
+    "out_at": "9:50"
    }
   ],
   "gap-4-v3-2R": [
@@ -11523,12 +11555,18 @@
     ],
     [
      "2026-12-15",
-     100.62,
-     98.62,
+     100.03,
+     98.03,
+     1
+    ],
+    [
+     "2026-12-16",
+     99.63,
+     97.63,
      1
     ]
    ],
-   "test_up_share": 55
+   "test_up_share": 53
   },
   "best-locker-2R": {
    "days": [
@@ -12110,12 +12148,18 @@
     ],
     [
      "2026-12-15",
-     100.62,
-     98.62,
+     100.03,
+     98.03,
+     1
+    ],
+    [
+     "2026-12-16",
+     99.63,
+     97.63,
      1
     ]
    ],
-   "test_up_share": 55
+   "test_up_share": 53
   },
   "gap-4-v3-2R": {
    "days": [
@@ -12457,9 +12501,9 @@
     ],
     [
      "2026-10-19",
-     100.5,
-     96.5,
-     2
+     101.1,
+     95.1,
+     3
     ],
     [
      "2026-10-20",
@@ -12517,9 +12561,9 @@
     ],
     [
      "2026-11-02",
-     100.1,
-     96.1,
-     2
+     100.64,
+     94.64,
+     3
     ],
     [
      "2026-11-03",
@@ -12700,6 +12744,12 @@
      100.62,
      98.62,
      1
+    ],
+    [
+     "2026-12-16",
+     100.0,
+     100.0,
+     0
     ]
    ],
    "test_up_share": 53
@@ -13044,9 +13094,9 @@
     ],
     [
      "2026-10-19",
-     100.5,
-     96.5,
-     2
+     101.1,
+     95.1,
+     3
     ],
     [
      "2026-10-20",
@@ -13104,9 +13154,9 @@
     ],
     [
      "2026-11-02",
-     101.24,
-     97.24,
-     2
+     101.78,
+     95.78,
+     3
     ],
     [
      "2026-11-03",
@@ -13287,6 +13337,12 @@
      100.62,
      98.62,
      1
+    ],
+    [
+     "2026-12-16",
+     100.0,
+     100.0,
+     0
     ]
    ],
    "test_up_share": 53
@@ -13631,9 +13687,9 @@
     ],
     [
      "2026-10-19",
-     100.5,
-     96.5,
-     2
+     101.1,
+     95.1,
+     3
     ],
     [
      "2026-10-20",
@@ -13691,9 +13747,9 @@
     ],
     [
      "2026-11-02",
-     100.1,
-     96.1,
-     2
+     100.64,
+     94.64,
+     3
     ],
     [
      "2026-11-03",
@@ -13874,6 +13930,12 @@
      100.62,
      98.62,
      1
+    ],
+    [
+     "2026-12-16",
+     100.0,
+     100.0,
+     0
     ]
    ],
    "test_up_share": 53
@@ -14218,8 +14280,8 @@
     ],
     [
      "2026-10-19",
-     100.84,
-     90.84,
+     101.55,
+     91.55,
      5
     ],
     [
@@ -14278,7 +14340,7 @@
     ],
     [
      "2026-11-02",
-     102.91,
+     102.52,
      93.98,
      5
     ],
@@ -14461,9 +14523,15 @@
      100.62,
      98.62,
      1
+    ],
+    [
+     "2026-12-16",
+     99.63,
+     97.63,
+     1
     ]
    ],
-   "test_up_share": 42
+   "test_up_share": 41
   },
   "gap-2-v3-2R": {
    "days": [
@@ -14805,8 +14873,8 @@
     ],
     [
      "2026-10-19",
-     101.02,
-     91.02,
+     101.73,
+     91.73,
      5
     ],
     [
@@ -14865,7 +14933,7 @@
     ],
     [
      "2026-11-02",
-     102.28,
+     102.76,
      94.22,
      5
     ],
@@ -15048,9 +15116,15 @@
      100.62,
      98.62,
      1
+    ],
+    [
+     "2026-12-16",
+     99.63,
+     97.63,
+     1
     ]
    ],
-   "test_up_share": 45
+   "test_up_share": 44
   },
   "gap-2-v3-3R": {
    "days": [
@@ -15392,8 +15466,8 @@
     ],
     [
      "2026-10-19",
-     100.74,
-     90.74,
+     101.44,
+     91.44,
      5
     ],
     [
@@ -15452,7 +15526,7 @@
     ],
     [
      "2026-11-02",
-     101.61,
+     102.09,
      93.55,
      5
     ],
@@ -15635,9 +15709,15 @@
      100.62,
      98.62,
      1
+    ],
+    [
+     "2026-12-16",
+     99.63,
+     97.63,
+     1
     ]
    ],
-   "test_up_share": 48
+   "test_up_share": 47
   },
   "bounce-gapdown3-daylow-2R-ffrueh": {
    "days": [
@@ -15883,9 +15963,9 @@
     ],
     [
      "2026-09-25",
-     99.66,
-     97.66,
-     1
+     98.81,
+     94.81,
+     2
     ],
     [
      "2026-09-28",
@@ -15895,8 +15975,8 @@
     ],
     [
      "2026-09-29",
-     98.94,
-     89.39,
+     99.96,
+     90.15,
      6
     ],
     [
@@ -16015,9 +16095,9 @@
     ],
     [
      "2026-10-27",
-     101.54,
-     90.88,
-     5
+     102.04,
+     91.57,
+     6
     ],
     [
      "2026-10-28",
@@ -16081,9 +16161,9 @@
     ],
     [
      "2026-11-11",
-     99.42,
-     87.42,
-     6
+     102.12,
+     87.95,
+     8
     ],
     [
      "2026-11-12",
@@ -16172,7 +16252,7 @@
     [
      "2026-12-03",
      97.5,
-     85.76,
+     85.8,
      6
     ],
     [
@@ -16189,13 +16269,13 @@
     ],
     [
      "2026-12-08",
-     98.24,
+     99.57,
      91.75,
      5
     ],
     [
      "2026-12-09",
-     97.77,
+     97.98,
      90.52,
      5
     ],
@@ -16222,9 +16302,15 @@
      100.54,
      96.54,
      2
+    ],
+    [
+     "2026-12-16",
+     99.87,
+     95.87,
+     2
     ]
    ],
-   "test_up_share": 31
+   "test_up_share": 33
   },
   "bounce-gapdown3-daylow-2R": {
    "days": [
@@ -16470,9 +16556,9 @@
     ],
     [
      "2026-09-25",
-     99.66,
-     97.66,
-     1
+     98.81,
+     94.81,
+     2
     ],
     [
      "2026-09-28",
@@ -16482,9 +16568,9 @@
     ],
     [
      "2026-09-29",
-     99.22,
+     100.05,
      87.26,
-     7
+     6
     ],
     [
      "2026-09-30",
@@ -16602,9 +16688,9 @@
     ],
     [
      "2026-10-27",
-     101.74,
-     90.88,
-     6
+     101.97,
+     89.5,
+     7
     ],
     [
      "2026-10-28",
@@ -16668,9 +16754,9 @@
     ],
     [
      "2026-11-11",
-     99.42,
-     87.42,
-     6
+     102.12,
+     87.95,
+     8
     ],
     [
      "2026-11-12",
@@ -16759,7 +16845,7 @@
     [
      "2026-12-03",
      97.5,
-     85.76,
+     85.8,
      6
     ],
     [
@@ -16776,13 +16862,13 @@
     ],
     [
      "2026-12-08",
-     98.24,
+     99.57,
      91.75,
      5
     ],
     [
      "2026-12-09",
-     97.77,
+     97.98,
      90.52,
      5
     ],
@@ -16809,9 +16895,15 @@
      100.54,
      96.54,
      2
+    ],
+    [
+     "2026-12-16",
+     100.84,
+     94.84,
+     3
     ]
    ],
-   "test_up_share": 31
+   "test_up_share": 36
   }
  },
  "patterns": [
@@ -16819,12 +16911,12 @@
    "key": "dow",
    "name": "Wochentag",
    "label": "Mittwoch",
-   "n_train": 1779,
-   "n_test": 2901,
-   "avg_train": -0.081,
-   "avg_test": 1.327,
-   "champ_n": 5,
-   "champ_avg": 4.068,
+   "n_train": 1785,
+   "n_test": 2954,
+   "avg_train": -0.078,
+   "avg_test": 1.312,
+   "champ_n": 6,
+   "champ_avg": 3.082,
    "holds": false,
    "avoid": false
   },
@@ -16832,35 +16924,22 @@
    "key": "price",
    "name": "Aktienkurs",
    "label": "unter 20 $",
-   "n_train": 2553,
-   "n_test": 3664,
-   "avg_train": -0.18,
-   "avg_test": 0.159,
+   "n_train": 2575,
+   "n_test": 3717,
+   "avg_train": -0.138,
+   "avg_test": 0.162,
    "champ_n": 11,
    "champ_avg": 3.038,
    "holds": false,
    "avoid": false
   },
   {
-   "key": "mkt",
-   "name": "Gesamtmarkt (SPY)",
-   "label": "im Plus",
-   "n_train": 5057,
-   "n_test": 5554,
-   "avg_train": 0.053,
-   "avg_test": 0.123,
-   "champ_n": 12,
-   "champ_avg": 1.886,
-   "holds": true,
-   "avoid": false
-  },
-  {
    "key": "rv",
    "name": "Volumen bis zum Einstieg",
    "label": "1–2× normal",
-   "n_train": 2161,
-   "n_test": 2365,
-   "avg_train": 0.072,
+   "n_train": 2160,
+   "n_test": 2375,
+   "avg_train": 0.071,
    "avg_test": 0.121,
    "champ_n": 0,
    "champ_avg": null,
@@ -16868,13 +16947,26 @@
    "avoid": false
   },
   {
+   "key": "mkt",
+   "name": "Gesamtmarkt (SPY)",
+   "label": "im Plus",
+   "n_train": 5071,
+   "n_test": 5630,
+   "avg_train": 0.061,
+   "avg_test": 0.117,
+   "champ_n": 13,
+   "champ_avg": 1.599,
+   "holds": true,
+   "avoid": false
+  },
+  {
    "key": "rv",
    "name": "Volumen bis zum Einstieg",
    "label": "weniger als normal",
-   "n_train": 1364,
-   "n_test": 2678,
-   "avg_train": -0.431,
-   "avg_test": 0.108,
+   "n_train": 1378,
+   "n_test": 2728,
+   "avg_train": -0.359,
+   "avg_test": 0.114,
    "champ_n": 0,
    "champ_avg": null,
    "holds": false,
@@ -16884,10 +16976,10 @@
    "key": "k",
    "name": "Uhrzeit des Einstiegs",
    "label": "ab 12:00 Uhr ET",
-   "n_train": 447,
-   "n_test": 468,
-   "avg_train": -0.646,
-   "avg_test": 0.043,
+   "n_train": 453,
+   "n_test": 477,
+   "avg_train": -0.628,
+   "avg_test": 0.042,
    "champ_n": 0,
    "champ_avg": null,
    "holds": false,
@@ -16897,38 +16989,12 @@
    "key": "atrp",
    "name": "Tagesschwankung (ATR)",
    "label": "2–4 %",
-   "n_train": 2900,
-   "n_test": 2630,
+   "n_train": 2899,
+   "n_test": 2662,
    "avg_train": 0.236,
-   "avg_test": 0.023,
-   "champ_n": 11,
-   "champ_avg": 0.69,
-   "holds": true,
-   "avoid": false
-  },
-  {
-   "key": "gap",
-   "name": "Lücke zum Vortag",
-   "label": "über +2 %",
-   "n_train": 3737,
-   "n_test": 4392,
-   "avg_train": 0.281,
-   "avg_test": 0.009,
-   "champ_n": 31,
-   "champ_avg": 0.905,
-   "holds": true,
-   "avoid": false
-  },
-  {
-   "key": "risk",
-   "name": "Abstand zum Stopp",
-   "label": "über 1,5 %",
-   "n_train": 8098,
-   "n_test": 9678,
-   "avg_train": 0.109,
-   "avg_test": 0.007,
-   "champ_n": 31,
-   "champ_avg": 0.905,
+   "avg_test": 0.03,
+   "champ_n": 12,
+   "champ_avg": 0.479,
    "holds": true,
    "avoid": false
   },
@@ -16936,52 +17002,39 @@
    "key": "k",
    "name": "Uhrzeit des Einstiegs",
    "label": "10:30–12:00 Uhr ET",
-   "n_train": 2495,
-   "n_test": 3804,
-   "avg_train": -0.112,
-   "avg_test": 0.006,
+   "n_train": 2507,
+   "n_test": 3849,
+   "avg_train": -0.095,
+   "avg_test": 0.021,
    "champ_n": 0,
    "champ_avg": null,
-   "holds": false,
-   "avoid": false
-  },
-  {
-   "key": "atrp",
-   "name": "Tagesschwankung (ATR)",
-   "label": "über 4 %",
-   "n_train": 4465,
-   "n_test": 8437,
-   "avg_train": 0.214,
-   "avg_test": -0.008,
-   "champ_n": 20,
-   "champ_avg": 1.023,
    "holds": false,
    "avoid": false
   },
   {
    "key": "gap",
    "name": "Lücke zum Vortag",
-   "label": "unter −2 %",
-   "n_train": 5850,
-   "n_test": 6609,
-   "avg_train": -0.084,
-   "avg_test": -0.015,
-   "champ_n": 0,
-   "champ_avg": null,
-   "holds": false,
-   "avoid": true
+   "label": "über +2 %",
+   "n_train": 3751,
+   "n_test": 4425,
+   "avg_train": 0.29,
+   "avg_test": 0.01,
+   "champ_n": 32,
+   "champ_avg": 0.727,
+   "holds": true,
+   "avoid": false
   },
   {
-   "key": "k",
-   "name": "Uhrzeit des Einstiegs",
-   "label": "bis 10:30 Uhr ET",
-   "n_train": 7103,
-   "n_test": 6956,
-   "avg_train": 0.15,
-   "avg_test": -0.019,
-   "champ_n": 31,
-   "champ_avg": 0.905,
-   "holds": false,
+   "key": "risk",
+   "name": "Abstand zum Stopp",
+   "label": "über 1,5 %",
+   "n_train": 8141,
+   "n_test": 9783,
+   "avg_train": 0.126,
+   "avg_test": 0.01,
+   "champ_n": 32,
+   "champ_avg": 0.727,
+   "holds": true,
    "avoid": false
   },
   {
@@ -16991,9 +17044,48 @@
    "n_train": 253,
    "n_test": 124,
    "avg_train": -0.214,
-   "avg_test": -0.019,
+   "avg_test": -0.001,
    "champ_n": 0,
    "champ_avg": null,
+   "holds": false,
+   "avoid": false
+  },
+  {
+   "key": "atrp",
+   "name": "Tagesschwankung (ATR)",
+   "label": "über 4 %",
+   "n_train": 4501,
+   "n_test": 8520,
+   "avg_train": 0.243,
+   "avg_test": -0.007,
+   "champ_n": 20,
+   "champ_avg": 0.876,
+   "holds": false,
+   "avoid": false
+  },
+  {
+   "key": "gap",
+   "name": "Lücke zum Vortag",
+   "label": "unter −2 %",
+   "n_train": 5880,
+   "n_test": 6693,
+   "avg_train": -0.065,
+   "avg_test": -0.012,
+   "champ_n": 0,
+   "champ_avg": null,
+   "holds": false,
+   "avoid": true
+  },
+  {
+   "key": "k",
+   "name": "Uhrzeit des Einstiegs",
+   "label": "bis 10:30 Uhr ET",
+   "n_train": 7128,
+   "n_test": 7024,
+   "avg_train": 0.164,
+   "avg_test": -0.023,
+   "champ_n": 32,
+   "champ_avg": 0.727,
    "holds": false,
    "avoid": false
   },
@@ -17001,12 +17093,12 @@
    "key": "rv",
    "name": "Volumen bis zum Einstieg",
    "label": "über 4× normal",
-   "n_train": 3276,
-   "n_test": 3474,
-   "avg_train": 0.278,
+   "n_train": 3290,
+   "n_test": 3522,
+   "avg_train": 0.288,
    "avg_test": -0.043,
-   "champ_n": 28,
-   "champ_avg": 0.937,
+   "champ_n": 29,
+   "champ_avg": 0.841,
    "holds": false,
    "avoid": false
   },
@@ -17014,10 +17106,10 @@
    "key": "price",
    "name": "Aktienkurs",
    "label": "20–100 $",
-   "n_train": 4221,
-   "n_test": 4605,
+   "n_train": 4220,
+   "n_test": 4638,
    "avg_train": -0.052,
-   "avg_test": -0.053,
+   "avg_test": -0.047,
    "champ_n": 11,
    "champ_avg": 0.326,
    "holds": false,
@@ -17028,7 +17120,7 @@
    "name": "Abstand zum Stopp",
    "label": "0,5–1,5 %",
    "n_train": 1691,
-   "n_test": 1490,
+   "n_test": 1504,
    "avg_train": -0.213,
    "avg_test": -0.1,
    "champ_n": 0,
@@ -17037,28 +17129,28 @@
    "avoid": true
   },
   {
-   "key": "risk",
-   "name": "Abstand zum Stopp",
-   "label": "unter 0,5 %",
-   "n_train": 256,
-   "n_test": 60,
-   "avg_train": -0.082,
-   "avg_test": -0.115,
-   "champ_n": 0,
-   "champ_avg": null,
+   "key": "mkt",
+   "name": "Gesamtmarkt (SPY)",
+   "label": "im Minus",
+   "n_train": 5017,
+   "n_test": 5720,
+   "avg_train": 0.066,
+   "avg_test": -0.126,
+   "champ_n": 19,
+   "champ_avg": 0.131,
    "holds": false,
    "avoid": false
   },
   {
-   "key": "mkt",
-   "name": "Gesamtmarkt (SPY)",
-   "label": "im Minus",
-   "n_train": 4988,
-   "n_test": 5674,
-   "avg_train": 0.046,
-   "avg_test": -0.135,
-   "champ_n": 19,
-   "champ_avg": 0.285,
+   "key": "risk",
+   "name": "Abstand zum Stopp",
+   "label": "unter 0,5 %",
+   "n_train": 256,
+   "n_test": 63,
+   "avg_train": -0.082,
+   "avg_test": -0.145,
+   "champ_n": 0,
+   "champ_avg": null,
    "holds": false,
    "avoid": false
   },
@@ -17066,12 +17158,12 @@
    "key": "price",
    "name": "Aktienkurs",
    "label": "über 100 $",
-   "n_train": 3271,
-   "n_test": 2959,
-   "avg_train": 0.36,
-   "avg_test": -0.143,
-   "champ_n": 9,
-   "champ_avg": -0.996,
+   "n_train": 3293,
+   "n_test": 2995,
+   "avg_train": 0.37,
+   "avg_test": -0.148,
+   "champ_n": 10,
+   "champ_avg": -1.374,
    "holds": false,
    "avoid": false
   },
@@ -17079,25 +17171,12 @@
    "key": "dow",
    "name": "Wochentag",
    "label": "Montag",
-   "n_train": 2044,
-   "n_test": 2056,
-   "avg_train": 0.233,
-   "avg_test": -0.146,
+   "n_train": 2061,
+   "n_test": 2076,
+   "avg_train": 0.264,
+   "avg_test": -0.149,
    "champ_n": 7,
    "champ_avg": -0.871,
-   "holds": false,
-   "avoid": false
-  },
-  {
-   "key": "rv",
-   "name": "Volumen bis zum Einstieg",
-   "label": "2–4× normal",
-   "n_train": 2277,
-   "n_test": 2453,
-   "avg_train": 0.245,
-   "avg_test": -0.156,
-   "champ_n": 3,
-   "champ_avg": 0.6,
    "holds": false,
    "avoid": false
   },
@@ -17105,23 +17184,36 @@
    "key": "dow",
    "name": "Wochentag",
    "label": "Dienstag",
-   "n_train": 1734,
-   "n_test": 1428,
-   "avg_train": -0.202,
-   "avg_test": -0.209,
+   "n_train": 1742,
+   "n_test": 1438,
+   "avg_train": -0.184,
+   "avg_test": -0.151,
    "champ_n": 7,
-   "champ_avg": 5.109,
+   "champ_avg": 4.69,
    "holds": false,
    "avoid": true
+  },
+  {
+   "key": "rv",
+   "name": "Volumen bis zum Einstieg",
+   "label": "2–4× normal",
+   "n_train": 2278,
+   "n_test": 2467,
+   "avg_train": 0.245,
+   "avg_test": -0.153,
+   "champ_n": 3,
+   "champ_avg": -0.378,
+   "holds": false,
+   "avoid": false
   },
   {
    "key": "gap",
    "name": "Lücke zum Vortag",
    "label": "−2 bis 0 %",
-   "n_train": 205,
-   "n_test": 103,
-   "avg_train": -0.048,
-   "avg_test": -0.247,
+   "n_train": 204,
+   "n_test": 108,
+   "avg_train": -0.046,
+   "avg_test": -0.257,
    "champ_n": 0,
    "champ_avg": null,
    "holds": false,
@@ -17132,9 +17224,9 @@
    "name": "Tagesschwankung (ATR)",
    "label": "unter 2 %",
    "n_train": 393,
-   "n_test": 141,
+   "n_test": 148,
    "avg_train": -0.321,
-   "avg_test": -0.501,
+   "avg_test": -0.493,
    "champ_n": 0,
    "champ_avg": null,
    "holds": false,
@@ -17144,10 +17236,10 @@
    "key": "dow",
    "name": "Wochentag",
    "label": "Freitag",
-   "n_train": 1017,
-   "n_test": 2497,
-   "avg_train": -0.278,
-   "avg_test": -0.66,
+   "n_train": 1021,
+   "n_test": 2520,
+   "avg_train": -0.291,
+   "avg_test": -0.673,
    "champ_n": 7,
    "champ_avg": -1.903,
    "holds": false,
@@ -17157,10 +17249,10 @@
    "key": "dow",
    "name": "Wochentag",
    "label": "Donnerstag",
-   "n_train": 3471,
-   "n_test": 2346,
-   "avg_train": 0.231,
-   "avg_test": -0.719,
+   "n_train": 3479,
+   "n_test": 2362,
+   "avg_train": 0.246,
+   "avg_test": -0.726,
    "champ_n": 5,
    "champ_avg": -1.727,
    "holds": false,
@@ -17301,42 +17393,42 @@
     "week": "2026-W51",
     "start": "2026-12-14",
     "pick": "best-locker-3R",
-    "n": 2,
-    "eur": -0.35,
-    "eur_fee": -4.35
+    "n": 3,
+    "eur": -5.13,
+    "eur_fee": -11.13
    }
   ],
-  "n": 83,
-  "eur": 57.79,
-  "eur_fee": -108.21,
+  "n": 84,
+  "eur": 53.01,
+  "eur_fee": -114.99,
   "weeks_up": 9,
-  "t": 0.98
+  "t": 0.9
  },
  "luck": {
-  "p": 0.94,
-  "champ_t": 0.67,
-  "t_needed": 2.9,
+  "p": 0.961,
+  "champ_t": 0.56,
+  "t_needed": 2.87,
   "variants": 78,
-  "days": 32,
+  "days": 33,
   "reps": 1000,
   "passed": false
  },
  "timemachine": {
   "no_fee": {
-   "up": 67.4,
-   "median": 2.63,
-   "p5": -5.49,
-   "p95": 13.83
+   "up": 66.2,
+   "median": 2.41,
+   "p5": -5.75,
+   "p95": 13.39
   },
   "fee": {
    "up": 0.0,
-   "median": -29.57,
-   "p5": -40.09,
-   "p95": -17.7
+   "median": -30.01,
+   "p5": -40.36,
+   "p95": -18.0
   },
-  "days": 97,
-  "trade_days": 75,
-  "trade_share": 77,
+  "days": 98,
+  "trade_days": 76,
+  "trade_share": 78,
   "month_days": 21,
   "reps": 10000
  },
@@ -18310,17 +18402,30 @@
   },
   {
    "date": "2026-12-15",
-   "symbol": "NET",
-   "entry": 332.6862,
-   "stop": 313.37,
-   "target": 390.635,
-   "exit": 342.9434,
+   "symbol": "MANE",
+   "entry": 146.2281,
+   "stop": 135.29,
+   "target": 179.0423,
+   "exit": 146.4467,
    "why": "Schluss",
-   "pct": 3.083,
-   "in_k": 9,
+   "pct": 0.15,
+   "in_k": 1,
    "out_k": 76,
+   "test": true
+  },
+  {
+   "date": "2026-12-16",
+   "symbol": "CAT",
+   "entry": 553.9298,
+   "stop": 543.97,
+   "target": 583.8095,
+   "exit": 543.698,
+   "why": "Stopp",
+   "pct": -1.847,
+   "in_k": 1,
+   "out_k": 3,
    "test": true
   }
  ],
- "seconds": 99.2
+ "seconds": 94.7
 }

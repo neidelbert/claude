@@ -1,6 +1,6 @@
 # Trader-Übersicht
 
-Stand: Mi 16.12. 10:01 Uhr ET (16:01 Uhr MEZ) · wird bei jedem Lauf neu gebaut.
+Stand: Mi 16.12. 10:11 Uhr ET (16:11 Uhr MEZ) · wird bei jedem Lauf neu gebaut.
 
 NYSE heute: offen (Handelszeit 09:30 bis 16:00 Uhr ET).
 
@@ -9,8 +9,8 @@ NYSE heute: offen (Handelszeit 09:30 bis 16:00 Uhr ET).
 | Teil | Letzter Lauf | Ergebnis |
 |---|---|---|
 | Morgen-Scan | Mi 16.12. 07:30 Uhr ET (13:30 Uhr MEZ) | OK – 375 Treffer ([Lauf](https://github.com/neidelbert/claude/actions/runs/49734562454)) |
-| ORB-Scan | Di 15.12. 10:10 Uhr ET (16:10 Uhr MEZ) | OK – 75 Treffer ([Lauf](https://github.com/neidelbert/claude/actions/runs/49521075047)) |
-| Labor live | Mi 16.12. 10:00 Uhr ET (16:00 Uhr MEZ) | OK – 378 Trades, 279 offen ([Lauf](https://github.com/neidelbert/claude/actions/runs/49764720903)) |
+| ORB-Scan | Mi 16.12. 10:10 Uhr ET (16:10 Uhr MEZ) | OK – 42 Treffer ([Lauf](https://github.com/neidelbert/claude/actions/runs/49764720903)) |
+| Labor live | Mi 16.12. 10:10 Uhr ET (16:10 Uhr MEZ) | OK – 957 Trades, 848 offen ([Lauf](https://github.com/neidelbert/claude/actions/runs/49764720903)) |
 | Labor | Di 15.12. 16:20 Uhr ET (22:20 Uhr MEZ) | OK – 9 von 80 bestanden ([Lauf](https://github.com/neidelbert/claude/actions/runs/49576437217)) |
 | Preisalarme | noch nie | – |
 | Ticker-Analyse | Do 22.10. 18:34 Uhr ET (00:34 Uhr MESZ) | OK – AAPL: abgelaufen ([Lauf](https://github.com/neidelbert/claude/actions/runs/39865972957)) |
@@ -57,44 +57,44 @@ Zeitplan (Mo–Fr, an Handelstagen): Morgen-Scan ab ca. 8:00 Uhr ET, ORB-Scan ab
 
 Alle 375 Treffer: [watchlist.json](watchlist.json)
 
-## ORB-Scan – 2026-12-15 10:10 ET
+## ORB-Scan – 2026-12-16 10:10 ET
 
-Quelle: Treffer des Morgen-Scans · 328 nutzbare Charts · **75 über der Eröffnungsspanne**
+Quelle: Treffer des Morgen-Scans · 338 nutzbare Charts · **42 über der Eröffnungsspanne**
 
 | Bar-Schluss | Ticker | Kurs | Spanne | über dem Hoch |
 |---|---|---|---|---|
-| 9:50 AM | APA | 39,44 $ | 38,81 $ – 39,39 $ | +0,13 % |
-| 9:50 AM | AVA | 36,77 $ | 36,40 $ – 36,74 $ | +0,07 % |
-| 9:50 AM | AXS | 96,31 $ | 95,63 $ – 96,19 $ | +0,12 % |
-| 9:50 AM | BHF | 29,67 $ | 29,04 $ – 29,55 $ | +0,41 % |
-| 9:50 AM | CHRD | 116,53 $ | 115,56 $ – 116,34 $ | +0,16 % |
-| 9:50 AM | CHTR | 176,85 $ | 174,55 $ – 176,23 $ | +0,35 % |
-| 9:50 AM | CMPS | 9,31 $ | 9,00 $ – 9,28 $ | +0,38 % |
-| 9:50 AM | COP | 125,29 $ | 123,39 $ – 125,25 $ | +0,03 % |
-| 9:50 AM | EQNR | 35,95 $ | 35,53 $ – 35,86 $ | +0,25 % |
-| 9:50 AM | EVRG | 82,22 $ | 81,33 $ – 81,84 $ | +0,46 % |
-| 9:50 AM | FE | 44,56 $ | 44,28 $ – 44,50 $ | +0,13 % |
-| 9:50 AM | FOXA | 71,22 $ | 69,73 $ – 70,85 $ | +0,52 % |
-| 9:50 AM | FR | 56,03 $ | 55,38 $ – 55,92 $ | +0,19 % |
-| 9:50 AM | LYB | 47,20 $ | 46,16 $ – 47,10 $ | +0,21 % |
-| 9:50 AM | MDU | 18,06 $ | 17,70 $ – 18,02 $ | +0,19 % |
-| 9:50 AM | MGY | 21,16 $ | 20,72 $ – 21,08 $ | +0,38 % |
-| 9:50 AM | PBR.A | 13,62 $ | 13,43 $ – 13,61 $ | +0,04 % |
-| 9:50 AM | PCG | 14,73 $ | 14,43 $ – 14,71 $ | +0,17 % |
-| 9:50 AM | PPL | 32,84 $ | 32,50 $ – 32,74 $ | +0,29 % |
-| 9:50 AM | PR | 19,12 $ | 18,77 $ – 19,04 $ | +0,42 % |
-| 9:50 AM | SKYD | 8,06 $ | 7,72 $ – 8,00 $ | +0,69 % |
-| 9:50 AM | SPOT | 613,88 $ | 595,02 $ – 613,05 $ | +0,13 % |
-| 9:50 AM | TD | 106,31 $ | 105,26 $ – 106,30 $ | +0,01 % |
-| 9:50 AM | TRLV | 10,68 $ | 10,30 $ – 10,59 $ | +0,80 % |
-| 9:50 AM | VRDN | 41,07 $ | 40,25 $ – 40,78 $ | +0,71 % |
-| 9:50 AM | XERS | 19,70 $ | 19,21 $ – 19,70 $ | +0,00 % |
-| 9:55 AM | ADM | 62,14 $ | 61,35 $ – 62,00 $ | +0,23 % |
-| 9:55 AM | AFL | 112,32 $ | 111,12 $ – 112,19 $ | +0,12 % |
-| 9:55 AM | AIG | 73,75 $ | 73,00 $ – 73,69 $ | +0,07 % |
-| 9:55 AM | AMBA | 31,82 $ | 30,29 $ – 31,67 $ | +0,49 % |
+| 9:50 AM | AMGN | 463,77 $ | 459,44 $ – 463,36 $ | +0,09 % |
+| 9:50 AM | AVTR | 13,04 $ | 12,94 $ – 13,02 $ | +0,12 % |
+| 9:50 AM | BIIB | 297,17 $ | 288,32 $ – 295,82 $ | +0,46 % |
+| 9:50 AM | CRK | 10,01 $ | 9,87 $ – 9,99 $ | +0,15 % |
+| 9:50 AM | ETD | 14,00 $ | 13,77 $ – 13,95 $ | +0,36 % |
+| 9:50 AM | GNW | 6,84 $ | 6,77 $ – 6,82 $ | +0,15 % |
+| 9:50 AM | GRND | 17,57 $ | 17,36 $ – 17,57 $ | +0,03 % |
+| 9:50 AM | ICLR | 201,99 $ | 198,07 $ – 201,24 $ | +0,37 % |
+| 9:50 AM | LOVE | 6,18 $ | 5,81 $ – 6,10 $ | +1,31 % |
+| 9:50 AM | M | 17,70 $ | 17,34 $ – 17,57 $ | +0,74 % |
+| 9:50 AM | NHP | 16,06 $ | 15,61 $ – 16,05 $ | +0,04 % |
+| 9:50 AM | RSI | 13,02 $ | 12,78 $ – 12,98 $ | +0,35 % |
+| 9:55 AM | BTSG | 66,82 $ | 64,75 $ – 66,22 $ | +0,91 % |
+| 9:55 AM | CHTR | 174,07 $ | 171,04 $ – 173,70 $ | +0,22 % |
+| 9:55 AM | CI | 247,80 $ | 242,75 $ – 247,57 $ | +0,09 % |
+| 9:55 AM | KOD | 126,03 $ | 116,69 $ – 124,86 $ | +0,94 % |
+| 9:55 AM | ORKA | 113,65 $ | 105,00 $ – 112,00 $ | +1,48 % |
+| 9:55 AM | OVV | 53,00 $ | 52,39 $ – 52,95 $ | +0,09 % |
+| 9:55 AM | RH | 59,40 $ | 57,60 $ – 59,25 $ | +0,24 % |
+| 9:55 AM | RKT | 15,26 $ | 14,97 $ – 15,23 $ | +0,23 % |
+| 9:55 AM | TJX | 137,70 $ | 135,14 $ – 137,51 $ | +0,13 % |
+| 10:00 AM | CORT | 77,14 $ | 75,83 $ – 76,99 $ | +0,19 % |
+| 10:00 AM | GRFS | 6,41 $ | 6,31 $ – 6,39 $ | +0,31 % |
+| 10:00 AM | MLKN | 16,72 $ | 16,29 $ – 16,69 $ | +0,15 % |
+| 10:00 AM | SYRE | 106,22 $ | 104,07 $ – 105,85 $ | +0,35 % |
+| 10:00 AM | VRDN | 40,27 $ | 39,35 $ – 40,19 $ | +0,21 % |
+| 10:00 AM | WEN | 9,37 $ | 9,24 $ – 9,34 $ | +0,32 % |
+| 10:05 AM | ALKT | 11,77 $ | 11,54 $ – 11,66 $ | +0,90 % |
+| 10:05 AM | EVRG | 80,42 $ | 80,00 $ – 80,40 $ | +0,02 % |
+| 10:05 AM | FOXA | 69,22 $ | 68,34 $ – 69,10 $ | +0,18 % |
 
-… und 45 weitere in [orb.json](orb.json).
+… und 12 weitere in [orb.json](orb.json).
 
 Ein späterer Treffer liegt näher am aktuellen Kurs.
 
@@ -148,37 +148,43 @@ Meldungen kommen Tage bis Wochen nach dem Handel und nennen nur Betragsspannen.
 - 22.10. 16:11 Uhr ET · [Resideo Announces Expected Q1 Software Update to Honeywell Home Smart Thermostats for Compatibility with Apple HomeView](https://finance.yahoo.com/technology/articles/resideo-announces-expected-q1-software-201100727.html?.tsrc=rss)
 - 22.10. 15:51 Uhr ET · [How much Apple stock does CEO John Ternus actually own?](https://www.thestreet.com/personalities/how-much-apple-stock-does-john-ternus-own?.tsrc=rss)
 
-## Labor live – Mi 16.12.2026, Stand 10:00 Uhr ET
+## Labor live – Mi 16.12.2026, Stand 10:11 Uhr ET
 
-431 Aktien beobachtet · 378 Spielgeld-Trades aller Varianten · 279 offen
+431 Aktien beobachtet · 957 Spielgeld-Trades aller Varianten · 848 offen
 
 | Top-Variante | Trades | offen | € bei 100 €/Trade |
 |---|---|---|---|
 | Beste Signale (locker): News-Sprung ≥ 2 %, Volumen ≥ 2×, Schwankung ≥ 2 %, Einstieg bis 10:30 Uhr ET · nur der erste Kandidat des Tages · Ziel 3R | 1 | 0 | -1,85 € |
 | Beste Signale (locker): News-Sprung ≥ 2 %, Volumen ≥ 2×, Schwankung ≥ 2 %, Einstieg bis 10:30 Uhr ET · nur der erste Kandidat des Tages · Ziel 2R | 1 | 0 | -1,85 € |
 | News-Sprung: Lücke ≥ 4 % · Volumen ≥ 3× · Ziel 2R | 0 | 0 | 0,00 € |
-| Erholung: Lücke nach unten ≥ 3 % · Stopp Tagestief · Ziel 2R · nur bis 12 Uhr ET und Stopp mindestens 0,5 % entfernt | 0 | 0 | 0,00 € |
-| Stocks in Play (Studie): Top 20 nach Startvolumen · Stopp 20 % ATR · Ziel 2R | 12 | 3 | -1,44 € |
+| Erholung: Lücke nach unten ≥ 3 % · Stopp Tagestief · Ziel 2R · nur bis 12 Uhr ET und Stopp mindestens 0,5 % entfernt | 1 | 1 | -0,51 € |
+| Stocks in Play (Studie): Top 20 nach Startvolumen · Stopp 20 % ATR · Ziel 2R | 12 | 4 | -1,19 € |
 | Ausbruch 30 Min · Volumen ≥ 1,5× · nur wenn der Gesamtmarkt (SPY) im Plus ist · Ziel 2R | 0 | 0 | 0,00 € |
-| Opening-Range-Ausbruch 30 Min · Stopp Mitte der Spanne · Ziel 2R | 0 | 0 | 0,00 € |
-| Ausbruch 30 Min · nur Top 20 nach Volumen · Stopp Tief der Spanne · Ziel 1,5R | 0 | 0 | 0,00 € |
+| Opening-Range-Ausbruch 30 Min · Stopp Mitte der Spanne · Ziel 2R | 29 | 29 | -0,83 € |
+| Ausbruch 30 Min · nur Top 20 nach Volumen · Stopp Tief der Spanne · Ziel 1,5R | 2 | 2 | 1,62 € |
 
 | Aktie | Regel | Einstieg | Stopp | Ziel | Stand | Ergebnis |
 |---|---|---|---|---|---|---|
-| ADC | Stocks in Play (Studie): Top 20 nach Startvolumen | 9:40 71,89 $ | 71,64 $ | 72,39 $ | Stopp 10:00 Uhr | -0,39 € |
-| CAT | Beste Signale (locker): News-Sprung ≥ 2 %, Volumen ≥ 2×, Schwankung ≥ 2 %, Einstieg bis 10:30 Uhr ET | 9:40 553,93 $ | 543,97 $ | 573,85 $ | Stopp 9:50 Uhr | -1,85 € |
-| CAT | Beste Signale (locker): News-Sprung ≥ 2 %, Volumen ≥ 2×, Schwankung ≥ 2 %, Einstieg bis 10:30 Uhr ET | 9:40 553,93 $ | 543,97 $ | 583,81 $ | Stopp 9:50 Uhr | -1,85 € |
-| CAT | Stocks in Play (Studie): Top 20 nach Startvolumen | 9:40 551,28 $ | 547,08 $ | 559,66 $ | Stopp 9:50 Uhr | -0,81 € |
-| DKNG | Stocks in Play (Studie): Top 20 nach Startvolumen | 9:40 15,99 $ | 15,83 $ | 16,33 $ | offen, Kurs 16,05 $ | 0,31 € |
-| EBAY | Stocks in Play (Studie): Top 20 nach Startvolumen | 9:40 99,20 $ | 98,45 $ | 100,69 $ | offen, Kurs 99,50 $ | 0,25 € |
-| KOD | Stocks in Play (Studie): Top 20 nach Startvolumen | 9:40 120,82 $ | 119,64 $ | 123,16 $ | Ziel 9:45 Uhr | 1,89 € |
-| NHP | Stocks in Play (Studie): Top 20 nach Startvolumen | 9:40 16,01 $ | 15,84 $ | 16,35 $ | offen, Kurs 16,15 $ | 0,84 € |
-| ORKA | Stocks in Play (Studie): Top 20 nach Startvolumen | 9:40 108,88 $ | 107,56 $ | 111,53 $ | Ziel 9:45 Uhr | 2,38 € |
-| PLD | Stocks in Play (Studie): Top 20 nach Startvolumen | 9:40 125,63 $ | 125,19 $ | 126,52 $ | Stopp 9:45 Uhr | -0,40 € |
-| PRM | Stocks in Play (Studie): Top 20 nach Startvolumen | 9:40 30,14 $ | 29,76 $ | 30,89 $ | Stopp 9:55 Uhr | -1,29 € |
-| XENE | Stocks in Play (Studie): Top 20 nach Startvolumen | 9:40 55,25 $ | 54,97 $ | 55,80 $ | Stopp 9:40 Uhr | -2,52 € |
-| YUM | Stocks in Play (Studie): Top 20 nach Startvolumen | 9:40 166,60 $ | 166,00 $ | 167,81 $ | Stopp 9:50 Uhr | -0,41 € |
-| NVDA | Stocks in Play (Studie): Top 20 nach Startvolumen | 9:45 123,72 $ | 122,18 $ | 126,79 $ | Stopp 9:50 Uhr | -1,29 € |
+| ORKA | Ausbruch 30 Min | 10:05 116,72 $ | 105,00 $ | 134,30 $ | offen, Kurs 118,64 $ | 1,60 € |
+| RH | Opening-Range-Ausbruch 30 Min | 10:05 60,00 $ | 58,64 $ | 62,71 $ | offen, Kurs 60,09 $ | 0,11 € |
+| TMO | Opening-Range-Ausbruch 30 Min | 10:05 678,62 $ | 664,98 $ | 705,91 $ | offen, Kurs 677,08 $ | -0,28 € |
+| UCB | Opening-Range-Ausbruch 30 Min | 10:05 29,45 $ | 29,30 $ | 29,75 $ | offen, Kurs 29,44 $ | -0,10 € |
+| VLY | Opening-Range-Ausbruch 30 Min | 10:05 11,78 $ | 11,71 $ | 11,92 $ | offen, Kurs 11,75 $ | -0,27 € |
+| VRDN | Opening-Range-Ausbruch 30 Min | 10:05 40,33 $ | 39,81 $ | 41,35 $ | offen, Kurs 40,41 $ | 0,15 € |
+| AAPL | Opening-Range-Ausbruch 30 Min | 10:10 326,84 $ | 324,93 $ | 330,68 $ | offen, Kurs 326,68 $ | -0,10 € |
+| ADBE | Opening-Range-Ausbruch 30 Min | 10:10 197,56 $ | 196,17 $ | 200,33 $ | offen, Kurs 197,46 $ | -0,10 € |
+| BIIB | Opening-Range-Ausbruch 30 Min | 10:10 300,70 $ | 293,95 $ | 314,18 $ | offen, Kurs 300,55 $ | -0,10 € |
+| CDNS | Opening-Range-Ausbruch 30 Min | 10:10 314,47 $ | 310,38 $ | 322,64 $ | offen, Kurs 314,31 $ | -0,10 € |
+| DELL | Opening-Range-Ausbruch 30 Min | 10:10 316,90 $ | 313,41 $ | 323,88 $ | offen, Kurs 316,74 $ | -0,10 € |
+| GILD | Opening-Range-Ausbruch 30 Min | 10:10 153,20 $ | 152,05 $ | 155,49 $ | offen, Kurs 153,12 $ | -0,10 € |
+| HPQ | Opening-Range-Ausbruch 30 Min | 10:10 27,74 $ | 27,34 $ | 28,54 $ | offen, Kurs 27,73 $ | -0,10 € |
+| LI | Opening-Range-Ausbruch 30 Min | 10:10 11,45 $ | 11,37 $ | 11,62 $ | offen, Kurs 11,45 $ | -0,10 € |
+| LRCX | Opening-Range-Ausbruch 30 Min | 10:10 185,70 $ | 182,87 $ | 191,36 $ | offen, Kurs 185,61 $ | -0,10 € |
+| NTNX | Opening-Range-Ausbruch 30 Min | 10:10 46,94 $ | 46,24 $ | 48,33 $ | offen, Kurs 46,91 $ | -0,10 € |
+| P | Opening-Range-Ausbruch 30 Min | 10:10 117,54 $ | 114,86 $ | 122,92 $ | offen, Kurs 117,48 $ | -0,10 € |
+| PANW | Opening-Range-Ausbruch 30 Min | 10:10 457,56 $ | 449,94 $ | 472,82 $ | offen, Kurs 457,33 $ | -0,10 € |
+| PLTR | Opening-Range-Ausbruch 30 Min | 10:10 181,94 $ | 179,38 $ | 187,06 $ | offen, Kurs 181,85 $ | -0,10 € |
+| UTI | Opening-Range-Ausbruch 30 Min | 10:10 24,55 $ | 24,09 $ | 25,47 $ | offen, Kurs 24,54 $ | -0,10 € |
 
 ## Labor (Testphase, Spielgeld ohne Limit)
 

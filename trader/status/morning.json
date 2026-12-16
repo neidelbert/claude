@@ -1,9 +1,9 @@
 {
   "part": "morning",
   "ok": true,
-  "summary": "364 Treffer",
-  "ran_at": "2026-12-15T12:30:20Z",
-  "date_et": "2026-12-15",
+  "summary": "375 Treffer",
+  "ran_at": "2026-12-16T12:30:20Z",
+  "date_et": "2026-12-16",
   "steps": [
     {
       "name": "Aktienliste",
@@ -13,17 +13,17 @@
     {
       "name": "Daily-Scan",
       "ok": true,
-      "detail": "5.907 von 5.907 Charts geladen, 1.505 gescannt, 364 Treffer"
+      "detail": "5.907 von 5.907 Charts geladen, 1.533 gescannt, 375 Treffer"
     },
     {
       "name": "News",
       "ok": true,
-      "detail": "129 neue Meldungen zu 10 Tickern"
+      "detail": "115 neue Meldungen zu 10 Tickern"
     },
     {
       "name": "Pelosi-Tracker",
       "ok": true,
-      "detail": "1 neue Meldung"
+      "detail": "0 neue Meldungen"
     }
   ],
   "data": {
@@ -32,16 +32,16 @@
       "as_of": "2026-12-14 close",
       "universe": 5907,
       "fetched": 5907,
-      "liquid": 1508,
-      "scanned": 1505,
+      "liquid": 1536,
+      "scanned": 1533,
       "failed": 0,
-      "hits": 364,
+      "hits": 375,
       "per_setup": {
-        "breakout_20d": 69,
-        "bull_flag": 72,
-        "reclaim_ma20": 60,
-        "oversold": 156,
-        "oversold_bounce": 36
+        "breakout_20d": 61,
+        "bull_flag": 80,
+        "reclaim_ma20": 57,
+        "oversold": 170,
+        "oversold_bounce": 37
       }
     },
     "news": {
@@ -50,466 +50,25 @@
         "MSFT",
         "JPM",
         "CSCO",
-        "SHOP",
-        "BA",
-        "APP",
+        "RYTM",
         "BAC",
-        "STX",
-        "XOM"
+        "SHOP",
+        "XOM",
+        "APP",
+        "STX"
       ],
       "items": [
         {
-          "id": "rss:2c3ad215-dca7-3d46-8df6-4ef6b272f74b",
+          "id": "rss:b6d32695-5725-3fdd-affc-b5d61500670b",
           "source": "Yahoo Finance",
           "kind": "headline",
           "ticker": "SPCX",
-          "title": "Tesla vs. SpaceX: One 15% Drop Unmasks the Real Bet",
-          "summary": "When merger talks collapsed, Tesla shed 15% in a week while SpaceX barely flinched. The October earnings reports reveal which company is funding its future with real cash, and which one is asking investors to pay up front.",
-          "link": "https://247wallst.com/investing/2026/12/15/tesla-vs-spacex-one-15-drop-unmasks-the-real-bet/?.tsrc=rss",
-          "time": "2026-12-15T12:15:43+00:00",
+          "title": "Dow Jones Futures: Techs Signal Strong Open Again, What Could Go Wrong? Anthropic, Nvidia Rise",
+          "summary": "Futures with Anthropic and Nvidia among the winners. The last two sessions ended poorly.",
+          "link": "https://finance.yahoo.com/m/b6d32695-5725-3fdd-affc-b5d61500670b/dow-jones-futures%3A-techs.html?.tsrc=rss",
+          "time": "2026-12-16T12:15:37+00:00",
           "touches": [
             "SPCX"
-          ],
-          "tags": [
-            "earnings",
-            "deal"
-          ],
-          "new": true
-        },
-        {
-          "id": "rss:95cc2ca7-e162-3f52-a3bd-9802f734e584",
-          "source": "Yahoo Finance",
-          "kind": "headline",
-          "ticker": "JPM",
-          "title": "Tango Therapeutics to Present at 45th Annual J.P. Morgan Healthcare Conference",
-          "summary": "BOSTON, Dec. 15, 2026 (GLOBE NEWSWIRE) -- Tango Therapeutics, Inc. (NASDAQ: TNGX), today announced that Malte Peters, M.D., President and Chief Executive Officer of Tango Therapeutics, is scheduled to deliver a corporate presentation at the 45th Annual J.P. Morgan Healthcare Conference on Monday, January 11, 2027 at 3:45pm PST/6:45pm EST. The live webcast can be accessed under “Events & Presentations” in the Investors section of the Company’s website at www.tangotx.com on the day of the event. T",
-          "link": "https://finance.yahoo.com/healthcare/articles/tango-therapeutics-present-45th-annual-120000508.html?.tsrc=rss",
-          "time": "2026-12-15T12:00:00+00:00",
-          "touches": [
-            "JPM"
-          ],
-          "tags": [],
-          "new": true
-        },
-        {
-          "id": "rss:2fe35eb4-5519-3cd5-9541-99bd210a38e6",
-          "source": "Yahoo Finance",
-          "kind": "headline",
-          "ticker": "JPM",
-          "title": "MBX Biosciences to Present at the 45th Annual J.P. Morgan Healthcare Conference on January 12",
-          "summary": "CARMEL, Ind., and BURLINGTON, Mass., Dec. 15, 2026 (GLOBE NEWSWIRE) -- MBX Biosciences, Inc. (Nasdaq: MBX), a clinical-stage biopharmaceutical company focused on the discovery, development and commercialization of novel precision peptide therapies for the treatment of endocrine and metabolic disorders, today announced that Steve Hoerter, Chairman and Chief Executive Officer, and Sam Azoulay, M.D., Chief Medical Officer, will present at and participate in the 45th Annual J.P. Morgan Healthcare Co",
-          "link": "https://finance.yahoo.com/healthcare/articles/mbx-biosciences-present-45th-annual-120000806.html?.tsrc=rss",
-          "time": "2026-12-15T12:00:00+00:00",
-          "touches": [
-            "JPM"
-          ],
-          "tags": [
-            "regulatory"
-          ],
-          "new": true
-        },
-        {
-          "id": "rss:3ae9597b-1dfa-3fe4-8791-d0d167fd0166",
-          "source": "Yahoo Finance",
-          "kind": "headline",
-          "ticker": "JPM",
-          "title": "Definium Therapeutics to Present at the 45th Annual J.P. Morgan Healthcare Conference",
-          "summary": "NEW YORK, December 15, 2026--Definium Therapeutics, Inc. (\"Definium\" or the \"Company\"), a late-stage clinical biopharmaceutical company developing a new generation of therapeutics intended to address underlying causes of psychiatric and neurological disorders, today announced that Rob Barrow, Chief Executive Officer, will present at the 45th Annual J.P. Morgan Healthcare Conference in San Francisco on Monday, January 11, 2027, at 2:15 p.m. PT.",
-          "link": "https://finance.yahoo.com/healthcare/articles/definium-therapeutics-present-45th-annual-120000414.html?.tsrc=rss",
-          "time": "2026-12-15T12:00:00+00:00",
-          "touches": [
-            "JPM"
-          ],
-          "tags": [
-            "regulatory"
-          ],
-          "new": true
-        },
-        {
-          "id": "rss:2eae858c-cb1d-31e6-b60b-297326b9cb95",
-          "source": "Yahoo Finance",
-          "kind": "headline",
-          "ticker": "JPM",
-          "title": "Glaukos Announces Participation in J.P. Morgan Healthcare Conference",
-          "summary": "ALISO VIEJO, Calif., December 15, 2026--Glaukos Corporation (NYSE: GKOS), an ophthalmic pharmaceutical and medical technology company dedicated to pioneering innovative therapies that redefine how chronic eye diseases are treated, today announced that its management is scheduled to participate in the 45th Annual J.P. Morgan Healthcare Conference on Tuesday, January 12, 2027, at 3:00 p.m. PT in San Francisco, CA.",
-          "link": "https://finance.yahoo.com/healthcare/articles/glaukos-announces-participation-j-p-120000533.html?.tsrc=rss",
-          "time": "2026-12-15T12:00:00+00:00",
-          "touches": [
-            "JPM"
-          ],
-          "tags": [],
-          "new": true
-        },
-        {
-          "id": "rss:ab87c93a-52d1-3411-b426-beff3e1b5515",
-          "source": "Yahoo Finance",
-          "kind": "headline",
-          "ticker": "STX",
-          "title": "What Changed For Western Digital Stock, And What Did Not?",
-          "summary": "If you own Western Digital, or nearly bought it, you have watched a hard-drive maker's shares rise about 79% over the past year, counting from the December 12, 2025 close. The S&P 500 returned about 3.5%. Over that time the company has been charging far more for the storage it sells, and its October 22 results showed how much more it now keeps as profit. What hasn't changed is who it depends on to pay those prices.",
-          "link": "https://www.trefis.com/stock/wdc/articles/634909/what-changed-for-western-digital-stock-and-what-did-not-2/2026-12-15?.tsrc=rss",
-          "time": "2026-12-15T11:58:23+00:00",
-          "touches": [
-            "STX"
-          ],
-          "tags": [
-            "earnings"
-          ],
-          "new": true
-        },
-        {
-          "id": "rss:f28c3961-20e8-32f5-9a4b-7c592f4d443a",
-          "source": "Yahoo Finance",
-          "kind": "headline",
-          "ticker": "CSCO",
-          "title": "Does Cisco Stock's Big Run Change What You Own?",
-          "summary": "Cisco Systems stock has gained about 54% since March 19, while the S&P 500 returned about 7%. Cisco raised its yearly sales forecast in May and again on November 12, and both times it also raised what it expects to sell the biggest cloud companies for AI. If you own the shares, or nearly bought them, you'll want to know how much of the company has really changed.",
-          "link": "https://www.trefis.com/stock/csco/articles/634899/does-cisco-stock-s-big-run-change-what-you-own/2026-12-15?.tsrc=rss",
-          "time": "2026-12-15T11:56:15+00:00",
-          "touches": [
-            "CSCO"
-          ],
-          "tags": [
-            "earnings"
-          ],
-          "new": true
-        },
-        {
-          "id": "rss:1099c1a6-db1a-358c-bfae-0b451de7a362",
-          "source": "Yahoo Finance",
-          "kind": "headline",
-          "ticker": "BA",
-          "title": "Can Boeing Stock Recover Without More Jet Deliveries?",
-          "summary": "If you own Boeing stock and are waiting for it to recover, the thing to watch is how many finished jets it hands over, because that's when airlines pay the last of what they owe. The shares fell 5.4% on Monday, Dec 14, after a fix for the engine on its 777X jet failed a test, and they now sit 40% below their January high. We think a lasting recovery is hard without more deliveries, because the customer deposits that have helped carry Boeing are expected to ease in 2027.",
-          "link": "https://www.trefis.com/stock/ba/articles/634893/can-boeing-stock-recover-without-more-jet-deliveries/2026-12-15?.tsrc=rss",
-          "time": "2026-12-15T11:54:08+00:00",
-          "touches": [
-            "BA"
-          ],
-          "tags": [],
-          "new": true
-        },
-        {
-          "id": "rss:70fca507-194b-3bb9-bbec-99dc616bbe66",
-          "source": "Yahoo Finance",
-          "kind": "headline",
-          "ticker": "MSFT",
-          "title": "OpenAI Sells ChatGPT Ads Through Chinese Agencies Ahead of Its IPO. What It Means for Microsoft.",
-          "summary": "ChatGPT is blocked in mainland China, yet three Chinese agencies are now selling its ads to exporters. Microsoft investors shrugged, but the real exposure hides in two places most headlines skip, and one filing could change the picture.",
-          "link": "https://247wallst.com/investing/2026/12/15/openai-sells-chatgpt-ads-through-chinese-agencies-ahead-of-its-ipo-what-it-means-for-microsoft/?.tsrc=rss",
-          "time": "2026-12-15T11:50:29+00:00",
-          "touches": [
-            "MSFT"
-          ],
-          "tags": [],
-          "new": true
-        },
-        {
-          "id": "rss:7b0d363c-0bb8-3de3-8e76-df2b5b8e8103",
-          "source": "Yahoo Finance",
-          "kind": "headline",
-          "ticker": "STX",
-          "title": "What Does Seagate Stock Offer That Apple Does Not?",
-          "summary": "If you're choosing between Apple and Seagate Technology, you're choosing between two ways to own the hardware that AI runs on. Apple sells the phones and computers people use it on, while Seagate sells the hard drives that data centers use to store what it needs. Right now Seagate gives you faster growth and a wider margin, and you pay less for each dollar it earns. Apple gives you a profit that has been far steadier, and that's the choice you're really making.",
-          "link": "https://www.trefis.com/stock/aapl/articles/634886/what-does-seagate-stock-offer-that-apple-does-not/2026-12-15?.tsrc=rss",
-          "time": "2026-12-15T11:41:24+00:00",
-          "touches": [
-            "STX"
-          ],
-          "tags": [],
-          "new": true
-        },
-        {
-          "id": "rss:1688fccd-2ef6-378d-8c42-c0ccd1a7c1e1",
-          "source": "Yahoo Finance",
-          "kind": "headline",
-          "ticker": "SPCX",
-          "title": "SpaceX Targets Dec. 20 Starship Launch in Reusability Push",
-          "summary": "The aerospace company aims to recover both stages of its spacecraft during a single mission for the first time.",
-          "link": "https://finance.yahoo.com/technology/articles/spacex-targets-dec-20-starship-113942649.html?.tsrc=rss",
-          "time": "2026-12-15T11:39:42+00:00",
-          "touches": [
-            "SPCX"
-          ],
-          "tags": [],
-          "new": true
-        },
-        {
-          "id": "rss:7bd446fc-f093-34fa-bafc-fd040051d5e5",
-          "source": "Yahoo Finance",
-          "kind": "headline",
-          "ticker": "MSFT",
-          "title": "Jim Cramer: OpenAI’s Astra Is “Hurting ANT.” Anthropic’s Lockup Couldn’t Come at a Worse Time",
-          "summary": "Key TakeawaysOpenAI’s GPT-6. 3 Astra nearly matches Anthropic’s Claude Fable 5.",
-          "link": "https://www.tikr.com/blog/jim-cramer-openais-astra-is-hurting-ant-anthropics-lockup-couldnt-come-at-a-worse-time?ref=yahoofinance&tlnk=yf-261215-j45qp34p&.tsrc=rss",
-          "time": "2026-12-15T11:38:35+00:00",
-          "touches": [
-            "MSFT"
-          ],
-          "tags": [],
-          "new": true
-        },
-        {
-          "id": "rss:35f31367-c86b-3526-9284-74db50505273",
-          "source": "Yahoo Finance",
-          "kind": "headline",
-          "ticker": "SPCX",
-          "title": "Prediction: SpaceX Stock Will Be Worth This Much by the End of 2027",
-          "summary": "SpaceX is back near its IPO price, but if it adds compute capacity as expected, it could have a big 2027.",
-          "link": "https://www.fool.com/investing/2026/12/15/prediction-spacex-stock-will-be-worth-this-much-by-the-end-of-2027/?.tsrc=rss",
-          "time": "2026-12-15T11:35:02+00:00",
-          "touches": [
-            "SPCX"
-          ],
-          "tags": [],
-          "new": true
-        },
-        {
-          "id": "rss:1236f430-f88c-3b89-bc75-b483e3a7cfb7",
-          "source": "Yahoo Finance",
-          "kind": "headline",
-          "ticker": "JPM",
-          "title": "A Vienna Cooperative Bank Now Outranks JPMorgan in Crypto Banking",
-          "summary": "Raiffeisenlandesbank NÖ-Wien was the only one of 53 banks to gain on the BeInCrypto Live Index this week, and now sits 11 places above JPMorgan.",
-          "link": "https://beincrypto.com/vienna-bank-outranks-jpmorgan-crypto-banking/?utm_source=yahoo&utm_medium=syndication&.tsrc=rss",
-          "time": "2026-12-15T11:23:15+00:00",
-          "touches": [
-            "JPM"
-          ],
-          "tags": [],
-          "new": true
-        },
-        {
-          "id": "rss:1c6c4257-febf-39b4-a53f-be501bc88d5a",
-          "source": "Yahoo Finance",
-          "kind": "headline",
-          "ticker": "APP",
-          "title": "Is AppLovin Stock As Expensive As It Looks?",
-          "summary": "AppLovin (APP) stock costs about 26 times its profit over the past year, leaving out one-time items and the after-tax cost of paying staff in stock, and after a 31% jump in a single day in November that looks steep. It's a lot to pay for one year of profit, but the price looks different once you set it against the profit expected for 2027. Before you decide you'd be overpaying, here is what has to go right for that profit to arrive.",
-          "link": "https://www.trefis.com/stock/app/articles/634870/is-applovin-stock-as-expensive-as-it-looks/2026-12-15?.tsrc=rss",
-          "time": "2026-12-15T11:21:54+00:00",
-          "touches": [
-            "APP"
-          ],
-          "tags": [],
-          "new": true
-        },
-        {
-          "id": "rss:02a311ef-4d27-3511-881d-8c7c2d047c74",
-          "source": "Yahoo Finance",
-          "kind": "headline",
-          "ticker": "BAC",
-          "title": "Bank of America Cut Its IonQ Target to $42 From $50. It Still Sees 45% Upside",
-          "summary": "Key TakeawaysBank of America cut its IonQ price target to $42 from $50 on Dec. 14 and kept its Buy rating.",
-          "link": "https://www.tikr.com/blog/bank-of-america-cut-its-ionq-target-to-42-from-50-it-still-sees-45-upside?ref=yahoofinance&tlnk=yf-261215-cjqgxfg7&.tsrc=rss",
-          "time": "2026-12-15T11:18:11+00:00",
-          "touches": [
-            "BAC"
-          ],
-          "tags": [
-            "analyst"
-          ],
-          "new": true
-        },
-        {
-          "id": "rss:99f84a6b-a3d4-3a99-92d3-e7ac4aa45835",
-          "source": "Yahoo Finance",
-          "kind": "headline",
-          "ticker": "MSFT",
-          "title": "You Own an S&P 500 Fund and a Nasdaq Fund. You Didn’t Diversify. You Doubled Down.",
-          "summary": "Two funds on your 401(k) menu look like separate bets, but a handful of megacaps quietly runs both. For retirees already holding more stock than planned, that hidden overlap raises a question few portfolios ever ask.",
-          "link": "https://247wallst.com/investing/2026/12/15/you-own-an-sp-500-fund-and-a-nasdaq-fund-you-didnt-diversify-you-doubled-down/?.tsrc=rss",
-          "time": "2026-12-15T11:13:28+00:00",
-          "touches": [
-            "MSFT"
-          ],
-          "tags": [],
-          "new": true
-        },
-        {
-          "id": "rss:f21933a5-af06-396e-981e-a8258e63b9ea",
-          "source": "Yahoo Finance",
-          "kind": "headline",
-          "ticker": "JPM",
-          "title": "Fishbone Advisors Survey: What Institutional Investors Want From Healthcare Companies at the J.P. Morgan Healthcare Conference",
-          "summary": "CHICAGO, December 15, 2026--Fishbone Advisors, a capital markets intelligence firm, today released new research showing that institutional investors expect healthcare's busiest year for acquisitions in a decade to be followed by another. More than half (54%) expect M&A to increase again over the next 12 months, as acquisitions take a larger role in how healthcare companies replace revenue and refill their pipelines. The findings are published in the interactive report \"Transacting Value: Healthc",
-          "link": "https://finance.yahoo.com/healthcare/articles/fishbone-advisors-survey-institutional-investors-110000938.html?.tsrc=rss",
-          "time": "2026-12-15T11:00:00+00:00",
-          "touches": [
-            "JPM"
-          ],
-          "tags": [],
-          "new": true
-        },
-        {
-          "id": "rss:f50b8b22-7b77-3e57-88a3-2e64ee8df351",
-          "source": "Yahoo Finance",
-          "kind": "headline",
-          "ticker": "SPCX",
-          "title": "Robinhood CEO Vlad Tenev Gives Away $69 Million in HOOD Stock",
-          "summary": "Robinhood's CEO gave away $69 million in shares as HOOD stock drops 41% in 2026. Here is what it means for investors.",
-          "link": "https://beincrypto.com/robinhood-ceo-gives-away-69-million-shares/?utm_source=yahoo&utm_medium=syndication&.tsrc=rss",
-          "time": "2026-12-15T10:53:54+00:00",
-          "touches": [
-            "SPCX"
-          ],
-          "tags": [
-            "people"
-          ],
-          "new": true
-        },
-        {
-          "id": "rss:4a75b8aa-a1ce-34b2-a405-1f10d2bac29f",
-          "source": "Yahoo Finance",
-          "kind": "headline",
-          "ticker": "APP",
-          "title": "AppLovin Has Frustrated Shareholders for a Year: Why Jefferies Sees 32% Upside",
-          "summary": "Key TakeawaysJefferies kept its Buy rating on AppLovin and raised its price target to $600 from $500 on Dec. 14, 32% above the current price.",
-          "link": "https://www.tikr.com/blog/applovin-has-frustrated-shareholders-for-a-year-why-jefferies-sees-32-upside?ref=yahoofinance&tlnk=yf-261215-wgqhh393&.tsrc=rss",
-          "time": "2026-12-15T10:49:04+00:00",
-          "touches": [
-            "APP"
-          ],
-          "tags": [
-            "analyst"
-          ],
-          "new": true
-        },
-        {
-          "id": "rss:68171870-5c66-381d-9985-eef554ad43ac",
-          "source": "Yahoo Finance",
-          "kind": "headline",
-          "ticker": "BAC",
-          "title": "Goldman Sachs and Morgan Stanley Agree on 8,700 for the S&P 500 in 2027. BofA Disagrees",
-          "summary": "Quick Read Goldman Sachs and Morgan Stanley expect the S&P 500 to reach 8,700 in 2027, while Deutsche Bank sees it climbing to 9,000. Bank of America is more cautious, forecasting 7,800 amid concerns about slowing earnings growth, AI spending...",
-          "link": "https://finance.yahoo.com/markets/stocks/articles/goldman-sachs-morgan-stanley-agree-104507932.html?.tsrc=rss",
-          "time": "2026-12-15T10:45:07+00:00",
-          "touches": [
-            "BAC"
-          ],
-          "tags": [
-            "earnings"
-          ],
-          "new": true
-        },
-        {
-          "id": "rss:05aa75c4-4d6c-32d9-ac01-2f28d9941360",
-          "source": "Yahoo Finance",
-          "kind": "headline",
-          "ticker": "BAC",
-          "title": "Do you buy yourself a gift while shopping? (Most people do)",
-          "summary": "Most holiday shoppers are buying gifts for themselves while shopping for others, according to new data.",
-          "link": "https://www.usatoday.com/story/money/2026/12/15/self-gifting-buying-own-holiday-gifts/93191208007/?.tsrc=rss",
-          "time": "2026-12-15T10:06:10+00:00",
-          "touches": [
-            "BAC"
-          ],
-          "tags": [],
-          "new": true
-        },
-        {
-          "id": "rss:30090c53-d59f-3023-89ab-99fe0f7a083f",
-          "source": "Yahoo Finance",
-          "kind": "headline",
-          "ticker": "MSFT",
-          "title": "Oracle Earnings Suggest Its Massive AI Bet Is Paying Off",
-          "summary": "Oracle reported solid fiscal second-quarter financial results on Monday suggesting its continuing AI spending is paying off.",
-          "link": "https://finance.yahoo.com/m/30090c53-d59f-3023-89ab-99fe0f7a083f/oracle-earnings-suggest-its.html?.tsrc=rss",
-          "time": "2026-12-15T10:02:00+00:00",
-          "touches": [
-            "MSFT"
-          ],
-          "tags": [
-            "earnings"
-          ],
-          "new": true
-        },
-        {
-          "id": "rss:976b91c6-8915-3411-abb8-b8db1aedf1a0",
-          "source": "Yahoo Finance",
-          "kind": "headline",
-          "ticker": "CSCO",
-          "title": "Cisco Beat Its Dot-com Bubble High in 2026. Here's Why the Stock Is Still a Buying Opportunity.",
-          "summary": "Cisco's rally over the past couple of years has a lot of fundamental strength behind it that points to a promising 2027.",
-          "link": "https://www.fool.com/investing/2026/12/15/cisco-beat-its-dot-com-bubble-high-in-2026-here-s-why-the-stock-is-still-a-buying-opportunity/?.tsrc=rss",
-          "time": "2026-12-15T09:44:01+00:00",
-          "touches": [
-            "CSCO"
-          ],
-          "tags": [],
-          "new": true
-        },
-        {
-          "id": "rss:8acc6911-8ee8-3226-b3b0-4b438a05f47b",
-          "source": "Yahoo Finance",
-          "kind": "headline",
-          "ticker": "MSFT",
-          "title": "Market Chatter: Intel Joins Toray Engineering in Tackling Chip-Packaging Bottleneck",
-          "summary": "Intel (INTC) is working with Japan's Toray Engineering on a key technology for AI chips to improve c",
-          "link": "https://finance.yahoo.com/technology/ai/articles/market-chatter-intel-joins-toray-092511563.html?.tsrc=rss",
-          "time": "2026-12-15T09:25:11+00:00",
-          "touches": [
-            "MSFT"
-          ],
-          "tags": [],
-          "new": true
-        },
-        {
-          "id": "rss:7806e06e-99c2-355c-9240-802ef2708a3c",
-          "source": "Yahoo Finance",
-          "kind": "headline",
-          "ticker": "MSFT",
-          "title": "Bill Gates’ Microsoft Invested $150 Million In A Near-Broke Apple In 1997 And Sold Its Entire Stake By 2003. Four Years Later, The First iPhone Was Sold. Today Microsoft’s $150 Million Would Be Worth About $340 Billion.",
-          "summary": "Apple was 90 days from running out of cash when Bill Gates wrote a check Steve Jobs found humiliating. Microsoft cashed out long before the payoff, and the math on what it left behind is staggering.",
-          "link": "https://247wallst.com/investing/2026/12/15/bill-gates-microsoft-invested-150-million-in-a-near-broke-apple-in-1997-and-sold-its-entire-stake-by-2003-four-years-later-the-first-iphone-was-sold-today-microsofts-150-million-would-be-wort/?.tsrc=rss",
-          "time": "2026-12-15T09:24:40+00:00",
-          "touches": [
-            "MSFT"
-          ],
-          "tags": [],
-          "new": true
-        },
-        {
-          "id": "rss:79d50382-9355-335c-a05f-089fc8af2b86",
-          "source": "Yahoo Finance",
-          "kind": "headline",
-          "ticker": "JPM",
-          "title": "JPMorgan's glass pyramid would dwarf Canary Wharf's towers",
-          "summary": "JPMorgan's planned London headquarters would be a giant glass pyramid, according to images shared with Euronews. The Canary Wharf tower would house up to 12,000 staff. The US bank is reportedly weighing whether to build it after the UK decided to temporarily double a tax on bank profits.View on euronews",
-          "link": "https://www.euronews.com/2026/12/11/jpmorgans-glass-pyramid-would-dwarf-canary-wharfs-towers?.tsrc=rss",
-          "time": "2026-12-15T09:24:26+00:00",
-          "touches": [
-            "JPM"
-          ],
-          "tags": [],
-          "new": true
-        },
-        {
-          "id": "rss:230573bc-1a3a-36f6-b44b-50dcd943bdf7",
-          "source": "Yahoo Finance",
-          "kind": "headline",
-          "ticker": "MSFT",
-          "title": "Nvidia's Fastest-Growing Customers Aren't Microsoft or Meta. But They're Growing by 195%.",
-          "summary": "In the past year, Nvidia's smaller customers contributed more to its top-line growth than the hyperscalers did.",
-          "link": "https://www.fool.com/investing/2026/12/15/nvidia-s-fastest-growing-customers-aren-t-microsoft-or-meta-but-they-re-growing-by-195/?.tsrc=rss",
-          "time": "2026-12-15T08:22:02+00:00",
-          "touches": [
-            "MSFT"
-          ],
-          "tags": [],
-          "new": true
-        },
-        {
-          "id": "rss:e4d28a39-340c-3690-a459-e9f89cb6b0ea",
-          "source": "Yahoo Finance",
-          "kind": "headline",
-          "ticker": "BA",
-          "title": "3 US Stocks That Could Gain From Stronger India Trade Ties",
-          "summary": "India and the United States just inched closer to a deeper trade relationship, and that shift could quietly reshape where future returns are made and where they are missed. As tariffs ease and policy friction cools, some US large caps with meaningful India exposure may find new room to grow while others risk being left behind. This article walks through 3 stocks from our screener that sit directly in the path of these changes and explains how the developing trade story might matter for your...",
-          "link": "https://finance.yahoo.com/markets/stocks/articles/3-us-stocks-could-gain-081049802.html?.tsrc=rss",
-          "time": "2026-12-15T08:10:49+00:00",
-          "touches": [
-            "BA"
           ],
           "tags": [
             "macro"
@@ -517,108 +76,17 @@
           "new": true
         },
         {
-          "id": "rss:65db8a5e-3ee8-3ae1-b5c5-2f2670c3db0b",
-          "source": "Yahoo Finance",
-          "kind": "headline",
-          "ticker": "MSFT",
-          "title": "Opinion: If AI Isn’t a Bubble, There’s “Just One Company Left,” per Joe Weisenthal. Who Would It Be?",
-          "summary": "Key TakeawaysBloomberg’s Joe Weisenthal hopes AI is a bubble, because if it isn’t, “we’re on a path where there’s just one company left. ”Analysts expect Nvidia’s revenue to nearly double this fiscal year, and Microsoft’s capex rose nearly 5x in four years.",
-          "link": "https://www.tikr.com/blog/opinion-if-ai-isnt-a-bubble-theres-just-one-company-left-per-joe-weisenthal-who-would-it-be?ref=yahoofinance&tlnk=yf-261215-558mvcm6&.tsrc=rss",
-          "time": "2026-12-15T07:57:47+00:00",
-          "touches": [
-            "MSFT"
-          ],
-          "tags": [],
-          "new": true
-        },
-        {
-          "id": "rss:383b2536-f53c-37dd-b7d2-10d7e581b80b",
-          "source": "Yahoo Finance",
-          "kind": "headline",
-          "ticker": "SPCX",
-          "title": "SpaceX Just Borrowed $32 Billion, and It's Not for Rockets",
-          "summary": "SpaceX is essentially paying more than 8% to rent Nvidia chips. Here is why a company sitting on nearly $90 billion still needs the money, and which business is getting it.",
-          "link": "https://www.fool.com/investing/2026/12/15/spacex-just-borrowed-usd32-billion-and-it-s-not-for-rockets/?.tsrc=rss",
-          "time": "2026-12-15T07:50:02+00:00",
-          "touches": [
-            "SPCX"
-          ],
-          "tags": [],
-          "new": true
-        },
-        {
-          "id": "rss:c0938662-7dfd-3ea6-b19c-1096d122ef89",
-          "source": "Yahoo Finance",
-          "kind": "headline",
-          "ticker": "MSFT",
-          "title": "Nvidia Gives Amazon Up to a Year to Pay for AI Chips, Report Says",
-          "summary": "Nvidia Corp. is giving Amazon.com Inc. up to a year to pay for its AI hardware, helping the e-commerce company lower upfront costs, according to a report by the Financial Times.",
-          "link": "https://finance.yahoo.com/technology/ai/articles/nvidia-gives-amazon-pay-ai-065551225.html?.tsrc=rss",
-          "time": "2026-12-15T06:55:51+00:00",
-          "touches": [
-            "MSFT"
-          ],
-          "tags": [],
-          "new": true
-        },
-        {
-          "id": "rss:86d6c459-f13c-3683-bca7-bd215d2742d8",
-          "source": "Yahoo Finance",
-          "kind": "headline",
-          "ticker": "MSFT",
-          "title": "Warren Buffett’s Wife Could Own Nearly 11 Times More Of NVDA, AAPL And MSFT Than Berkshire Through One Index Fund",
-          "summary": "Buffett left $20 million to each child, $500,000 to each grandchild and nearly $153.4 billion in Berkshire shares for charity.",
-          "link": "https://stocktwits.com/news-articles/markets/equity/warren-buffett-will-wife-nvidia-apple-microsoft-17-million/cN5Us6nRaGk?.tsrc=rss",
-          "time": "2026-12-15T06:45:01+00:00",
-          "touches": [
-            "MSFT"
-          ],
-          "tags": [],
-          "new": true
-        },
-        {
-          "id": "rss:ccc3bcd9-ad00-3b6c-ab13-76ebe2d95ebc",
+          "id": "rss:86f6ebb1-cf39-3c64-b3b2-d02d2d9c2365",
           "source": "Yahoo Finance",
           "kind": "headline",
           "ticker": "JPM",
-          "title": "Top European utility stocks for 2027, according to JP Morgan",
-          "summary": "Investing.com-- JPMorgan outlined its top picks among European utilities for 2027, calling it \"the year of Jekyll and Hyde\"where bullish start that turns gradually more cautious.",
-          "link": "https://finance.yahoo.com/markets/stocks/articles/top-european-utility-stocks-2027-062307452.html?.tsrc=rss",
-          "time": "2026-12-15T06:23:07+00:00",
+          "title": "JPMorgan Now Has Wall Street’s Lowest S&P 500 Target for 2027",
+          "summary": "The same AI boom that lifted stocks to a record is now the reason Wall Street's most cautious big bank is cutting its forecast. Why does the money behind the buildout worry strategists more than earnings do?",
+          "link": "https://247wallst.com/investing/2026/12/16/jpmorgan-now-has-wall-streets-lowest-sp-500-target-for-2027/?.tsrc=rss",
+          "time": "2026-12-16T12:07:20+00:00",
           "touches": [
-            "JPM"
-          ],
-          "tags": [],
-          "new": true
-        },
-        {
-          "id": "rss:fc521d28-bc18-374a-8341-7e48f320adf2",
-          "source": "Yahoo Finance",
-          "kind": "headline",
-          "ticker": "SPCX",
-          "title": "Stifel Cut Its Tesla Target to $426 From $491. It Still Sees 17% Upside",
-          "summary": "Key TakeawaysStifel cut its Tesla price target to $426 from $491 on Dec. 14 and kept its Buy rating, leaving 17% upside from that day’s close.",
-          "link": "https://www.tikr.com/blog/stifel-cut-its-tesla-target-to-426-from-491-it-still-sees-17-upside?ref=yahoofinance&tlnk=yf-261215-8f3fqqxh&.tsrc=rss",
-          "time": "2026-12-15T06:00:35+00:00",
-          "touches": [
-            "SPCX"
-          ],
-          "tags": [
-            "analyst"
-          ],
-          "new": true
-        },
-        {
-          "id": "rss:67b94467-a182-3df2-88fa-02d958d29e39",
-          "source": "Yahoo Finance",
-          "kind": "headline",
-          "ticker": "SPCX",
-          "title": "T Mobile (TMUS) Stock Looks About Right At This Price",
-          "summary": "T-Mobile US has seen its share price pull back recently after a multi year gain, which puts a fresh spotlight on whether the current valuation can still be explained by the earnings power of the business. With the stock now trading at US$157.69, the question for you is how much of T-Mobile US's profit story is already reflected in that price. Over the past 5 years the stock has delivered a cumulative return of 40.4%. Long term holders are now weighing how much earnings strength is required...",
-          "link": "https://finance.yahoo.com/markets/stocks/articles/t-mobile-tmus-stock-looks-051037361.html?.tsrc=rss",
-          "time": "2026-12-15T05:10:37+00:00",
-          "touches": [
-            "SPCX"
+            "JPM",
+            "MSFT"
           ],
           "tags": [
             "earnings"
@@ -626,14 +94,14 @@
           "new": true
         },
         {
-          "id": "rss:4e91254f-90ab-3dea-a3bd-efde1e552ab2",
+          "id": "rss:09a56e51-1e9a-3555-bd49-7e69cec38fa6",
           "source": "Yahoo Finance",
           "kind": "headline",
           "ticker": "MSFT",
-          "title": "Microsoft Stock Just Fell 20% From Its Record High for the 15th Time Since 1986. History Says What Came Next.",
-          "summary": "The software giant's best rebounds came before 2000, and its last three drops this size went very differently.",
-          "link": "https://www.fool.com/investing/2026/12/14/microsoft-stock-just-fell-20-from-its-record-high-for-the-15th-time-since-1986-history-says-what-came-next/?.tsrc=rss",
-          "time": "2026-12-15T05:07:02+00:00",
+          "title": "Prediction: This Company Will Surpass Apple as the World's Largest in 2027",
+          "summary": "Nvidia will retake its crown in 2027.",
+          "link": "https://www.fool.com/investing/2026/12/16/prediction-company-surpass-apple-world-largest-2027-nvidia/?.tsrc=rss",
+          "time": "2026-12-16T12:05:02+00:00",
           "touches": [
             "MSFT"
           ],
@@ -641,14 +109,221 @@
           "new": true
         },
         {
-          "id": "rss:16aa5516-6104-3b06-ba82-9051f50f4676",
+          "id": "rss:786d3100-c1d0-3cdc-9f44-175e09abf310",
+          "source": "Yahoo Finance",
+          "kind": "headline",
+          "ticker": "JPM",
+          "title": "MiniMed to Participate in J.P. Morgan 2027 Healthcare Conference",
+          "summary": "MiniMed (Nasdaq: MMED) today announced that it will participate in the J.P. Morgan 2027 Healthcare Conference.",
+          "link": "https://finance.yahoo.com/healthcare/articles/minimed-participate-j-p-morgan-120300992.html?.tsrc=rss",
+          "time": "2026-12-16T12:03:00+00:00",
+          "touches": [
+            "JPM"
+          ],
+          "tags": [],
+          "new": true
+        },
+        {
+          "id": "rss:844eec96-c350-3c80-a9cd-bbb54692f5ee",
           "source": "Yahoo Finance",
           "kind": "headline",
           "ticker": "MSFT",
-          "title": "Satya Nadella's Microsoft outage hit 51,000 IndiGo flyers",
-          "summary": "India’s largest airline canceled 287 flights after a Microsoft cloud failure. It’s the second big Microsoft outage in about a month.",
-          "link": "https://www.thestreet.com/travel/satya-nadellas-microsoft-outage-hit-51000-indigo-flyers?.tsrc=rss",
-          "time": "2026-12-15T05:03:00+00:00",
+          "title": "AROBS signed an agreement to acquire Carl Zeiss Digital Innovation GmbH, strengthening its DACH footprint in MedTech, semiconductors, pharma and industrial manufacturing",
+          "summary": "CLUJ-NAPOCA, Romania and DRESDEN, Germany, Dec. 16, 2026 (GLOBE NEWSWIRE) -- AROBS, the largest technology company listed on the BSE, signed an agreement to acquire 100% of Carl Zeiss Digital Innovation, the Dresden-headquartered software engineering company spun out of the ZEISS Group. Carl Zeiss Digital Innovation has over 250 employees and provides full software engineering services to highly regulated sectors including MedTech, semiconductors, pharma and industrial manufacturing. Its experie",
+          "link": "https://finance.yahoo.com/technology/articles/arobs-signed-agreement-acquire-carl-120000990.html?.tsrc=rss",
+          "time": "2026-12-16T12:00:00+00:00",
+          "touches": [
+            "MSFT"
+          ],
+          "tags": [
+            "deal"
+          ],
+          "new": true
+        },
+        {
+          "id": "rss:efb95fe6-9e56-3216-8ab5-fb878c40b85b",
+          "source": "Yahoo Finance",
+          "kind": "headline",
+          "ticker": "BAC",
+          "title": "CCI approves Bank of America Group’s planned investment in Jio Credit",
+          "summary": "NB Holdings, financial holding company within BofA, will obtain the stake via subscription to certain securities in Jio Credit.",
+          "link": "https://www.retailbankerinternational.com/news/cci-bank-of-america-group-jio-credit/?.tsrc=rss",
+          "time": "2026-12-16T11:48:50+00:00",
+          "touches": [
+            "BAC"
+          ],
+          "tags": [
+            "regulatory"
+          ],
+          "new": true
+        },
+        {
+          "id": "rss:5f915603-da8d-346a-a8d4-530b3b85464d",
+          "source": "Yahoo Finance",
+          "kind": "headline",
+          "ticker": "MSFT",
+          "title": "Billionaire Bill Ackman Says Some Of His Best Businesses Haven’t Been This Cheap Since March 2020. Here Are His Biggest Bets",
+          "summary": "Bill Ackman says the best businesses he owns are trading at prices not seen since the pandemic panic. Yet his latest 13F shows him trimming several of those same names, and the contradiction raises a pointed question.",
+          "link": "https://247wallst.com/investing/2026/12/16/billionaire-bill-ackman-says-some-of-his-best-businesses-havent-been-this-cheap-since-march-2020-here-are-his-biggest-bets/?.tsrc=rss",
+          "time": "2026-12-16T11:48:14+00:00",
+          "touches": [
+            "MSFT"
+          ],
+          "tags": [],
+          "new": true
+        },
+        {
+          "id": "rss:417a5399-fd05-38b5-bada-0c28cc5c78fb",
+          "source": "Yahoo Finance",
+          "kind": "headline",
+          "ticker": "MSFT",
+          "title": "US Traders Can Now Bet on Apple, Nvidia and 55 More Stocks and ETFs Through Coinbase Perps",
+          "summary": "The contracts never expire and are sold through futures commission merchants, bringing a product Coinbase launched for non-US users in March to its CFTC-regulated exchange.",
+          "link": "https://unchainedcrypto.com/us-traders-can-now-bet-on-apple-nvidia-and-55-more-stocks-and-etfs-through-coinbase-perps/?.tsrc=rss",
+          "time": "2026-12-16T11:45:58+00:00",
+          "touches": [
+            "MSFT"
+          ],
+          "tags": [
+            "macro"
+          ],
+          "new": true
+        },
+        {
+          "id": "rss:17358539-a2ab-36e9-b122-e4532da77700",
+          "source": "Yahoo Finance",
+          "kind": "headline",
+          "ticker": "APP",
+          "title": "Why Is AppLovin Stock Climbing Today?",
+          "summary": "AppLovin Corp (NASDAQ:APP) shares rose 2. 1% in premarket trading on Wednesday after Mizuho initiated coverage of the advertising technology company with an Outperform rating and a $550 price target, while BTIG also increased its valuation target.",
+          "link": "https://investorshub.advfn.com/market-news/article/41960/why-is-applovin-stock-climbing-today?.tsrc=rss",
+          "time": "2026-12-16T11:19:16+00:00",
+          "touches": [
+            "APP"
+          ],
+          "tags": [
+            "analyst"
+          ],
+          "new": true
+        },
+        {
+          "id": "rss:b058d889-a563-3c5e-b77d-7516854694f8",
+          "source": "Yahoo Finance",
+          "kind": "headline",
+          "ticker": "SPCX",
+          "title": "‘More Fake News’: Elon Musk Fires Back at Tesla Cybercab Crash Coverage as Police Say Pickup Truck Driver Made Improper Turn",
+          "summary": "Quick Read Elon Musk called reports on a Cybercab crash in Miami “more fake news” after police said a pickup truck driver made an improper left turn and hit the robotaxi. No one was hurt. Tesla is now under pressure...",
+          "link": "https://finance.yahoo.com/markets/stocks/articles/more-fake-news-elon-musk-111756616.html?.tsrc=rss",
+          "time": "2026-12-16T11:17:56+00:00",
+          "touches": [
+            "SPCX"
+          ],
+          "tags": [],
+          "new": true
+        },
+        {
+          "id": "rss:25d566ed-cdce-344b-aaf9-53de863e4f2c",
+          "source": "Yahoo Finance",
+          "kind": "headline",
+          "ticker": "BAC",
+          "title": "’A materially undervalued growth story:’ Springer Nature started at Buy at BofA",
+          "summary": "Investing.com -- Bank of America initiated coverage of Springer Nature with a Buy rating and a 34 euros price objective, implying nearly 40% upside, viewing the academic publisher as a \"materially undervalued growth story.\"",
+          "link": "https://finance.yahoo.com/markets/stocks/articles/materially-undervalued-growth-story-springer-111208180.html?.tsrc=rss",
+          "time": "2026-12-16T11:12:08+00:00",
+          "touches": [
+            "BAC"
+          ],
+          "tags": [],
+          "new": true
+        },
+        {
+          "id": "rss:70c514fe-069d-3497-8966-ecf761ab0ad3",
+          "source": "Yahoo Finance",
+          "kind": "headline",
+          "ticker": "SPCX",
+          "title": "Two Big Dates Could Move SpaceX Stock and Anthropic Stock",
+          "summary": "Syria Approval and Nasdaq-100 Entry Give SpaceX Stock and Anthropic Stock Fresh Buyers",
+          "link": "https://finance.yahoo.com/markets/stocks/articles/two-big-dates-could-move-111149035.html?.tsrc=rss",
+          "time": "2026-12-16T11:11:49+00:00",
+          "touches": [
+            "SPCX"
+          ],
+          "tags": [
+            "regulatory"
+          ],
+          "new": true
+        },
+        {
+          "id": "rss:b3987c76-d9d3-31ed-8b76-9297071b644d",
+          "source": "Yahoo Finance",
+          "kind": "headline",
+          "ticker": "XOM",
+          "title": "Why Is ExxonMobil Stock So Cheap For Its Cash?",
+          "summary": "Exxon Mobil stock closed Tuesday more than a fifth below its October high. At that price, the free cash flow from the past year comes to about 7% of the company's market value, against 4.5% for the middle company in the S&P 500. A yield that high usually means a good business on sale, or one that buyers expect to shrink. So why does the price give Exxon so little credit for its cash.",
+          "link": "https://www.trefis.com/stock/xom/articles/635218/why-is-exxonmobil-stock-so-cheap-for-its-cash/2026-12-16?.tsrc=rss",
+          "time": "2026-12-16T11:06:25+00:00",
+          "touches": [
+            "XOM"
+          ],
+          "tags": [],
+          "new": true
+        },
+        {
+          "id": "rss:fc70eae4-e27b-3e25-9065-0c1dcf50d073",
+          "source": "Yahoo Finance",
+          "kind": "headline",
+          "ticker": "MSFT",
+          "title": "Post-Quantum Shift Accelerates: Leading Certificate Authority Gives Customers Five Steps to Manage the Transition with Confidence",
+          "summary": "BOSTON, December 16, 2026--GMO GlobalSign, a global Certificate Authority (CA) and leading provider of identity security, digital signing and IoT solutions, today highlighted the accelerating transition to post-quantum cryptography (PQC) and the importance of preparing for upcoming changes to certificate requirements.",
+          "link": "https://finance.yahoo.com/technology/ai/articles/post-quantum-shift-accelerates-leading-110100395.html?.tsrc=rss",
+          "time": "2026-12-16T11:01:00+00:00",
+          "touches": [
+            "MSFT"
+          ],
+          "tags": [],
+          "new": true
+        },
+        {
+          "id": "rss:063fa68d-07b6-3b97-ae1f-c670797314ec",
+          "source": "Yahoo Finance",
+          "kind": "headline",
+          "ticker": "SPCX",
+          "title": "If Wall Street Is Right, SpaceX Stock Will Be Worth This Much in 2027",
+          "summary": "The stock is down 10% from its first-day closing price.",
+          "link": "https://www.fool.com/investing/2026/12/16/if-wall-street-is-right-spacex-stock-will-be-worth-this-much-in-2027/?.tsrc=rss",
+          "time": "2026-12-16T10:39:02+00:00",
+          "touches": [
+            "SPCX"
+          ],
+          "tags": [],
+          "new": true
+        },
+        {
+          "id": "rss:38dbf121-9c09-35e0-b4d6-3fcd24376456",
+          "source": "Yahoo Finance",
+          "kind": "headline",
+          "ticker": "BAC",
+          "title": "Disney Is Near Its High. Bank of America Sees Another 50%",
+          "summary": "Key TakeawaysBank of America raised its Disney price target to $195 from $135 on Dec. 15, 50% above the share price, and added the stock to its list of best ideas.",
+          "link": "https://www.tikr.com/blog/disney-is-near-its-high-bank-of-america-sees-another-49?ref=yahoofinance&tlnk=yf-261216-76x9gq34&.tsrc=rss",
+          "time": "2026-12-16T10:20:49+00:00",
+          "touches": [
+            "BAC"
+          ],
+          "tags": [
+            "analyst"
+          ],
+          "new": true
+        },
+        {
+          "id": "rss:1fc6c031-1170-3caa-b75b-8e07b6d26bfa",
+          "source": "Yahoo Finance",
+          "kind": "headline",
+          "ticker": "MSFT",
+          "title": "Tom Lee Says It’s ‘Very Reckless’ To Claim Bitcoin Can Be Hacked After Bill Gates’ AI Warning — Calls October Sell-Off ‘Engineered’",
+          "summary": "Lee pointed to lower selling volume and a VIX peak of 40 on Nov. 20 as signs the market may have bottomed.",
+          "link": "https://stocktwits.com/news-articles/markets/cryptocurrency/tom-lee-bill-gates-bitcoin-hacking-warning-engineered-selloff/cNdGdptRaRU?.tsrc=rss",
+          "time": "2026-12-16T10:13:37+00:00",
           "touches": [
             "MSFT"
           ],
@@ -658,32 +333,360 @@
           "new": true
         },
         {
-          "id": "rss:40bfdcea-ac4b-3375-afd7-028f7f780526",
+          "id": "rss:acd8c9bb-2e55-34b1-9b5a-7dec0c956d7e",
           "source": "Yahoo Finance",
           "kind": "headline",
-          "ticker": "SPCX",
-          "title": "SpaceX Faces Fresh Competition as Ex-Google CEO Eric Schmidt Lands Massive Amazon Rocket Deal",
-          "summary": "Quick Read Amazon ordered 28 launches from Eric Schmidt’s Relativity Space as it races to build its satellite internet network and compete with SpaceX. With SpaceX prioritizing its own Starlink launches, Relativity and Rocket Lab are positioning themselves to capture...",
-          "link": "https://finance.yahoo.com/technology/articles/spacex-faces-fresh-competition-ex-043006534.html?.tsrc=rss",
-          "time": "2026-12-15T04:30:06+00:00",
+          "ticker": "MSFT",
+          "title": "The Magnificent 7 Are at Their “Lowest Valuation” Since 2018, per Josh Brown. Time to Buy?",
+          "summary": "Key TakeawaysJosh Brown said on CNBC’s Halftime Report that the Magnificent 7 are at their lowest valuation since 2018. The discount looks clearest at the AI spenders Brown named (Meta, Amazon, Alphabet and Microsoft): Microsoft trades at 20x forward earnings and Meta at 20x, both below their 10-year averages.",
+          "link": "https://www.tikr.com/blog/the-magnificent-7-are-at-their-lowest-valuation-since-2018-per-josh-brown-time-to-buy?ref=yahoofinance&tlnk=yf-261216-2xhx6fm9&.tsrc=rss",
+          "time": "2026-12-16T10:13:36+00:00",
           "touches": [
-            "SPCX"
+            "MSFT"
           ],
           "tags": [
-            "deal",
+            "earnings"
+          ],
+          "new": true
+        },
+        {
+          "id": "rss:2c5af654-31d2-37c0-ab6e-449ff7645123",
+          "source": "Yahoo Finance",
+          "kind": "headline",
+          "ticker": "CSCO",
+          "title": "Retirees Never Bought Palantir. Their Tech ETF Did, After Its 2,600% Run",
+          "summary": "You never placed a Palantir trade, yet your tech fund did, and it arrived late to the party. Here is how sector ETFs quietly steer retirement money toward last year's winners, and why the timing could cost you most when withdrawals begin.",
+          "link": "https://247wallst.com/investing/2026/12/16/retirees-never-bought-palantir-their-tech-etf-did-after-its-2600-run/?.tsrc=rss",
+          "time": "2026-12-16T10:09:53+00:00",
+          "touches": [
+            "CSCO"
+          ],
+          "tags": [],
+          "new": true
+        },
+        {
+          "id": "rss:446b2071-5b92-39c0-b165-eb02b4e7361b",
+          "source": "Yahoo Finance",
+          "kind": "headline",
+          "ticker": "BAC",
+          "title": "3 Banking Stocks Tied To Higher Rates Including Bank Of America",
+          "summary": "Global banks are back under the spotlight as investors weigh stubborn rate hike expectations, a strong US dollar and signals of risk-off sentiment across major currencies. These same forces that pressure broad equity markets can reshape how large lenders earn on every loan, card balance and trading book. This article walks through 3 stocks from our Global Banks and Interest-Rate-Sensitive Financials screener that could be potential beneficiaries of this rate-driven reset. The three stocks...",
+          "link": "https://finance.yahoo.com/markets/stocks/articles/3-banking-stocks-tied-higher-100817083.html?.tsrc=rss",
+          "time": "2026-12-16T10:08:17+00:00",
+          "touches": [
+            "BAC"
+          ],
+          "tags": [],
+          "new": true
+        },
+        {
+          "id": "rss:a91a6c1a-914a-3878-bb0d-4538a1413c50",
+          "source": "Yahoo Finance",
+          "kind": "headline",
+          "ticker": "MSFT",
+          "title": "Microsoft Stock Has Finished Lower in Only 10 Calendar Years. With 2026 Set to Be the 11th, History Says What Usually Came Next.",
+          "summary": "This year's loss looks a lot more like 2010's than 2022's, and what followed those two years was very different.",
+          "link": "https://www.fool.com/investing/2026/12/16/microsoft-stock-has-finished-lower-in-only-10-calendar-years-with-2026-set-to-be-the-11th-history-says-what-usually-came-next/?.tsrc=rss",
+          "time": "2026-12-16T09:07:02+00:00",
+          "touches": [
+            "MSFT"
+          ],
+          "tags": [],
+          "new": true
+        },
+        {
+          "id": "rss:9c2a661c-c748-39f4-96e4-f826174ae211",
+          "source": "Yahoo Finance",
+          "kind": "headline",
+          "ticker": "JPM",
+          "title": "iQIYI Announces Plan to Implement ADS Ratio Change",
+          "summary": "BEIJING, Dec. 16, 2026 (GLOBE NEWSWIRE) -- iQIYI, Inc. (Nasdaq: IQ) (“iQIYI” or the “Company”), a leading provider of online entertainment video services in China, today announced that it plans to change the ratio of its American depositary shares (“ADSs”) to its Class A ordinary shares, par value US$0.00001 per share, from the current ratio of one (1) ADS representing seven (7) Class A ordinary shares to a new ratio of one (1) ADS representing one hundred and forty (140) Class A ordinary shares",
+          "link": "https://finance.yahoo.com/markets/stocks/articles/iqiyi-announces-plan-implement-ads-090000889.html?.tsrc=rss",
+          "time": "2026-12-16T09:00:00+00:00",
+          "touches": [
+            "JPM"
+          ],
+          "tags": [],
+          "new": true
+        },
+        {
+          "id": "rss:30cdea21-af7a-3a74-a8a7-e56f1b0370c2",
+          "source": "Yahoo Finance",
+          "kind": "headline",
+          "ticker": "MSFT",
+          "title": "AMZN, GOOGL, ORCL, Other Cloud Stocks In Focus As Pentagon Reportedly Seeks $50B Infusion To Expand Compute Capacity",
+          "summary": "The Pentagon is seeking the funds mainly for compute to support AI used in combat operations, intelligence collection and analysis, The Washington Post reported.",
+          "link": "https://stocktwits.com/news-articles/markets/equity/amzn-googl-orcl-other-cloud-stocks-in-focus-as-pentagon-reportedly-seeks-50-b-infusion-to-expand-compute-capacity/cNdGcnIRaRM?.tsrc=rss",
+          "time": "2026-12-16T08:56:14+00:00",
+          "touches": [
+            "MSFT"
+          ],
+          "tags": [],
+          "new": true
+        },
+        {
+          "id": "rss:405a096f-8439-3f3a-8464-8728b54fda2f",
+          "source": "Yahoo Finance",
+          "kind": "headline",
+          "ticker": "JPM",
+          "title": "Allstate Discloses AI-Driven Cyberattacks. Corporate America Has a Problem.",
+          "summary": "The company says in a regulatory filing that it had taken several applications offline and restricted access to certain systems, temporarily disrupting customer service, insurance agent support, and sales of new policies.",
+          "link": "https://finance.yahoo.com/m/405a096f-8439-3f3a-8464-8728b54fda2f/allstate-discloses-ai-driven.html?.tsrc=rss",
+          "time": "2026-12-16T08:07:00+00:00",
+          "touches": [
+            "JPM",
+            "MSFT"
+          ],
+          "tags": [],
+          "new": true
+        },
+        {
+          "id": "rss:2898bdfa-bb63-3c21-a28e-908d912f9d29",
+          "source": "Yahoo Finance",
+          "kind": "headline",
+          "ticker": "MSFT",
+          "title": "Bill Gates Just Made A Bold Prediction About Bitcoin",
+          "summary": "Could artificial intelligence and quantum computing crack Bitcoin’s encryption and send crypto tumbling toward zero? Two of our 24/7 Wall St. Analysts Lee Jackson and Doug McIntyre discussed that very possibility following recent concerns expressed by Microsoft co-founder Bill Gates. Lee examines why commentary from a high-profile tech veteran like Gates, alongside figures like Eric Schmidt, carries major weight when warning about unregulated AI and cryptographic security, and why this could be more than simple scaremongering.",
+          "link": "https://247wallst.com/videos/bill-gates-just-made-a-bold-prediction-about-bitcoin/?.tsrc=rss",
+          "time": "2026-12-16T08:00:09+00:00",
+          "touches": [
+            "MSFT"
+          ],
+          "tags": [],
+          "new": true
+        },
+        {
+          "id": "rss:febb61e0-b436-3374-8098-1a6fc3b37646",
+          "source": "Yahoo Finance",
+          "kind": "headline",
+          "ticker": "MSFT",
+          "title": "Zacks Investment Ideas feature highlights: Anthropic, Google, Meta, Microsoft, Amazon and Oracle",
+          "summary": "Despite record-low AI sentiment, surging hyperscaler spending, resilient GPU demand and improving cash flow prospects signal long-term growth potential.",
+          "link": "https://finance.yahoo.com/technology/ai/articles/zacks-investment-ideas-feature-highlights-075000502.html?.tsrc=rss",
+          "time": "2026-12-16T07:50:00+00:00",
+          "touches": [
+            "MSFT"
+          ],
+          "tags": [],
+          "new": true
+        },
+        {
+          "id": "rss:0cb61ed8-9d54-3d74-a3da-b88f4a5b6358",
+          "source": "Yahoo Finance",
+          "kind": "headline",
+          "ticker": "MSFT",
+          "title": "Everforth Quinnox Wins 'Best Overall Testing Project - Finance' at the North American Software Testing Awards 2026",
+          "summary": "Everforth Quinnox, an AI-first organization, has won 'Best Overall Testing Project – Finance' at the North American Software Testing Awards (NASTA) 2026. The award recognizes its quality engineering transformation for the derivatives and swap dealers desk of a Top 10 American bank holding company.",
+          "link": "https://finance.yahoo.com/technology/ai/articles/everforth-quinnox-wins-best-overall-073000808.html?.tsrc=rss",
+          "time": "2026-12-16T07:30:00+00:00",
+          "touches": [
+            "MSFT"
+          ],
+          "tags": [],
+          "new": true
+        },
+        {
+          "id": "rss:999a2dc0-cb55-3196-9c86-a07494fe5450",
+          "source": "Yahoo Finance",
+          "kind": "headline",
+          "ticker": "BAC",
+          "title": "Global Equities Sentiment ‘A Lot Worse’ Than BofA Global Fund Manager Survey Indicates, Says Roundhill Investments’ Drew Pettit",
+          "summary": "Drew Pettit, Roundhill Investments chief investment strategist, said in an interview on Tuesday that the market’s price action was a better indicator than surveys.",
+          "link": "https://stocktwits.com/news-articles/markets/equity/global-equities-sentiment-a-lot-worse-than-bof-a-global-fund-manager-survey-indicates-says-roundhill-investments-drew-pettit/cN566OTRaRm?.tsrc=rss",
+          "time": "2026-12-16T06:51:45+00:00",
+          "touches": [
+            "BAC"
+          ],
+          "tags": [],
+          "new": true
+        },
+        {
+          "id": "rss:1c445337-2658-3f04-8eaa-d2debcf1bb35",
+          "source": "Yahoo Finance",
+          "kind": "headline",
+          "ticker": "BAC",
+          "title": "MSFT, GOOGL, CAT, MDLZ, BAC, SCHW: Analyst Says Wall Street Is Overlooking These 6 Discounted Blue-Chip Giants For 2027",
+          "summary": "Morningstar cites wide competitive advantages, attractive valuations and earnings potential.",
+          "link": "https://stocktwits.com/news-articles/markets/equity/msft-googl-cat-mdlz-bac-schw-6-discounted-blue-chip-giants-for-2027/cN56CTQRaRi?.tsrc=rss",
+          "time": "2026-12-16T06:03:27+00:00",
+          "touches": [
+            "BAC",
+            "MSFT"
+          ],
+          "tags": [
+            "earnings"
+          ],
+          "new": true
+        },
+        {
+          "id": "rss:6c388475-c895-3045-9afc-eb62fce3da0f",
+          "source": "Yahoo Finance",
+          "kind": "headline",
+          "ticker": "APP",
+          "title": "2 Monster AI Stocks Down Nearly 40% to Buy in the Market Sell-Off Before 2027",
+          "summary": "These growth stocks are off their highs, but their businesses look stronger than the sell-off suggests.",
+          "link": "https://www.fool.com/investing/2026/12/16/2-monster-ai-stocks-down-nearly-40-to-buy-in-the-market-sell-off-before-2027/?.tsrc=rss",
+          "time": "2026-12-16T05:59:01+00:00",
+          "touches": [
+            "APP"
+          ],
+          "tags": [],
+          "new": true
+        },
+        {
+          "id": "rss:9f52ac0e-4f33-34ab-af61-582367b4cfb2",
+          "source": "Yahoo Finance",
+          "kind": "headline",
+          "ticker": "MSFT",
+          "title": "Merifund Capital Management Monitors NSA Post-Quantum Guidance",
+          "summary": "Eight leading technology companies back a National Security Agency push to accelerate post-quantum cryptography migration after artificial intelligence discoveries, leaving financial institutions facing quantum-safe deadlinesSINGAPORE, SG / ACCESS Newswire / December 16, 2026 / Eight of the world's foremost technology companies, including Amazon, Google, Anthropic and Microsoft, are urging organisations to accelerate the move to post-quantum cryptography. Their joint statement follows National S",
+          "link": "https://finance.yahoo.com/technology/ai/articles/merifund-capital-management-monitors-nsa-054000818.html?.tsrc=rss",
+          "time": "2026-12-16T05:40:00+00:00",
+          "touches": [
+            "MSFT"
+          ],
+          "tags": [
+            "earnings"
+          ],
+          "new": true
+        },
+        {
+          "id": "rss:dbf61e3d-45c1-3914-ba9f-6cd82e748c79",
+          "source": "Yahoo Finance",
+          "kind": "headline",
+          "ticker": "STX",
+          "title": "Seagate Is Buying Back to “Take Benefit of the Reduction in Share Price,” Says Its CFO. Management Thinks It’s Cheap",
+          "summary": "Key TakeawaysSeagate’s CFO said on Dec. 9 that the company stepped up buybacks this quarter because the share price fell and will keep raising them through 2027.",
+          "link": "https://www.tikr.com/blog/seagate-is-buying-back-to-take-benefit-of-the-reduction-in-share-price-says-its-cfo-management-thinks-its-cheap?ref=yahoofinance&tlnk=yf-261216-5q867hcx&.tsrc=rss",
+          "time": "2026-12-16T05:31:34+00:00",
+          "touches": [
+            "STX"
+          ],
+          "tags": [
             "people"
           ],
           "new": true
         },
         {
-          "id": "rss:16d94533-5bb5-3d05-8483-d20146c9a487",
+          "id": "rss:3d748135-940e-30bb-92b7-adc2e4004863",
           "source": "Yahoo Finance",
           "kind": "headline",
           "ticker": "SPCX",
-          "title": "SpaceX (SPCX) Moves First Starship Booster To Florida",
-          "summary": "Space Exploration Technologies (NasdaqGS:SPCX) moved its first Starship booster to NASA's Kennedy Space Center in Florida in mid December 2026. The booster arrival positions SpaceX to prepare for future Starship launch operations from Florida alongside its existing Texas activities. Management has identified Starship program execution, including development delays, as the primary risk factor in its public IPO disclosures. The first Florida Starship booster arrival is only one piece of the...",
-          "link": "https://finance.yahoo.com/markets/stocks/articles/spacex-spcx-moves-first-starship-042014951.html?.tsrc=rss",
-          "time": "2026-12-15T04:20:14+00:00",
+          "title": "Anthropic Called Self-Improving AI One of Its “Most Significant Structural Advantages,” Says David Sacks, Who Calls Foul",
+          "summary": "Key TakeawaysDavid Sacks says Anthropic sold self-improving AI to IPO investors as a moat, then its CEO told 60 Minutes the technology needs industry-wide rules. Both pitches can hold up, since rules for every lab would cost Anthropic’s smaller rivals more than Anthropic.",
+          "link": "https://www.tikr.com/blog/anthropic-called-self-improving-ai-one-of-its-most-significant-structural-advantages-says-david-sacks-who-calls-foul?ref=yahoofinance&tlnk=yf-261216-58p2vj97&.tsrc=rss",
+          "time": "2026-12-16T03:41:47+00:00",
+          "touches": [
+            "SPCX"
+          ],
+          "tags": [
+            "people"
+          ],
+          "new": true
+        },
+        {
+          "id": "rss:247bb489-b9af-301d-bba7-083add30c135",
+          "source": "Yahoo Finance",
+          "kind": "headline",
+          "ticker": "APP",
+          "title": "How JPMorgan Upgrade Has Changed The Investment Story For AppLovin Stock",
+          "summary": "JPMorgan recently upgraded AppLovin to one of its top Internet small and mid cap picks for 2027, pointing to the company’s use of next generation AXON ad models and its plans to reach advertisers beyond gaming. The focus on AI driven ad targeting and expansion into non gaming advertising shows how AppLovin is trying to widen its addressable market while managing execution risk around rolling out new models. The next question is what this means for the existing AppLovin investment narrative,...",
+          "link": "https://finance.yahoo.com/markets/stocks/articles/jpmorgan-upgrade-changed-investment-story-031434773.html?.tsrc=rss",
+          "time": "2026-12-16T03:14:34+00:00",
+          "touches": [
+            "APP"
+          ],
+          "tags": [
+            "analyst"
+          ],
+          "new": true
+        },
+        {
+          "id": "rss:2d02b8f1-7f03-3f69-9c2b-08ce0cfeaead",
+          "source": "Yahoo Finance",
+          "kind": "headline",
+          "ticker": "BAC",
+          "title": "Ferrari (NYSE:RACE) Stock Sees Modest Fair Value Cut As Analysts Weigh Valuation",
+          "summary": "Ferrari’s updated valuation work now points to a fair value of $426.99, down slightly from $437.72, signalling a small reset in where analysts see the stock’s target level. This shift lines up with recent research that balances confidence in long term order visibility and pricing power with more cautious views on near term upside and how much investors are already paying for those strengths. Read on to see what is driving this evolving narrative and how you can keep track of the next round of...",
+          "link": "https://finance.yahoo.com/markets/stocks/articles/ferrari-nyse-race-stock-sees-031305061.html?.tsrc=rss",
+          "time": "2026-12-16T03:13:05+00:00",
+          "touches": [
+            "BAC"
+          ],
+          "tags": [],
+          "new": true
+        },
+        {
+          "id": "rss:1d746581-c0d5-304b-a0ef-a4534251a670",
+          "source": "Yahoo Finance",
+          "kind": "headline",
+          "ticker": "BAC",
+          "title": "‘I Still See Problems With the Index Itself,’ Bank of America’s Savita Subramanian Just Warned. Here’s What Wall Street’s Lowest Target Means for a 66-Year-Old’s $900,000 Index Fund",
+          "summary": "Bank of America's Savita Subramanian told Bloomberg she still sees \"problems with the index itself\" and holds Wall Street's lowest 2027 S&P 500 target. Here is what her bear case, her target and 24 past corrections mean for a 66-year-old with $900,000 in one index fund.",
+          "link": "https://247wallst.com/investing/2026/12/15/i-still-see-problems-with-the-index-itself-bank-of-americas-savita-subramanian-just-warned-heres-what-wall-streets-lowest-target-means-for-a-66-year-olds-900000-index-fund/?.tsrc=rss",
+          "time": "2026-12-16T03:13:00+00:00",
+          "touches": [
+            "BAC"
+          ],
+          "tags": [],
+          "new": true
+        },
+        {
+          "id": "rss:2fd6c550-4208-3435-bb45-11813b48d014",
+          "source": "Yahoo Finance",
+          "kind": "headline",
+          "ticker": "SPCX",
+          "title": "Cathie Wood’s ARK Sees Musk’s SpaceX Beat OpenAI, Anthropic And Google In 80 Of 81 AI Scenarios — SPCX Could Generate $42 Trillion In Sales",
+          "summary": "SpaceX could control 86% of computing capacity in ARK’s simulation by 2036, driven by its expansion into orbital data centers.",
+          "link": "https://stocktwits.com/news-articles/markets/equity/cathie-wood-ark-musk-spacex-beat-openai-anthropic-google-42-trillion-sales/cN56sEiRaRc?.tsrc=rss",
+          "time": "2026-12-16T01:46:39+00:00",
+          "touches": [
+            "SPCX"
+          ],
+          "tags": [],
+          "new": true
+        },
+        {
+          "id": "rss:5f114a36-89a8-3259-9ce2-6115f7e26dd0",
+          "source": "Yahoo Finance",
+          "kind": "headline",
+          "ticker": "JPM",
+          "title": "53% Upside for Coherent? JPMorgan Thinks So, and Here’s How",
+          "summary": "Key TakeawaysJPMorgan added Coherent to its Analyst Focus List on Dec. 14 with a $385 target, 53% above the Dec.",
+          "link": "https://www.tikr.com/blog/51-upside-for-coherent-jpmorgan-thinks-so-and-heres-how?ref=yahoofinance&tlnk=yf-261215-p97gvx26&.tsrc=rss",
+          "time": "2026-12-16T01:19:07+00:00",
+          "touches": [
+            "JPM"
+          ],
+          "tags": [],
+          "new": true
+        },
+        {
+          "id": "rss:1cb0966c-8c2f-3eb9-99b9-7ce2112b390d",
+          "source": "Yahoo Finance",
+          "kind": "headline",
+          "ticker": "SPCX",
+          "title": "The SpaceX and Tesla Merger Is No More. Which Is the Better Buy for 2027?",
+          "summary": "The stock movement after the merger deal fell apart gives investors insight into which is the better buy.",
+          "link": "https://www.fool.com/investing/2026/12/15/the-spacex-and-tesla-merger-is-no-more-which-is-the-better-buy-for-2027/?.tsrc=rss",
+          "time": "2026-12-16T01:11:02+00:00",
+          "touches": [
+            "SPCX"
+          ],
+          "tags": [
+            "deal"
+          ],
+          "new": true
+        },
+        {
+          "id": "rss:8c2ca4f8-3ce8-3c16-8973-2b6f903dcaa5",
+          "source": "Yahoo Finance",
+          "kind": "headline",
+          "ticker": "SPCX",
+          "title": "Elon Musk gives update on SpaceX Trump account shares — here’s how to sign your kids up",
+          "summary": "“Hoping to start distributing @SpaceX shares to kids in America this week,” Musk wrote on X. “Make sure to sign up your child as soon as possible!”",
+          "link": "https://nypost.com/2026/12/15/business/elon-musk-gives-update-on-spacex-trump-account-shares-heres-how-to-sign-your-kids-up/?.tsrc=rss",
+          "time": "2026-12-16T00:40:38+00:00",
           "touches": [
             "SPCX"
           ],
@@ -694,83 +697,83 @@
       "moves": [
         {
           "ticker": "APP",
-          "price": 431.93,
-          "prev_close": 448.53,
-          "pct": -3.7,
-          "time": "2026-12-14T21:00:01+00:00",
-          "moving": true
-        },
-        {
-          "ticker": "BA",
-          "price": 151.17,
-          "prev_close": 159.87,
-          "pct": -5.44,
-          "time": "2026-12-14T21:00:02+00:00",
-          "moving": true
+          "price": 432.54,
+          "prev_close": 431.93,
+          "pct": 0.14,
+          "time": "2026-12-15T21:00:00+00:00",
+          "moving": false
         },
         {
           "ticker": "BAC",
-          "price": 44.26,
-          "prev_close": 45.33,
-          "pct": -2.36,
-          "time": "2026-12-14T21:00:03+00:00",
+          "price": 44.21,
+          "prev_close": 44.26,
+          "pct": -0.11,
+          "time": "2026-12-15T21:00:02+00:00",
           "moving": false
         },
         {
           "ticker": "CSCO",
-          "price": 119.01,
-          "prev_close": 117.58,
-          "pct": 1.22,
-          "time": "2026-12-14T21:00:01+00:00",
+          "price": 118.44,
+          "prev_close": 119.01,
+          "pct": -0.48,
+          "time": "2026-12-15T21:00:01+00:00",
           "moving": false
         },
         {
           "ticker": "JPM",
-          "price": 294.09,
-          "prev_close": 302.9,
-          "pct": -2.91,
-          "time": "2026-12-14T21:00:03+00:00",
+          "price": 290.41,
+          "prev_close": 294.09,
+          "pct": -1.25,
+          "time": "2026-12-15T21:00:02+00:00",
           "moving": false
         },
         {
           "ticker": "MSFT",
-          "price": 428.19,
-          "prev_close": 439.91,
-          "pct": -2.66,
-          "time": "2026-12-14T21:00:01+00:00",
+          "price": 422.28,
+          "prev_close": 428.19,
+          "pct": -1.38,
+          "time": "2026-12-15T21:00:01+00:00",
+          "moving": false
+        },
+        {
+          "ticker": "RYTM",
+          "price": 127.58,
+          "prev_close": 127.75,
+          "pct": -0.13,
+          "time": "2026-12-15T21:00:00+00:00",
           "moving": false
         },
         {
           "ticker": "SHOP",
-          "price": 164.23,
-          "prev_close": 161.28,
-          "pct": 1.83,
-          "time": "2026-12-14T21:00:00+00:00",
+          "price": 168.52,
+          "prev_close": 164.23,
+          "pct": 2.61,
+          "time": "2026-12-15T21:00:00+00:00",
           "moving": false
         },
         {
           "ticker": "SPCX",
-          "price": 146.95,
-          "prev_close": 144.76,
-          "pct": 1.51,
-          "time": "2026-12-14T21:00:00+00:00",
+          "price": 149.25,
+          "prev_close": 146.95,
+          "pct": 1.57,
+          "time": "2026-12-15T21:00:00+00:00",
           "moving": false
         },
         {
           "ticker": "STX",
-          "price": 525.71,
-          "prev_close": 509.54,
-          "pct": 3.17,
-          "time": "2026-12-14T21:00:00+00:00",
-          "moving": true
+          "price": 510.69,
+          "prev_close": 525.71,
+          "pct": -2.86,
+          "time": "2026-12-15T21:00:00+00:00",
+          "moving": false
         },
         {
           "ticker": "XOM",
-          "price": 151.23,
-          "prev_close": 152.54,
-          "pct": -0.86,
-          "time": "2026-12-14T21:01:55+00:00",
-          "moving": false
+          "price": 146.63,
+          "prev_close": 151.23,
+          "pct": -3.04,
+          "time": "2026-12-15T21:01:28+00:00",
+          "moving": true
         }
       ],
       "notes": []
@@ -779,21 +782,8 @@
       "members": [
         "pelosi"
       ],
-      "new": [
-        {
-          "doc_id": "20037991",
-          "type": "P",
-          "type_name": "Periodic Transaction Report",
-          "last": "Pelosi",
-          "first": "Nancy",
-          "name": "Hon. Nancy Pelosi",
-          "district": "CA11",
-          "year": 2026,
-          "filed": "2026-12-11",
-          "url": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/20037991.pdf"
-        }
-      ]
+      "new": []
     }
   },
-  "run_url": "https://github.com/neidelbert/claude/actions/runs/49521075047"
+  "run_url": "https://github.com/neidelbert/claude/actions/runs/49734562454"
 }

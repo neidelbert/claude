@@ -1,14 +1,14 @@
 # Trader-Übersicht
 
-Stand: Mi 16.12. 16:22 Uhr ET (22:22 Uhr MEZ) · wird bei jedem Lauf neu gebaut.
+Stand: Do 17.12. 07:32 Uhr ET (13:32 Uhr MEZ) · wird bei jedem Lauf neu gebaut.
 
-NYSE heute: geschlossen (Handelszeit 09:30 bis 16:00 Uhr ET).
+NYSE heute: vor der Eröffnung (Handelszeit 09:30 bis 16:00 Uhr ET).
 
 ## Systemstatus
 
 | Teil | Letzter Lauf | Ergebnis |
 |---|---|---|
-| Morgen-Scan | Mi 16.12. 07:30 Uhr ET (13:30 Uhr MEZ) | OK – 375 Treffer ([Lauf](https://github.com/neidelbert/claude/actions/runs/49734562454)) |
+| Morgen-Scan | Do 17.12. 07:30 Uhr ET (13:30 Uhr MEZ) | OK – 564 Treffer ([Lauf](https://github.com/neidelbert/claude/actions/runs/49969597155)) |
 | ORB-Scan | Mi 16.12. 10:10 Uhr ET (16:10 Uhr MEZ) | OK – 42 Treffer ([Lauf](https://github.com/neidelbert/claude/actions/runs/49764720903)) |
 | Labor live | Mi 16.12. 16:00 Uhr ET (22:00 Uhr MEZ) | OK – Tagesbilanz: 3.650 Trades ([Lauf](https://github.com/neidelbert/claude/actions/runs/49798873703)) |
 | Labor | Mi 16.12. 16:20 Uhr ET (22:20 Uhr MEZ) | OK – 9 von 80 bestanden ([Lauf](https://github.com/neidelbert/claude/actions/runs/49798873703)) |
@@ -18,44 +18,44 @@ NYSE heute: geschlossen (Handelszeit 09:30 bis 16:00 Uhr ET).
 
 Zeitplan (Mo–Fr, an Handelstagen): Morgen-Scan ab ca. 8:00 Uhr ET, ORB-Scan ab ca. 10:15 Uhr ET, Labor live und Preisalarme alle 10 Minuten während der Handelszeit, Tagesbilanz nach Schluss, Labor-Rangliste nach Börsenschluss (ab ca. 16:20 Uhr ET).
 
-## Morgen-Scan – Schlusskurse vom Mo 14.12.2026
+## Morgen-Scan – Schlusskurse vom Mi 16.12.2026
 
-5.907 Aktien in der Liste · 5.907 Charts geladen · 1.536 liquide (ab 5 $ und 1.000.000 Aktien) · 1.533 gescannt · **375 passen zu einer Regel**
+5.907 Aktien in der Liste · 5.907 Charts geladen · 1.639 liquide (ab 5 $ und 1.000.000 Aktien) · 1.635 gescannt · **564 passen zu einer Regel**
 
 | Regel | Anzahl | Meistgehandelt |
 |---|---|---|
-| `breakout_20d` | 61 | SPCX, RYTM, SHOP, MCD, HWM, LSCC, RKT, CVNA |
-| `bull_flag` | 80 | CSCO, APP, DIS, ANET, AMGN, RKLB, INSM, ABSI |
-| `reclaim_ma20` | 57 | STX, TJX, DDOG, LNG, PRM, CDNS, PCG, PLD |
-| `oversold` | 170 | MSFT, JPM, BAC, XOM, CVX, MSTR, UBER, CRM |
-| `oversold_bounce` | 37 | NOW, ROST, HBAN, PATH, TEAM, HUBS, AEE, FIS |
+| `breakout_20d` | 79 | MU, AVGO, WDC, LITE, ANET, JBL, BSX, LSCC |
+| `bull_flag` | 96 | CSCO, PLTR, APP, IBM, CRWD, ADI, FTNT, MOD |
+| `reclaim_ma20` | 122 | AMD, SNDK, CRWV, NFLX, GEV, STX, BE, SKHY |
+| `oversold` | 232 | MSFT, JPM, XOM, BAC, MSTR, CRM, UBER, CVX |
+| `oversold_bounce` | 164 | NVDA, MSFT, JPM, XOM, BAC, UBER, CVX, BA |
 
 **Die 20 meistgehandelten Treffer** (Kurs × Umsatz):
 
 | Ticker | Kurs | RSI | Regeln |
 |---|---|---|---|
-| SPCX | 146,95 $ | 58,0 | `breakout_20d` |
-| MSFT | 428,19 $ | 29,2 | `oversold` |
-| JPM | 294,09 $ | 25,3 | `oversold` |
-| CSCO | 119,01 $ | 67,3 | `bull_flag` |
-| RYTM | 127,75 $ | 69,1 | `breakout_20d` |
-| BAC | 44,26 $ | 22,0 | `oversold` |
-| SHOP | 164,23 $ | 62,9 | `breakout_20d` |
-| XOM | 151,23 $ | 29,0 | `oversold` |
-| APP | 431,93 $ | 61,1 | `bull_flag` |
-| STX | 525,71 $ | 47,0 | `reclaim_ma20` |
-| DIS | 132,21 $ | 70,1 | `bull_flag` |
-| CVX | 196,88 $ | 28,3 | `oversold` |
-| MSTR | 59,05 $ | 27,3 | `oversold` |
-| UBER | 60,23 $ | 28,0 | `oversold` |
-| CRM | 164,50 $ | 23,7 | `oversold` |
-| ANET | 189,23 $ | 50,9 | `bull_flag` |
-| BA | 151,17 $ | 29,6 | `oversold` |
-| AMGN | 474,83 $ | 56,3 | `bull_flag` |
-| C | 106,32 $ | 27,7 | `oversold` |
-| TJX | 138,39 $ | 51,2 | `reclaim_ma20` |
+| NVDA | 123,28 $ | 33,0 | `oversold_bounce` |
+| MU | 801,79 $ | 55,8 | `breakout_20d` |
+| AMD | 454,45 $ | 49,7 | `reclaim_ma20` |
+| AVGO | 360,68 $ | 60,3 | `breakout_20d` |
+| MSFT | 422,29 $ | 27,8 | `oversold`, `oversold_bounce` |
+| SNDK | 92,01 $ | 44,7 | `reclaim_ma20` |
+| CSCO | 120,15 $ | 67,8 | `bull_flag` |
+| CRWV | 47,16 $ | 48,8 | `reclaim_ma20` |
+| JPM | 292,01 $ | 25,9 | `oversold`, `oversold_bounce` |
+| PLTR | 182,96 $ | 55,7 | `bull_flag` |
+| NFLX | 59,60 $ | 45,2 | `reclaim_ma20` |
+| GEV | 767,07 $ | 50,1 | `reclaim_ma20` |
+| XOM | 146,90 $ | 25,5 | `oversold`, `oversold_bounce` |
+| APP | 448,21 $ | 64,5 | `bull_flag` |
+| WDC | 347,80 $ | 58,2 | `breakout_20d` |
+| BAC | 44,78 $ | 28,2 | `oversold`, `oversold_bounce` |
+| IBM | 267,77 $ | 56,8 | `bull_flag` |
+| MSTR | 53,63 $ | 24,8 | `oversold` |
+| STX | 567,56 $ | 53,1 | `reclaim_ma20` |
+| CRM | 156,77 $ | 20,7 | `oversold` |
 
-Alle 375 Treffer: [watchlist.json](watchlist.json)
+Alle 564 Treffer: [watchlist.json](watchlist.json)
 
 ## ORB-Scan – 2026-12-16 10:10 ET
 
@@ -100,33 +100,33 @@ Ein späterer Treffer liegt näher am aktuellen Kurs.
 
 ## News zu den ersten 10 Treffern (letzte 24 Stunden, nur neue)
 
-Bewegung seit gestern: APP +0,14 % · BAC -0,11 % · CSCO -0,48 % · JPM -1,25 % · MSFT -1,38 % · RYTM -0,13 % · SHOP +2,61 % · SPCX +1,57 % · STX -2,86 % · **XOM -3,04 %**
+Bewegung seit gestern: **AMD +9,30 %** · **AVGO +3,07 %** · **CRWV +14,35 %** · CSCO +1,44 % · JPM +0,55 % · MSFT +0,00 % · **MU +7,87 %** · **NVDA +3,41 %** · PLTR +2,81 % · **SNDK +11,87 %**
 
-- 16.12. 07:15 Uhr ET · **SPCX** · [Dow Jones Futures: Techs Signal Strong Open Again, What Could Go Wrong? Anthropic, Nvidia Rise](https://finance.yahoo.com/m/b6d32695-5725-3fdd-affc-b5d61500670b/dow-jones-futures%3A-techs.html?.tsrc=rss) · macro
-- 16.12. 07:07 Uhr ET · **JPM** · [JPMorgan Now Has Wall Street’s Lowest S&P 500 Target for 2027](https://247wallst.com/investing/2026/12/16/jpmorgan-now-has-wall-streets-lowest-sp-500-target-for-2027/?.tsrc=rss) · earnings
-- 16.12. 07:05 Uhr ET · **MSFT** · [Prediction: This Company Will Surpass Apple as the World's Largest in 2027](https://www.fool.com/investing/2026/12/16/prediction-company-surpass-apple-world-largest-2027-nvidia/?.tsrc=rss)
-- 16.12. 07:03 Uhr ET · **JPM** · [MiniMed to Participate in J.P. Morgan 2027 Healthcare Conference](https://finance.yahoo.com/healthcare/articles/minimed-participate-j-p-morgan-120300992.html?.tsrc=rss)
-- 16.12. 07:00 Uhr ET · **MSFT** · [AROBS signed an agreement to acquire Carl Zeiss Digital Innovation GmbH, strengthening its DACH footprint in MedTech, semiconductors, pharma and industrial manufacturing](https://finance.yahoo.com/technology/articles/arobs-signed-agreement-acquire-carl-120000990.html?.tsrc=rss) · deal
-- 16.12. 06:48 Uhr ET · **BAC** · [CCI approves Bank of America Group’s planned investment in Jio Credit](https://www.retailbankerinternational.com/news/cci-bank-of-america-group-jio-credit/?.tsrc=rss) · regulatory
-- 16.12. 06:48 Uhr ET · **MSFT** · [Billionaire Bill Ackman Says Some Of His Best Businesses Haven’t Been This Cheap Since March 2020. Here Are His Biggest Bets](https://247wallst.com/investing/2026/12/16/billionaire-bill-ackman-says-some-of-his-best-businesses-havent-been-this-cheap-since-march-2020-here-are-his-biggest-bets/?.tsrc=rss)
-- 16.12. 06:45 Uhr ET · **MSFT** · [US Traders Can Now Bet on Apple, Nvidia and 55 More Stocks and ETFs Through Coinbase Perps](https://unchainedcrypto.com/us-traders-can-now-bet-on-apple-nvidia-and-55-more-stocks-and-etfs-through-coinbase-perps/?.tsrc=rss) · macro
-- 16.12. 06:19 Uhr ET · **APP** · [Why Is AppLovin Stock Climbing Today?](https://investorshub.advfn.com/market-news/article/41960/why-is-applovin-stock-climbing-today?.tsrc=rss) · analyst
-- 16.12. 06:17 Uhr ET · **SPCX** · [‘More Fake News’: Elon Musk Fires Back at Tesla Cybercab Crash Coverage as Police Say Pickup Truck Driver Made Improper Turn](https://finance.yahoo.com/markets/stocks/articles/more-fake-news-elon-musk-111756616.html?.tsrc=rss)
-- 16.12. 06:12 Uhr ET · **BAC** · [’A materially undervalued growth story:’ Springer Nature started at Buy at BofA](https://finance.yahoo.com/markets/stocks/articles/materially-undervalued-growth-story-springer-111208180.html?.tsrc=rss)
-- 16.12. 06:11 Uhr ET · **SPCX** · [Two Big Dates Could Move SpaceX Stock and Anthropic Stock](https://finance.yahoo.com/markets/stocks/articles/two-big-dates-could-move-111149035.html?.tsrc=rss) · regulatory
-- 16.12. 06:06 Uhr ET · **XOM** · [Why Is ExxonMobil Stock So Cheap For Its Cash?](https://www.trefis.com/stock/xom/articles/635218/why-is-exxonmobil-stock-so-cheap-for-its-cash/2026-12-16?.tsrc=rss)
-- 16.12. 06:01 Uhr ET · **MSFT** · [Post-Quantum Shift Accelerates: Leading Certificate Authority Gives Customers Five Steps to Manage the Transition with Confidence](https://finance.yahoo.com/technology/ai/articles/post-quantum-shift-accelerates-leading-110100395.html?.tsrc=rss)
-- 16.12. 05:39 Uhr ET · **SPCX** · [If Wall Street Is Right, SpaceX Stock Will Be Worth This Much in 2027](https://www.fool.com/investing/2026/12/16/if-wall-street-is-right-spacex-stock-will-be-worth-this-much-in-2027/?.tsrc=rss)
-- 16.12. 05:20 Uhr ET · **BAC** · [Disney Is Near Its High. Bank of America Sees Another 50%](https://www.tikr.com/blog/disney-is-near-its-high-bank-of-america-sees-another-49?ref=yahoofinance&tlnk=yf-261216-76x9gq34&.tsrc=rss) · analyst
-- 16.12. 05:13 Uhr ET · **MSFT** · [Tom Lee Says It’s ‘Very Reckless’ To Claim Bitcoin Can Be Hacked After Bill Gates’ AI Warning — Calls October Sell-Off ‘Engineered’](https://stocktwits.com/news-articles/markets/cryptocurrency/tom-lee-bill-gates-bitcoin-hacking-warning-engineered-selloff/cNdGdptRaRU?.tsrc=rss) · risk
-- 16.12. 05:13 Uhr ET · **MSFT** · [The Magnificent 7 Are at Their “Lowest Valuation” Since 2018, per Josh Brown. Time to Buy?](https://www.tikr.com/blog/the-magnificent-7-are-at-their-lowest-valuation-since-2018-per-josh-brown-time-to-buy?ref=yahoofinance&tlnk=yf-261216-2xhx6fm9&.tsrc=rss) · earnings
-- 16.12. 05:09 Uhr ET · **CSCO** · [Retirees Never Bought Palantir. Their Tech ETF Did, After Its 2,600% Run](https://247wallst.com/investing/2026/12/16/retirees-never-bought-palantir-their-tech-etf-did-after-its-2600-run/?.tsrc=rss)
-- 16.12. 05:08 Uhr ET · **BAC** · [3 Banking Stocks Tied To Higher Rates Including Bank Of America](https://finance.yahoo.com/markets/stocks/articles/3-banking-stocks-tied-higher-100817083.html?.tsrc=rss)
-- 16.12. 04:07 Uhr ET · **MSFT** · [Microsoft Stock Has Finished Lower in Only 10 Calendar Years. With 2026 Set to Be the 11th, History Says What Usually Came Next.](https://www.fool.com/investing/2026/12/16/microsoft-stock-has-finished-lower-in-only-10-calendar-years-with-2026-set-to-be-the-11th-history-says-what-usually-came-next/?.tsrc=rss)
-- 16.12. 04:00 Uhr ET · **JPM** · [iQIYI Announces Plan to Implement ADS Ratio Change](https://finance.yahoo.com/markets/stocks/articles/iqiyi-announces-plan-implement-ads-090000889.html?.tsrc=rss)
-- 16.12. 03:56 Uhr ET · **MSFT** · [AMZN, GOOGL, ORCL, Other Cloud Stocks In Focus As Pentagon Reportedly Seeks $50B Infusion To Expand Compute Capacity](https://stocktwits.com/news-articles/markets/equity/amzn-googl-orcl-other-cloud-stocks-in-focus-as-pentagon-reportedly-seeks-50-b-infusion-to-expand-compute-capacity/cNdGcnIRaRM?.tsrc=rss)
-- 16.12. 03:07 Uhr ET · **JPM** · [Allstate Discloses AI-Driven Cyberattacks. Corporate America Has a Problem.](https://finance.yahoo.com/m/405a096f-8439-3f3a-8464-8728b54fda2f/allstate-discloses-ai-driven.html?.tsrc=rss)
-- 16.12. 03:00 Uhr ET · **MSFT** · [Bill Gates Just Made A Bold Prediction About Bitcoin](https://247wallst.com/videos/bill-gates-just-made-a-bold-prediction-about-bitcoin/?.tsrc=rss)
+- 17.12. 07:26 Uhr ET · **NVDA** · [Lutnick to tout 'augmented and enhanced' export controls in opening remarks to the Senate](https://finance.yahoo.com/markets/article/lutnick-to-tout-augmented-and-enhanced-export-controls-in-opening-remarks-to-the-senate-122659946.html?.tsrc=rss) · capital
+- 17.12. 07:17 Uhr ET · **MU** · [Dow Jones Futures Rise With Micron Earnings, Lutnick Testimony Due; Seven New Buys](https://finance.yahoo.com/m/2b3ea87e-8660-3ccb-bb2f-48b8b6b3efc3/dow-jones-futures-rise-with.html?.tsrc=rss) · earnings, macro
+- 17.12. 07:16 Uhr ET · **AMD** · [Top Bank Names AMD, Broadcom and Micron Its Top Chip Stocks for 2027](https://finance.yahoo.com/technology/articles/top-bank-names-amd-broadcom-121609989.html?.tsrc=rss)
+- 17.12. 07:15 Uhr ET · **AVGO** · [Elon Musk Says SpaceX-Broadcom AI Chip Partnership Report Is 'Not True'](https://finance.yahoo.com/technology/ai/articles/elon-musk-says-spacex-broadcom-121500589.html?.tsrc=rss) · deal
+- 17.12. 07:13 Uhr ET · **AMD** · [AMD Stock Is Still 30% Off Its High After a 9% Day. Don’t Chase It Yet](https://247wallst.com/investing/2026/12/17/amd-stock-is-still-30-off-its-high-after-a-9-day-dont-chase-it-yet/?.tsrc=rss)
+- 17.12. 07:10 Uhr ET · **JPM** · [Edwards Lifesciences to Present at the J.P. Morgan Healthcare Conference](https://finance.yahoo.com/healthcare/articles/edwards-lifesciences-present-j-p-121000826.html?.tsrc=rss)
+- 17.12. 07:07 Uhr ET · **AMD** · [Wells Fargo lists 8 chips stocks to buy for 2027](https://finance.yahoo.com/markets/stocks/articles/wells-fargo-lists-8-chips-120742769.html?.tsrc=rss)
+- 17.12. 07:05 Uhr ET · **MU** · [Micron's Wild Ride Tests the Case for Buying High](https://www.fool.com/investing/2026/12/17/micron-s-wild-ride-tests-the-case-for-buying-high/?.tsrc=rss)
+- 17.12. 07:04 Uhr ET · **MSFT** · [What Amazon and Microsoft Signing the White House Superintelligence Accord Commits Them To](https://247wallst.com/investing/2026/12/17/what-amazon-and-microsoft-signing-the-white-house-superintelligence-accord-commits-them-to/?.tsrc=rss)
+- 17.12. 07:01 Uhr ET · **MU** · [Tech Rebound, AI Deals Buoy US Futures Premarket Thursday](https://finance.yahoo.com/markets/stocks/articles/tech-rebound-ai-deals-buoy-120140205.html?.tsrc=rss) · macro
+- 17.12. 07:00 Uhr ET · **AVGO** · [Why Wall Street can't fund AI's $1.8 trillion bill: Apollo's Reed Rayman](https://finance.yahoo.com/video/why-wall-street-cant-fund-120000478.html?.tsrc=rss) · deal
+- 17.12. 07:00 Uhr ET · **JPM** · [Marengo Therapeutics to Present at 45th Annual J.P. Morgan Healthcare Conference](https://finance.yahoo.com/healthcare/articles/marengo-therapeutics-present-45th-annual-120000853.html?.tsrc=rss) · regulatory
+- 17.12. 07:00 Uhr ET · **NVDA** · [Lutnick hearing live updates: Commerce Secretary  to face bipartisan grilling over Nvidia chip scandal](https://finance.yahoo.com/technology/live/lutnick-hearing-live-updates-commerce-secretary-to-face-bipartisan-grilling-over-nvidia-chip-scandal-120000792.html?.tsrc=rss)
+- 17.12. 07:00 Uhr ET · **NVDA** · [Solid Raises $6M Seed to Deliver Autonomous Business Operations](https://finance.yahoo.com/technology/ai/articles/solid-raises-6m-seed-deliver-120000442.html?.tsrc=rss) · people
+- 17.12. 06:59 Uhr ET · **JPM** · [Viatris to Present at the 45th Annual J.P. Morgan Healthcare Conference](https://finance.yahoo.com/healthcare/articles/viatris-present-45th-annual-j-115900586.html?.tsrc=rss)
+- 17.12. 06:57 Uhr ET · **AMD** · [Nvidia Has Lost Half Its Value -- Wall Street Still Expects 73% Revenue Growth](https://finance.yahoo.com/markets/stocks/articles/nvidia-lost-half-value-wall-115720307.html?.tsrc=rss) · legal
+- 17.12. 06:52 Uhr ET · **NVDA** · [Nvidia's $118 Billion Backstop Says a Lot About Who's Really Paying for AI](https://www.fool.com/investing/2026/12/17/nvidia-s-usd118-billion-backstop-says-a-lot-about-who-s-really-paying-for-ai/?.tsrc=rss)
+- 17.12. 06:52 Uhr ET · **NVDA** · [Anthropic Joins the Nasdaq-100 Before the End of the Year. History Says This Is What Happens Next.](https://www.fool.com/investing/2026/12/17/anthropic-joins-the-nasdaq-100-before-the-end-of-the-year-history-says-this-is-what-happens-next/?.tsrc=rss)
+- 17.12. 06:48 Uhr ET · **AVGO** · [Elon Musk Denies the SpaceX and Broadcom Chip Report but Broadcom Stock Is Rising Anyway](https://247wallst.com/investing/2026/12/17/elon-musk-denies-the-spacex-and-broadcom-chip-report-but-broadcom-stock-is-rising-anyway/?.tsrc=rss)
+- 17.12. 06:45 Uhr ET · **NVDA** · [Is Nvidia Stock Worth Buying Right Now?](https://www.fool.com/investing/2026/12/17/is-nvidia-stock-worth-buying-right-now/?.tsrc=rss)
+- 17.12. 06:43 Uhr ET · **CSCO** · [AI spending could keep growing and stocks could still get crushed, Goldman Sachs warns](https://finance.yahoo.com/markets/article/ai-spending-could-keep-growing-and-stocks-could-still-get-crushed-goldman-sachs-warns-114316989.html?.tsrc=rss)
+- 17.12. 06:40 Uhr ET · **NVDA** · [Terray Therapeutics raises $157m to expand drug discovery platform](https://www.pharmaceutical-technology.com/news/terray-therapeutics-157m-drug-discovery-platform/?.tsrc=rss)
+- 17.12. 06:40 Uhr ET · **NVDA** · [$1,000 Invested in Walmart at Its IPO Is Worth This Much Today](https://www.fool.com/investing/2026/12/17/1000-invested-in-walmart-at-its-ipo-is-worth-this-much-today/?.tsrc=rss)
+- 17.12. 06:40 Uhr ET · **NVDA** · [How Much Would You Need to Invest in USA Rare Earth Today to Reach $10,000 by 2030?](https://www.fool.com/investing/2026/12/17/how-much-would-you-need-to-invest-in-usa-rare-earth-today-to-reach-usd10-000-by-2030/?.tsrc=rss)
+- 17.12. 06:38 Uhr ET · **NVDA** · [Cathie Wood Dumps $42 Million in Nvidia Stock, Buys 2 Others](https://finance.yahoo.com/markets/stocks/articles/cathie-wood-dumps-42-million-113858914.html?.tsrc=rss)
 
 ## Pelosi-Tracker (pelosi)
 

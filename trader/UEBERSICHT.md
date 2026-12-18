@@ -1,6 +1,6 @@
 # Trader-Übersicht
 
-Stand: Fr 18.12. 11:41 Uhr ET (17:41 Uhr MEZ) · wird bei jedem Lauf neu gebaut.
+Stand: Fr 18.12. 11:51 Uhr ET (17:51 Uhr MEZ) · wird bei jedem Lauf neu gebaut.
 
 NYSE heute: offen (Handelszeit 09:30 bis 16:00 Uhr ET).
 
@@ -10,7 +10,7 @@ NYSE heute: offen (Handelszeit 09:30 bis 16:00 Uhr ET).
 |---|---|---|
 | Morgen-Scan | Fr 18.12. 07:30 Uhr ET (13:30 Uhr MEZ) | OK – 631 Treffer ([Lauf](https://github.com/neidelbert/claude/actions/runs/50226452443)) |
 | ORB-Scan | Fr 18.12. 10:10 Uhr ET (16:10 Uhr MEZ) | OK – 221 Treffer ([Lauf](https://github.com/neidelbert/claude/actions/runs/50268486601)) |
-| Labor live | Fr 18.12. 11:40 Uhr ET (17:40 Uhr MEZ) | OK – 6.768 Trades, 5.559 offen ([Lauf](https://github.com/neidelbert/claude/actions/runs/50268486601)) |
+| Labor live | Fr 18.12. 11:50 Uhr ET (17:50 Uhr MEZ) | OK – 7.064 Trades, 5.709 offen ([Lauf](https://github.com/neidelbert/claude/actions/runs/50268486601)) |
 | Labor | Do 17.12. 16:20 Uhr ET (22:20 Uhr MEZ) | OK – 8 von 80 bestanden ([Lauf](https://github.com/neidelbert/claude/actions/runs/50123872832)) |
 | Preisalarme | noch nie | – |
 | Ticker-Analyse | Do 22.10. 18:34 Uhr ET (00:34 Uhr MESZ) | OK – AAPL: abgelaufen ([Lauf](https://github.com/neidelbert/claude/actions/runs/39865972957)) |
@@ -148,43 +148,43 @@ Meldungen kommen Tage bis Wochen nach dem Handel und nennen nur Betragsspannen.
 - 22.10. 16:11 Uhr ET · [Resideo Announces Expected Q1 Software Update to Honeywell Home Smart Thermostats for Compatibility with Apple HomeView](https://finance.yahoo.com/technology/articles/resideo-announces-expected-q1-software-201100727.html?.tsrc=rss)
 - 22.10. 15:51 Uhr ET · [How much Apple stock does CEO John Ternus actually own?](https://www.thestreet.com/personalities/how-much-apple-stock-does-john-ternus-own?.tsrc=rss)
 
-## Labor live – Fr 18.12.2026, Stand 11:40 Uhr ET
+## Labor live – Fr 18.12.2026, Stand 11:50 Uhr ET
 
-399 Aktien beobachtet · 6.768 Spielgeld-Trades aller Varianten · 5.559 offen
+399 Aktien beobachtet · 7.064 Spielgeld-Trades aller Varianten · 5.709 offen
 
 | Top-Variante | Trades | offen | € bei 100 €/Trade |
 |---|---|---|---|
-| Beste Signale (locker): News-Sprung ≥ 2 %, Volumen ≥ 2×, Schwankung ≥ 2 %, Einstieg bis 10:30 Uhr ET · nur der erste Kandidat des Tages · Ziel 3R | 1 | 1 | 2,70 € |
-| Beste Signale (locker): News-Sprung ≥ 2 %, Volumen ≥ 2×, Schwankung ≥ 2 %, Einstieg bis 10:30 Uhr ET · nur der erste Kandidat des Tages · Ziel 2R | 1 | 1 | 2,70 € |
-| News-Sprung: Lücke ≥ 4 % · Volumen ≥ 3× · Ziel 1,5R | 3 | 1 | -4,04 € |
-| Erholung: Lücke nach unten ≥ 3 % · Stopp Tagestief · Ziel 2R · nur bis 12 Uhr ET und Stopp mindestens 0,5 % entfernt | 20 | 19 | 2,43 € |
-| Stocks in Play (Studie): Top 20 nach Startvolumen · Stopp 20 % ATR · Ziel 2R | 20 | 8 | 7,40 € |
-| Ausbruch 30 Min · Volumen ≥ 1,5× · nur wenn der Gesamtmarkt (SPY) im Plus ist · Ziel 2R | 144 | 144 | 71,25 € |
-| Opening-Range-Ausbruch 30 Min · Stopp Mitte der Spanne · Ziel 2R | 254 | 227 | 86,90 € |
-| Ausbruch 30 Min · nur Top 20 nach Volumen · Stopp Tief der Spanne · Ziel 1,5R | 14 | 14 | 5,07 € |
+| Beste Signale (locker): News-Sprung ≥ 2 %, Volumen ≥ 2×, Schwankung ≥ 2 %, Einstieg bis 10:30 Uhr ET · nur der erste Kandidat des Tages · Ziel 3R | 1 | 1 | 2,44 € |
+| Beste Signale (locker): News-Sprung ≥ 2 %, Volumen ≥ 2×, Schwankung ≥ 2 %, Einstieg bis 10:30 Uhr ET · nur der erste Kandidat des Tages · Ziel 2R | 1 | 1 | 2,44 € |
+| News-Sprung: Lücke ≥ 4 % · Volumen ≥ 3× · Ziel 1,5R | 3 | 1 | -4,30 € |
+| Erholung: Lücke nach unten ≥ 3 % · Stopp Tagestief · Ziel 2R · nur bis 12 Uhr ET und Stopp mindestens 0,5 % entfernt | 20 | 19 | 8,48 € |
+| Stocks in Play (Studie): Top 20 nach Startvolumen · Stopp 20 % ATR · Ziel 2R | 20 | 8 | 8,05 € |
+| Ausbruch 30 Min · Volumen ≥ 1,5× · nur wenn der Gesamtmarkt (SPY) im Plus ist · Ziel 2R | 152 | 152 | 88,60 € |
+| Opening-Range-Ausbruch 30 Min · Stopp Mitte der Spanne · Ziel 2R | 269 | 234 | 118,28 € |
+| Ausbruch 30 Min · nur Top 20 nach Volumen · Stopp Tief der Spanne · Ziel 1,5R | 14 | 14 | 6,18 € |
 
 | Aktie | Regel | Einstieg | Stopp | Ziel | Stand | Ergebnis |
 |---|---|---|---|---|---|---|
-| AGLT | Opening-Range-Ausbruch 30 Min | 11:30 13,20 $ | 12,68 $ | 14,24 $ | offen, Kurs 13,22 $ | 0,13 € |
-| AGLT | Ausbruch 30 Min | 11:30 13,20 $ | 12,20 $ | 15,19 $ | offen, Kurs 13,22 $ | 0,13 € |
-| AAL | Opening-Range-Ausbruch 30 Min | 11:35 12,33 $ | 12,13 $ | 12,73 $ | offen, Kurs 12,34 $ | -0,02 € |
-| ARM | Opening-Range-Ausbruch 30 Min | 11:35 191,60 $ | 188,69 $ | 197,42 $ | offen, Kurs 192,19 $ | 0,26 € |
-| ATO | Opening-Range-Ausbruch 30 Min | 11:35 164,00 $ | 163,36 $ | 165,27 $ | offen, Kurs 163,88 $ | -0,12 € |
-| ATO | Ausbruch 30 Min | 11:35 164,00 $ | 162,84 $ | 166,30 $ | offen, Kurs 163,88 $ | -0,12 € |
-| ATO | Ausbruch 30 Min | 11:35 164,00 $ | 162,84 $ | 165,72 $ | offen, Kurs 163,88 $ | -0,12 € |
-| NVDA | Opening-Range-Ausbruch 30 Min | 11:35 137,98 $ | 136,13 $ | 141,68 $ | offen, Kurs 137,87 $ | -0,13 € |
-| NVDA | Ausbruch 30 Min | 11:35 137,98 $ | 134,57 $ | 144,80 $ | offen, Kurs 137,87 $ | -0,13 € |
-| JAN | Opening-Range-Ausbruch 30 Min | 11:40 36,58 $ | 36,03 $ | 37,69 $ | offen, Kurs 36,56 $ | -0,10 € |
-| JAN | Ausbruch 30 Min | 11:40 36,58 $ | 35,51 $ | 38,73 $ | offen, Kurs 36,56 $ | -0,10 € |
-| JNJ | Opening-Range-Ausbruch 30 Min | 11:40 254,63 $ | 252,86 $ | 258,16 $ | offen, Kurs 254,50 $ | -0,10 € |
-| JNJ | Ausbruch 30 Min | 11:40 254,63 $ | 251,32 $ | 261,24 $ | offen, Kurs 254,50 $ | -0,10 € |
-| KMX | Opening-Range-Ausbruch 30 Min | 11:40 61,37 $ | 59,65 $ | 64,82 $ | offen, Kurs 61,34 $ | -0,10 € |
-| KMX | Ausbruch 30 Min | 11:40 61,37 $ | 58,13 $ | 67,85 $ | offen, Kurs 61,34 $ | -0,10 € |
-| KMX | Ausbruch 30 Min | 11:40 61,37 $ | 58,13 $ | 66,23 $ | offen, Kurs 61,34 $ | -0,10 € |
-| ON | Opening-Range-Ausbruch 30 Min | 11:40 70,65 $ | 69,72 $ | 72,49 $ | offen, Kurs 70,61 $ | -0,10 € |
-| ON | Ausbruch 30 Min | 11:40 70,65 $ | 69,00 $ | 73,94 $ | offen, Kurs 70,61 $ | -0,10 € |
-| RVTY | Opening-Range-Ausbruch 30 Min | 11:40 159,83 $ | 158,34 $ | 162,81 $ | offen, Kurs 159,75 $ | -0,10 € |
-| RVTY | Ausbruch 30 Min | 11:40 159,83 $ | 157,24 $ | 165,01 $ | offen, Kurs 159,75 $ | -0,10 € |
+| MSTR | Opening-Range-Ausbruch 30 Min | 11:45 57,86 $ | 56,54 $ | 60,49 $ | offen, Kurs 58,03 $ | 0,25 € |
+| AMD | Opening-Range-Ausbruch 30 Min | 11:50 508,87 $ | 502,06 $ | 522,50 $ | offen, Kurs 508,62 $ | -0,10 € |
+| AMD | Ausbruch 30 Min | 11:50 508,87 $ | 497,62 $ | 531,38 $ | offen, Kurs 508,62 $ | -0,10 € |
+| ASX | Opening-Range-Ausbruch 30 Min | 11:50 33,13 $ | 32,79 $ | 33,82 $ | offen, Kurs 33,12 $ | -0,10 € |
+| ATI | Opening-Range-Ausbruch 30 Min | 11:50 212,40 $ | 209,82 $ | 217,55 $ | offen, Kurs 212,29 $ | -0,10 € |
+| ATI | Ausbruch 30 Min | 11:50 212,40 $ | 207,63 $ | 221,92 $ | offen, Kurs 212,29 $ | -0,10 € |
+| COHR | Opening-Range-Ausbruch 30 Min | 11:50 293,62 $ | 286,18 $ | 308,50 $ | offen, Kurs 293,47 $ | -0,10 € |
+| CVS | Opening-Range-Ausbruch 30 Min | 11:50 78,90 $ | 78,46 $ | 79,79 $ | offen, Kurs 78,86 $ | -0,10 € |
+| CVS | Ausbruch 30 Min | 11:50 78,90 $ | 78,09 $ | 80,53 $ | offen, Kurs 78,86 $ | -0,10 € |
+| ENPH | Opening-Range-Ausbruch 30 Min | 11:50 21,76 $ | 21,37 $ | 22,53 $ | offen, Kurs 21,75 $ | -0,10 € |
+| KLAC | Opening-Range-Ausbruch 30 Min | 11:50 151,76 $ | 149,83 $ | 155,61 $ | offen, Kurs 151,68 $ | -0,10 € |
+| KLAC | Ausbruch 30 Min | 11:50 151,76 $ | 148,15 $ | 158,97 $ | offen, Kurs 151,68 $ | -0,10 € |
+| MTSI | Opening-Range-Ausbruch 30 Min | 11:50 272,91 $ | 266,87 $ | 284,97 $ | offen, Kurs 272,77 $ | -0,10 € |
+| MTSI | Ausbruch 30 Min | 11:50 272,91 $ | 262,53 $ | 293,66 $ | offen, Kurs 272,77 $ | -0,10 € |
+| SITM | Opening-Range-Ausbruch 30 Min | 11:50 177,74 $ | 175,07 $ | 183,07 $ | offen, Kurs 177,65 $ | -0,10 € |
+| SITM | Ausbruch 30 Min | 11:50 177,74 $ | 172,71 $ | 187,80 $ | offen, Kurs 177,65 $ | -0,10 € |
+| TROW | Opening-Range-Ausbruch 30 Min | 11:50 94,70 $ | 94,16 $ | 95,77 $ | offen, Kurs 94,65 $ | -0,10 € |
+| UMC | Opening-Range-Ausbruch 30 Min | 11:50 13,27 $ | 13,13 $ | 13,54 $ | offen, Kurs 13,27 $ | -0,10 € |
+| VLY | Opening-Range-Ausbruch 30 Min | 11:50 12,26 $ | 12,15 $ | 12,48 $ | offen, Kurs 12,26 $ | -0,10 € |
+| VLY | Ausbruch 30 Min | 11:50 12,26 $ | 12,07 $ | 12,64 $ | offen, Kurs 12,26 $ | -0,10 € |
 
 ## Labor (Testphase, Spielgeld ohne Limit)
 

@@ -1,6 +1,6 @@
 # Trader-Übersicht
 
-Stand: Fr 18.12. 09:51 Uhr ET (15:51 Uhr MEZ) · wird bei jedem Lauf neu gebaut.
+Stand: Fr 18.12. 10:01 Uhr ET (16:01 Uhr MEZ) · wird bei jedem Lauf neu gebaut.
 
 NYSE heute: offen (Handelszeit 09:30 bis 16:00 Uhr ET).
 
@@ -10,7 +10,7 @@ NYSE heute: offen (Handelszeit 09:30 bis 16:00 Uhr ET).
 |---|---|---|
 | Morgen-Scan | Fr 18.12. 07:30 Uhr ET (13:30 Uhr MEZ) | OK – 631 Treffer ([Lauf](https://github.com/neidelbert/claude/actions/runs/50226452443)) |
 | ORB-Scan | Do 17.12. 10:10 Uhr ET (16:10 Uhr MEZ) | OK – 272 Treffer ([Lauf](https://github.com/neidelbert/claude/actions/runs/50012475435)) |
-| Labor live | Fr 18.12. 09:50 Uhr ET (15:50 Uhr MEZ) | OK – 1.279 Trades, 1.184 offen ([Lauf](https://github.com/neidelbert/claude/actions/runs/50268486601)) |
+| Labor live | Fr 18.12. 10:00 Uhr ET (16:00 Uhr MEZ) | OK – 1.599 Trades, 1.442 offen ([Lauf](https://github.com/neidelbert/claude/actions/runs/50268486601)) |
 | Labor | Do 17.12. 16:20 Uhr ET (22:20 Uhr MEZ) | OK – 8 von 80 bestanden ([Lauf](https://github.com/neidelbert/claude/actions/runs/50123872832)) |
 | Preisalarme | noch nie | – |
 | Ticker-Analyse | Do 22.10. 18:34 Uhr ET (00:34 Uhr MESZ) | OK – AAPL: abgelaufen ([Lauf](https://github.com/neidelbert/claude/actions/runs/39865972957)) |
@@ -148,43 +148,43 @@ Meldungen kommen Tage bis Wochen nach dem Handel und nennen nur Betragsspannen.
 - 22.10. 16:11 Uhr ET · [Resideo Announces Expected Q1 Software Update to Honeywell Home Smart Thermostats for Compatibility with Apple HomeView](https://finance.yahoo.com/technology/articles/resideo-announces-expected-q1-software-201100727.html?.tsrc=rss)
 - 22.10. 15:51 Uhr ET · [How much Apple stock does CEO John Ternus actually own?](https://www.thestreet.com/personalities/how-much-apple-stock-does-john-ternus-own?.tsrc=rss)
 
-## Labor live – Fr 18.12.2026, Stand 09:50 Uhr ET
+## Labor live – Fr 18.12.2026, Stand 10:00 Uhr ET
 
-399 Aktien beobachtet · 1.279 Spielgeld-Trades aller Varianten · 1.184 offen
+399 Aktien beobachtet · 1.599 Spielgeld-Trades aller Varianten · 1.442 offen
 
 | Top-Variante | Trades | offen | € bei 100 €/Trade |
 |---|---|---|---|
-| Beste Signale (locker): News-Sprung ≥ 2 %, Volumen ≥ 2×, Schwankung ≥ 2 %, Einstieg bis 10:30 Uhr ET · nur der erste Kandidat des Tages · Ziel 3R | 1 | 1 | 1,65 € |
-| Beste Signale (locker): News-Sprung ≥ 2 %, Volumen ≥ 2×, Schwankung ≥ 2 %, Einstieg bis 10:30 Uhr ET · nur der erste Kandidat des Tages · Ziel 2R | 1 | 1 | 1,65 € |
-| News-Sprung: Lücke ≥ 4 % · Volumen ≥ 3× · Ziel 1,5R | 3 | 3 | -0,50 € |
+| Beste Signale (locker): News-Sprung ≥ 2 %, Volumen ≥ 2×, Schwankung ≥ 2 %, Einstieg bis 10:30 Uhr ET · nur der erste Kandidat des Tages · Ziel 3R | 1 | 1 | 1,81 € |
+| Beste Signale (locker): News-Sprung ≥ 2 %, Volumen ≥ 2×, Schwankung ≥ 2 %, Einstieg bis 10:30 Uhr ET · nur der erste Kandidat des Tages · Ziel 2R | 1 | 1 | 1,81 € |
+| News-Sprung: Lücke ≥ 4 % · Volumen ≥ 3× · Ziel 1,5R | 3 | 3 | -0,81 € |
 | Erholung: Lücke nach unten ≥ 3 % · Stopp Tagestief · Ziel 2R · nur bis 12 Uhr ET und Stopp mindestens 0,5 % entfernt | 0 | 0 | 0,00 € |
-| Stocks in Play (Studie): Top 20 nach Startvolumen · Stopp 20 % ATR · Ziel 2R | 18 | 11 | -2,77 € |
+| Stocks in Play (Studie): Top 20 nach Startvolumen · Stopp 20 % ATR · Ziel 2R | 18 | 11 | -3,84 € |
 | Ausbruch 30 Min · Volumen ≥ 1,5× · nur wenn der Gesamtmarkt (SPY) im Plus ist · Ziel 2R | 0 | 0 | 0,00 € |
 | Opening-Range-Ausbruch 30 Min · Stopp Mitte der Spanne · Ziel 2R | 0 | 0 | 0,00 € |
 | Ausbruch 30 Min · nur Top 20 nach Volumen · Stopp Tief der Spanne · Ziel 1,5R | 0 | 0 | 0,00 € |
 
 | Aktie | Regel | Einstieg | Stopp | Ziel | Stand | Ergebnis |
 |---|---|---|---|---|---|---|
-| CHRW | Stocks in Play (Studie): Top 20 nach Startvolumen | 9:40 148,70 $ | 147,60 $ | 150,91 $ | offen, Kurs 148,96 $ | 0,12 € |
-| COP | Stocks in Play (Studie): Top 20 nach Startvolumen | 9:40 128,23 $ | 127,57 $ | 129,57 $ | offen, Kurs 128,00 $ | -0,23 € |
-| ECHO | Stocks in Play (Studie): Top 20 nach Startvolumen | 9:40 101,12 $ | 100,37 $ | 102,62 $ | offen, Kurs 101,40 $ | 0,23 € |
-| KMX | Beste Signale (locker): News-Sprung ≥ 2 %, Volumen ≥ 2×, Schwankung ≥ 2 %, Einstieg bis 10:30 Uhr ET | 9:40 59,70 $ | 58,13 $ | 62,84 $ | offen, Kurs 60,72 $ | 1,65 € |
-| KMX | Beste Signale (locker): News-Sprung ≥ 2 %, Volumen ≥ 2×, Schwankung ≥ 2 %, Einstieg bis 10:30 Uhr ET | 9:40 59,70 $ | 58,13 $ | 64,41 $ | offen, Kurs 60,72 $ | 1,65 € |
-| KMX | News-Sprung: Lücke ≥ 4 % | 9:40 59,70 $ | 58,13 $ | 62,05 $ | offen, Kurs 60,72 $ | 1,65 € |
+| CHRW | Stocks in Play (Studie): Top 20 nach Startvolumen | 9:40 148,70 $ | 147,60 $ | 150,91 $ | offen, Kurs 148,49 $ | -0,19 € |
+| COP | Stocks in Play (Studie): Top 20 nach Startvolumen | 9:40 128,23 $ | 127,57 $ | 129,57 $ | offen, Kurs 128,28 $ | -0,01 € |
+| ECHO | Stocks in Play (Studie): Top 20 nach Startvolumen | 9:40 101,12 $ | 100,37 $ | 102,62 $ | offen, Kurs 100,59 $ | -0,57 € |
+| KMX | Beste Signale (locker): News-Sprung ≥ 2 %, Volumen ≥ 2×, Schwankung ≥ 2 %, Einstieg bis 10:30 Uhr ET | 9:40 59,70 $ | 58,13 $ | 62,84 $ | offen, Kurs 60,81 $ | 1,81 € |
+| KMX | Beste Signale (locker): News-Sprung ≥ 2 %, Volumen ≥ 2×, Schwankung ≥ 2 %, Einstieg bis 10:30 Uhr ET | 9:40 59,70 $ | 58,13 $ | 64,41 $ | offen, Kurs 60,81 $ | 1,81 € |
+| KMX | News-Sprung: Lücke ≥ 4 % | 9:40 59,70 $ | 58,13 $ | 62,05 $ | offen, Kurs 60,81 $ | 1,81 € |
 | MO | Stocks in Play (Studie): Top 20 nach Startvolumen | 9:40 76,08 $ | 75,74 $ | 76,75 $ | Stopp 9:45 Uhr | -0,49 € |
+| MTB | Stocks in Play (Studie): Top 20 nach Startvolumen | 9:40 189,75 $ | 188,80 $ | 191,66 $ | offen, Kurs 189,68 $ | -0,09 € |
 | NVT | Stocks in Play (Studie): Top 20 nach Startvolumen | 9:40 121,41 $ | 120,25 $ | 123,73 $ | Stopp 9:50 Uhr | -1,00 € |
 | PLD | Stocks in Play (Studie): Top 20 nach Startvolumen | 9:40 129,56 $ | 129,11 $ | 130,47 $ | Stopp 9:45 Uhr | -0,40 € |
 | PM | Stocks in Play (Studie): Top 20 nach Startvolumen | 9:40 180,57 $ | 179,64 $ | 182,43 $ | Stopp 9:45 Uhr | -0,57 € |
-| RTX | Stocks in Play (Studie): Top 20 nach Startvolumen | 9:40 198,42 $ | 197,66 $ | 199,92 $ | offen, Kurs 198,71 $ | 0,10 € |
-| SKYD | News-Sprung: Lücke ≥ 4 % | 9:40 8,75 $ | 8,44 $ | 9,21 $ | offen, Kurs 8,69 $ | -0,72 € |
-| TFC | Stocks in Play (Studie): Top 20 nach Startvolumen | 9:40 42,14 $ | 41,88 $ | 42,66 $ | offen, Kurs 42,19 $ | 0,07 € |
-| USB | Stocks in Play (Studie): Top 20 nach Startvolumen | 9:40 52,25 $ | 51,97 $ | 52,80 $ | offen, Kurs 52,29 $ | 0,03 € |
-| WFC | Stocks in Play (Studie): Top 20 nach Startvolumen | 9:40 78,08 $ | 77,67 $ | 78,90 $ | offen, Kurs 78,06 $ | -0,07 € |
+| RTX | Stocks in Play (Studie): Top 20 nach Startvolumen | 9:40 198,42 $ | 197,66 $ | 199,92 $ | offen, Kurs 198,27 $ | -0,12 € |
+| SKYD | News-Sprung: Lücke ≥ 4 % | 9:40 8,75 $ | 8,44 $ | 9,21 $ | offen, Kurs 8,70 $ | -0,64 € |
+| TFC | Stocks in Play (Studie): Top 20 nach Startvolumen | 9:40 42,15 $ | 41,89 $ | 42,67 $ | offen, Kurs 42,08 $ | -0,22 € |
+| USB | Stocks in Play (Studie): Top 20 nach Startvolumen | 9:40 52,25 $ | 51,97 $ | 52,80 $ | offen, Kurs 52,24 $ | -0,05 € |
+| WFC | Stocks in Play (Studie): Top 20 nach Startvolumen | 9:40 78,08 $ | 77,67 $ | 78,90 $ | offen, Kurs 78,02 $ | -0,13 € |
 | ARMK | Stocks in Play (Studie): Top 20 nach Startvolumen | 9:45 59,47 $ | 59,21 $ | 60,00 $ | Stopp 9:50 Uhr | -0,49 € |
 | CBRE | Stocks in Play (Studie): Top 20 nach Startvolumen | 9:45 135,02 $ | 134,18 $ | 136,69 $ | Stopp 9:50 Uhr | -0,67 € |
-| DE | Stocks in Play (Studie): Top 20 nach Startvolumen | 9:45 618,43 $ | 614,92 $ | 625,45 $ | offen, Kurs 620,49 $ | 0,28 € |
-| MTB | Stocks in Play (Studie): Top 20 nach Startvolumen | 9:45 189,75 $ | 188,80 $ | 191,66 $ | offen, Kurs 189,88 $ | 0,02 € |
-| MTSI | News-Sprung: Lücke ≥ 4 % | 9:45 271,04 $ | 262,53 $ | 283,79 $ | offen, Kurs 267,30 $ | -1,43 € |
+| DE | Stocks in Play (Studie): Top 20 nach Startvolumen | 9:45 618,43 $ | 614,92 $ | 625,45 $ | offen, Kurs 621,61 $ | 0,46 € |
+| MTSI | News-Sprung: Lücke ≥ 4 % | 9:45 271,04 $ | 262,53 $ | 283,79 $ | offen, Kurs 265,81 $ | -1,98 € |
 
 ## Labor (Testphase, Spielgeld ohne Limit)
 

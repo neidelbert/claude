@@ -1,27 +1,27 @@
 {
   "part": "lab",
   "ok": true,
-  "summary": "9 von 80 bestanden",
-  "ran_at": "2026-12-21T21:20:20Z",
-  "date_et": "2026-12-21",
+  "summary": "2 von 80 bestanden",
+  "ran_at": "2026-12-22T21:20:20Z",
+  "date_et": "2026-12-22",
   "steps": [
     {
       "name": "Kerzen laden",
       "ok": true,
-      "detail": "415 von 415 Aktien"
+      "detail": "429 von 429 Aktien"
     },
     {
       "name": "Testen",
       "ok": true,
-      "detail": "80 Varianten, 915.785 Trades, 9 bestanden"
+      "detail": "80 Varianten, 938.697 Trades, 2 bestanden"
     }
   ],
   "data": {
-    "days": 101,
-    "symbols": 1684,
-    "trades": 915785,
-    "passed": 9,
+    "days": 102,
+    "symbols": 1712,
+    "trades": 938697,
+    "passed": 2,
     "best": "best-locker-3R"
   },
-  "run_url": "https://github.com/neidelbert/claude/actions/runs/50802788329"
+  "run_url": "https://github.com/neidelbert/claude/actions/runs/51072126571"
 }

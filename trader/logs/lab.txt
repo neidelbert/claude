@@ -1,7 +1,7 @@
-Labor – Mi 23.12. 16:20 Uhr ET (22:20 Uhr MEZ)
+Labor – Do 24.12. 16:20 Uhr ET (22:20 Uhr MEZ)
 
-$ lab.py fetch  (Exit 0, 65 s)
-{"symbols": 430, "fetched": 430, "failed": [], "n_failed": 0, "seconds": 64.5}
+$ lab.py fetch  (Exit 0, 45 s)
+{"symbols": 397, "fetched": 397, "failed": [], "n_failed": 0, "seconds": 45.0}
 
-$ lab.py run  (Exit 0, 159 s)
-{"symbols": 1729, "days": 103, "variants": 80, "trades": 950095, "passed": 3, "patterns_hold": 0, "walkforward_eur": 50.59, "luck_p": 0.995, "month_up_fee": 0.0, "best": "gap-4-v3-3R", "seconds": 156.7}
+$ lab.py run  (Exit 0, 124 s)
+{"symbols": 1758, "days": 104, "variants": 80, "trades": 971404, "passed": 0, "patterns_hold": 0, "walkforward_eur": 0.77, "luck_p": 0.971, "month_up_fee": 0.0, "best": "bounce-gapdown3-daylow-2R-ffrueh", "seconds": 122.2}

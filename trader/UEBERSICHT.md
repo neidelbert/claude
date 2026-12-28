@@ -1,6 +1,6 @@
 # Trader-Übersicht
 
-Stand: Mo 28.12. 09:40 Uhr ET (15:40 Uhr MEZ) · wird bei jedem Lauf neu gebaut.
+Stand: Mo 28.12. 09:50 Uhr ET (15:50 Uhr MEZ) · wird bei jedem Lauf neu gebaut.
 
 NYSE heute: offen (Handelszeit 09:30 bis 16:00 Uhr ET).
 
@@ -10,7 +10,7 @@ NYSE heute: offen (Handelszeit 09:30 bis 16:00 Uhr ET).
 |---|---|---|
 | Morgen-Scan | Mo 28.12. 07:30 Uhr ET (13:30 Uhr MEZ) | OK – 196 Treffer ([Lauf](https://github.com/neidelbert/claude/actions/runs/52241365980)) |
 | ORB-Scan | Do 24.12. 10:10 Uhr ET (16:10 Uhr MEZ) | OK – 90 Treffer ([Lauf](https://github.com/neidelbert/claude/actions/runs/51538090602)) |
-| Labor live | Mo 28.12. 09:40 Uhr ET (15:40 Uhr MEZ) | OK – Börsenstart gemeldet ([Lauf](https://github.com/neidelbert/claude/actions/runs/52241365980)) |
+| Labor live | Mo 28.12. 09:50 Uhr ET (15:50 Uhr MEZ) | OK – 258 Trades, 241 offen ([Lauf](https://github.com/neidelbert/claude/actions/runs/52241365980)) |
 | Labor | Do 24.12. 16:20 Uhr ET (22:20 Uhr MEZ) | OK – 0 von 80 bestanden ([Lauf](https://github.com/neidelbert/claude/actions/runs/51587059328)) |
 | Preisalarme | noch nie | – |
 | Ticker-Analyse | Do 22.10. 18:34 Uhr ET (00:34 Uhr MESZ) | OK – AAPL: abgelaufen ([Lauf](https://github.com/neidelbert/claude/actions/runs/39865972957)) |
@@ -148,9 +148,9 @@ Meldungen kommen Tage bis Wochen nach dem Handel und nennen nur Betragsspannen.
 - 22.10. 16:11 Uhr ET · [Resideo Announces Expected Q1 Software Update to Honeywell Home Smart Thermostats for Compatibility with Apple HomeView](https://finance.yahoo.com/technology/articles/resideo-announces-expected-q1-software-201100727.html?.tsrc=rss)
 - 22.10. 15:51 Uhr ET · [How much Apple stock does CEO John Ternus actually own?](https://www.thestreet.com/personalities/how-much-apple-stock-does-john-ternus-own?.tsrc=rss)
 
-## Labor live – Mo 28.12.2026, Stand 09:40 Uhr ET
+## Labor live – Mo 28.12.2026, Stand 09:50 Uhr ET
 
-317 Aktien beobachtet · 26 Spielgeld-Trades aller Varianten · 26 offen
+317 Aktien beobachtet · 258 Spielgeld-Trades aller Varianten · 241 offen
 
 | Top-Variante | Trades | offen | € bei 100 €/Trade |
 |---|---|---|---|
@@ -159,17 +159,18 @@ Meldungen kommen Tage bis Wochen nach dem Handel und nennen nur Betragsspannen.
 | Erholung: Lücke nach unten ≥ 3 % · Stopp Tagestief · Ziel 1R | 0 | 0 | 0,00 € |
 | News-Sprung: Lücke ≥ 4 % · Volumen ≥ 3× · Ziel 1,5R | 0 | 0 | 0,00 € |
 | Ausbruch 30 Min · Volumen ≥ 1,5× · nur wenn der Gesamtmarkt (SPY) im Plus ist · Ziel 2R | 0 | 0 | 0,00 € |
-| Stocks in Play (Studie): Top 20 nach Startvolumen · Stopp 20 % ATR · Ziel 2R | 4 | 4 | -1,75 € |
+| Stocks in Play (Studie): Top 20 nach Startvolumen · Stopp 20 % ATR · Ziel 2R | 5 | 4 | -3,24 € |
 | Opening-Range-Ausbruch 30 Min · Stopp Tief der Spanne · Ziel 2R · nur bis 12 Uhr ET und Stopp mindestens 0,5 % entfernt | 0 | 0 | 0,00 € |
 | Ausbruch 30 Min · nur Top 20 nach Volumen · Stopp Tief der Spanne · Ziel 1,5R | 0 | 0 | 0,00 € |
 | Beste Signale (locker): News-Sprung ≥ 2 %, Volumen ≥ 2×, Schwankung ≥ 2 %, Einstieg bis 10:30 Uhr ET · nur der erste Kandidat des Tages · Ziel 3R | 0 | 0 | 0,00 € |
 
 | Aktie | Regel | Einstieg | Stopp | Ziel | Stand | Ergebnis |
 |---|---|---|---|---|---|---|
-| ASML | Stocks in Play (Studie): Top 20 nach Startvolumen | 9:40 1.366,97 $ | 1.356,59 $ | 1.387,73 $ | offen, Kurs 1.365,38 $ | -0,17 € |
-| IREN | Stocks in Play (Studie): Top 20 nach Startvolumen | 9:40 13,70 $ | 13,41 $ | 14,26 $ | offen, Kurs 13,56 $ | -1,06 € |
-| MU | Stocks in Play (Studie): Top 20 nach Startvolumen | 9:40 738,03 $ | 727,04 $ | 760,01 $ | offen, Kurs 734,33 $ | -0,55 € |
-| O | Stocks in Play (Studie): Top 20 nach Startvolumen | 9:40 60,13 $ | 59,96 $ | 60,47 $ | offen, Kurs 60,17 $ | 0,03 € |
+| ASML | Stocks in Play (Studie): Top 20 nach Startvolumen | 9:40 1.366,97 $ | 1.356,59 $ | 1.387,73 $ | offen, Kurs 1.372,47 $ | 0,35 € |
+| IREN | Stocks in Play (Studie): Top 20 nach Startvolumen | 9:40 13,70 $ | 13,41 $ | 14,26 $ | offen, Kurs 13,52 $ | -1,34 € |
+| MU | Stocks in Play (Studie): Top 20 nach Startvolumen | 9:40 738,03 $ | 727,04 $ | 760,01 $ | offen, Kurs 734,79 $ | -0,49 € |
+| O | Stocks in Play (Studie): Top 20 nach Startvolumen | 9:40 60,13 $ | 59,96 $ | 60,47 $ | Stopp 9:50 Uhr | -0,33 € |
+| MSTR | Stocks in Play (Studie): Top 20 nach Startvolumen | 9:50 64,10 $ | 63,20 $ | 65,90 $ | offen, Kurs 63,22 $ | -1,43 € |
 
 ## Labor (Testphase, Spielgeld ohne Limit)
 

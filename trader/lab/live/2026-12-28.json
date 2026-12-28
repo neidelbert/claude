@@ -1,0 +1,340 @@
+{
+ "date": "2026-12-28",
+ "charts": {
+  "ASML": [
+   [
+    0,
+    1366.29
+   ],
+   [
+    1,
+    1365.38
+   ]
+  ],
+  "IREN": [
+   [
+    0,
+    13.675
+   ],
+   [
+    1,
+    13.5582
+   ]
+  ],
+  "MU": [
+   [
+    0,
+    736.505
+   ],
+   [
+    1,
+    734.33
+   ]
+  ],
+  "O": [
+   [
+    0,
+    60.05
+   ],
+   [
+    1,
+    60.175
+   ]
+  ]
+ },
+ "as_of": "09:40 Uhr ET",
+ "symbols": 317,
+ "failed": 0,
+ "focus": [
+  "bounce-gapdown3-daylow-2R-ffrueh",
+  "bounce-gapdown3-daylow-2R",
+  "bounce-gapdown3-daylow-1R",
+  "gap-4-v3-1.5R",
+  "orbmkt-30-low-2R-v1.5",
+  "sip-top20-atr0.2-2R",
+  "orb-30-low-2R-v0-ffrueh",
+  "orbrank-top20-1.5R",
+  "best-locker-3R"
+ ],
+ "labels": {
+  "bounce-gapdown3-daylow-2R-ffrueh": "Erholung: Lücke nach unten ≥ 3 % · Stopp Tagestief · Ziel 2R · nur bis 12 Uhr ET und Stopp mindestens 0,5 % entfernt",
+  "bounce-gapdown3-daylow-2R": "Erholung: Lücke nach unten ≥ 3 % · Stopp Tagestief · Ziel 2R",
+  "bounce-gapdown3-daylow-1R": "Erholung: Lücke nach unten ≥ 3 % · Stopp Tagestief · Ziel 1R",
+  "gap-4-v3-1.5R": "News-Sprung: Lücke ≥ 4 % · Volumen ≥ 3× · Ziel 1,5R",
+  "orbmkt-30-low-2R-v1.5": "Ausbruch 30 Min · Volumen ≥ 1,5× · nur wenn der Gesamtmarkt (SPY) im Plus ist · Ziel 2R",
+  "sip-top20-atr0.2-2R": "Stocks in Play (Studie): Top 20 nach Startvolumen · Stopp 20 % ATR · Ziel 2R",
+  "orb-30-low-2R-v0-ffrueh": "Opening-Range-Ausbruch 30 Min · Stopp Tief der Spanne · Ziel 2R · nur bis 12 Uhr ET und Stopp mindestens 0,5 % entfernt",
+  "orbrank-top20-1.5R": "Ausbruch 30 Min · nur Top 20 nach Volumen · Stopp Tief der Spanne · Ziel 1,5R",
+  "best-locker-3R": "Beste Signale (locker): News-Sprung ≥ 2 %, Volumen ≥ 2×, Schwankung ≥ 2 %, Einstieg bis 10:30 Uhr ET · nur der erste Kandidat des Tages · Ziel 3R"
+ },
+ "per_variant": {
+  "sip-top20-atr0.1-eod": {
+   "n": 4,
+   "open": 4,
+   "eur": -1.75,
+   "wins": 1
+  },
+  "sip-top20-atr0.1-2R": {
+   "n": 4,
+   "open": 4,
+   "eur": -1.75,
+   "wins": 1
+  },
+  "sip-top20-atr0.2-eod": {
+   "n": 4,
+   "open": 4,
+   "eur": -1.75,
+   "wins": 1
+  },
+  "sip-top20-atr0.2-2R": {
+   "n": 4,
+   "open": 4,
+   "eur": -1.75,
+   "wins": 1
+  },
+  "sip-top10-atr0.1-eod": {
+   "n": 1,
+   "open": 1,
+   "eur": -0.55,
+   "wins": 0
+  },
+  "sip-top10-atr0.1-2R": {
+   "n": 1,
+   "open": 1,
+   "eur": -0.55,
+   "wins": 0
+  },
+  "sip-top10-atr0.2-eod": {
+   "n": 1,
+   "open": 1,
+   "eur": -0.55,
+   "wins": 0
+  },
+  "sip-top10-atr0.2-2R": {
+   "n": 1,
+   "open": 1,
+   "eur": -0.55,
+   "wins": 0
+  },
+  "sip-top20-atr0.1-eod-fv2": {
+   "n": 4,
+   "open": 4,
+   "eur": -1.75,
+   "wins": 1
+  },
+  "sip-top20-atr0.1-eod-ffrueh": {
+   "n": 2,
+   "open": 2,
+   "eur": -1.61,
+   "wins": 0
+  }
+ },
+ "n_trades": 26,
+ "n_open": 26,
+ "lukas": [],
+ "lukas_n": 0,
+ "accounts": {
+  "sip-top20-atr0.1-eod": [
+   99.65,
+   91.65
+  ],
+  "sip-top20-atr0.1-2R": [
+   99.65,
+   91.65
+  ],
+  "sip-top20-atr0.2-eod": [
+   99.65,
+   91.65
+  ],
+  "sip-top20-atr0.2-2R": [
+   99.65,
+   91.65
+  ],
+  "sip-top10-atr0.1-eod": [
+   99.89,
+   97.89
+  ],
+  "sip-top10-atr0.1-2R": [
+   99.89,
+   97.89
+  ],
+  "sip-top10-atr0.2-eod": [
+   99.89,
+   97.89
+  ],
+  "sip-top10-atr0.2-2R": [
+   99.89,
+   97.89
+  ],
+  "sip-top20-atr0.1-eod-fv2": [
+   99.65,
+   91.65
+  ],
+  "sip-top20-atr0.1-eod-ffrueh": [
+   99.68,
+   95.68
+  ]
+ },
+ "trades": [
+  {
+   "entry": 1366.9732,
+   "stop": 1356.594,
+   "target": 1387.7316,
+   "exit": 1364.6973,
+   "why": "Schluss",
+   "r": -0.219,
+   "pct": -0.166,
+   "in_k": 1,
+   "out_k": 1,
+   "open": true,
+   "variant": "sip-top20-atr0.2-2R",
+   "strategy": "sip",
+   "symbol": "ASML",
+   "in_at": "9:40",
+   "out_at": null,
+   "last": 1365.38,
+   "eur": -0.17,
+   "key": "sip-top20-atr0.2-2R|ASML",
+   "f": {
+    "k": 1,
+    "gap": 0.56,
+    "rv": 2.96,
+    "mkt": false,
+    "atrp": 3.8,
+    "risk": 0.76,
+    "price": 1366.97,
+    "dow": 0
+   },
+   "told_in": true,
+   "told_out": false
+  },
+  {
+   "entry": 13.6968,
+   "stop": 13.4148,
+   "target": 14.2608,
+   "exit": 13.5514,
+   "why": "Schluss",
+   "r": -0.516,
+   "pct": -1.062,
+   "in_k": 1,
+   "out_k": 1,
+   "open": true,
+   "variant": "sip-top20-atr0.2-2R",
+   "strategy": "sip",
+   "symbol": "IREN",
+   "in_at": "9:40",
+   "out_at": null,
+   "last": 13.5582,
+   "eur": -1.06,
+   "key": "sip-top20-atr0.2-2R|IREN",
+   "f": {
+    "k": 1,
+    "gap": -3.34,
+    "rv": 2.23,
+    "mkt": false,
+    "atrp": 10.29,
+    "risk": 2.06,
+    "price": 13.7,
+    "dow": 0
+   },
+   "told_in": true,
+   "told_out": false
+  },
+  {
+   "entry": 738.0288,
+   "stop": 727.0358,
+   "target": 760.0148,
+   "exit": 733.9629,
+   "why": "Schluss",
+   "r": -0.37,
+   "pct": -0.551,
+   "in_k": 1,
+   "out_k": 1,
+   "open": true,
+   "variant": "sip-top10-atr0.2-2R",
+   "strategy": "sip",
+   "symbol": "MU",
+   "in_at": "9:40",
+   "out_at": null,
+   "last": 734.33,
+   "eur": -0.55,
+   "key": "sip-top10-atr0.2-2R|MU",
+   "f": {
+    "k": 1,
+    "gap": -4.26,
+    "rv": 2.45,
+    "mkt": false,
+    "atrp": 7.45,
+    "risk": 1.49,
+    "price": 738.03,
+    "dow": 0
+   },
+   "told_in": false,
+   "told_out": false
+  },
+  {
+   "entry": 738.0288,
+   "stop": 727.0358,
+   "target": 760.0148,
+   "exit": 733.9629,
+   "why": "Schluss",
+   "r": -0.37,
+   "pct": -0.551,
+   "in_k": 1,
+   "out_k": 1,
+   "open": true,
+   "variant": "sip-top20-atr0.2-2R",
+   "strategy": "sip",
+   "symbol": "MU",
+   "in_at": "9:40",
+   "out_at": null,
+   "last": 734.33,
+   "eur": -0.55,
+   "key": "sip-top20-atr0.2-2R|MU",
+   "f": {
+    "k": 1,
+    "gap": -4.26,
+    "rv": 2.45,
+    "mkt": false,
+    "atrp": 7.45,
+    "risk": 1.49,
+    "price": 738.03,
+    "dow": 0
+   },
+   "told_in": true,
+   "told_out": false
+  },
+  {
+   "entry": 60.13,
+   "stop": 59.961,
+   "target": 60.468,
+   "exit": 60.1449,
+   "why": "Schluss",
+   "r": 0.088,
+   "pct": 0.025,
+   "in_k": 1,
+   "out_k": 1,
+   "open": true,
+   "variant": "sip-top20-atr0.2-2R",
+   "strategy": "sip",
+   "symbol": "O",
+   "in_at": "9:40",
+   "out_at": null,
+   "last": 60.175,
+   "eur": 0.03,
+   "key": "sip-top20-atr0.2-2R|O",
+   "f": {
+    "k": 1,
+    "gap": 3.4,
+    "rv": 2.01,
+    "mkt": false,
+    "atrp": 1.41,
+    "risk": 0.28,
+    "price": 60.13,
+    "dow": 0
+   },
+   "told_in": true,
+   "told_out": false
+  }
+ ]
+}

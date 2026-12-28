@@ -1,6 +1,6 @@
 # Trader-Übersicht
 
-Stand: Mo 28.12. 16:00 Uhr ET (22:00 Uhr MEZ) · wird bei jedem Lauf neu gebaut.
+Stand: Mo 28.12. 16:22 Uhr ET (22:22 Uhr MEZ) · wird bei jedem Lauf neu gebaut.
 
 NYSE heute: geschlossen (Handelszeit 09:30 bis 16:00 Uhr ET).
 
@@ -11,7 +11,7 @@ NYSE heute: geschlossen (Handelszeit 09:30 bis 16:00 Uhr ET).
 | Morgen-Scan | Mo 28.12. 07:30 Uhr ET (13:30 Uhr MEZ) | OK – 196 Treffer ([Lauf](https://github.com/neidelbert/claude/actions/runs/52241365980)) |
 | ORB-Scan | Mo 28.12. 10:10 Uhr ET (16:10 Uhr MEZ) | OK – 42 Treffer ([Lauf](https://github.com/neidelbert/claude/actions/runs/52241365980)) |
 | Labor live | Mo 28.12. 16:00 Uhr ET (22:00 Uhr MEZ) | OK – Tagesbilanz: 2.191 Trades ([Lauf](https://github.com/neidelbert/claude/actions/runs/52287419676)) |
-| Labor | Do 24.12. 16:20 Uhr ET (22:20 Uhr MEZ) | OK – 0 von 80 bestanden ([Lauf](https://github.com/neidelbert/claude/actions/runs/51587059328)) |
+| Labor | Mo 28.12. 16:20 Uhr ET (22:20 Uhr MEZ) | OK – 8 von 80 bestanden ([Lauf](https://github.com/neidelbert/claude/actions/runs/52287419676)) |
 | Preisalarme | noch nie | – |
 | Ticker-Analyse | Do 22.10. 18:34 Uhr ET (00:34 Uhr MESZ) | OK – AAPL: abgelaufen ([Lauf](https://github.com/neidelbert/claude/actions/runs/39865972957)) |
 | Test-Push | Do 22.10. 19:24 Uhr ET (01:24 Uhr MESZ) | OK – Push gesendet ([Lauf](https://github.com/neidelbert/claude/actions/runs/39871573010)) |
@@ -189,22 +189,22 @@ Meldungen kommen Tage bis Wochen nach dem Handel und nennen nur Betragsspannen.
 
 ## Labor (Testphase, Spielgeld ohne Limit)
 
-1.758 Aktien · 104 Handelstage · Lerntage Do 30.07.2026 bis Mi 04.11.2026 · **Prüftage Do 05.11.2026 bis Do 24.12.2026** · 80 Varianten
+1.763 Aktien · 105 Handelstage · Lerntage Do 30.07.2026 bis Do 05.11.2026 · **Prüftage Fr 06.11.2026 bis Mo 28.12.2026** · 80 Varianten
 
 | # | Variante | Prüftage: Trades | Treffer | Ø je Trade | € bei 100 €/Trade | nach Gebühren | Zufall? | bestanden |
 |---|---|---|---|---|---|---|---|---|
-| 1 | Erholung: Lücke nach unten ≥ 3 % · Stopp Tagestief · Ziel 2R · nur bis 12 Uhr ET und Stopp mindestens 0,5 % entfernt | 1.552 | 48 % | +0,27 % | 424,72 € | -2.679,28 € | unwahrscheinlich | nein |
-| 2 | Erholung: Lücke nach unten ≥ 3 % · Stopp Tagestief · Ziel 2R | 1.714 | 48 % | +0,27 % | 465,97 € | -2.962,03 € | unwahrscheinlich | nein |
-| 3 | Erholung: Lücke nach unten ≥ 3 % · Stopp Tagestief · Ziel 1R | 1.714 | 55 % | +0,18 % | 313,79 € | -3.114,21 € | unwahrscheinlich | nein |
-| 4 | Erholung: Lücke nach unten ≥ 3 % · Stopp 1,5 % darunter · Ziel 2R | 1.714 | 43 % | +0,14 % | 248,09 € | -3.179,91 € | unwahrscheinlich | nein |
-| 5 | Erholung: Lücke nach unten ≥ 3 % · Stopp 1,5 % darunter · Ziel 1R | 1.714 | 53 % | +0,06 % | 100,24 € | -3.327,76 € | möglich | nein |
-| 6 | News-Sprung: Lücke ≥ 4 % · Volumen ≥ 3× · Ziel 1,5R | 152 | 49 % | -0,01 % | -2,19 € | -306,19 € | möglich | nein |
-| 7 | Ausbruch 30 Min · Volumen ≥ 1,5× · nur wenn der Gesamtmarkt (SPY) im Plus ist · Ziel 2R | 1.825 | 43 % | -0,02 % | -39,03 € | -3.689,03 € | möglich | nein |
-| 8 | Ausbruch 30 Min · Volumen ≥ 1,5× · nur wenn der Gesamtmarkt (SPY) im Plus ist · Ziel 1,5R | 1.825 | 43 % | -0,02 % | -41,79 € | -3.691,79 € | möglich | nein |
-| 9 | Stocks in Play (Studie): Top 20 nach Startvolumen · Stopp 20 % ATR · Ziel 2R | 494 | 38 % | -0,04 % | -19,18 € | -1.007,18 € | möglich | nein |
-| 10 | Stocks in Play (Studie): Top 10 nach Startvolumen · Stopp 20 % ATR · Ziel 2R | 250 | 38 % | -0,04 % | -11,29 € | -511,29 € | möglich | nein |
-| 11 | News-Sprung: Lücke ≥ 4 % · Volumen ≥ 3× · Ziel 3R | 152 | 48 % | -0,05 % | -7,74 € | -311,74 € | möglich | nein |
-| 12 | Opening-Range-Ausbruch 30 Min · Stopp Tief der Spanne · Ziel 2R · nur bis 12 Uhr ET und Stopp mindestens 0,5 % entfernt | 16.924 | 44 % | -0,07 % | -1.206,90 € | -35.054,90 € | unwahrscheinlich | nein |
+| 1 | News-Sprung: Lücke ≥ 4 % · Volumen ≥ 3× · Ziel 1,5R | 139 | 52 % | +0,32 % | 43,83 € | -234,17 € | möglich | **ja** |
+| 2 | News-Sprung: Lücke ≥ 4 % · Volumen ≥ 3× · Ziel 3R | 139 | 51 % | +0,27 % | 37,73 € | -240,27 € | möglich | **ja** |
+| 3 | News-Sprung: Lücke ≥ 4 % · Volumen ≥ 3× · Ziel 2R | 139 | 51 % | +0,25 % | 34,31 € | -243,69 € | möglich | **ja** |
+| 4 | News-Sprung: Lücke ≥ 2 % · Volumen ≥ 3× · Ziel 1,5R | 201 | 50 % | +0,18 % | 37,23 € | -364,77 € | möglich | **ja** |
+| 5 | News-Sprung: Lücke ≥ 2 % · Volumen ≥ 3× · Ziel 3R | 201 | 49 % | +0,15 % | 29,59 € | -372,41 € | möglich | **ja** |
+| 6 | News-Sprung: Lücke ≥ 2 % · Volumen ≥ 3× · Ziel 2R | 201 | 49 % | +0,11 % | 21,54 € | -380,46 € | möglich | **ja** |
+| 7 | News-Sprung: Lücke ≥ 2 % · Volumen ≥ 2× · Ziel 3R | 387 | 47 % | +0,03 % | 12,15 € | -761,85 € | möglich | **ja** |
+| 8 | News-Sprung: Lücke ≥ 2 % · Volumen ≥ 2× · Ziel 1,5R | 387 | 47 % | +0,01 % | 5,11 € | -768,89 € | möglich | **ja** |
+| 9 | Erholung: Lücke nach unten ≥ 3 % · Stopp Tagestief · Ziel 2R · nur bis 12 Uhr ET und Stopp mindestens 0,5 % entfernt | 1.480 | 50 % | +0,41 % | 614,42 € | -2.345,58 € | unwahrscheinlich | nein |
+| 10 | Erholung: Lücke nach unten ≥ 3 % · Stopp Tagestief · Ziel 2R | 1.641 | 50 % | +0,41 % | 664,29 € | -2.617,71 € | unwahrscheinlich | nein |
+| 11 | Erholung: Lücke nach unten ≥ 3 % · Stopp Tagestief · Ziel 1R | 1.641 | 57 % | +0,31 % | 515,14 € | -2.766,86 € | unwahrscheinlich | nein |
+| 12 | Erholung: Lücke nach unten ≥ 3 % · Stopp 1,5 % darunter · Ziel 2R | 1.641 | 45 % | +0,24 % | 394,25 € | -2.887,75 € | unwahrscheinlich | nein |
 
 So liest du das: Ein Trade ist ein Kauf und Verkauf am selben Tag. „Treffer“ ist der Anteil der Trades mit Plus. „€ bei 100 €/Trade“ ist die Summe, wenn jeder Trade mit 100 € gemacht worden wäre. „Zufall möglich“ heißt: zu wenige oder zu schwankende Trades, das Ergebnis kann Glück sein.
 

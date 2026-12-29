@@ -1,0 +1,224 @@
+{
+ "date": "2026-12-29",
+ "charts": {
+  "ALM": [
+   [
+    0,
+    9.6199
+   ],
+   [
+    1,
+    9.59
+   ]
+  ],
+  "OKTA": [
+   [
+    0,
+    234.67
+   ],
+   [
+    1,
+    238.1
+   ]
+  ]
+ },
+ "as_of": "09:40 Uhr ET",
+ "symbols": 323,
+ "failed": 0,
+ "focus": [
+  "gap-4-v3-1.5R",
+  "gap-4-v3-3R",
+  "gap-4-v3-2R",
+  "bounce-gapdown3-daylow-2R-ffrueh",
+  "sip-top20-atr0.2-2R",
+  "orb-30-low-2R-v1.5",
+  "orbmkt-30-low-1.5R-v1.5",
+  "orbrank-top20-1.5R",
+  "best-locker-3R"
+ ],
+ "labels": {
+  "gap-4-v3-1.5R": "News-Sprung: Lücke ≥ 4 % · Volumen ≥ 3× · Ziel 1,5R",
+  "gap-4-v3-3R": "News-Sprung: Lücke ≥ 4 % · Volumen ≥ 3× · Ziel 3R",
+  "gap-4-v3-2R": "News-Sprung: Lücke ≥ 4 % · Volumen ≥ 3× · Ziel 2R",
+  "bounce-gapdown3-daylow-2R-ffrueh": "Erholung: Lücke nach unten ≥ 3 % · Stopp Tagestief · Ziel 2R · nur bis 12 Uhr ET und Stopp mindestens 0,5 % entfernt",
+  "sip-top20-atr0.2-2R": "Stocks in Play (Studie): Top 20 nach Startvolumen · Stopp 20 % ATR · Ziel 2R",
+  "orb-30-low-2R-v1.5": "Opening-Range-Ausbruch 30 Min · Stopp Tief der Spanne · Ziel 2R · Volumen ≥ 1,5×",
+  "orbmkt-30-low-1.5R-v1.5": "Ausbruch 30 Min · Volumen ≥ 1,5× · nur wenn der Gesamtmarkt (SPY) im Plus ist · Ziel 1,5R",
+  "orbrank-top20-1.5R": "Ausbruch 30 Min · nur Top 20 nach Volumen · Stopp Tief der Spanne · Ziel 1,5R",
+  "best-locker-3R": "Beste Signale (locker): News-Sprung ≥ 2 %, Volumen ≥ 2×, Schwankung ≥ 2 %, Einstieg bis 10:30 Uhr ET · nur der erste Kandidat des Tages · Ziel 3R"
+ },
+ "per_variant": {
+  "sip-top20-atr0.1-eod": {
+   "n": 2,
+   "open": 1,
+   "eur": -0.98,
+   "wins": 0
+  },
+  "sip-top20-atr0.1-2R": {
+   "n": 2,
+   "open": 1,
+   "eur": -0.98,
+   "wins": 0
+  },
+  "sip-top20-atr0.2-eod": {
+   "n": 2,
+   "open": 2,
+   "eur": -0.98,
+   "wins": 0
+  },
+  "sip-top20-atr0.2-2R": {
+   "n": 2,
+   "open": 2,
+   "eur": -0.98,
+   "wins": 0
+  },
+  "sip-top10-atr0.1-eod": {
+   "n": 2,
+   "open": 1,
+   "eur": -0.98,
+   "wins": 0
+  },
+  "sip-top10-atr0.1-2R": {
+   "n": 2,
+   "open": 1,
+   "eur": -0.98,
+   "wins": 0
+  },
+  "sip-top10-atr0.2-eod": {
+   "n": 2,
+   "open": 2,
+   "eur": -0.98,
+   "wins": 0
+  },
+  "sip-top10-atr0.2-2R": {
+   "n": 2,
+   "open": 2,
+   "eur": -0.98,
+   "wins": 0
+  },
+  "sip-top20-atr0.1-eod-fv2": {
+   "n": 1,
+   "open": 1,
+   "eur": -0.05,
+   "wins": 0
+  },
+  "sip-top20-atr0.1-eod-ffrueh": {
+   "n": 1,
+   "open": 0,
+   "eur": -0.93,
+   "wins": 0
+  }
+ },
+ "n_trades": 18,
+ "n_open": 13,
+ "lukas": [],
+ "lukas_n": 0,
+ "accounts": {
+  "sip-top20-atr0.1-eod": [
+   99.8,
+   95.8
+  ],
+  "sip-top20-atr0.1-2R": [
+   99.8,
+   95.8
+  ],
+  "sip-top20-atr0.2-eod": [
+   99.8,
+   95.8
+  ],
+  "sip-top20-atr0.2-2R": [
+   99.8,
+   95.8
+  ],
+  "sip-top10-atr0.1-eod": [
+   99.8,
+   95.8
+  ],
+  "sip-top10-atr0.1-2R": [
+   99.8,
+   95.8
+  ],
+  "sip-top10-atr0.2-eod": [
+   99.8,
+   95.8
+  ],
+  "sip-top10-atr0.2-2R": [
+   99.8,
+   95.8
+  ],
+  "sip-top20-atr0.1-eod-fv2": [
+   99.99,
+   97.99
+  ],
+  "sip-top20-atr0.1-eod-ffrueh": [
+   99.81,
+   97.81
+  ]
+ },
+ "trades": [
+  {
+   "entry": 9.6748,
+   "stop": 9.5426,
+   "target": 9.9393,
+   "exit": 9.5852,
+   "why": "Schluss",
+   "r": -0.678,
+   "pct": -0.926,
+   "in_k": 1,
+   "out_k": 1,
+   "open": true,
+   "variant": "sip-top20-atr0.2-2R",
+   "strategy": "sip",
+   "symbol": "ALM",
+   "in_at": "9:40",
+   "out_at": null,
+   "last": 9.59,
+   "eur": -0.93,
+   "key": "sip-top20-atr0.2-2R|ALM",
+   "f": {
+    "k": 1,
+    "gap": 0.58,
+    "rv": 1.61,
+    "mkt": true,
+    "atrp": 6.83,
+    "risk": 1.37,
+    "price": 9.67,
+    "dow": 1
+   },
+   "told_in": true,
+   "told_out": false
+  },
+  {
+   "entry": 238.1036,
+   "stop": 235.7647,
+   "target": 242.7813,
+   "exit": 237.981,
+   "why": "Schluss",
+   "r": -0.052,
+   "pct": -0.052,
+   "in_k": 1,
+   "out_k": 1,
+   "open": true,
+   "variant": "sip-top20-atr0.2-2R",
+   "strategy": "sip",
+   "symbol": "OKTA",
+   "in_at": "9:40",
+   "out_at": null,
+   "last": 238.1,
+   "eur": -0.05,
+   "key": "sip-top20-atr0.2-2R|OKTA",
+   "f": {
+    "k": 1,
+    "gap": 1.23,
+    "rv": 2.09,
+    "mkt": true,
+    "atrp": 4.91,
+    "risk": 0.98,
+    "price": 238.1,
+    "dow": 1
+   },
+   "told_in": true,
+   "told_out": false
+  }
+ ]
+}

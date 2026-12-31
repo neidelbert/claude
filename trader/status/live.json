@@ -1,25 +1,24 @@
 {
   "part": "live",
   "ok": true,
-  "summary": "Tagesbilanz: 1.873 Trades",
-  "ran_at": "2026-12-30T21:00:20Z",
-  "date_et": "2026-12-30",
+  "summary": "Börsenstart gemeldet",
+  "ran_at": "2026-12-31T14:40:21Z",
+  "date_et": "2026-12-31",
   "steps": [
     {
       "name": "Labor live",
       "ok": true,
-      "detail": "360 Aktien, 1.873 Spielgeld-Trades, 0 offen"
+      "detail": "304 Aktien, 10 Spielgeld-Trades, 10 offen"
     }
   ],
   "data": {
-    "date": "2026-12-30",
-    "as_of": "16:00 Uhr ET",
-    "trades": 1873,
-    "open": 0,
-    "symbols": 360,
+    "date": "2026-12-31",
+    "as_of": "09:40 Uhr ET",
+    "trades": 10,
+    "open": 10,
+    "symbols": 304,
     "failed": 0,
-    "open_push": "2026-12-30",
-    "eod": "2026-12-30"
+    "open_push": "2026-12-31"
   },
-  "run_url": "https://github.com/neidelbert/claude/actions/runs/52761931274"
+  "run_url": "https://github.com/neidelbert/claude/actions/runs/52903000997"
 }

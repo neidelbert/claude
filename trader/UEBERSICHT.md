@@ -1,14 +1,14 @@
 # Trader-Übersicht
 
-Stand: Mi 30.12. 16:23 Uhr ET (22:23 Uhr MEZ) · wird bei jedem Lauf neu gebaut.
+Stand: Do 31.12. 07:32 Uhr ET (13:32 Uhr MEZ) · wird bei jedem Lauf neu gebaut.
 
-NYSE heute: geschlossen (Handelszeit 09:30 bis 16:00 Uhr ET).
+NYSE heute: vor der Eröffnung (Handelszeit 09:30 bis 16:00 Uhr ET).
 
 ## Systemstatus
 
 | Teil | Letzter Lauf | Ergebnis |
 |---|---|---|
-| Morgen-Scan | Mi 30.12. 07:30 Uhr ET (13:30 Uhr MEZ) | OK – 223 Treffer ([Lauf](https://github.com/neidelbert/claude/actions/runs/52672887760)) |
+| Morgen-Scan | Do 31.12. 07:30 Uhr ET (13:30 Uhr MEZ) | OK – 164 Treffer ([Lauf](https://github.com/neidelbert/claude/actions/runs/52903000997)) |
 | ORB-Scan | Mi 30.12. 10:10 Uhr ET (16:10 Uhr MEZ) | OK – 57 Treffer ([Lauf](https://github.com/neidelbert/claude/actions/runs/52713855850)) |
 | Labor live | Mi 30.12. 16:00 Uhr ET (22:00 Uhr MEZ) | OK – Tagesbilanz: 1.873 Trades ([Lauf](https://github.com/neidelbert/claude/actions/runs/52761931274)) |
 | Labor | Mi 30.12. 16:20 Uhr ET (22:20 Uhr MEZ) | OK – 2 von 80 bestanden ([Lauf](https://github.com/neidelbert/claude/actions/runs/52761931274)) |
@@ -18,44 +18,44 @@ NYSE heute: geschlossen (Handelszeit 09:30 bis 16:00 Uhr ET).
 
 Zeitplan (Mo–Fr, an Handelstagen): Morgen-Scan ab ca. 8:00 Uhr ET, ORB-Scan ab ca. 10:15 Uhr ET, Labor live und Preisalarme alle 10 Minuten während der Handelszeit, Tagesbilanz nach Schluss, Labor-Rangliste nach Börsenschluss (ab ca. 16:20 Uhr ET).
 
-## Morgen-Scan – Schlusskurse vom Di 29.12.2026
+## Morgen-Scan – Schlusskurse vom Mi 30.12.2026
 
-5.893 Aktien in der Liste · 5.893 Charts geladen · 1.178 liquide (ab 5 $ und 1.000.000 Aktien) · 1.175 gescannt · **223 passen zu einer Regel**
+5.893 Aktien in der Liste · 5.893 Charts geladen · 1.187 liquide (ab 5 $ und 1.000.000 Aktien) · 1.184 gescannt · **164 passen zu einer Regel**
 
 | Regel | Anzahl | Meistgehandelt |
 |---|---|---|
-| `breakout_20d` | 84 | CSCO, PANW, PLTR, BRK.B, FTNT, MP, SNOW, VLO |
-| `bull_flag` | 87 | SPCX, META, AVGO, AMD, CSCO, ORCL, PLTR, MRVL |
-| `reclaim_ma20` | 44 | IONQ, MRNA, LNG, ROST, WDAY, FANG, EXE, WCN |
-| `oversold` | 16 | CRM, FIVE, LEN, WSM, FIG, RH, BBWI, DLB |
-| `oversold_bounce` | 2 | CRM, CVI |
+| `breakout_20d` | 61 | PLTR, PANW, CSCO, CRWD, NET, MRNA, BRK.B, OKTA |
+| `bull_flag` | 60 | SPCX, META, AVGO, AMD, PLTR, CSCO, MRVL, STX |
+| `reclaim_ma20` | 16 | NOW, NTRA, AAL, ALNY, INSM, LUV, ESTC, TOST |
+| `oversold` | 30 | CRM, LEN, WSM, FIG, HIMS, BBWI, RH, BSY |
+| `oversold_bounce` | 0 | – |
 
 **Die 20 meistgehandelten Treffer** (Kurs × Umsatz):
 
 | Ticker | Kurs | RSI | Regeln |
 |---|---|---|---|
-| SPCX | 154,50 $ | 61,3 | `bull_flag` |
-| META | 722,07 $ | 62,9 | `bull_flag` |
-| AVGO | 397,98 $ | 64,6 | `bull_flag` |
-| AMD | 476,95 $ | 50,9 | `bull_flag` |
-| CSCO | 134,95 $ | 76,3 | `breakout_20d`, `bull_flag` |
-| PANW | 507,71 $ | 73,1 | `breakout_20d` |
-| ORCL | 115,26 $ | 52,3 | `bull_flag` |
-| PLTR | 208,53 $ | 68,2 | `breakout_20d`, `bull_flag` |
-| IONQ | 32,05 $ | 52,4 | `reclaim_ma20` |
-| MRNA | 251,00 $ | 56,0 | `reclaim_ma20` |
-| MRVL | 159,62 $ | 48,7 | `bull_flag` |
-| LITE | 626,93 $ | 50,4 | `bull_flag` |
-| STX | 602,76 $ | 54,5 | `bull_flag` |
-| GEV | 809,29 $ | 54,1 | `bull_flag` |
-| APP | 493,94 $ | 68,7 | `bull_flag` |
-| BRK.B | 590,88 $ | 66,5 | `breakout_20d` |
-| WDC | 350,88 $ | 54,1 | `bull_flag` |
-| ANET | 232,72 $ | 67,6 | `bull_flag` |
-| CRM | 156,29 $ | 27,1 | `oversold`, `oversold_bounce` |
-| SHOP | 177,28 $ | 65,9 | `bull_flag` |
+| SPCX | 151,00 $ | 56,1 | `bull_flag` |
+| META | 705,19 $ | 56,9 | `bull_flag` |
+| AVGO | 393,69 $ | 62,5 | `bull_flag` |
+| AMD | 473,05 $ | 50,1 | `bull_flag` |
+| PLTR | 212,92 $ | 70,7 | `breakout_20d`, `bull_flag` |
+| PANW | 522,92 $ | 75,9 | `breakout_20d` |
+| CSCO | 137,38 $ | 78,0 | `breakout_20d`, `bull_flag` |
+| CRWD | 272,10 $ | 63,9 | `breakout_20d` |
+| MRVL | 157,96 $ | 47,7 | `bull_flag` |
+| NET | 417,01 $ | 67,3 | `breakout_20d` |
+| MRNA | 259,88 $ | 59,4 | `breakout_20d` |
+| STX | 606,58 $ | 55,1 | `bull_flag` |
+| BRK.B | 591,36 $ | 66,8 | `breakout_20d` |
+| OKTA | 254,05 $ | 69,8 | `breakout_20d` |
+| LITE | 620,41 $ | 49,4 | `bull_flag` |
+| WDC | 352,82 $ | 54,7 | `bull_flag` |
+| S | 39,41 $ | 82,3 | `breakout_20d` |
+| APP | 495,14 $ | 69,0 | `bull_flag` |
+| RBRK | 164,62 $ | 74,7 | `breakout_20d` |
+| FTNT | 214,82 $ | 77,7 | `breakout_20d` |
 
-Alle 223 Treffer: [watchlist.json](watchlist.json)
+Alle 164 Treffer: [watchlist.json](watchlist.json)
 
 ## ORB-Scan – 2026-12-30 10:10 ET
 
@@ -100,33 +100,33 @@ Ein späterer Treffer liegt näher am aktuellen Kurs.
 
 ## News zu den ersten 10 Treffern (letzte 24 Stunden, nur neue)
 
-Bewegung seit gestern: AMD -1,48 % · AVGO -1,52 % · CSCO +2,08 % · **IONQ +8,39 %** · META -0,97 % · **MRNA +6,89 %** · ORCL -2,08 % · PANW +1,52 % · PLTR +0,83 % · SPCX +0,02 %
+Bewegung seit gestern: AMD -0,82 % · AVGO -1,08 % · **CRWD +3,41 %** · CSCO +1,80 % · META -2,34 % · MRVL -1,04 % · **NET +4,90 %** · **PANW +3,00 %** · PLTR +2,11 % · SPCX -2,27 %
 
-- 30.12. 07:17 Uhr ET · **AVGO** · [These 3 Tech Giants Keep Raising Their Dividends and One Has Done It for 23 Straight Years](https://247wallst.com/investing/2026/12/30/these-3-tech-giants-keep-raising-their-dividends-and-one-has-done-it-for-23-straight-years/?.tsrc=rss)
-- 30.12. 07:13 Uhr ET · **META** · [Musk, Altman, Zuckerberg, Pichai and Amodei Are Headed to Congress Together](https://247wallst.com/investing/2026/12/30/musk-altman-zuckerberg-pichai-and-amodei-are-headed-to-congress-together/?.tsrc=rss)
-- 30.12. 07:09 Uhr ET · **MRNA** · [Moderna Stock Heads For Best Year On Record – Analysts Flag RCC Trial, Legal Developments](https://stocktwits.com/news-articles/markets/equity/moderna-stock-heads-for-best-year-on-record-analysts-flag-rcc-trial-legal-developments/cNdyzvTRaQQ?.tsrc=rss)
-- 30.12. 07:06 Uhr ET · **META** · [Big AI Companies Are “Accumulating Power Like No One’s Ever Seen Before.” Alphabet and Meta Holders Should Expect Antitrust Heat](https://www.tikr.com/blog/big-ai-companies-are-accumulating-power-like-no-ones-ever-seen-before-alphabet-and-meta-holders-should-expect-antitrust-heat?ref=yahoofinance&tlnk=yf-261230-8r8666q5&.tsrc=rss) · legal
-- 30.12. 07:01 Uhr ET · **PLTR** · [C3.ai Plummeted 52% Over The Last Month: This Boutique Investment Bank Predicts 230% Returns From Here](https://247wallst.com/investing/2026/12/30/c3-ai-plummeted-52-over-the-last-month-this-boutique-investment-bank-predicts-230-returns-from-here/?.tsrc=rss) · earnings
-- 30.12. 07:00 Uhr ET · **MRNA** · [The Court Win Saved Moderna $3 A Share. The Stock Jumped $16](https://www.trefis.com/stock/mrna/articles/639957/the-court-win-saved-moderna-3-a-share-the-stock-jumped-16/2026-12-30?.tsrc=rss) · legal
-- 30.12. 06:55 Uhr ET · **META** · [Jobs Fell 6,000. Sell Stocks If They Fall Again?](https://www.trefis.com/stock/spy/articles/638824/jobs-fell-6-000-sell-stocks-if-they-fall-again/2026-12-30?.tsrc=rss) · macro
-- 30.12. 06:55 Uhr ET · **ORCL** · [Can DTE Energy Stock Jump 40% After Its Run?](https://www.trefis.com/stock/dte/articles/640225/can-dte-energy-stock-jump-40-after-its-run/2026-12-30?.tsrc=rss)
-- 30.12. 06:54 Uhr ET · **SPCX** · [India Answers Elon Musk's Ambani Claim. Is SpaceX Finally Ready to Benefit?](https://beincrypto.com/elon-musk-starlink-india-launch-delay/?utm_source=yahoo&utm_medium=syndication&.tsrc=rss)
-- 30.12. 06:50 Uhr ET · **PLTR** · [“Less Than 1% of All Corporations” Use AI Agents Yet, per Dan Niles. That’s a Long Runway for Microsoft](https://www.tikr.com/blog/less-than-1-of-all-corporations-use-ai-agents-yet-per-dan-niles-thats-a-long-runway-for-microsoft?ref=yahoofinance&tlnk=yf-261230-xxcfv675&.tsrc=rss)
-- 30.12. 06:50 Uhr ET · **AVGO** · [What Next For Astera Labs Stock After The Drop?](https://www.trefis.com/stock/alab/articles/640309/what-next-for-astera-labs-stock-after-the-drop/2026-12-30?.tsrc=rss) · earnings
-- 30.12. 06:40 Uhr ET · **PANW** · [Michael Burry Bet Against Palo Alto Stock. It Just Closed Above $500](https://finance.yahoo.com/markets/stocks/articles/michael-burry-bet-against-palo-114037803.html?.tsrc=rss)
-- 30.12. 06:37 Uhr ET · **AVGO** · [This Week In AI Chips - Sangrix Invests Millions to Enhance AI Infrastructure Strategy](https://finance.yahoo.com/technology/ai/articles/week-ai-chips-sangrix-invests-113720379.html?.tsrc=rss)
-- 30.12. 06:15 Uhr ET · **PANW** · [Oil Prices, Fed Minutes Cap Wall Street Pre-Bell; Asia, Europe Up](https://finance.yahoo.com/economy/policy/articles/oil-prices-fed-minutes-cap-111510919.html?.tsrc=rss) · macro
-- 30.12. 06:14 Uhr ET · **MRNA** · [Update: Moderna Receives Favorable Federal Circuit Decision in Covid Vaccine Patent Case With Arbutus, Genevant Sciences](https://finance.yahoo.com/healthcare/articles/moderna-receives-favorable-federal-circuit-111441141.html?.tsrc=rss)
-- 30.12. 06:09 Uhr ET · **AVGO** · [Custom AI Chip Stocks To Watch As Oracle Backs OpenAI Hardware Buildout](https://finance.yahoo.com/technology/ai/articles/custom-ai-chip-stocks-watch-110906118.html?.tsrc=rss)
-- 30.12. 06:06 Uhr ET · **SPCX** · [Tesla’s Gains Since SpaceX Merger Talks Collapsed Signal Shift In Investor Focus, Says Baird – Flags Two Potential Catalysts For 2027](https://stocktwits.com/news-articles/markets/equity/tesla-gains-since-spacex-merger-talks-collapsed-signal-shift-in-investor-focus-says-baird-flags-two-potential-catalysts-for-2027/cNdyU4ERaQa?.tsrc=rss) · deal
-- 30.12. 06:00 Uhr ET · **PANW** · [The Q-day threat became real this year. It might get even more real in 2027.](https://finance.yahoo.com/technology/article/the-q-day-threat-became-real-this-year-it-might-get-even-more-real-in-2027-110000565.html?.tsrc=rss)
-- 30.12. 06:00 Uhr ET · **PANW** · [A stealth SaaSpocalypse is hammering Salesforce and ServiceNow: Chart of the Day](https://finance.yahoo.com/markets/article/a-stealth-saaspocalypse-is-hammering-salesforce-and-servicenow-chart-of-the-day-110000360.html?.tsrc=rss)
-- 30.12. 05:58 Uhr ET · **AVGO** · [Oracle secures $16bn Broadcom loan for OpenAI chips](https://www.verdict.co.uk/oracle-16bn-broadcom-loan-openai/?.tsrc=rss)
-- 30.12. 05:53 Uhr ET · **CSCO** · [Cisco Stock Passes HSBC's $133 Target. Where Does Growth Come From Now?](https://finance.yahoo.com/markets/stocks/articles/cisco-stock-passes-hsbcs-133-105302874.html?.tsrc=rss)
-- 30.12. 05:26 Uhr ET · **AMD** · [Prediction: A $1,000 Investment in AMD Stock Will Be Worth This Much in 5 Years](https://www.fool.com/investing/2026/12/30/prediction-a-usd1-000-investment-in-amd-stock-will-be-worth-this-much-in-5-years/?.tsrc=rss)
-- 30.12. 05:26 Uhr ET · **SPCX** · [Jim Cramer Just Called These 2 Artificial Intelligence (AI) Stocks "Generational Companies." Nvidia Wasn't One of Them.](https://www.fool.com/investing/2026/12/30/jim-cramer-just-called-these-2-artificial-intelligence-ai-stocks-generational-companies-nvidia-wasn-t-one-of-them/?.tsrc=rss)
-- 30.12. 05:21 Uhr ET · **SPCX** · [Elon Musk Holds a Surprising Advantage Over Amazon](https://finance.yahoo.com/technology/articles/elon-musk-holds-surprising-advantage-102136893.html?.tsrc=rss)
-- 30.12. 05:21 Uhr ET · **IONQ** · [Meet the Cornerstone Quantum Computing Stock Billionaires Have Piled Into for 2027 (It's Not IonQ, Rigetti Computing, or D-Wave Quantum!)](https://www.fool.com/investing/2026/12/30/meet-cornerstone-quantum-computing-stock-billionaires-piled-into-2027-not-ionq-rigetti-or-dwave-quantum/?.tsrc=rss)
+- 31.12. 07:18 Uhr ET · **AMD** · [Analyst data reveals Wall Street’s top consensus chip stock buys for 2027](https://finance.yahoo.com/markets/stocks/articles/analyst-data-reveals-wall-street-121839344.html?.tsrc=rss)
+- 31.12. 07:17 Uhr ET · **AVGO** · [Prediction: Broadcom Will Become a $2 Trillion Company Again on This Date](https://247wallst.com/investing/2026/12/31/prediction-broadcom-will-become-a-2-trillion-company-again-on-this-date/?.tsrc=rss)
+- 31.12. 07:15 Uhr ET · **SPCX** · [$10,000 Invested in Rocket Lab Stock the Day SpaceX Went Public Is Worth This Much Today](https://www.fool.com/investing/2026/12/31/10000-invested-in-rocket-lab-stock-the-day-spacex-went-public-is-worth-this-much-today/?.tsrc=rss)
+- 31.12. 07:09 Uhr ET · **CRWD** · [3 Funds With Software Exposure After Wyoming's Cyberattack Emergency](https://finance.yahoo.com/markets/stocks/articles/3-funds-software-exposure-wyomings-120945848.html?.tsrc=rss) · risk
+- 31.12. 07:07 Uhr ET · **AVGO** · [Qualcomm Fell 13% in 3 Months: Two Wall Street Analysts Expect Roughly 80% Gains From Here](https://247wallst.com/investing/2026/12/31/qualcomm-fell-13-in-3-months-two-wall-street-analysts-expect-roughly-80-gains-from-here/?.tsrc=rss)
+- 31.12. 07:05 Uhr ET · **CSCO** · [Is Cisco Stock Priced Right Against Its Peers?](https://www.trefis.com/stock/csco/articles/640657/is-cisco-stock-priced-right-against-its-peers/2026-12-31?.tsrc=rss) · earnings
+- 31.12. 07:00 Uhr ET · **AVGO** · [Should You Buy Qualcomm Stock For Its Cash Yield?](https://www.trefis.com/stock/qcom/articles/640647/should-you-buy-qualcomm-stock-for-its-cash-yield/2026-12-31?.tsrc=rss)
+- 31.12. 06:56 Uhr ET · **CSCO** · [Michael Burry Says the AI Bubble “Has Been Busted.” Gavin Baker Says Nvidia Is Cheap on Any Metric. Who’s Right?](https://www.tikr.com/blog/michael-burry-vs-gavin-baker-nvidia-stock?ref=yahoofinance&tlnk=yf-261231-h27v5jh6&.tsrc=rss)
+- 31.12. 06:55 Uhr ET · **META** · [You Didn't Miss Clear Signs Before AppLovin's Run](https://www.trefis.com/stock/app/articles/640622/you-didn-t-miss-clear-signs-before-applovin-s-run/2026-12-31?.tsrc=rss) · earnings
+- 31.12. 06:23 Uhr ET · **CSCO** · [Nvidia Stock Fell 27%. Is It Time To Sell?](https://www.trefis.com/stock/nvda/articles/638645/nvidia-stock-fell-24-while-sales-doubled-which-one-says-sell/2026-12-31?.tsrc=rss)
+- 31.12. 06:13 Uhr ET · **PLTR** · [Dan Ives Sees 17% Upside for Palantir Stock Heading Into 2027](https://finance.yahoo.com/markets/stocks/articles/dan-ives-sees-17-upside-111352313.html?.tsrc=rss)
+- 31.12. 06:11 Uhr ET · **META** · [Big Tech’s Capex Consensus Climbed $800 Billion This Year to “About $1.9 Trillion,” per Goldman. So Who Collects the Most?](https://www.tikr.com/blog/big-tech-capex-nvidia-biggest-winner?ref=yahoofinance&tlnk=yf-261231-p2mxg7jh&.tsrc=rss)
+- 31.12. 06:09 Uhr ET · **SPCX** · [Elon Musk Fires Back at Anthropic Report With Stunning 130 Trillion Claim](https://finance.yahoo.com/technology/ai/articles/elon-musk-fires-back-anthropic-110947741.html?.tsrc=rss)
+- 31.12. 06:07 Uhr ET · **CRWD** · [Is Zscaler (ZS) Reasonably Priced Or Getting Stretched On Cash Flow?](https://finance.yahoo.com/markets/stocks/articles/zscaler-zs-reasonably-priced-getting-110708816.html?.tsrc=rss) · deal
+- 31.12. 06:06 Uhr ET · **AMD** · [AMD Stock Has a $17 Billion AI Opportunity, but Export Controls Just Hit the Brakes](https://finance.yahoo.com/technology/ai/articles/amd-stock-17-billion-ai-110634538.html?.tsrc=rss)
+- 31.12. 06:04 Uhr ET · **META** · [Google, Meta and TikTok Lose Major Legal Fight in California](https://finance.yahoo.com/media-advertising/articles/google-meta-tiktok-lose-major-110418841.html?.tsrc=rss) · legal
+- 31.12. 06:03 Uhr ET · **MRVL** · [Marvell Is Down 52% From Its June High. What Will It Take to Get Back to $320?](https://www.tikr.com/blog/marvell-is-down-52-from-its-june-high-what-will-it-take-to-get-back-to-320?ref=yahoofinance&tlnk=yf-261231-3c4xmcg4&.tsrc=rss) · deal
+- 31.12. 06:00 Uhr ET · **META** · [6 predictions for 2027: Volatility, Fed woes, OpenAI booming, and more](https://finance.yahoo.com/technology/article/6-predictions-for-2027-volatility-fed-woes-openai-booming-and-more-110000659.html?.tsrc=rss) · macro
+- 31.12. 06:00 Uhr ET · **META** · [The AI boom brought billions in investment. Tech layoffs still surged in 2026](https://finance.yahoo.com/technology/ai/articles/ai-boom-brought-billions-investment-110000451.html?.tsrc=rss)
+- 31.12. 05:45 Uhr ET · **SPCX** · [Elon Musk Pushes Back on Report of Nvidia Giving SpaceX Special Treatment: ‘We’re Paying the Same Price as Everyone Else’](https://finance.yahoo.com/technology/ai/articles/elon-musk-pushes-back-report-104505755.html?.tsrc=rss)
+- 31.12. 05:43 Uhr ET · **PANW** · [‘The Oxygen Though Is Getting Thin,’ Michael Burry Wrote After Shorting Palo Alto Networks. The Stock Just Closed at a Record, Up 32% Since He Said He’d Short It](https://247wallst.com/investing/2026/12/31/the-oxygen-though-is-getting-thin-michael-burry-wrote-after-shorting-palo-alto-networks-the-stock-just-closed-at-a-record-up-32-since-he-said-hed-short-it/?.tsrc=rss)
+- 31.12. 05:22 Uhr ET · **AMD** · [Wall Street Sees Up to 74% Upside in 3 AI Stocks for 2027](https://www.fool.com/investing/2026/12/31/wall-street-sees-up-to-74-upside-in-3-ai-stocks-for-2027/?.tsrc=rss)
+- 31.12. 05:07 Uhr ET · **CRWD** · [Cybersecurity stocks extend rally as Google, Anthropic incidents spark alarm](https://finance.yahoo.com/technology/ai/articles/cybersecurity-stocks-extend-rally-google-100739543.html?.tsrc=rss)
+- 31.12. 05:05 Uhr ET · **PLTR** · [Palantir vs. Snowflake: Which Is the Better AI Software Stock to Own for 2027?](https://www.fool.com/investing/2026/12/31/palantir-vs-snowflake-which-is-the-better-ai-software-stock-to-own-for-2027/?.tsrc=rss)
+- 31.12. 04:17 Uhr ET · **META** · [New Chip Curbs And Gemini AI Hack Keep Tech Investors On Alert As 2026 Closes](https://stocktwits.com/news-articles/markets/equity/new-chip-curbs-and-gemini-ai-hack-keep-tech-investors-on-alert-as-2026-closes/cN3bRhLRaXv?.tsrc=rss) · risk
 
 ## Pelosi-Tracker (pelosi)
 

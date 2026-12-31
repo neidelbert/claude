@@ -1,0 +1,121 @@
+{
+  "week": "2026-W53",
+  "from": "2026-12-28",
+  "to": "2026-12-31",
+  "live_days": 4,
+  "trades": 6531,
+  "best": [
+    {
+      "id": "gap-2-v2-2R-fv4",
+      "label": "News-Sprung: Lücke ≥ 2 % · Volumen ≥ 2× · Ziel 2R · nur bei Volumen über 4× normal",
+      "eur": 9.25,
+      "n": 6
+    },
+    {
+      "id": "gap-2-v3-2R",
+      "label": "News-Sprung: Lücke ≥ 2 % · Volumen ≥ 3× · Ziel 2R",
+      "eur": 4.5,
+      "n": 7
+    },
+    {
+      "id": "sip-top20-atr0.1-eod-fv4",
+      "label": "Stocks in Play (Studie): Top 20 nach Startvolumen · Stopp 10 % ATR · bis Schluss · nur bei Volumen über 4× normal",
+      "eur": 4.0,
+      "n": 8
+    }
+  ],
+  "worst": [
+    {
+      "id": "orb-15-low-2R-v0",
+      "label": "Opening-Range-Ausbruch 15 Min · Stopp Tief der Spanne · Ziel 2R",
+      "eur": -307.18,
+      "n": 426
+    },
+    {
+      "id": "orb-15-low-2R-v0-ffrueh",
+      "label": "Opening-Range-Ausbruch 15 Min · Stopp Tief der Spanne · Ziel 2R · nur bis 12 Uhr ET und Stopp mindestens 0,5 % entfernt",
+      "eur": -299.9,
+      "n": 396
+    },
+    {
+      "id": "orb-15-low-1.5R-v0",
+      "label": "Opening-Range-Ausbruch 15 Min · Stopp Tief der Spanne · Ziel 1,5R",
+      "eur": -287.44,
+      "n": 426
+    }
+  ],
+  "share_positive": 24,
+  "champion": "News-Sprung: Lücke ≥ 4 % · Volumen ≥ 3× · Ziel 1,5R",
+  "passed": 2,
+  "decisions": {
+    "ja": 0,
+    "nein": 0
+  },
+  "lukas": {
+    "n": 0,
+    "eur": 0.0
+  },
+  "changes": [
+    {
+      "date": "2026-12-28",
+      "kind": "passed",
+      "id": "gap-2-v3-3R",
+      "text": "Neu bestanden: News-Sprung: Lücke ≥ 2 % · Volumen ≥ 3× · Ziel 3R."
+    },
+    {
+      "date": "2026-12-28",
+      "kind": "passed",
+      "id": "gap-2-v3-2R",
+      "text": "Neu bestanden: News-Sprung: Lücke ≥ 2 % · Volumen ≥ 3× · Ziel 2R."
+    },
+    {
+      "date": "2026-12-28",
+      "kind": "passed",
+      "id": "gap-2-v2-3R",
+      "text": "Neu bestanden: News-Sprung: Lücke ≥ 2 % · Volumen ≥ 2× · Ziel 3R."
+    },
+    {
+      "date": "2026-12-28",
+      "kind": "passed",
+      "id": "gap-2-v2-1.5R",
+      "text": "Neu bestanden: News-Sprung: Lücke ≥ 2 % · Volumen ≥ 2× · Ziel 1,5R."
+    },
+    {
+      "date": "2026-12-29",
+      "kind": "failed",
+      "id": "gap-2-v2-1.5R",
+      "text": "Nicht mehr bestanden: News-Sprung: Lücke ≥ 2 % · Volumen ≥ 2× · Ziel 1,5R (an den neuen Prüftagen nicht mehr im Plus)."
+    },
+    {
+      "date": "2026-12-29",
+      "kind": "failed",
+      "id": "gap-4-v3-3R",
+      "text": "Nicht mehr bestanden: News-Sprung: Lücke ≥ 4 % · Volumen ≥ 3× · Ziel 3R (an den neuen Prüftagen nicht mehr im Plus)."
+    },
+    {
+      "date": "2026-12-29",
+      "kind": "failed",
+      "id": "gap-2-v3-2R",
+      "text": "Nicht mehr bestanden: News-Sprung: Lücke ≥ 2 % · Volumen ≥ 3× · Ziel 2R (an den neuen Prüftagen nicht mehr im Plus)."
+    },
+    {
+      "date": "2026-12-29",
+      "kind": "failed",
+      "id": "gap-2-v3-3R",
+      "text": "Nicht mehr bestanden: News-Sprung: Lücke ≥ 2 % · Volumen ≥ 3× · Ziel 3R (an den neuen Prüftagen nicht mehr im Plus)."
+    },
+    {
+      "date": "2026-12-29",
+      "kind": "failed",
+      "id": "gap-2-v2-3R",
+      "text": "Nicht mehr bestanden: News-Sprung: Lücke ≥ 2 % · Volumen ≥ 2× · Ziel 3R (an den neuen Prüftagen nicht mehr im Plus)."
+    },
+    {
+      "date": "2026-12-30",
+      "kind": "failed",
+      "id": "gap-4-v3-2R",
+      "text": "Nicht mehr bestanden: News-Sprung: Lücke ≥ 4 % · Volumen ≥ 3× · Ziel 2R (an den neuen Prüftagen nicht mehr im Plus)."
+    }
+  ],
+  "lesson": "Eine Woche ist sehr kurz. Wichtig ist nicht, ob sie im Plus war, sondern ob die Regeln eingehalten wurden und ob die Top-Varianten auch an neuen Tagen halten, was die Prüftage versprochen haben."
+}

@@ -2,26 +2,31 @@
   "part": "lab",
   "ok": true,
   "summary": "2 von 80 bestanden",
-  "ran_at": "2026-12-30T21:20:20Z",
-  "date_et": "2026-12-30",
+  "ran_at": "2026-12-31T21:20:21Z",
+  "date_et": "2026-12-31",
   "steps": [
     {
       "name": "Kerzen laden",
       "ok": true,
-      "detail": "360 von 360 Aktien"
+      "detail": "304 von 304 Aktien"
     },
     {
       "name": "Testen",
       "ok": true,
-      "detail": "80 Varianten, 1.005.717 Trades, 2 bestanden"
+      "detail": "80 Varianten, 1.013.038 Trades, 2 bestanden"
+    },
+    {
+      "name": "Wochen-Rückblick",
+      "ok": true,
+      "detail": "2026-W53"
     }
   ],
   "data": {
-    "days": 107,
-    "symbols": 1791,
-    "trades": 1005717,
+    "days": 108,
+    "symbols": 1802,
+    "trades": 1013038,
     "passed": 2,
     "best": "gap-4-v3-1.5R"
   },
-  "run_url": "https://github.com/neidelbert/claude/actions/runs/52761931274"
+  "run_url": "https://github.com/neidelbert/claude/actions/runs/53026450512"
 }

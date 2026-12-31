@@ -9,10 +9,36 @@
    [
     1,
     14.7807
+   ],
+   [
+    2,
+    14.6406
+   ],
+   [
+    3,
+    14.7793
+   ]
+  ],
+  "MSTR": [
+   [
+    0,
+    66.94
+   ],
+   [
+    1,
+    66.9393
+   ],
+   [
+    2,
+    66.6023
+   ],
+   [
+    3,
+    66.8703
    ]
   ]
  },
- "as_of": "09:40 Uhr ET",
+ "as_of": "09:50 Uhr ET",
  "symbols": 304,
  "failed": 0,
  "focus": [
@@ -36,111 +62,241 @@
   "best-locker-3R": "Beste Signale (locker): News-Sprung ≥ 2 %, Volumen ≥ 2×, Schwankung ≥ 2 %, Einstieg bis 10:30 Uhr ET · nur der erste Kandidat des Tages · Ziel 3R"
  },
  "per_variant": {
+  "orb-15-mid-1R-v0": {
+   "n": 18,
+   "open": 18,
+   "eur": -1.8,
+   "wins": 0
+  },
+  "orb-15-mid-1.5R-v0": {
+   "n": 18,
+   "open": 18,
+   "eur": -1.8,
+   "wins": 0
+  },
+  "orb-15-mid-2R-v0": {
+   "n": 18,
+   "open": 18,
+   "eur": -1.8,
+   "wins": 0
+  },
+  "orb-15-low-1R-v0": {
+   "n": 18,
+   "open": 18,
+   "eur": -1.8,
+   "wins": 0
+  },
+  "orb-15-low-1.5R-v0": {
+   "n": 18,
+   "open": 18,
+   "eur": -1.8,
+   "wins": 0
+  },
+  "orb-15-low-2R-v0": {
+   "n": 18,
+   "open": 18,
+   "eur": -1.8,
+   "wins": 0
+  },
+  "orb-15-low-2R-v0-ffrueh": {
+   "n": 17,
+   "open": 17,
+   "eur": -1.7,
+   "wins": 0
+  },
   "sip-top20-atr0.1-eod": {
-   "n": 1,
-   "open": 1,
-   "eur": 0.72,
-   "wins": 1
+   "n": 2,
+   "open": 0,
+   "eur": -1.69,
+   "wins": 0
   },
   "sip-top20-atr0.1-2R": {
-   "n": 1,
-   "open": 1,
-   "eur": 0.72,
-   "wins": 1
+   "n": 2,
+   "open": 0,
+   "eur": -1.69,
+   "wins": 0
   },
   "sip-top20-atr0.2-eod": {
-   "n": 1,
-   "open": 1,
-   "eur": 0.72,
+   "n": 2,
+   "open": 2,
+   "eur": -0.41,
    "wins": 1
   },
   "sip-top20-atr0.2-2R": {
-   "n": 1,
-   "open": 1,
-   "eur": 0.72,
+   "n": 2,
+   "open": 2,
+   "eur": -0.41,
    "wins": 1
   },
   "sip-top10-atr0.1-eod": {
-   "n": 1,
-   "open": 1,
-   "eur": 0.72,
-   "wins": 1
+   "n": 2,
+   "open": 0,
+   "eur": -1.69,
+   "wins": 0
   },
   "sip-top10-atr0.1-2R": {
-   "n": 1,
-   "open": 1,
-   "eur": 0.72,
-   "wins": 1
+   "n": 2,
+   "open": 0,
+   "eur": -1.69,
+   "wins": 0
   },
   "sip-top10-atr0.2-eod": {
-   "n": 1,
-   "open": 1,
-   "eur": 0.72,
+   "n": 2,
+   "open": 2,
+   "eur": -0.41,
    "wins": 1
   },
   "sip-top10-atr0.2-2R": {
-   "n": 1,
-   "open": 1,
-   "eur": 0.72,
+   "n": 2,
+   "open": 2,
+   "eur": -0.41,
    "wins": 1
   },
   "sip-top20-atr0.1-eod-fv2": {
-   "n": 1,
-   "open": 1,
-   "eur": 0.72,
-   "wins": 1
+   "n": 2,
+   "open": 0,
+   "eur": -1.69,
+   "wins": 0
   },
   "sip-top20-atr0.1-eod-ffrueh": {
+   "n": 2,
+   "open": 0,
+   "eur": -1.69,
+   "wins": 0
+  },
+  "orb-15-mid-1R-v1.5": {
    "n": 1,
    "open": 1,
-   "eur": 0.72,
-   "wins": 1
+   "eur": -0.1,
+   "wins": 0
+  },
+  "orb-15-mid-1.5R-v1.5": {
+   "n": 1,
+   "open": 1,
+   "eur": -0.1,
+   "wins": 0
+  },
+  "orb-15-mid-2R-v1.5": {
+   "n": 1,
+   "open": 1,
+   "eur": -0.1,
+   "wins": 0
+  },
+  "orb-15-low-1R-v1.5": {
+   "n": 1,
+   "open": 1,
+   "eur": -0.1,
+   "wins": 0
+  },
+  "orb-15-low-1.5R-v1.5": {
+   "n": 1,
+   "open": 1,
+   "eur": -0.1,
+   "wins": 0
+  },
+  "orb-15-low-2R-v1.5": {
+   "n": 1,
+   "open": 1,
+   "eur": -0.1,
+   "wins": 0
   }
  },
- "n_trades": 10,
- "n_open": 10,
+ "n_trades": 151,
+ "n_open": 139,
  "lukas": [],
  "lukas_n": 0,
  "accounts": {
+  "orb-15-mid-1R-v0": [
+   99.9,
+   91.92
+  ],
+  "orb-15-mid-1.5R-v0": [
+   99.9,
+   91.92
+  ],
+  "orb-15-mid-2R-v0": [
+   99.9,
+   91.92
+  ],
+  "orb-15-low-1R-v0": [
+   99.9,
+   91.92
+  ],
+  "orb-15-low-1.5R-v0": [
+   99.9,
+   91.92
+  ],
+  "orb-15-low-2R-v0": [
+   99.9,
+   91.92
+  ],
+  "orb-15-low-2R-v0-ffrueh": [
+   99.9,
+   91.92
+  ],
   "sip-top20-atr0.1-eod": [
-   100.14,
-   98.14
+   99.66,
+   95.66
   ],
   "sip-top20-atr0.1-2R": [
-   100.14,
-   98.14
+   99.66,
+   95.66
   ],
   "sip-top20-atr0.2-eod": [
-   100.14,
-   98.14
+   99.92,
+   95.92
   ],
   "sip-top20-atr0.2-2R": [
-   100.14,
-   98.14
+   99.92,
+   95.92
   ],
   "sip-top10-atr0.1-eod": [
-   100.14,
-   98.14
+   99.66,
+   95.66
   ],
   "sip-top10-atr0.1-2R": [
-   100.14,
-   98.14
+   99.66,
+   95.66
   ],
   "sip-top10-atr0.2-eod": [
-   100.14,
-   98.14
+   99.92,
+   95.92
   ],
   "sip-top10-atr0.2-2R": [
-   100.14,
-   98.14
+   99.92,
+   95.92
   ],
   "sip-top20-atr0.1-eod-fv2": [
-   100.14,
-   98.14
+   99.66,
+   95.66
   ],
   "sip-top20-atr0.1-eod-ffrueh": [
-   100.14,
-   98.14
+   99.66,
+   95.66
+  ],
+  "orb-15-mid-1R-v1.5": [
+   99.98,
+   97.98
+  ],
+  "orb-15-mid-1.5R-v1.5": [
+   99.98,
+   97.98
+  ],
+  "orb-15-mid-2R-v1.5": [
+   99.98,
+   97.98
+  ],
+  "orb-15-low-1R-v1.5": [
+   99.98,
+   97.98
+  ],
+  "orb-15-low-1.5R-v1.5": [
+   99.98,
+   97.98
+  ],
+  "orb-15-low-2R-v1.5": [
+   99.98,
+   97.98
   ]
  },
  "trades": [
@@ -148,29 +304,61 @@
    "entry": 14.6673,
    "stop": 14.5145,
    "target": 14.9729,
-   "exit": 14.7733,
+   "exit": 14.7719,
    "why": "Schluss",
-   "r": 0.694,
-   "pct": 0.723,
+   "r": 0.684,
+   "pct": 0.713,
    "in_k": 1,
-   "out_k": 1,
+   "out_k": 3,
    "open": true,
    "variant": "sip-top20-atr0.2-2R",
    "strategy": "sip",
    "symbol": "BB",
    "in_at": "9:40",
    "out_at": null,
-   "last": 14.7807,
-   "eur": 0.72,
+   "last": 14.7793,
+   "eur": 0.71,
    "key": "sip-top20-atr0.2-2R|BB",
    "f": {
     "k": 1,
-    "gap": -1.35,
-    "rv": 2.84,
+    "gap": -1.42,
+    "rv": 2.72,
     "mkt": false,
     "atrp": 5.21,
     "risk": 1.04,
     "price": 14.67,
+    "dow": 3
+   },
+   "told_in": true,
+   "told_out": false
+  },
+  {
+   "entry": 67.5938,
+   "stop": 66.7533,
+   "target": 69.2748,
+   "exit": 66.8369,
+   "why": "Schluss",
+   "r": -0.901,
+   "pct": -1.12,
+   "in_k": 3,
+   "out_k": 3,
+   "open": true,
+   "variant": "sip-top20-atr0.2-2R",
+   "strategy": "sip",
+   "symbol": "MSTR",
+   "in_at": "9:50",
+   "out_at": null,
+   "last": 66.8703,
+   "eur": -1.12,
+   "key": "sip-top20-atr0.2-2R|MSTR",
+   "f": {
+    "k": 3,
+    "gap": 6.11,
+    "rv": 2.03,
+    "mkt": false,
+    "atrp": 6.22,
+    "risk": 1.24,
+    "price": 67.59,
     "dow": 3
    },
    "told_in": true,

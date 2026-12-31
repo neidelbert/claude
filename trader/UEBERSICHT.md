@@ -1,6 +1,6 @@
 # Trader-Übersicht
 
-Stand: Do 31.12. 09:50 Uhr ET (15:50 Uhr MEZ) · wird bei jedem Lauf neu gebaut.
+Stand: Do 31.12. 10:00 Uhr ET (16:00 Uhr MEZ) · wird bei jedem Lauf neu gebaut.
 
 NYSE heute: offen (Handelszeit 09:30 bis 16:00 Uhr ET).
 
@@ -10,7 +10,7 @@ NYSE heute: offen (Handelszeit 09:30 bis 16:00 Uhr ET).
 |---|---|---|
 | Morgen-Scan | Do 31.12. 07:30 Uhr ET (13:30 Uhr MEZ) | OK – 164 Treffer ([Lauf](https://github.com/neidelbert/claude/actions/runs/52903000997)) |
 | ORB-Scan | Mi 30.12. 10:10 Uhr ET (16:10 Uhr MEZ) | OK – 57 Treffer ([Lauf](https://github.com/neidelbert/claude/actions/runs/52713855850)) |
-| Labor live | Do 31.12. 09:50 Uhr ET (15:50 Uhr MEZ) | OK – 151 Trades, 139 offen ([Lauf](https://github.com/neidelbert/claude/actions/runs/52941471182)) |
+| Labor live | Do 31.12. 10:00 Uhr ET (16:00 Uhr MEZ) | OK – 312 Trades, 291 offen ([Lauf](https://github.com/neidelbert/claude/actions/runs/52941471182)) |
 | Labor | Mi 30.12. 16:20 Uhr ET (22:20 Uhr MEZ) | OK – 2 von 80 bestanden ([Lauf](https://github.com/neidelbert/claude/actions/runs/52761931274)) |
 | Preisalarme | noch nie | – |
 | Ticker-Analyse | Do 22.10. 18:34 Uhr ET (00:34 Uhr MESZ) | OK – AAPL: abgelaufen ([Lauf](https://github.com/neidelbert/claude/actions/runs/39865972957)) |
@@ -148,16 +148,16 @@ Meldungen kommen Tage bis Wochen nach dem Handel und nennen nur Betragsspannen.
 - 22.10. 16:11 Uhr ET · [Resideo Announces Expected Q1 Software Update to Honeywell Home Smart Thermostats for Compatibility with Apple HomeView](https://finance.yahoo.com/technology/articles/resideo-announces-expected-q1-software-201100727.html?.tsrc=rss)
 - 22.10. 15:51 Uhr ET · [How much Apple stock does CEO John Ternus actually own?](https://www.thestreet.com/personalities/how-much-apple-stock-does-john-ternus-own?.tsrc=rss)
 
-## Labor live – Do 31.12.2026, Stand 09:50 Uhr ET
+## Labor live – Do 31.12.2026, Stand 10:00 Uhr ET
 
-304 Aktien beobachtet · 151 Spielgeld-Trades aller Varianten · 139 offen
+304 Aktien beobachtet · 312 Spielgeld-Trades aller Varianten · 291 offen
 
 | Top-Variante | Trades | offen | € bei 100 €/Trade |
 |---|---|---|---|
 | News-Sprung: Lücke ≥ 4 % · Volumen ≥ 3× · Ziel 1,5R | 0 | 0 | 0,00 € |
 | News-Sprung: Lücke ≥ 2 % · Volumen ≥ 3× · Ziel 1,5R | 0 | 0 | 0,00 € |
 | Erholung: Lücke nach unten ≥ 3 % · Stopp Tagestief · Ziel 2R · nur bis 12 Uhr ET und Stopp mindestens 0,5 % entfernt | 0 | 0 | 0,00 € |
-| Stocks in Play (Studie): Top 20 nach Startvolumen · Stopp 20 % ATR · Ziel 2R | 2 | 2 | -0,41 € |
+| Stocks in Play (Studie): Top 20 nach Startvolumen · Stopp 20 % ATR · Ziel 2R | 2 | 1 | -0,06 € |
 | Opening-Range-Ausbruch 30 Min · Stopp Tief der Spanne · Ziel 2R · nur bis 12 Uhr ET und Stopp mindestens 0,5 % entfernt | 0 | 0 | 0,00 € |
 | Ausbruch 30 Min · Volumen ≥ 1,5× · nur wenn der Gesamtmarkt (SPY) im Plus ist · Ziel 2R | 0 | 0 | 0,00 € |
 | Ausbruch 30 Min · nur Top 20 nach Volumen · Stopp Tief der Spanne · Ziel 2R · nur bei Volumen über 4× normal | 0 | 0 | 0,00 € |
@@ -165,8 +165,8 @@ Meldungen kommen Tage bis Wochen nach dem Handel und nennen nur Betragsspannen.
 
 | Aktie | Regel | Einstieg | Stopp | Ziel | Stand | Ergebnis |
 |---|---|---|---|---|---|---|
-| BB | Stocks in Play (Studie): Top 20 nach Startvolumen | 9:40 14,67 $ | 14,51 $ | 14,97 $ | offen, Kurs 14,78 $ | 0,71 € |
-| MSTR | Stocks in Play (Studie): Top 20 nach Startvolumen | 9:50 67,59 $ | 66,75 $ | 69,27 $ | offen, Kurs 66,87 $ | -1,12 € |
+| BB | Stocks in Play (Studie): Top 20 nach Startvolumen | 9:40 14,67 $ | 14,51 $ | 14,97 $ | offen, Kurs 14,86 $ | 1,23 € |
+| MSTR | Stocks in Play (Studie): Top 20 nach Startvolumen | 9:50 67,59 $ | 66,75 $ | 69,27 $ | Stopp 9:55 Uhr | -1,29 € |
 
 ## Labor (Testphase, Spielgeld ohne Limit)
 
